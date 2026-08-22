@@ -1,0 +1,243 @@
+{
+  "input_signature": "95cac0b92e8803aa11dc269025cb726534062ccf0a898e3c888c7393a17457fb",
+  "model": "qwen3.7-flash-2026-07-15",
+  "payload": {
+    "dsc": {
+      "interpretations": [
+        {
+          "evidence_ids": [
+            "D01",
+            "D04"
+          ],
+          "text_en": "Tg elevation correlates with restricted polymer chain mobility due to bulky side chains; a single Tg scaling linearly with conversion confirms random grafting of CNO modifiers onto SSBR chains.",
+          "text_zh": "Tg升高与侧链体积增大导致聚合物链运动受限有关；单一Tg及其与转化率的线性关系证实了CNO修饰剂在SSBR链上的无规接枝。"
+        },
+        {
+          "evidence_ids": [
+            "D03"
+          ],
+          "text_en": "Broader DSC tailing and slight Tg elevation in dual-functionalized samples indicate additional ionic/hydrogen bonding interactions between COOH and pyridine groups.",
+          "text_zh": "双功能化样品的DSC曲线拖尾及Tg微升表明COOH与吡啶基团间存在额外的离子/氢键相互作用。"
+        }
+      ],
+      "limitations_en": [
+        "DSC provides equilibrium thermodynamic parameters and cannot directly quantify the real-time response of the ionic network or sacrificial bond exchange rates during dynamic deformation.",
+        "Specific heating rates for Tg determination are not reported, which may introduce minor thermal lag biases."
+      ],
+      "limitations_zh": [
+        "DSC提供的是平衡态热力学参数，无法直接量化动态形变过程中离子交联网络的实时响应或牺牲键交换速率。",
+        "未报告升温速率对Tg测定的具体影响，可能引入轻微的热滞后偏差。"
+      ],
+      "methods": [
+        {
+          "condition_en": "NEXTA DSC600 instrument, nitrogen atmosphere, flow rate 50 mL/min",
+          "condition_zh": "NEXTA DSC600仪器，氮气氛围，流速50 mL/min",
+          "evidence_ids": [
+            "D02"
+          ],
+          "name_en": "Differential scanning calorimetry",
+          "name_zh": "差示扫描量热法"
+        }
+      ],
+      "results": [
+        {
+          "comparison_en": "Baseline reference",
+          "comparison_zh": "基准值",
+          "evidence_ids": [
+            "D01",
+            "D04",
+            "D06"
+          ],
+          "metric_en": "Tg of original SSBR",
+          "metric_zh": "原始SSBR的Tg",
+          "sample": "SSBR",
+          "unit": "°C",
+          "value": "−64"
+        },
+        {
+          "comparison_en": "Approximately 50°C higher than original SSBR",
+          "comparison_zh": "较原始SSBR升高约50°C",
+          "evidence_ids": [
+            "D01",
+            "D04"
+          ],
+          "metric_en": "Tg of mono-functionalized SSBRs",
+          "metric_zh": "单功能化SSBR的Tg",
+          "sample": "CNO-py/CNO-COOH modified at 16% conversion",
+          "unit": "°C",
+          "value": "−10"
+        },
+        {
+          "comparison_en": "Slightly higher than single functional group SSBRs",
+          "comparison_zh": "较单功能化样品略高",
+          "evidence_ids": [
+            "D03"
+          ],
+          "metric_en": "Tg of dual-functionalized SSBR",
+          "metric_zh": "双功能化SSBR的Tg",
+          "sample": "Py_COOH_SBR_K at 15% conversion",
+          "unit": "°C relative to mono-functionalized",
+          "value": "+20"
+        }
+      ],
+      "summary_en": "DSC analysis reveals that mono- and dual-ion functionalization significantly elevates the glass transition temperature (Tg) of SSBR. All modified rubbers exhibit a single Tg that increases proportionally with C=C bond graft conversion. Dual-functionalized samples show a slightly higher Tg at 15% conversion compared to mono-functionalized counterparts, with broader DSC tailing suggesting additional interactions between COOH and pyridine groups.",
+      "summary_zh": "DSC分析表明，单一或双重离子功能化显著提高了SSBR的玻璃化转变温度（Tg）。随着C=C键接枝转化率的增加，所有改性橡胶均呈现单一的Tg且数值成比例上升。双功能化样品在15%转化率时Tg较单功能化样品略高，曲线拖尾现象提示了COOH与吡啶基团间的额外相互作用。"
+    },
+    "mechanical": {
+      "interpretations": [
+        {
+          "evidence_ids": [
+            "M03",
+            "M04",
+            "M07",
+            "M10"
+          ],
+          "text_en": "Interactions between COOH and pyridine groups form a reinforcing network where hydrogen bonds act as sacrificial bonds to mitigate stress concentration, thereby increasing fracture energy.",
+          "text_zh": "羧基与吡啶基团间的相互作用形成增强网络结构，氢键作为牺牲键缓解应力集中，从而提升断裂能。"
+        },
+        {
+          "evidence_ids": [
+            "M08",
+            "M09",
+            "M12"
+          ],
+          "text_en": "Flexible crosslinking between basic and acidic functional groups introduced by catalyst-free reactions drives the property enhancements.",
+          "text_zh": "柔性交联（酸碱官能团间）是力学性能提升的主要机制。"
+        }
+      ],
+      "limitations_en": [
+        "Static tensile data does not cover sacrificial bond dissociation and reformation kinetics under dynamic loading; TSSR and SAXS are required to elucidate micromechanisms.",
+        "While solid-state kneading is efficient, the impact of prolonged shear history on ionic network homogeneity remains unevaluated."
+      ],
+      "limitations_zh": [
+        "静态拉伸数据未涵盖动态载荷下的牺牲键解离与重组动力学，需结合TSSR和SAXS进一步阐明微观力学机制。",
+        "固体捏合法虽高效但尚未评估长期剪切历史对离子网络均匀性的影响。"
+      ],
+      "methods": [
+        {
+          "condition_en": "25°C, crosshead speed 100 mm/min, dumbbell-shaped specimens conforming to ISO 37-4 standards",
+          "condition_zh": "25°C，十字头速度100 mm/min，ISO 37-4标准哑铃型试样",
+          "evidence_ids": [
+            "M02"
+          ],
+          "name_en": "Uniaxial tensile testing",
+          "name_zh": "单轴拉伸测试"
+        }
+      ],
+      "results": [
+        {
+          "comparison_en": "Increase with higher conversion levels of C=C bonds",
+          "comparison_zh": "随C=C键转化率升高而增加",
+          "evidence_ids": [
+            "M04"
+          ],
+          "metric_en": "Low-strain modulus and ultimate strength",
+          "metric_zh": "低应变模量与极限强度",
+          "sample": "Py_COOH_SBR_Ks",
+          "unit": "-",
+          "value": "-"
+        },
+        {
+          "comparison_en": "Exhibited highest values among samples with approximately 16% modification ratio",
+          "comparison_zh": "在约16%最高改性比例样品中表现最优",
+          "evidence_ids": [
+            "M06"
+          ],
+          "metric_en": "Elongation at break and stress at break",
+          "metric_zh": "断裂伸长率与断裂应力",
+          "sample": "Py_COOH_SBR_K4",
+          "unit": "-",
+          "value": "-"
+        }
+      ],
+      "summary_en": "Solvent-free mechanical kneading and solution methods were used to ionically functionalize SSBR, yielding significant improvements in mechanical properties for both unvulcanized and vulcanized states. Low-strain modulus, ultimate strength, and elongation at break increased with higher graft conversion, attributed to ionic interactions and hydrogen bonding networks between carboxyl and pyridine groups acting as sacrificial bonds to mitigate stress concentration.",
+      "summary_zh": "通过无溶剂机械捏合与溶液法对SSBR进行离子功能化，改性后的SSBR在硫化前后均表现出显著的力学性能提升。低应变模量、极限强度及断裂伸长率随接枝转化率提高而增加，归因于羧基与吡啶基团间的离子相互作用及氢键网络作为牺牲键有效缓解应力集中。"
+    },
+    "nmr": {
+      "interpretations": [
+        {
+          "evidence_ids": [
+            "N03",
+            "N04",
+            "N05"
+          ],
+          "text_en": "NMR characteristic shifts of model compounds (M1, M2, M3) confirm the selectivity of 1,3-dipolar cycloadditions and enable accurate assignment of modified SSBR microstructures.",
+          "text_zh": "模型化合物（M1, M2, M3）的NMR特征位移证实了1,3-偶极环加成反应的选择性，并可用于准确指认改性SSBR的微结构。"
+        },
+        {
+          "evidence_ids": [
+            "N01",
+            "N07",
+            "M01"
+          ],
+          "text_en": "High conversion rates alongside tunable grafting ratios validate the efficiency and universality of this catalyst-free click strategy in both solution and solid-state kneading.",
+          "text_zh": "高转化率与可控接枝率共同验证了该无催化剂点击策略在溶液与固态捏合中的高效性与普适性。"
+        }
+      ],
+      "limitations_en": [
+        "One-dimensional 1H NMR provides only average chemical environments and overall conversion, making it difficult to spatially resolve local clustering or phase separation of ionic groups within the rubber matrix.",
+        "Two-dimensional NMR techniques were not employed to resolve complex overlapping signals, potentially limiting identification of trace byproducts or specific stereoisomers."
+      ],
+      "limitations_zh": [
+        "一维1H NMR仅提供平均化学环境与整体转化率，难以空间分辨离子基团在橡胶基质中的局部聚集状态或相分离程度。",
+        "未使用二维NMR技术解析复杂重叠信号，可能对微量副产物或特定立体异构体的识别受限。"
+      ],
+      "methods": [
+        {
+          "condition_en": "JNM-ECZ600R/S1 spectrometer, 600 MHz, solvent residual peaks as internal standards (CHCl3 7.26 ppm, DMSO 2.50 ppm), analyzed with MestraNova software",
+          "condition_zh": "JNM-ECZ600R/S1光谱仪，600 MHz，以溶剂残留峰为内标（CHCl3 7.26 ppm, DMSO 2.50 ppm），MestraNova软件分析",
+          "evidence_ids": [
+            "N06"
+          ],
+          "name_en": "1H NMR spectroscopy",
+          "name_zh": "核磁共振氢谱"
+        }
+      ],
+      "results": [
+        {
+          "comparison_en": "Maintained at high levels across all samples",
+          "comparison_zh": "所有样品中均保持高水平",
+          "evidence_ids": [
+            "N01",
+            "N07"
+          ],
+          "metric_en": "CNO-py conversion",
+          "metric_zh": "CNO-py转化率",
+          "sample": "Solution & kneaded samples",
+          "unit": "%",
+          "value": ">80"
+        },
+        {
+          "comparison_en": "Tunable depending on CNO-py feed ratio",
+          "comparison_zh": "随CNO-py投料比变化而调控",
+          "evidence_ids": [
+            "N01",
+            "N07"
+          ],
+          "metric_en": "C=C bond modification ratio",
+          "metric_zh": "C=C键接枝率",
+          "sample": "Varied by feed ratio",
+          "unit": "%",
+          "value": "1.9–16.4"
+        },
+        {
+          "comparison_en": "Higher integration ratio in this region indicates preferential reactivity of vinyl groups",
+          "comparison_zh": "该区域氧化氮杂环质子积分比值较高，指示乙烯基优先反应",
+          "evidence_ids": [
+            "N07"
+          ],
+          "metric_en": "Vinyl reactivity indicator",
+          "metric_zh": "乙烯基反应选择性指标",
+          "sample": "Modified SSBRs",
+          "unit": "ppm (integration region)",
+          "value": "3.0–3.5"
+        }
+      ],
+      "summary_en": "1H NMR spectroscopy combined with model compound comparisons confirms high selectivity and conversion of catalyst-free click reactions on C=C bonds in SSBR. Nitrile N-oxide (CNO-py) conversion consistently exceeded 80%, with C=C bond grafting ratios tunable between 1.9% and 16.4%. Isoxazole ring proton signals clearly indicate the modified microstructure, with vinyl sites demonstrating preferential reactivity.",
+      "summary_zh": "1H NMR谱图结合模型化合物对比，证实了催化剂点击反应对SSBR中C=C键的高选择性与高转化率。吡啶N-氧化物（CNO-py）转化率普遍超过80%，C=C键接枝率在1.9%至16.4%之间可调。异恶唑环质子信号明确指示了改性微结构，且乙烯基位点表现出优先反应活性。"
+    }
+  },
+  "received_at": "2026-07-28T07:44:33.015680+00:00",
+  "request_signature": "87aacee5a9f56390d9d10b85c2c8e130e40006c01ac28c3dcd4dd64ac54db023",
+  "schema_version": 1
+}

@@ -1,0 +1,1336 @@
+{
+  "timestamp": "2026-08-11T17:22:50.073085",
+  "dataset": {
+    "version": "2026-08-06.current-three-library.v1",
+    "case_count": 10
+  },
+  "corpus": {
+    "batch_id": "20260723_unified_three_library_v1",
+    "index_generation_id": "gen-20260726111150-90f3bc92",
+    "batch_root": "E:\\桌面\\SSBR\\knowledge_base\\.staging\\20260723_unified_three_library_v1",
+    "document_counts": {
+      "journal": 76,
+      "thesis": 77,
+      "patent": 26
+    },
+    "document_count": 179,
+    "chunk_counts": {
+      "journal": 1562,
+      "patent": 488,
+      "thesis": 10614
+    },
+    "chunk_count": 12664,
+    "missing_expected_samples": []
+  },
+  "config": {
+    "language": "zh",
+    "llm_model": "qwen3.8-max",
+    "embedding_model": "text-embedding-v4",
+    "reranker": "BAAI/bge-reranker-base",
+    "search_runs": 3,
+    "answer_runs": 1,
+    "synthesis_runs": 1
+  },
+  "vectors": {
+    "journal": 1562,
+    "thesis": 10614,
+    "patent": 488
+  },
+  "startup": {
+    "engine_init_ms": 5.324899917468429,
+    "warmup_ms": 21561.75520014949,
+    "warmup_detail": {
+      "search_engine": 2,
+      "quality_scorer": 0,
+      "reranker": 21558
+    }
+  },
+  "memory": {
+    "before_mb": 73.28125,
+    "peak_mb": 1859.3359375,
+    "after_mb": 1859.3359375
+  },
+  "summaries": {
+    "raw_search": {
+      "count": 30,
+      "mean_ms": 1167.627346655354,
+      "median_ms": 1115.5144999502227,
+      "p95_ms": 3038.9809950720514,
+      "min_ms": 61.59220007248223,
+      "max_ms": 3498.385899933055
+    },
+    "reranked_search": {
+      "count": 30,
+      "mean_ms": 32005.450173358742,
+      "median_ms": 3210.7188999652863,
+      "p95_ms": 186532.24627499003,
+      "min_ms": 1173.9614999387413,
+      "max_ms": 187761.07620005496
+    },
+    "answer": {
+      "count": 3,
+      "mean_ms": 209972.68103326982,
+      "median_ms": 221949.86199983396,
+      "p95_ms": 280294.65924999677,
+      "min_ms": 121190.76659996063,
+      "max_ms": 286777.41450001486
+    },
+    "synthesis": {
+      "count": 3,
+      "mean_ms": 381316.7218666058,
+      "median_ms": 380496.5452000033,
+      "p95_ms": 403260.25050999597,
+      "min_ms": 357664.06929981895,
+      "max_ms": 405789.55109999515
+    }
+  },
+  "coverage": {
+    "source": {
+      "search": 1.0,
+      "answer": 1.0,
+      "synthesis": 1.0
+    },
+    "expected_sample_recall": {
+      "search": 1.0,
+      "answer": 1.0,
+      "synthesis": 1.0
+    }
+  },
+  "records": [
+    {
+      "stage": "raw_search",
+      "case_id": "CUR-001",
+      "category": "journal_pure",
+      "query": "Journal-071 中氨基官能化如何改变白炭黑分散和轮胎动态性能？",
+      "elapsed_ms": 1003.8461000658572,
+      "source_coverage": 1.0,
+      "expected_sample_recall": 1.0,
+      "sources": [
+        "journal"
+      ],
+      "samples": [
+        "journal::Journal-002",
+        "journal::Journal-061",
+        "journal::Journal-071",
+        "journal::Journal-076"
+      ],
+      "status": "PASS"
+    },
+    {
+      "stage": "reranked_search",
+      "case_id": "CUR-001",
+      "category": "journal_pure",
+      "query": "Journal-071 中氨基官能化如何改变白炭黑分散和轮胎动态性能？",
+      "elapsed_ms": 38430.77390012331,
+      "source_coverage": 1.0,
+      "expected_sample_recall": 1.0,
+      "sources": [
+        "journal"
+      ],
+      "samples": [
+        "journal::Journal-071"
+      ],
+      "status": "PASS"
+    },
+    {
+      "stage": "raw_search",
+      "case_id": "CUR-002",
+      "category": "journal_pure",
+      "query": "Journal-029 的 BEP 无 VOC 偶联剂相对 Si-69 有哪些机理和动态性能优势？",
+      "elapsed_ms": 161.54989995993674,
+      "source_coverage": 1.0,
+      "expected_sample_recall": 1.0,
+      "sources": [
+        "journal"
+      ],
+      "samples": [
+        "journal::Journal-029",
+        "journal::Journal-032",
+        "journal::Journal-054",
+        "journal::Journal-070",
+        "journal::Journal-074"
+      ],
+      "status": "PASS"
+    },
+    {
+      "stage": "reranked_search",
+      "case_id": "CUR-002",
+      "category": "journal_pure",
+      "query": "Journal-029 的 BEP 无 VOC 偶联剂相对 Si-69 有哪些机理和动态性能优势？",
+      "elapsed_ms": 186093.3526000008,
+      "source_coverage": 1.0,
+      "expected_sample_recall": 1.0,
+      "sources": [
+        "journal"
+      ],
+      "samples": [
+        "journal::Journal-029"
+      ],
+      "status": "PASS"
+    },
+    {
+      "stage": "raw_search",
+      "case_id": "CUR-003",
+      "category": "thesis_pure",
+      "query": "Thesis-014 中 POSS 双端基官能化 SSBR 的推荐封端条件和封端效率是多少？",
+      "elapsed_ms": 1481.506000040099,
+      "source_coverage": 1.0,
+      "expected_sample_recall": 1.0,
+      "sources": [
+        "thesis"
+      ],
+      "samples": [
+        "thesis::Thesis-013",
+        "thesis::Thesis-014",
+        "thesis::Thesis-018",
+        "thesis::Thesis-019",
+        "thesis::Thesis-038",
+        "thesis::Thesis-061",
+        "thesis::Thesis-073",
+        "thesis::Thesis-074"
+      ],
+      "status": "PASS"
+    },
+    {
+      "stage": "reranked_search",
+      "case_id": "CUR-003",
+      "category": "thesis_pure",
+      "query": "Thesis-014 中 POSS 双端基官能化 SSBR 的推荐封端条件和封端效率是多少？",
+      "elapsed_ms": 17820.398699957877,
+      "source_coverage": 1.0,
+      "expected_sample_recall": 1.0,
+      "sources": [
+        "thesis"
+      ],
+      "samples": [
+        "thesis::Thesis-014"
+      ],
+      "status": "PASS"
+    },
+    {
+      "stage": "raw_search",
+      "case_id": "CUR-004",
+      "category": "thesis_pure",
+      "query": "Thesis-035 如何评价 ESSBR 作为无 VOC 大分子偶联剂的收益和局限？",
+      "elapsed_ms": 109.21470005996525,
+      "source_coverage": 1.0,
+      "expected_sample_recall": 1.0,
+      "sources": [
+        "thesis"
+      ],
+      "samples": [
+        "thesis::Thesis-013",
+        "thesis::Thesis-021",
+        "thesis::Thesis-023",
+        "thesis::Thesis-035",
+        "thesis::Thesis-036"
+      ],
+      "status": "PASS"
+    },
+    {
+      "stage": "reranked_search",
+      "case_id": "CUR-004",
+      "category": "thesis_pure",
+      "query": "Thesis-035 如何评价 ESSBR 作为无 VOC 大分子偶联剂的收益和局限？",
+      "elapsed_ms": 187761.07620005496,
+      "source_coverage": 1.0,
+      "expected_sample_recall": 1.0,
+      "sources": [
+        "thesis"
+      ],
+      "samples": [
+        "thesis::Thesis-035"
+      ],
+      "status": "PASS"
+    },
+    {
+      "stage": "raw_search",
+      "case_id": "CUR-005",
+      "category": "patent_pure",
+      "query": "Patent-001 对端基官能化 SSBR/白炭黑复合材料限定了哪些关键工艺窗口，实施例 1 的动态性能如何？",
+      "elapsed_ms": 2192.95489997603,
+      "source_coverage": 1.0,
+      "expected_sample_recall": 1.0,
+      "sources": [
+        "patent"
+      ],
+      "samples": [
+        "patent::Patent-001",
+        "patent::Patent-003",
+        "patent::Patent-006",
+        "patent::Patent-007",
+        "patent::Patent-021"
+      ],
+      "status": "PASS"
+    },
+    {
+      "stage": "reranked_search",
+      "case_id": "CUR-005",
+      "category": "patent_pure",
+      "query": "Patent-001 对端基官能化 SSBR/白炭黑复合材料限定了哪些关键工艺窗口，实施例 1 的动态性能如何？",
+      "elapsed_ms": 88572.24340015091,
+      "source_coverage": 1.0,
+      "expected_sample_recall": 1.0,
+      "sources": [
+        "patent"
+      ],
+      "samples": [
+        "patent::Patent-001"
+      ],
+      "status": "PASS"
+    },
+    {
+      "stage": "raw_search",
+      "case_id": "CUR-006",
+      "category": "patent_pure",
+      "query": "Patent-026 的低 Tg 官能化 SBR 胎面配方边界是什么，实施例 W1 是否改善了制动与滚阻平衡？",
+      "elapsed_ms": 1302.612700033933,
+      "source_coverage": 1.0,
+      "expected_sample_recall": 1.0,
+      "sources": [
+        "patent"
+      ],
+      "samples": [
+        "patent::Patent-001",
+        "patent::Patent-009",
+        "patent::Patent-010",
+        "patent::Patent-012",
+        "patent::Patent-013",
+        "patent::Patent-014",
+        "patent::Patent-016",
+        "patent::Patent-026"
+      ],
+      "status": "PASS"
+    },
+    {
+      "stage": "reranked_search",
+      "case_id": "CUR-006",
+      "category": "patent_pure",
+      "query": "Patent-026 的低 Tg 官能化 SBR 胎面配方边界是什么，实施例 W1 是否改善了制动与滚阻平衡？",
+      "elapsed_ms": 84449.60670010187,
+      "source_coverage": 1.0,
+      "expected_sample_recall": 1.0,
+      "sources": [
+        "patent"
+      ],
+      "samples": [
+        "patent::Patent-026"
+      ],
+      "status": "PASS"
+    },
+    {
+      "stage": "raw_search",
+      "case_id": "CUR-007",
+      "category": "journal_thesis",
+      "query": "请综合 Journal-029 的 BEP 与 Thesis-035 的 ESSBR 两种无 VOC 白炭黑界面改性路线。",
+      "elapsed_ms": 3498.385899933055,
+      "source_coverage": 1.0,
+      "expected_sample_recall": 1.0,
+      "sources": [
+        "journal",
+        "thesis"
+      ],
+      "samples": [
+        "journal::Journal-029",
+        "journal::Journal-042",
+        "journal::Journal-043",
+        "thesis::Thesis-035",
+        "thesis::Thesis-036",
+        "thesis::Thesis-044"
+      ],
+      "status": "PASS"
+    },
+    {
+      "stage": "reranked_search",
+      "case_id": "CUR-007",
+      "category": "journal_thesis",
+      "query": "请综合 Journal-029 的 BEP 与 Thesis-035 的 ESSBR 两种无 VOC 白炭黑界面改性路线。",
+      "elapsed_ms": 90542.96200000681,
+      "source_coverage": 1.0,
+      "expected_sample_recall": 1.0,
+      "sources": [
+        "journal",
+        "thesis"
+      ],
+      "samples": [
+        "journal::Journal-029",
+        "thesis::Thesis-035"
+      ],
+      "status": "PASS"
+    },
+    {
+      "stage": "raw_search",
+      "case_id": "CUR-008",
+      "category": "journal_patent",
+      "query": "请综合 Journal-071 与 Patent-026 的含氨基官能化路线：它们如何作用于白炭黑体系，又分别提供了什么证据？",
+      "elapsed_ms": 1092.2275998163968,
+      "source_coverage": 1.0,
+      "expected_sample_recall": 1.0,
+      "sources": [
+        "journal",
+        "patent"
+      ],
+      "samples": [
+        "journal::Journal-061",
+        "journal::Journal-071",
+        "patent::Patent-001",
+        "patent::Patent-006",
+        "patent::Patent-008",
+        "patent::Patent-026"
+      ],
+      "status": "PASS"
+    },
+    {
+      "stage": "reranked_search",
+      "case_id": "CUR-008",
+      "category": "journal_patent",
+      "query": "请综合 Journal-071 与 Patent-026 的含氨基官能化路线：它们如何作用于白炭黑体系，又分别提供了什么证据？",
+      "elapsed_ms": 23831.030700122938,
+      "source_coverage": 1.0,
+      "expected_sample_recall": 1.0,
+      "sources": [
+        "journal",
+        "patent"
+      ],
+      "samples": [
+        "journal::Journal-071",
+        "patent::Patent-026"
+      ],
+      "status": "PASS"
+    },
+    {
+      "stage": "raw_search",
+      "case_id": "CUR-009",
+      "category": "thesis_patent",
+      "query": "Patent-002 的 ESSBR 制备证据与 Thesis-035 的复合材料应用证据如何互补？",
+      "elapsed_ms": 170.69529998116195,
+      "source_coverage": 1.0,
+      "expected_sample_recall": 1.0,
+      "sources": [
+        "patent",
+        "thesis"
+      ],
+      "samples": [
+        "patent::Patent-002",
+        "thesis::Thesis-035"
+      ],
+      "status": "PASS"
+    },
+    {
+      "stage": "reranked_search",
+      "case_id": "CUR-009",
+      "category": "thesis_patent",
+      "query": "Patent-002 的 ESSBR 制备证据与 Thesis-035 的复合材料应用证据如何互补？",
+      "elapsed_ms": 186891.34109998122,
+      "source_coverage": 1.0,
+      "expected_sample_recall": 1.0,
+      "sources": [
+        "patent",
+        "thesis"
+      ],
+      "samples": [
+        "patent::Patent-002",
+        "thesis::Thesis-035"
+      ],
+      "status": "PASS"
+    },
+    {
+      "stage": "raw_search",
+      "case_id": "CUR-010",
+      "category": "three_library",
+      "query": "综合 Journal-071、Thesis-038 和 Patent-001 的证据，说明氨基官能化、硅氧烷添加剂和卤代硅烷端封路线改善 SSBR/白炭黑界面的机理与量化效果。",
+      "elapsed_ms": 3137.5728000421077,
+      "source_coverage": 1.0,
+      "expected_sample_recall": 1.0,
+      "sources": [
+        "journal",
+        "patent",
+        "thesis"
+      ],
+      "samples": [
+        "journal::Journal-071",
+        "patent::Patent-001",
+        "thesis::Thesis-038"
+      ],
+      "status": "PASS"
+    },
+    {
+      "stage": "reranked_search",
+      "case_id": "CUR-010",
+      "category": "three_library",
+      "query": "综合 Journal-071、Thesis-038 和 Patent-001 的证据，说明氨基官能化、硅氧烷添加剂和卤代硅烷端封路线改善 SSBR/白炭黑界面的机理与量化效果。",
+      "elapsed_ms": 4984.575800132006,
+      "source_coverage": 1.0,
+      "expected_sample_recall": 1.0,
+      "sources": [
+        "journal",
+        "patent",
+        "thesis"
+      ],
+      "samples": [
+        "journal::Journal-071",
+        "patent::Patent-001",
+        "thesis::Thesis-038"
+      ],
+      "status": "PASS"
+    },
+    {
+      "stage": "raw_search",
+      "case_id": "CUR-001",
+      "category": "journal_pure",
+      "query": "Journal-071 中氨基官能化如何改变白炭黑分散和轮胎动态性能？",
+      "elapsed_ms": 154.61570001207292,
+      "source_coverage": 1.0,
+      "expected_sample_recall": 1.0,
+      "sources": [
+        "journal"
+      ],
+      "samples": [
+        "journal::Journal-002",
+        "journal::Journal-061",
+        "journal::Journal-071",
+        "journal::Journal-076"
+      ],
+      "status": "PASS"
+    },
+    {
+      "stage": "reranked_search",
+      "case_id": "CUR-001",
+      "category": "journal_pure",
+      "query": "Journal-071 中氨基官能化如何改变白炭黑分散和轮胎动态性能？",
+      "elapsed_ms": 1862.9707999061793,
+      "source_coverage": 1.0,
+      "expected_sample_recall": 1.0,
+      "sources": [
+        "journal"
+      ],
+      "samples": [
+        "journal::Journal-071"
+      ],
+      "status": "PASS"
+    },
+    {
+      "stage": "raw_search",
+      "case_id": "CUR-002",
+      "category": "journal_pure",
+      "query": "Journal-029 的 BEP 无 VOC 偶联剂相对 Si-69 有哪些机理和动态性能优势？",
+      "elapsed_ms": 63.879699911922216,
+      "source_coverage": 1.0,
+      "expected_sample_recall": 1.0,
+      "sources": [
+        "journal"
+      ],
+      "samples": [
+        "journal::Journal-029",
+        "journal::Journal-032",
+        "journal::Journal-054",
+        "journal::Journal-070",
+        "journal::Journal-074"
+      ],
+      "status": "PASS"
+    },
+    {
+      "stage": "reranked_search",
+      "case_id": "CUR-002",
+      "category": "journal_pure",
+      "query": "Journal-029 的 BEP 无 VOC 偶联剂相对 Si-69 有哪些机理和动态性能优势？",
+      "elapsed_ms": 2117.017000215128,
+      "source_coverage": 1.0,
+      "expected_sample_recall": 1.0,
+      "sources": [
+        "journal"
+      ],
+      "samples": [
+        "journal::Journal-029"
+      ],
+      "status": "PASS"
+    },
+    {
+      "stage": "raw_search",
+      "case_id": "CUR-003",
+      "category": "thesis_pure",
+      "query": "Thesis-014 中 POSS 双端基官能化 SSBR 的推荐封端条件和封端效率是多少？",
+      "elapsed_ms": 1495.2169999014586,
+      "source_coverage": 1.0,
+      "expected_sample_recall": 1.0,
+      "sources": [
+        "thesis"
+      ],
+      "samples": [
+        "thesis::Thesis-013",
+        "thesis::Thesis-014",
+        "thesis::Thesis-018",
+        "thesis::Thesis-019",
+        "thesis::Thesis-038",
+        "thesis::Thesis-061",
+        "thesis::Thesis-073",
+        "thesis::Thesis-074"
+      ],
+      "status": "PASS"
+    },
+    {
+      "stage": "reranked_search",
+      "case_id": "CUR-003",
+      "category": "thesis_pure",
+      "query": "Thesis-014 中 POSS 双端基官能化 SSBR 的推荐封端条件和封端效率是多少？",
+      "elapsed_ms": 1761.6338001098484,
+      "source_coverage": 1.0,
+      "expected_sample_recall": 1.0,
+      "sources": [
+        "thesis"
+      ],
+      "samples": [
+        "thesis::Thesis-014"
+      ],
+      "status": "PASS"
+    },
+    {
+      "stage": "raw_search",
+      "case_id": "CUR-004",
+      "category": "thesis_pure",
+      "query": "Thesis-035 如何评价 ESSBR 作为无 VOC 大分子偶联剂的收益和局限？",
+      "elapsed_ms": 105.31429992988706,
+      "source_coverage": 1.0,
+      "expected_sample_recall": 1.0,
+      "sources": [
+        "thesis"
+      ],
+      "samples": [
+        "thesis::Thesis-013",
+        "thesis::Thesis-021",
+        "thesis::Thesis-023",
+        "thesis::Thesis-035",
+        "thesis::Thesis-036"
+      ],
+      "status": "PASS"
+    },
+    {
+      "stage": "reranked_search",
+      "case_id": "CUR-004",
+      "category": "thesis_pure",
+      "query": "Thesis-035 如何评价 ESSBR 作为无 VOC 大分子偶联剂的收益和局限？",
+      "elapsed_ms": 1681.487699970603,
+      "source_coverage": 1.0,
+      "expected_sample_recall": 1.0,
+      "sources": [
+        "thesis"
+      ],
+      "samples": [
+        "thesis::Thesis-035"
+      ],
+      "status": "PASS"
+    },
+    {
+      "stage": "raw_search",
+      "case_id": "CUR-005",
+      "category": "patent_pure",
+      "query": "Patent-001 对端基官能化 SSBR/白炭黑复合材料限定了哪些关键工艺窗口，实施例 1 的动态性能如何？",
+      "elapsed_ms": 723.9065999165177,
+      "source_coverage": 1.0,
+      "expected_sample_recall": 1.0,
+      "sources": [
+        "patent"
+      ],
+      "samples": [
+        "patent::Patent-001",
+        "patent::Patent-003",
+        "patent::Patent-006",
+        "patent::Patent-007",
+        "patent::Patent-021"
+      ],
+      "status": "PASS"
+    },
+    {
+      "stage": "reranked_search",
+      "case_id": "CUR-005",
+      "category": "patent_pure",
+      "query": "Patent-001 对端基官能化 SSBR/白炭黑复合材料限定了哪些关键工艺窗口，实施例 1 的动态性能如何？",
+      "elapsed_ms": 1996.90270004794,
+      "source_coverage": 1.0,
+      "expected_sample_recall": 1.0,
+      "sources": [
+        "patent"
+      ],
+      "samples": [
+        "patent::Patent-001"
+      ],
+      "status": "PASS"
+    },
+    {
+      "stage": "raw_search",
+      "case_id": "CUR-006",
+      "category": "patent_pure",
+      "query": "Patent-026 的低 Tg 官能化 SBR 胎面配方边界是什么，实施例 W1 是否改善了制动与滚阻平衡？",
+      "elapsed_ms": 1290.5256999656558,
+      "source_coverage": 1.0,
+      "expected_sample_recall": 1.0,
+      "sources": [
+        "patent"
+      ],
+      "samples": [
+        "patent::Patent-001",
+        "patent::Patent-009",
+        "patent::Patent-010",
+        "patent::Patent-012",
+        "patent::Patent-013",
+        "patent::Patent-014",
+        "patent::Patent-016",
+        "patent::Patent-026"
+      ],
+      "status": "PASS"
+    },
+    {
+      "stage": "reranked_search",
+      "case_id": "CUR-006",
+      "category": "patent_pure",
+      "query": "Patent-026 的低 Tg 官能化 SBR 胎面配方边界是什么，实施例 W1 是否改善了制动与滚阻平衡？",
+      "elapsed_ms": 1724.8203998897225,
+      "source_coverage": 1.0,
+      "expected_sample_recall": 1.0,
+      "sources": [
+        "patent"
+      ],
+      "samples": [
+        "patent::Patent-026"
+      ],
+      "status": "PASS"
+    },
+    {
+      "stage": "raw_search",
+      "case_id": "CUR-007",
+      "category": "journal_thesis",
+      "query": "请综合 Journal-029 的 BEP 与 Thesis-035 的 ESSBR 两种无 VOC 白炭黑界面改性路线。",
+      "elapsed_ms": 2245.127299800515,
+      "source_coverage": 1.0,
+      "expected_sample_recall": 1.0,
+      "sources": [
+        "journal",
+        "thesis"
+      ],
+      "samples": [
+        "journal::Journal-029",
+        "journal::Journal-042",
+        "journal::Journal-043",
+        "thesis::Thesis-035",
+        "thesis::Thesis-036",
+        "thesis::Thesis-044"
+      ],
+      "status": "PASS"
+    },
+    {
+      "stage": "reranked_search",
+      "case_id": "CUR-007",
+      "category": "journal_thesis",
+      "query": "请综合 Journal-029 的 BEP 与 Thesis-035 的 ESSBR 两种无 VOC 白炭黑界面改性路线。",
+      "elapsed_ms": 1508.6588999256492,
+      "source_coverage": 1.0,
+      "expected_sample_recall": 1.0,
+      "sources": [
+        "journal",
+        "thesis"
+      ],
+      "samples": [
+        "journal::Journal-029",
+        "thesis::Thesis-035"
+      ],
+      "status": "PASS"
+    },
+    {
+      "stage": "raw_search",
+      "case_id": "CUR-008",
+      "category": "journal_patent",
+      "query": "请综合 Journal-071 与 Patent-026 的含氨基官能化路线：它们如何作用于白炭黑体系，又分别提供了什么证据？",
+      "elapsed_ms": 1241.2008000537753,
+      "source_coverage": 1.0,
+      "expected_sample_recall": 1.0,
+      "sources": [
+        "journal",
+        "patent"
+      ],
+      "samples": [
+        "journal::Journal-061",
+        "journal::Journal-071",
+        "patent::Patent-001",
+        "patent::Patent-006",
+        "patent::Patent-008",
+        "patent::Patent-026"
+      ],
+      "status": "PASS"
+    },
+    {
+      "stage": "reranked_search",
+      "case_id": "CUR-008",
+      "category": "journal_patent",
+      "query": "请综合 Journal-071 与 Patent-026 的含氨基官能化路线：它们如何作用于白炭黑体系，又分别提供了什么证据？",
+      "elapsed_ms": 2596.49939998053,
+      "source_coverage": 1.0,
+      "expected_sample_recall": 1.0,
+      "sources": [
+        "journal",
+        "patent"
+      ],
+      "samples": [
+        "journal::Journal-071",
+        "patent::Patent-026"
+      ],
+      "status": "PASS"
+    },
+    {
+      "stage": "raw_search",
+      "case_id": "CUR-009",
+      "category": "thesis_patent",
+      "query": "Patent-002 的 ESSBR 制备证据与 Thesis-035 的复合材料应用证据如何互补？",
+      "elapsed_ms": 163.95649989135563,
+      "source_coverage": 1.0,
+      "expected_sample_recall": 1.0,
+      "sources": [
+        "patent",
+        "thesis"
+      ],
+      "samples": [
+        "patent::Patent-002",
+        "thesis::Thesis-035"
+      ],
+      "status": "PASS"
+    },
+    {
+      "stage": "reranked_search",
+      "case_id": "CUR-009",
+      "category": "thesis_patent",
+      "query": "Patent-002 的 ESSBR 制备证据与 Thesis-035 的复合材料应用证据如何互补？",
+      "elapsed_ms": 2954.4490999542177,
+      "source_coverage": 1.0,
+      "expected_sample_recall": 1.0,
+      "sources": [
+        "patent",
+        "thesis"
+      ],
+      "samples": [
+        "patent::Patent-002",
+        "thesis::Thesis-035"
+      ],
+      "status": "PASS"
+    },
+    {
+      "stage": "raw_search",
+      "case_id": "CUR-010",
+      "category": "three_library",
+      "query": "综合 Journal-071、Thesis-038 和 Patent-001 的证据，说明氨基官能化、硅氧烷添加剂和卤代硅烷端封路线改善 SSBR/白炭黑界面的机理与量化效果。",
+      "elapsed_ms": 2318.443200085312,
+      "source_coverage": 1.0,
+      "expected_sample_recall": 1.0,
+      "sources": [
+        "journal",
+        "patent",
+        "thesis"
+      ],
+      "samples": [
+        "journal::Journal-071",
+        "patent::Patent-001",
+        "thesis::Thesis-038"
+      ],
+      "status": "PASS"
+    },
+    {
+      "stage": "reranked_search",
+      "case_id": "CUR-010",
+      "category": "three_library",
+      "query": "综合 Journal-071、Thesis-038 和 Patent-001 的证据，说明氨基官能化、硅氧烷添加剂和卤代硅烷端封路线改善 SSBR/白炭黑界面的机理与量化效果。",
+      "elapsed_ms": 5379.837299929932,
+      "source_coverage": 1.0,
+      "expected_sample_recall": 1.0,
+      "sources": [
+        "journal",
+        "patent",
+        "thesis"
+      ],
+      "samples": [
+        "journal::Journal-071",
+        "patent::Patent-001",
+        "thesis::Thesis-038"
+      ],
+      "status": "PASS"
+    },
+    {
+      "stage": "raw_search",
+      "case_id": "CUR-001",
+      "category": "journal_pure",
+      "query": "Journal-071 中氨基官能化如何改变白炭黑分散和轮胎动态性能？",
+      "elapsed_ms": 123.82459989748895,
+      "source_coverage": 1.0,
+      "expected_sample_recall": 1.0,
+      "sources": [
+        "journal"
+      ],
+      "samples": [
+        "journal::Journal-002",
+        "journal::Journal-061",
+        "journal::Journal-071",
+        "journal::Journal-076"
+      ],
+      "status": "PASS"
+    },
+    {
+      "stage": "reranked_search",
+      "case_id": "CUR-001",
+      "category": "journal_pure",
+      "query": "Journal-071 中氨基官能化如何改变白炭黑分散和轮胎动态性能？",
+      "elapsed_ms": 1304.8208998516202,
+      "source_coverage": 1.0,
+      "expected_sample_recall": 1.0,
+      "sources": [
+        "journal"
+      ],
+      "samples": [
+        "journal::Journal-071"
+      ],
+      "status": "PASS"
+    },
+    {
+      "stage": "raw_search",
+      "case_id": "CUR-002",
+      "category": "journal_pure",
+      "query": "Journal-029 的 BEP 无 VOC 偶联剂相对 Si-69 有哪些机理和动态性能优势？",
+      "elapsed_ms": 61.59220007248223,
+      "source_coverage": 1.0,
+      "expected_sample_recall": 1.0,
+      "sources": [
+        "journal"
+      ],
+      "samples": [
+        "journal::Journal-029",
+        "journal::Journal-032",
+        "journal::Journal-054",
+        "journal::Journal-070",
+        "journal::Journal-074"
+      ],
+      "status": "PASS"
+    },
+    {
+      "stage": "reranked_search",
+      "case_id": "CUR-002",
+      "category": "journal_pure",
+      "query": "Journal-029 的 BEP 无 VOC 偶联剂相对 Si-69 有哪些机理和动态性能优势？",
+      "elapsed_ms": 1902.2175001446158,
+      "source_coverage": 1.0,
+      "expected_sample_recall": 1.0,
+      "sources": [
+        "journal"
+      ],
+      "samples": [
+        "journal::Journal-029"
+      ],
+      "status": "PASS"
+    },
+    {
+      "stage": "raw_search",
+      "case_id": "CUR-003",
+      "category": "thesis_pure",
+      "query": "Thesis-014 中 POSS 双端基官能化 SSBR 的推荐封端条件和封端效率是多少？",
+      "elapsed_ms": 1361.9270001072437,
+      "source_coverage": 1.0,
+      "expected_sample_recall": 1.0,
+      "sources": [
+        "thesis"
+      ],
+      "samples": [
+        "thesis::Thesis-013",
+        "thesis::Thesis-014",
+        "thesis::Thesis-018",
+        "thesis::Thesis-019",
+        "thesis::Thesis-038",
+        "thesis::Thesis-061",
+        "thesis::Thesis-073",
+        "thesis::Thesis-074"
+      ],
+      "status": "PASS"
+    },
+    {
+      "stage": "reranked_search",
+      "case_id": "CUR-003",
+      "category": "thesis_pure",
+      "query": "Thesis-014 中 POSS 双端基官能化 SSBR 的推荐封端条件和封端效率是多少？",
+      "elapsed_ms": 1173.9614999387413,
+      "source_coverage": 1.0,
+      "expected_sample_recall": 1.0,
+      "sources": [
+        "thesis"
+      ],
+      "samples": [
+        "thesis::Thesis-014"
+      ],
+      "status": "PASS"
+    },
+    {
+      "stage": "raw_search",
+      "case_id": "CUR-004",
+      "category": "thesis_pure",
+      "query": "Thesis-035 如何评价 ESSBR 作为无 VOC 大分子偶联剂的收益和局限？",
+      "elapsed_ms": 111.39179999008775,
+      "source_coverage": 1.0,
+      "expected_sample_recall": 1.0,
+      "sources": [
+        "thesis"
+      ],
+      "samples": [
+        "thesis::Thesis-013",
+        "thesis::Thesis-021",
+        "thesis::Thesis-023",
+        "thesis::Thesis-035",
+        "thesis::Thesis-036"
+      ],
+      "status": "PASS"
+    },
+    {
+      "stage": "reranked_search",
+      "case_id": "CUR-004",
+      "category": "thesis_pure",
+      "query": "Thesis-035 如何评价 ESSBR 作为无 VOC 大分子偶联剂的收益和局限？",
+      "elapsed_ms": 2184.18229999952,
+      "source_coverage": 1.0,
+      "expected_sample_recall": 1.0,
+      "sources": [
+        "thesis"
+      ],
+      "samples": [
+        "thesis::Thesis-035"
+      ],
+      "status": "PASS"
+    },
+    {
+      "stage": "raw_search",
+      "case_id": "CUR-005",
+      "category": "patent_pure",
+      "query": "Patent-001 对端基官能化 SSBR/白炭黑复合材料限定了哪些关键工艺窗口，实施例 1 的动态性能如何？",
+      "elapsed_ms": 962.9029999487102,
+      "source_coverage": 1.0,
+      "expected_sample_recall": 1.0,
+      "sources": [
+        "patent"
+      ],
+      "samples": [
+        "patent::Patent-001",
+        "patent::Patent-003",
+        "patent::Patent-006",
+        "patent::Patent-007",
+        "patent::Patent-021"
+      ],
+      "status": "PASS"
+    },
+    {
+      "stage": "reranked_search",
+      "case_id": "CUR-005",
+      "category": "patent_pure",
+      "query": "Patent-001 对端基官能化 SSBR/白炭黑复合材料限定了哪些关键工艺窗口，实施例 1 的动态性能如何？",
+      "elapsed_ms": 3466.988699976355,
+      "source_coverage": 1.0,
+      "expected_sample_recall": 1.0,
+      "sources": [
+        "patent"
+      ],
+      "samples": [
+        "patent::Patent-001"
+      ],
+      "status": "PASS"
+    },
+    {
+      "stage": "raw_search",
+      "case_id": "CUR-006",
+      "category": "patent_pure",
+      "query": "Patent-026 的低 Tg 官能化 SBR 胎面配方边界是什么，实施例 W1 是否改善了制动与滚阻平衡？",
+      "elapsed_ms": 1138.8014000840485,
+      "source_coverage": 1.0,
+      "expected_sample_recall": 1.0,
+      "sources": [
+        "patent"
+      ],
+      "samples": [
+        "patent::Patent-001",
+        "patent::Patent-009",
+        "patent::Patent-010",
+        "patent::Patent-012",
+        "patent::Patent-013",
+        "patent::Patent-014",
+        "patent::Patent-016",
+        "patent::Patent-026"
+      ],
+      "status": "PASS"
+    },
+    {
+      "stage": "reranked_search",
+      "case_id": "CUR-006",
+      "category": "patent_pure",
+      "query": "Patent-026 的低 Tg 官能化 SBR 胎面配方边界是什么，实施例 W1 是否改善了制动与滚阻平衡？",
+      "elapsed_ms": 1703.347000060603,
+      "source_coverage": 1.0,
+      "expected_sample_recall": 1.0,
+      "sources": [
+        "patent"
+      ],
+      "samples": [
+        "patent::Patent-026"
+      ],
+      "status": "PASS"
+    },
+    {
+      "stage": "raw_search",
+      "case_id": "CUR-007",
+      "category": "journal_thesis",
+      "query": "请综合 Journal-029 的 BEP 与 Thesis-035 的 ESSBR 两种无 VOC 白炭黑界面改性路线。",
+      "elapsed_ms": 2506.2254001386464,
+      "source_coverage": 1.0,
+      "expected_sample_recall": 1.0,
+      "sources": [
+        "journal",
+        "thesis"
+      ],
+      "samples": [
+        "journal::Journal-029",
+        "journal::Journal-042",
+        "journal::Journal-043",
+        "thesis::Thesis-035",
+        "thesis::Thesis-036",
+        "thesis::Thesis-044"
+      ],
+      "status": "PASS"
+    },
+    {
+      "stage": "reranked_search",
+      "case_id": "CUR-007",
+      "category": "journal_thesis",
+      "query": "请综合 Journal-029 的 BEP 与 Thesis-035 的 ESSBR 两种无 VOC 白炭黑界面改性路线。",
+      "elapsed_ms": 2373.886900022626,
+      "source_coverage": 1.0,
+      "expected_sample_recall": 1.0,
+      "sources": [
+        "journal",
+        "thesis"
+      ],
+      "samples": [
+        "journal::Journal-029",
+        "thesis::Thesis-035"
+      ],
+      "status": "PASS"
+    },
+    {
+      "stage": "raw_search",
+      "case_id": "CUR-008",
+      "category": "journal_patent",
+      "query": "请综合 Journal-071 与 Patent-026 的含氨基官能化路线：它们如何作用于白炭黑体系，又分别提供了什么证据？",
+      "elapsed_ms": 1663.9841999858618,
+      "source_coverage": 1.0,
+      "expected_sample_recall": 1.0,
+      "sources": [
+        "journal",
+        "patent"
+      ],
+      "samples": [
+        "journal::Journal-061",
+        "journal::Journal-071",
+        "patent::Patent-001",
+        "patent::Patent-006",
+        "patent::Patent-008",
+        "patent::Patent-026"
+      ],
+      "status": "PASS"
+    },
+    {
+      "stage": "reranked_search",
+      "case_id": "CUR-008",
+      "category": "journal_patent",
+      "query": "请综合 Journal-071 与 Patent-026 的含氨基官能化路线：它们如何作用于白炭黑体系，又分别提供了什么证据？",
+      "elapsed_ms": 3836.4279000088573,
+      "source_coverage": 1.0,
+      "expected_sample_recall": 1.0,
+      "sources": [
+        "journal",
+        "patent"
+      ],
+      "samples": [
+        "journal::Journal-071",
+        "patent::Patent-026"
+      ],
+      "status": "PASS"
+    },
+    {
+      "stage": "raw_search",
+      "case_id": "CUR-009",
+      "category": "thesis_patent",
+      "query": "Patent-002 的 ESSBR 制备证据与 Thesis-035 的复合材料应用证据如何互补？",
+      "elapsed_ms": 226.9381999503821,
+      "source_coverage": 1.0,
+      "expected_sample_recall": 1.0,
+      "sources": [
+        "patent",
+        "thesis"
+      ],
+      "samples": [
+        "patent::Patent-002",
+        "thesis::Thesis-035"
+      ],
+      "status": "PASS"
+    },
+    {
+      "stage": "reranked_search",
+      "case_id": "CUR-009",
+      "category": "thesis_patent",
+      "query": "Patent-002 的 ESSBR 制备证据与 Thesis-035 的复合材料应用证据如何互补？",
+      "elapsed_ms": 3837.475100066513,
+      "source_coverage": 1.0,
+      "expected_sample_recall": 1.0,
+      "sources": [
+        "patent",
+        "thesis"
+      ],
+      "samples": [
+        "patent::Patent-002",
+        "thesis::Thesis-035"
+      ],
+      "status": "PASS"
+    },
+    {
+      "stage": "raw_search",
+      "case_id": "CUR-010",
+      "category": "three_library",
+      "query": "综合 Journal-071、Thesis-038 和 Patent-001 的证据，说明氨基官能化、硅氧烷添加剂和卤代硅烷端封路线改善 SSBR/白炭黑界面的机理与量化效果。",
+      "elapsed_ms": 2918.4799001086503,
+      "source_coverage": 1.0,
+      "expected_sample_recall": 1.0,
+      "sources": [
+        "journal",
+        "patent",
+        "thesis"
+      ],
+      "samples": [
+        "journal::Journal-071",
+        "patent::Patent-001",
+        "thesis::Thesis-038"
+      ],
+      "status": "PASS"
+    },
+    {
+      "stage": "reranked_search",
+      "case_id": "CUR-010",
+      "category": "three_library",
+      "query": "综合 Journal-071、Thesis-038 和 Patent-001 的证据，说明氨基官能化、硅氧烷添加剂和卤代硅烷端封路线改善 SSBR/白炭黑界面的机理与量化效果。",
+      "elapsed_ms": 5418.559200130403,
+      "source_coverage": 1.0,
+      "expected_sample_recall": 1.0,
+      "sources": [
+        "journal",
+        "patent",
+        "thesis"
+      ],
+      "samples": [
+        "journal::Journal-071",
+        "patent::Patent-001",
+        "thesis::Thesis-038"
+      ],
+      "status": "PASS"
+    },
+    {
+      "stage": "answer",
+      "case_id": "CUR-001",
+      "category": "journal_pure",
+      "query": "Journal-071 中氨基官能化如何改变白炭黑分散和轮胎动态性能？",
+      "elapsed_ms": 221949.86199983396,
+      "source_coverage": 1.0,
+      "expected_sample_recall": 1.0,
+      "sources": [
+        "journal"
+      ],
+      "samples": [
+        "journal::Journal-071"
+      ],
+      "status": "PASS"
+    },
+    {
+      "stage": "answer",
+      "case_id": "CUR-003",
+      "category": "thesis_pure",
+      "query": "Thesis-014 中 POSS 双端基官能化 SSBR 的推荐封端条件和封端效率是多少？",
+      "elapsed_ms": 286777.41450001486,
+      "source_coverage": 1.0,
+      "expected_sample_recall": 1.0,
+      "sources": [
+        "thesis"
+      ],
+      "samples": [
+        "thesis::Thesis-014"
+      ],
+      "status": "PASS"
+    },
+    {
+      "stage": "answer",
+      "case_id": "CUR-005",
+      "category": "patent_pure",
+      "query": "Patent-001 对端基官能化 SSBR/白炭黑复合材料限定了哪些关键工艺窗口，实施例 1 的动态性能如何？",
+      "elapsed_ms": 121190.76659996063,
+      "source_coverage": 1.0,
+      "expected_sample_recall": 1.0,
+      "sources": [
+        "patent"
+      ],
+      "samples": [
+        "patent::Patent-001"
+      ],
+      "status": "PASS"
+    },
+    {
+      "stage": "synthesis",
+      "case_id": "CUR-007",
+      "category": "journal_thesis",
+      "query": "请综合 Journal-029 的 BEP 与 Thesis-035 的 ESSBR 两种无 VOC 白炭黑界面改性路线。",
+      "elapsed_ms": 405789.55109999515,
+      "source_coverage": 1.0,
+      "expected_sample_recall": 1.0,
+      "sources": [
+        "journal",
+        "thesis"
+      ],
+      "samples": [
+        "journal::Journal-029",
+        "thesis::Thesis-035"
+      ],
+      "status": "PASS"
+    },
+    {
+      "stage": "synthesis",
+      "case_id": "CUR-009",
+      "category": "thesis_patent",
+      "query": "Patent-002 的 ESSBR 制备证据与 Thesis-035 的复合材料应用证据如何互补？",
+      "elapsed_ms": 380496.5452000033,
+      "source_coverage": 1.0,
+      "expected_sample_recall": 1.0,
+      "sources": [
+        "patent",
+        "thesis"
+      ],
+      "samples": [
+        "patent::Patent-002",
+        "thesis::Thesis-035"
+      ],
+      "status": "PASS"
+    },
+    {
+      "stage": "synthesis",
+      "case_id": "CUR-010",
+      "category": "three_library",
+      "query": "综合 Journal-071、Thesis-038 和 Patent-001 的证据，说明氨基官能化、硅氧烷添加剂和卤代硅烷端封路线改善 SSBR/白炭黑界面的机理与量化效果。",
+      "elapsed_ms": 357664.06929981895,
+      "source_coverage": 1.0,
+      "expected_sample_recall": 1.0,
+      "sources": [
+        "journal",
+        "patent",
+        "thesis"
+      ],
+      "samples": [
+        "journal::Journal-071",
+        "patent::Patent-001",
+        "thesis::Thesis-038"
+      ],
+      "status": "PASS"
+    }
+  ]
+}

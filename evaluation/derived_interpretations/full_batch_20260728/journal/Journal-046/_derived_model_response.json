@@ -1,0 +1,452 @@
+{
+  "input_signature": "9069f4cedd897f442c011076f52f139123bc34eaf1f34d4169eb243595feed21",
+  "model": "qwen3.7-flash-2026-07-15",
+  "payload": {
+    "dsc": {
+      "interpretations": [
+        {
+          "evidence_ids": [
+            "D04"
+          ],
+          "text_en": "F-TBIR samples are crystalline copolymers with a Tg around -70 °C and a Tm around 20 °C. The DSC-measured Tg reflects the intrinsic transition of unfilled polymer chains, distinct from the constrained chain dynamics in the filled composite.",
+          "text_zh": "F-TBIR样品为结晶性共聚物，具有约-70 °C的Tg和约20 °C的Tm。DSC测定的Tg反映的是未填充聚合物链的本征转变，与复合材料中受填料约束的链段动力学不同。"
+        }
+      ],
+      "limitations_en": [
+        "DSC characterization was performed exclusively on raw F-TBIR precursors and not on the final silica-filled vulcanizates.",
+        "The obtained Tg values do not reflect the actual restrictive effects of filler-polymer interfacial interactions on matrix segmental motion."
+      ],
+      "limitations_zh": [
+        "DSC测试仅在原始F-TBIR预聚物上进行，未在最终硫化硅橡胶复合材料上执行。",
+        "所得Tg值不能反映填料-聚合物界面相互作用对基体链段运动的实际限制效应。"
+      ],
+      "methods": [
+        {
+          "condition_en": "DSC-8500 instrument; Protocol: 25 to 150 °C (10 °C/min, hold 3 min) → cool to -100 °C (-10 °C/min, hold 3 min) → second heat to 150 °C (10 °C/min). Record second heating scan.",
+          "condition_zh": "DSC-8500仪器；程序：25→150 °C (10 °C/min, 保持3 min) → 冷却至-100 °C (-10 °C/min, 保持3 min) → 二次升温至150 °C (10 °C/min)。记录第二次升温曲线。",
+          "evidence_ids": [
+            "D01"
+          ],
+          "name_en": "DSC thermal analysis",
+          "name_zh": "DSC热分析"
+        }
+      ],
+      "results": [
+        {
+          "comparison_en": "-",
+          "comparison_zh": "-",
+          "evidence_ids": [
+            "D02"
+          ],
+          "metric_en": "F-TBIR1 Tg",
+          "metric_zh": "F-TBIR1 Tg",
+          "sample": "F-TBIR1",
+          "unit": "°C",
+          "value": "-72.1"
+        },
+        {
+          "comparison_en": "-",
+          "comparison_zh": "-",
+          "evidence_ids": [
+            "D02"
+          ],
+          "metric_en": "F-TBIR2 Tg",
+          "metric_zh": "F-TBIR2 Tg",
+          "sample": "F-TBIR2",
+          "unit": "°C",
+          "value": "-70.4"
+        },
+        {
+          "comparison_en": "-",
+          "comparison_zh": "-",
+          "evidence_ids": [
+            "D02"
+          ],
+          "metric_en": "F-TBIR3 Tg",
+          "metric_zh": "F-TBIR3 Tg",
+          "sample": "F-TBIR3",
+          "unit": "°C",
+          "value": "-70.8"
+        },
+        {
+          "comparison_en": "Similar across all three",
+          "comparison_zh": "三者相近",
+          "evidence_ids": [
+            "D04"
+          ],
+          "metric_en": "Melting temperature (Tm)",
+          "metric_zh": "熔融温度(Tm)",
+          "sample": "F-TBIR1, F-TBIR2, F-TBIR3",
+          "unit": "°C",
+          "value": "~20"
+        },
+        {
+          "comparison_en": "Numerically similar",
+          "comparison_zh": "数值相似",
+          "evidence_ids": [
+            "D04"
+          ],
+          "metric_en": "Enthalpy of melting (ΔHm)",
+          "metric_zh": "熔融焓(ΔHm)",
+          "sample": "F-TBIR1, F-TBIR2, F-TBIR3",
+          "unit": "J/g",
+          "value": "-"
+        }
+      ],
+      "summary_en": "Differential scanning calorimetry (DSC) was used to characterize the thermal transitions of F-TBIR precursors. All three F-TBIR samples exhibited similar glass transition temperatures (Tg) and melting temperatures (Tm), indicating they are crystalline copolymers.",
+      "summary_zh": "差示扫描量热法(DSC)用于表征F-TBIR预聚物的热转变行为。三种F-TBIR样品均显示相似的玻璃化转变温度(Tg)和熔融温度(Tm)，表明其为结晶性共聚物。"
+    },
+    "mechanical": {
+      "interpretations": [
+        {
+          "evidence_ids": [
+            "M10",
+            "M07"
+          ],
+          "text_en": "The inclusion of F-TBIR constructed a special polymer network comprising sulfur crosslinks, TBIR lamellar stacks, and hydrogen bonds between functional groups, enhancing filler dispersion and rubber-filler interactions.",
+          "text_zh": "F-TBIR的引入构建了包含硫交联、TBIR片层堆叠和官能团间氢键的特殊聚合物网络结构，增强了填料分散和橡胶-填料相互作用。"
+        },
+        {
+          "evidence_ids": [
+            "M01",
+            "D06"
+          ],
+          "text_en": "The glass transition temperature (Tg) measured by DMA shifted to higher temperatures, attributed to enhanced polymer-filler interactions hindering rubber matrix segmental motion, thereby improving wet grip performance.",
+          "text_zh": "DMA测得的玻璃化转变温度(Tg)向高温移动，归因于增强的聚合物-填料相互作用阻碍了橡胶基体链段运动，从而提升了湿抓地性能。"
+        }
+      ],
+      "limitations_en": [
+        "Specific DIN abrasion loss values were not provided; only qualitative descriptions of reduction with increasing F-TBIR CE are available.",
+        "Tear strength data is missing from the table, preventing quantitative comparison.",
+        "tan δ is used as a proxy for wet grip and rolling resistance rather than direct tire road test results."
+      ],
+      "limitations_zh": [
+        "未提供DIN磨耗损失的具体数值，仅定性描述其随F-TBIR CE增加而降低。",
+        "撕裂强度数据在表格中缺失，无法进行定量比较。",
+        "tan δ被用作湿抓地和滚动阻力的代理指标，而非直接轮胎道路测试结果。"
+      ],
+      "methods": [
+        {
+          "condition_en": "tan δ @0 °C: -100 to 100 °C, 3 °C/min, 10 Hz, 0.1% strain; tan δ @60 °C: 0.1% to 2% strain, 10 Hz, 60 °C",
+          "condition_zh": "tan δ @0 °C: -100至100 °C, 3 °C/min, 10 Hz, 0.1%应变; tan δ @60 °C: 0.1%至2%应变, 10 Hz, 60 °C",
+          "evidence_ids": [
+            "M08"
+          ],
+          "name_en": "Dynamic mechanical analysis (DMA)",
+          "name_zh": "DMA动态力学分析"
+        },
+        {
+          "condition_en": "Low-strain storage modulus (G') and ΔG' measurement",
+          "condition_zh": "低应变储能模量(G')及ΔG'测量",
+          "evidence_ids": [
+            "M04",
+            "M08"
+          ],
+          "name_en": "RPA Payne effect test",
+          "name_zh": "RPA Payne效应测试"
+        },
+        {
+          "condition_en": "Z005 BET-TC02.00 tensile testing",
+          "condition_zh": "Z005 BET-TC02.00拉伸测试",
+          "evidence_ids": [
+            "M04"
+          ],
+          "name_en": "Stress-strain and modulus at fixed elongation",
+          "name_zh": "应力-应变与定伸强度"
+        },
+        {
+          "condition_en": "Solvent extraction method",
+          "condition_zh": "溶剂萃取法",
+          "evidence_ids": [
+            "M02"
+          ],
+          "name_en": "Bound rubber content determination",
+          "name_zh": "结合胶含量测定"
+        }
+      ],
+      "results": [
+        {
+          "comparison_en": "Increased with increasing CE of F-TBIR",
+          "comparison_zh": "随F-TBIR CE增加而升高",
+          "evidence_ids": [
+            "M05"
+          ],
+          "metric_en": "Shore A hardness",
+          "metric_zh": "邵氏A硬度",
+          "sample": "SSBR/BR, SSBR/BR/TBIR, SSBR/BR/F-TBIR1, SSBR/BR/F-TBIR2, SSBR/BR/F-TBIR3",
+          "unit": "-",
+          "value": "58.3 ± 0.0, 60.4 ± 0.3, 60.1 ± 0.4, 60.2 ± 0.0, 60.2 ± 0.3"
+        },
+        {
+          "comparison_en": "-",
+          "comparison_zh": "-",
+          "evidence_ids": [
+            "M05"
+          ],
+          "metric_en": "Tear strength",
+          "metric_zh": "撕裂强度",
+          "sample": "-",
+          "unit": "kN·m⁻¹",
+          "value": "-"
+        },
+        {
+          "comparison_en": "Highest in SSBR/BR/F-TBIR3",
+          "comparison_zh": "SSBR/BR/F-TBIR3最高",
+          "evidence_ids": [
+            "M05"
+          ],
+          "metric_en": "Tensile strength",
+          "metric_zh": "拉伸强度",
+          "sample": "SSBR/BR, SSBR/BR/TBIR, SSBR/BR/F-TBIR1, SSBR/BR/F-TBIR2, SSBR/BR/F-TBIR3",
+          "unit": "MPa",
+          "value": "19.4 ± 0.4, 18.5 ± 0.3, 19.1 ± 0.3, 19.47 ± 0.6, 21.0 ± 0.3"
+        },
+        {
+          "comparison_en": "Increased with increasing CE of F-TBIR",
+          "comparison_zh": "随F-TBIR CE增加而升高",
+          "evidence_ids": [
+            "M05"
+          ],
+          "metric_en": "Modulus at 100% elongation",
+          "metric_zh": "100%定伸强度",
+          "sample": "SSBR/BR, SSBR/BR/TBIR, SSBR/BR/F-TBIR1, SSBR/BR/F-TBIR2, SSBR/BR/F-TBIR3",
+          "unit": "MPa",
+          "value": "1.85 ± 0.00, 1.84 ± 0.01, 1.96 ± 0.05, 1.96 ± 0.08, 1.99 ± 0.03"
+        },
+        {
+          "comparison_en": "Increased with increasing CE of F-TBIR",
+          "comparison_zh": "随F-TBIR CE增加而升高",
+          "evidence_ids": [
+            "M05"
+          ],
+          "metric_en": "Modulus at 300% elongation",
+          "metric_zh": "300%定伸强度",
+          "sample": "SSBR/BR, SSBR/BR/TBIR, SSBR/BR/F-TBIR1, SSBR/BR/F-TBIR2, SSBR/BR/F-TBIR3",
+          "unit": "MPa",
+          "value": "6.49 ± 0.14, 6.67 ± 0.09, 7.36 ± 0.03, 7.40 ± 0.16, 7.59 ± 0.20"
+        },
+        {
+          "comparison_en": "Overall trend of decrease followed by recovery",
+          "comparison_zh": "总体呈下降后回升趋势",
+          "evidence_ids": [
+            "M05"
+          ],
+          "metric_en": "Elongation at break",
+          "metric_zh": "断裂伸长率",
+          "sample": "SSBR/BR, SSBR/BR/TBIR, SSBR/BR/F-TBIR1, SSBR/BR/F-TBIR2, SSBR/BR/F-TBIR3",
+          "unit": "%",
+          "value": "657, 615, 598, 608, 625"
+        },
+        {
+          "comparison_en": "Slightly decreased with increasing CE of F-TBIR",
+          "comparison_zh": "随F-TBIR CE增加略有降低",
+          "evidence_ids": [
+            "M05"
+          ],
+          "metric_en": "Rebound",
+          "metric_zh": "回弹性",
+          "sample": "SSBR/BR, SSBR/BR/TBIR, SSBR/BR/F-TBIR1, SSBR/BR/F-TBIR2, SSBR/BR/F-TBIR3",
+          "unit": "%",
+          "value": "48.3 ± 0.1, 48.0 ± 1.0, 48.2 ± 0.7, 47.0 ± 0.5, 46.5 ± 0.3"
+        },
+        {
+          "comparison_en": "Lowest in SSBR/BR/F-TBIR3",
+          "comparison_zh": "SSBR/BR/F-TBIR3最低",
+          "evidence_ids": [
+            "M05"
+          ],
+          "metric_en": "Heat built-up",
+          "metric_zh": "压缩生热",
+          "sample": "SSBR/BR, SSBR/BR/TBIR, SSBR/BR/F-TBIR1, SSBR/BR/F-TBIR2, SSBR/BR/F-TBIR3",
+          "unit": "°C",
+          "value": "29.8, 32.3, 31.3, 30.6, 30.5"
+        },
+        {
+          "comparison_en": "Increased with increasing CE of F-TBIR",
+          "comparison_zh": "随F-TBIR CE增加而升高",
+          "evidence_ids": [
+            "M02"
+          ],
+          "metric_en": "Bound rubber content",
+          "metric_zh": "结合胶含量",
+          "sample": "SSBR/BR, SSBR/BR/TBIR, SSBR/BR/F-TBIR1, SSBR/BR/F-TBIR2, SSBR/BR/F-TBIR3",
+          "unit": "wt%",
+          "value": "27.4, 30.8, 31.3, 32.0, 34.7"
+        },
+        {
+          "comparison_en": "Increased with increasing CE of F-TBIR",
+          "comparison_zh": "随F-TBIR CE增加而升高",
+          "evidence_ids": [
+            "M02"
+          ],
+          "metric_en": "Young's modulus",
+          "metric_zh": "杨氏模量",
+          "sample": "SSBR/BR, SSBR/BR/TBIR, SSBR/BR/F-TBIR1, SSBR/BR/F-TBIR2, SSBR/BR/F-TBIR3",
+          "unit": "MPa",
+          "value": "1.74 ± 0.00, 1.73 ± 0.01, 1.82 ± 0.00, 1.89 ± 0.01, 1.98 ± 0.01"
+        },
+        {
+          "comparison_en": "Increased with increasing CE of F-TBIR",
+          "comparison_zh": "随F-TBIR CE增加而升高",
+          "evidence_ids": [
+            "M02"
+          ],
+          "metric_en": "Green strength",
+          "metric_zh": "格林强度",
+          "sample": "SSBR/BR, SSBR/BR/TBIR, SSBR/BR/F-TBIR1, SSBR/BR/F-TBIR2, SSBR/BR/F-TBIR3",
+          "unit": "MPa",
+          "value": "0.26 ± 0.01, 0.28 ± 0.01, 0.31 ± 0.02, 0.33 ± 0.01, 0.35 ± 0.02"
+        },
+        {
+          "comparison_en": "Highest tan δ @0 °C (proxy for wet grip), lowest tan δ @60 °C (proxy for rolling resistance)",
+          "comparison_zh": "tan δ @0 °C最高（湿抓地代理指标），tan δ @60 °C最低（滚动阻力代理指标）",
+          "evidence_ids": [
+            "M01"
+          ],
+          "metric_en": "tan δ @0 °C / @60 °C",
+          "metric_zh": "tan δ @0 °C / @60 °C",
+          "sample": "SSBR/BR/F-TBIR3",
+          "unit": "-",
+          "value": "-"
+        }
+      ],
+      "summary_en": "Incorporating F-TBIR with varying amine-capped efficiencies (CE) synergistically optimized the mechanical properties, dynamic viscoelasticity, and filler dispersion of SSBR/BR/SiO2 composites. F-TBIR enhanced polymer-filler interactions, weakened the Payne effect, and significantly improved the \"magic triangle\" properties (wet grip, rolling resistance, and abrasion resistance).",
+      "summary_zh": "通过引入不同胺封端效率（CE）的F-TBIR，SSBR/BR/SiO2复合材料的力学性能、动态粘弹性和填料分散性得到协同优化。F-TBIR的加入增强了聚合物-填料相互作用，削弱了Payne效应，并显著改善了“魔三角”性能（湿抓地力、滚动阻力和耐磨性）。"
+    },
+    "nmr": {
+      "interpretations": [
+        {
+          "evidence_ids": [
+            "N01",
+            "N04"
+          ],
+          "text_en": "1H NMR confirmed the successful synthesis of chain-end functionalized F-TBIR using a Ziegler-Natta catalytic system with dicyclohexylamine (DCHA) as a chain transfer agent. Ti-N active species exhibited stereoregularity similar to systems without DCHA.",
+          "text_zh": "1H NMR证实通过齐格勒-纳塔催化体系和二环己胺(DCHA)作为链转移剂，成功合成了链端功能化的F-TBIR。Ti-N活性物种表现出与无DCHA体系相似的立体规整性。"
+        }
+      ],
+      "limitations_en": [
+        "NMR analysis is restricted to the synthesized F-TBIR precursors and cannot probe microphase separation or filler-polymer interfacial dynamics in the cured vulcanizates.",
+        "Peak assignments rely on literature references and were not cross-validated using two-dimensional correlation experiments."
+      ],
+      "limitations_zh": [
+        "NMR分析仅限于合成的F-TBIR前驱体，无法探测固化硫化物中的微相分离或填料-聚合物界面动力学。",
+        "峰归属依赖于文献参考，未使用二维相关实验进行交叉验证。"
+      ],
+      "methods": [
+        {
+          "condition_en": "AVANCE III 500 MHz instrument (Bruker), using tetramethylsilane (TMS) as internal standard. CE calculated based on peak area ratios.",
+          "condition_zh": "AVANCE III 500 MHz仪器 (Bruker)，以四甲基硅烷(TMS)为内标。根据峰面积比计算CE值。",
+          "evidence_ids": [
+            "N02"
+          ],
+          "name_en": "1H NMR spectroscopy",
+          "name_zh": "1H NMR波谱分析"
+        }
+      ],
+      "results": [
+        {
+          "comparison_en": "Attributed to trans-1,4 inserted –CH2-C(CH3)–-CH–CH2–N(C6H11)2",
+          "comparison_zh": "归属于trans-1,4插入的–CH2-C(CH3)–-CH–CH2–N(C6H11)2",
+          "evidence_ids": [
+            "N01"
+          ],
+          "metric_en": "Characteristic chemical shift",
+          "metric_zh": "特征化学位移",
+          "sample": "F-TBIR1, F-TBIR2, F-TBIR3",
+          "unit": "ppm",
+          "value": "3.03"
+        },
+        {
+          "comparison_en": "Increased with CTA concentration and polymerization duration",
+          "comparison_zh": "随CTA浓度和聚合时间增加而提高",
+          "evidence_ids": [
+            "N01",
+            "N04"
+          ],
+          "metric_en": "Amine-capped efficiency (CE)",
+          "metric_zh": "胺封端效率(CE)",
+          "sample": "F-TBIR1, F-TBIR2, F-TBIR3",
+          "unit": "mol%",
+          "value": "10, 35, 60"
+        },
+        {
+          "comparison_en": "Remained relatively stable",
+          "comparison_zh": "整体保持稳定",
+          "evidence_ids": [
+            "N04"
+          ],
+          "metric_en": "Butadiene unit molar fraction (FBd)",
+          "metric_zh": "丁二烯单元摩尔分数(FBd)",
+          "sample": "F-TBIR1, F-TBIR2, F-TBIR3",
+          "unit": "mol%",
+          "value": "19.0, 19.3, 21.2"
+        }
+      ],
+      "summary_en": "1H NMR spectroscopy confirmed the amine-capped efficiency (CE) and microstructure of F-TBIR. Chemical shifts verified successful nitrogen incorporation at polymer chain ends, while Ti-N active centers maintained high stereoregularity.",
+      "summary_zh": "采用1H NMR光谱确认了F-TBIR的链端胺基封端效率(CE)和微观结构。化学位移证实了氮元素成功引入聚合物链端，且Ti-N活性中心保持了高立体规整性。"
+    },
+    "tem": {
+      "interpretations": [
+        {
+          "evidence_ids": [
+            "T02",
+            "M10"
+          ],
+          "text_en": "The inclusion of F-TBIR regulated the aggregation structures of the rubber matrix. Specifically, the introduction of TBIR lamellar stacks increased matrix modulus and strength, thereby disrupting large silica agglomerates and promoting more uniform filler dispersion.",
+          "text_zh": "F-TBIR的加入调节了橡胶基体的聚集结构，特别是TBIR片层堆叠的引入增加了基体模量和强度，从而破坏了大型二氧化硅团聚体，促进了更均匀的填料分散。"
+        }
+      ],
+      "limitations_en": [
+        "TEM provides 2D projection images of localized regions, which may not fully represent the statistical distribution of the bulk filler network.",
+        "Observed cluster sizes are visual estimates from micrographs, and no quantitative statistical distribution analysis is provided in the text."
+      ],
+      "limitations_zh": [
+        "TEM提供的是局部区域的二维投影图像，可能无法完全代表整体填料网络的统计分布。",
+        "观察到的簇尺寸为显微照片的视觉估计，文中未提供定量统计分布分析。"
+      ],
+      "methods": [
+        {
+          "condition_en": "JEM-2100 instrument (Hitachi). Observation of filler network structures in vulcanizate sections.",
+          "condition_zh": "JEM-2100仪器 (Hitachi)。观察硫化胶切片中的填料网络结构。",
+          "evidence_ids": [
+            "T01",
+            "T04"
+          ],
+          "name_en": "Transmission electron microscopy (TEM) observation",
+          "name_zh": "透射电子显微镜观察"
+        }
+      ],
+      "results": [
+        {
+          "comparison_en": "Observed black dots of several micrometers in size",
+          "comparison_zh": "观察到数微米大小的黑色团聚点",
+          "evidence_ids": [
+            "T02"
+          ],
+          "metric_en": "Silica agglomerate size in SSBR/BR",
+          "metric_zh": "SSBR/BR中二氧化硅团聚体尺寸",
+          "sample": "SSBR/BR",
+          "unit": "μm",
+          "value": "-"
+        },
+        {
+          "comparison_en": "Agglomeration greatly improved; filler networks disintegrated into much smaller silica clusters",
+          "comparison_zh": "团聚情况大幅改善，填料网络解离为更小的二氧化硅簇",
+          "evidence_ids": [
+            "T02"
+          ],
+          "metric_en": "Filler network morphology in SSBR/BR/F-TBIR",
+          "metric_zh": "SSBR/BR/F-TBIR中填料网络形态",
+          "sample": "SSBR/BR/F-TBIR1, SSBR/BR/F-TBIR2, SSBR/BR/F-TBIR3",
+          "unit": "-",
+          "value": "-"
+        }
+      ],
+      "summary_en": "Transmission electron microscopy (TEM) observations revealed the significant improvement in silica filler dispersion induced by F-TBIR. Upon F-TBIR addition, micrometer-scale silica agglomerates were effectively disintegrated into much smaller cluster aggregates.",
+      "summary_zh": "透射电子显微镜(TEM)观察揭示了F-TBIR对二氧化硅填料分散状态的显著改善作用。添加F-TBIR后，微米级二氧化硅团聚体被有效解离为更小的聚集体簇。"
+    }
+  },
+  "received_at": "2026-07-28T07:42:44.606287+00:00",
+  "request_signature": "33b54922a6e8978e168187ed0136719cde221d4f621255403b6f846fa9581dcd",
+  "schema_version": 1
+}

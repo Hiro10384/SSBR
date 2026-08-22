@@ -1,0 +1,308 @@
+{
+  "input_signature": "cdeebcd6c2ccec247389d79436693d6198cb3121111f72db11286a28f989d378",
+  "model": "qwen3.7-flash-2026-07-15",
+  "payload": {
+    "dsc": {
+      "interpretations": [
+        {
+          "evidence_ids": [
+            "D03",
+            "D05"
+          ],
+          "text_en": "The dispersion of graphite sheets along with carbon black forms strong interfacial adhesion with rubber chains, restricting macromolecular segmental motion and resulting in higher Tg values.",
+          "text_zh": "石墨片层与炭黑的分散形成了与橡胶链的强界面粘结，限制了大分子链段的运动，从而导致更高的Tg值。"
+        }
+      ],
+      "limitations_en": [
+        "Specific Tg values are not reported in the provided evidence",
+        "Thermal stability data is derived from TGA, not DSC"
+      ],
+      "limitations_zh": [
+        "证据中未报告具体的Tg数值",
+        "热稳定性数据来源于TG而非DSC"
+      ],
+      "methods": [
+        {
+          "condition_en": "NETZSCH DSC 200PC, nitrogen atmosphere",
+          "condition_zh": "NETZSCH DSC 200PC, 氮气气氛",
+          "evidence_ids": [
+            "D02"
+          ],
+          "name_en": "Differential scanning calorimetry",
+          "name_zh": "差示扫描量热法"
+        }
+      ],
+      "results": [
+        {
+          "comparison_en": "Increased upon addition of EG and MEG",
+          "comparison_zh": "添加EG和MEG后升高",
+          "evidence_ids": [
+            "D01",
+            "D03"
+          ],
+          "metric_en": "Glass transition temperature (Tg)",
+          "metric_zh": "玻璃化转变温度",
+          "sample": "-",
+          "unit": "-",
+          "value": "-"
+        }
+      ],
+      "summary_en": "Differential scanning calorimetry (DSC) analysis indicates that the addition of EG and MEG increases the glass transition temperature (Tg) of SSBR compounds. This Tg elevation reflects the restriction of macromolecular segmental motion caused by strong interfacial adhesion formed between graphite sheets/carbon black and rubber chains.",
+      "summary_zh": "差示扫描量热法（DSC）分析表明，添加EG和MEG会提高SSBR化合物的玻璃化转变温度（Tg）。这种Tg升高反映了石墨片层与炭黑形成的强界面粘结对橡胶大分子链段运动的限制作用。"
+    },
+    "mechanical": {
+      "interpretations": [
+        {
+          "evidence_ids": [
+            "M04",
+            "M05"
+          ],
+          "text_en": "MEG-filled SSBR vulcanizates exhibit superior mechanical properties compared to EG-loaded compounds with or without CB, attributed to the better reinforcing effect and stronger interfacial interaction imparted by MEG.",
+          "text_zh": "MEG填充的SSBR硫化物在有无CB时均表现出优于EG填充体系的力学性能，归因于MEG对橡胶基体更好的增强效果及更强的界面相互作用。"
+        },
+        {
+          "evidence_ids": [
+            "M08",
+            "M12"
+          ],
+          "text_en": "Increases in storage and loss modulus indicate enhanced interfacial stress transfer; the rise in loss modulus suggests potential increased heat buildup under dynamic conditions due to internal friction within platelets.",
+          "text_zh": "储能模量和损耗模量的增加表明填料增强了界面应力传递；损耗模量的上升可能暗示动态条件下片层内摩擦增大导致生热增加。"
+        }
+      ],
+      "limitations_en": [
+        "Specific filler loading percentages are not provided in the evidence",
+        "Dynamic mechanical performance is inferred from storage/loss modulus rather than direct tire rolling resistance tests",
+        "Comparison is limited to a single formulation design per designation"
+      ],
+      "limitations_zh": [
+        "未提供具体的填料负载量数值",
+        "动态力学性能通过储能/损耗模量间接评估，未进行直接轮胎滚动阻力测试",
+        "仅基于单一配方设计进行比较"
+      ],
+      "methods": [
+        {
+          "condition_en": "ASTM D-412-06, ASTM D-624-00, ASTM D2240-05, 25±2°C, 500 mm/min, average of 5 samples",
+          "condition_zh": "ASTM D-412-06, ASTM D-624-00, ASTM D2240-05, 25±2°C, 500 mm/min, 5个样品平均",
+          "evidence_ids": [
+            "M03",
+            "M07",
+            "M11"
+          ],
+          "name_en": "Universal tensile testing",
+          "name_zh": "万能材料试验机测试"
+        },
+        {
+          "condition_en": "TA DMA 2980, tension mode, 1 Hz, 0.1% strain, -80 to +80°C, 3°C/min heating rate, rectangular sample 20×1.25×6.2 mm",
+          "condition_zh": "TA DMA 2980, 拉伸模式, 1 Hz, 0.1%应变, -80至+80°C, 3°C/min升温速率, 矩形样品 20×1.25×6.2 mm",
+          "evidence_ids": [
+            "M06"
+          ],
+          "name_en": "Dynamic mechanical thermal analysis",
+          "name_zh": "动态机械热分析"
+        }
+      ],
+      "results": [
+        {
+          "comparison_en": "Baseline",
+          "comparison_zh": "基准",
+          "evidence_ids": [
+            "M02"
+          ],
+          "metric_en": "Tensile strength",
+          "metric_zh": "拉伸强度",
+          "sample": "Pure SSBR",
+          "unit": "MPa",
+          "value": "2.6"
+        },
+        {
+          "comparison_en": "Baseline",
+          "comparison_zh": "基准",
+          "evidence_ids": [
+            "M02"
+          ],
+          "metric_en": "Elongation at break",
+          "metric_zh": "断裂伸长率",
+          "sample": "Pure SSBR",
+          "unit": "%",
+          "value": "755"
+        },
+        {
+          "comparison_en": "Baseline",
+          "comparison_zh": "基准",
+          "evidence_ids": [
+            "M02"
+          ],
+          "metric_en": "300% modulus",
+          "metric_zh": "300%定伸模量",
+          "sample": "Pure SSBR",
+          "unit": "MPa",
+          "value": "0.71"
+        },
+        {
+          "comparison_en": "Baseline",
+          "comparison_zh": "基准",
+          "evidence_ids": [
+            "M02"
+          ],
+          "metric_en": "Tear strength",
+          "metric_zh": "撕裂强度",
+          "sample": "Pure SSBR",
+          "unit": "N/mm",
+          "value": "11.1"
+        },
+        {
+          "comparison_en": "Baseline",
+          "comparison_zh": "基准",
+          "evidence_ids": [
+            "M02"
+          ],
+          "metric_en": "Shore A hardness",
+          "metric_zh": "邵氏A硬度",
+          "sample": "Pure SSBR",
+          "unit": "Shore A",
+          "value": "34"
+        },
+        {
+          "comparison_en": "Baseline",
+          "comparison_zh": "基准",
+          "evidence_ids": [
+            "M02"
+          ],
+          "metric_en": "DIN abrasion mass loss",
+          "metric_zh": "DIN磨耗质量损失",
+          "sample": "Pure SSBR",
+          "unit": "%",
+          "value": "46"
+        },
+        {
+          "comparison_en": "303% increase vs Pure SSBR",
+          "comparison_zh": "较纯SSBR提升303%",
+          "evidence_ids": [
+            "M02",
+            "M04"
+          ],
+          "metric_en": "Tensile strength",
+          "metric_zh": "拉伸强度",
+          "sample": "SCB",
+          "unit": "MPa",
+          "value": "10.5"
+        },
+        {
+          "comparison_en": "346% increase vs Pure SSBR",
+          "comparison_zh": "较纯SSBR提升346%",
+          "evidence_ids": [
+            "M02",
+            "M04"
+          ],
+          "metric_en": "Tensile strength",
+          "metric_zh": "拉伸强度",
+          "sample": "SEGCB",
+          "unit": "MPa",
+          "value": "11.6"
+        },
+        {
+          "comparison_en": "388% increase vs Pure SSBR",
+          "comparison_zh": "较纯SSBR提升388%",
+          "evidence_ids": [
+            "M02",
+            "M04"
+          ],
+          "metric_en": "Tensile strength",
+          "metric_zh": "拉伸强度",
+          "sample": "SXMEGCB",
+          "unit": "MPa",
+          "value": "12.7"
+        },
+        {
+          "comparison_en": "Lowest mass loss among nanoﬁller-loaded composites",
+          "comparison_zh": "最低质量损失",
+          "evidence_ids": [
+            "M02"
+          ],
+          "metric_en": "DIN abrasion mass loss",
+          "metric_zh": "DIN磨耗质量损失",
+          "sample": "SXMEGCB",
+          "unit": "%",
+          "value": "62"
+        }
+      ],
+      "summary_en": "This study investigates the mechanical and dynamic mechanical properties of solution-polymerized SSBR vulcanizates filled with expanded graphite (EG) and modified expanded graphite (MEG), with and without carbon black (CB). Results indicate that uniform nanofiller dispersion significantly enhances tensile strength, tear strength, modulus, and abrasion resistance, with the MEG-CB hybrid system performing best. Dynamic mechanical analysis reveals improved interfacial stress transfer, though internal friction within platelets may increase dynamic heat buildup.",
+      "summary_zh": "本文研究了膨胀石墨（EG）和改性膨胀石墨（MEG）填充的溶液聚合SSBR硫化物在有无炭黑（CB）存在下的力学与动态力学性能。结果表明，纳米填料的均匀分散显著提升了复合材料的拉伸强度、撕裂强度、模量及耐磨性，其中MEG-CB共填充体系表现最优。动态力学分析显示填料增强了界面应力传递，但同时也可能因片层内摩擦导致动态生热增加。"
+    },
+    "tem": {
+      "interpretations": [
+        {
+          "evidence_ids": [
+            "T03",
+            "T05"
+          ],
+          "text_en": "The shear mixing process breaks down EG and MEG particles into partially exfoliated platelets with reduced lateral dimensions. MEG modification further reduces sheet dimensions, yielding better dispersion and exfoliation in the matrix compared to unmodified EG.",
+          "text_zh": "剪切混合过程使EG和MEG颗粒破碎成部分剥离的片层，横向尺寸减小。MEG的改性进一步降低了片层尺寸，从而在基体中实现比未改性EG更好的分散和剥离。"
+        }
+      ],
+      "limitations_en": [
+        "Qualitative morphological assessment only; no quantitative particle size distribution or dispersion metrics provided",
+        "Specific numerical differences between observed sheet dimensions and nominal filler sizes are not distinguished"
+      ],
+      "limitations_zh": [
+        "仅为定性形态学评估，未提供定量粒径分布或分散度指标",
+        "未明确区分观测到的片层尺寸与原始填料名义尺寸的具体数值差异"
+      ],
+      "methods": [
+        {
+          "condition_en": "JEOL 2100, ultra-thin cross-sections prepared using Leica Ultra Cut UCT microtome equipped with a diamond knife",
+          "condition_zh": "JEOL 2100, 使用Leica Ultra Cut UCT超微切片机配合金刚石刀制备超薄横截面",
+          "evidence_ids": [
+            "T01"
+          ],
+          "name_en": "High-resolution transmission electron microscopy",
+          "name_zh": "高分辨透射电子显微镜"
+        }
+      ],
+      "results": [
+        {
+          "comparison_en": "Shows intercalated and delaminated structure",
+          "comparison_zh": "显示插层和剥离结构",
+          "evidence_ids": [
+            "T02"
+          ],
+          "metric_en": "Morphological structure",
+          "metric_zh": "微观形貌结构",
+          "sample": "XMEG",
+          "unit": "-",
+          "value": "-"
+        },
+        {
+          "comparison_en": "Rubber chains intercalated into EG interlayer spacing, with some sheet agglomeration",
+          "comparison_zh": "橡胶链插入EG层间距，部分片层团聚",
+          "evidence_ids": [
+            "T02",
+            "T03"
+          ],
+          "metric_en": "Morphological structure",
+          "metric_zh": "微观形貌结构",
+          "sample": "EG-loaded compounds",
+          "unit": "-",
+          "value": "-"
+        },
+        {
+          "comparison_en": "MEG flakes partially exfoliated",
+          "comparison_zh": "MEG片层部分剥离",
+          "evidence_ids": [
+            "T03"
+          ],
+          "metric_en": "Morphological structure",
+          "metric_zh": "微观形貌结构",
+          "sample": "SXMEG / SXMEGCB",
+          "unit": "-",
+          "value": "-"
+        }
+      ],
+      "summary_en": "High-resolution transmission electron microscopy (HR-TEM) reveals an intercalated and partially exfoliated structure of MEG within the XSBR matrix. Compared to unmodified EG, which tends to agglomerate, modified MEG combined with shear mixing effectively reduces lateral sheet dimensions and promotes exfoliation, improving dispersion.",
+      "summary_zh": "高分辨透射电镜（HR-TEM）观察揭示了MEG在XSBR基体中的插层和部分剥离结构。与易团聚的未改性EG相比，经改性的MEG结合剪切混合工艺能更有效地降低片层横向尺寸并促进剥离，改善分散状态。"
+    }
+  },
+  "received_at": "2026-07-28T05:51:08.705869+00:00",
+  "request_signature": "368cdb4534c522b916875212895b8c82de1596149da06293b0df4231630d43ee",
+  "schema_version": 1
+}

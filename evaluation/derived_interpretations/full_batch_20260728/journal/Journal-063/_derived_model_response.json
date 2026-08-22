@@ -1,0 +1,156 @@
+{
+  "input_signature": "8324acdbcab3dc4af0efd4cbfe854d894c1fe559bfb7a0bcffb3bdfa0108fde6",
+  "model": "qwen3.7-flash-2026-07-15",
+  "payload": {
+    "dsc": {
+      "interpretations": [
+        {
+          "evidence_ids": [
+            "D02",
+            "D04"
+          ],
+          "text_en": "As temperature increases, faster desorption of filler from the polymer surface may contribute to the decrease in ΔG’. Near 0 °C (where SSBR 4602 and 4601 approach their Tg), differences in microstructure and bulk Tg become less important for load-bearing capacity.",
+          "text_zh": "随着温度升高，填料从聚合物表面的解吸速率加快，可能是导致ΔG’降低的机制之一。当温度升至0 °C附近（SSBR 4602和4601接近其Tg）时，微观结构和本体Tg的差异对承载能力的影响减弱。"
+        },
+        {
+          "evidence_ids": [
+            "D03"
+          ],
+          "text_en": "At 60 °C, BR compounds maintain higher ΔG’ values, indicating that filler connectivity is the determining factor rather than bulk Tg differences.",
+          "text_zh": "在60 °C时，BR化合物仍保持较高的ΔG’值，表明此时填料的连接度是决定因素，而非本体Tg差异。"
+        }
+      ],
+      "limitations_en": [
+        "DSC only reflects the bulk polymer glass transition and cannot directly characterize filler-polymer interfacial dynamics or bound rubber layer behavior. The original analysis did not fully consider the temperature-frequency dependence of ΔG’."
+      ],
+      "limitations_zh": [
+        "DSC仅反映本体聚合物的玻璃化转变，无法直接表征填料-聚合物界面动力学或结合橡胶层的行为。原始分析未充分考虑ΔG’的温度-频率依赖性。"
+      ],
+      "methods": [
+        {
+          "condition_en": "Data reported from Table 1",
+          "condition_zh": "依据文献表1数据报告",
+          "evidence_ids": [
+            "D01"
+          ],
+          "name_en": "DSC glass transition temperature determination",
+          "name_zh": "差示扫描量热法玻璃化转变温度测定"
+        }
+      ],
+      "results": [
+        {
+          "comparison_en": "Decreases with lower styrene/vinyl content and BR structural changes",
+          "comparison_zh": "随苯乙烯/乙烯基含量降低及BR结构变化而下降",
+          "evidence_ids": [
+            "D01"
+          ],
+          "metric_en": "Polymer Tg (DSC)",
+          "metric_zh": "聚合物Tg (DSC)",
+          "sample": "SPRINTAN® 4601 / SPRINTAN® 4602 / SPRINTAN® 3402 / BUNA CB24",
+          "unit": "°C",
+          "value": "−25 / −25 / −62 / −107"
+        }
+      ],
+      "summary_en": "Reports bulk glass transition temperatures for four polymers via DSC and correlates them with dynamic shear analysis of temperature effects on filler network load-bearing capacity (ΔG’). Indicates that bulk Tg differences become less critical near SSBR Tg, while filler connectivity dominates at elevated temperatures.",
+      "summary_zh": "基于DSC数据报告了四种聚合物的本体玻璃化转变温度，并结合动态剪切结果分析了温度对填料网络承载能力（ΔG’）的影响。指出在接近SSBR Tg时本体Tg差异的重要性降低，而高温下填料连接度起主导作用。"
+    },
+    "mechanical": {
+      "interpretations": [
+        {
+          "evidence_ids": [
+            "M03"
+          ],
+          "text_en": "Polymer-filler interaction is stronger in SSBR 4602 due to functionalization, but filler-filler interactions dominate at high loadings, yielding higher tensile strength for SSBR 4601. Below the percolation threshold, higher styrene content (π-π interactions) may dominate; above it, strong filler-filler interactions result in the highest tensile strength for SSBR 3402.",
+          "text_zh": "聚合物-填料相互作用在SSBR 4602中因官能化更强，但高填充下填料-填料相互作用占主导，导致SSBR 4601拉伸强度更高。低于渗流阈值时，苯乙烯含量（π-π相互作用）可能占主导；高于阈值时，强填料-填料相互作用使SSBR 3402拉伸强度最高。"
+        },
+        {
+          "evidence_ids": [
+            "M07",
+            "M09"
+          ],
+          "text_en": "SSBR 3402 has lower styrene and vinyl content and a more linear structure, reducing silica compatibility and resulting in a higher uncured Payne effect than SSBR 4601 and 4602.",
+          "text_zh": "SSBR 3402的苯乙烯和乙烯基含量较低且线性结构较高，降低了与二氧化硅的相容性，导致其未硫化Payne效应高于SSBR 4601和4602。"
+        },
+        {
+          "evidence_ids": [
+            "M11"
+          ],
+          "text_en": "Despite having the lowest polymer viscosity, Buna CB24 exhibits the highest Payne effect and Mooney viscosity at high fillings due to poorer silica compatibility, forming a stronger filler-filler network.",
+          "text_zh": "尽管Buna CB24聚合物粘度最低，但因与二氧化硅相容性较差，在高填充下形成更强的填料-填料网络，表现出最高的Payne效应和莫氏粘度。"
+        }
+      ],
+      "limitations_en": [
+        "The provided text excerpts do not report absolute numerical values for tensile strength and elongation at break. Reactions of unreacted silane during mixing may cause marching modulus behavior, affecting compound stability during vulcanization."
+      ],
+      "limitations_zh": [
+        "提供的文本片段未报告拉伸强度和断裂伸长率的具体数值。混合过程中未反应硅烷的反应可能导致“行进模量”行为，影响硫化过程中的化合物稳定性。"
+      ],
+      "methods": [
+        {
+          "condition_en": "Dumbbell specimens, ~2 mm thickness, crosshead speed 500 mm/min, pre-tension 0.1 N, ISO 37 standard",
+          "condition_zh": "哑铃型试样，厚度约2 mm，十字头速度500 mm/min，预张力0.1 N，ISO 37标准",
+          "evidence_ids": [
+            "M01",
+            "M04"
+          ],
+          "name_en": "Tensile property testing",
+          "name_zh": "拉伸性能测试"
+        },
+        {
+          "condition_en": "RPA instrument, strain 0.5% to 100%, frequency 1 Hz, temperature 80 °C, two-sweep method",
+          "condition_zh": "RPA仪器，应变0.5%至100%，频率1 Hz，温度80 °C，双扫法",
+          "evidence_ids": [
+            "M05"
+          ],
+          "name_en": "Uncured Payne effect and dynamic shear measurement",
+          "name_zh": "未硫化Payne效应与动态剪切测量"
+        }
+      ],
+      "results": [
+        {
+          "comparison_en": "G'0 and G''0 increase significantly at small strains (<0.1%) above this volume fraction",
+          "comparison_zh": "高于此体积分数时储能模量G'0和损耗模量G''0在小应变(<0.1%)下显著上升",
+          "evidence_ids": [
+            "M02",
+            "M08"
+          ],
+          "metric_en": "Filler network percolation threshold",
+          "metric_zh": "填料网络形成阈值",
+          "sample": "-",
+          "unit": "vol.%",
+          "value": "15–17.5"
+        },
+        {
+          "comparison_en": "Buna CB24 < SSBR 4601 ≈ SSBR 4602 < SSBR 3402",
+          "comparison_zh": "Buna CB24 < SSBR 4601 ≈ SSBR 4602 < SSBR 3402",
+          "evidence_ids": [
+            "M06"
+          ],
+          "metric_en": "Payne effect order at low filler loading",
+          "metric_zh": "低填料含量下的Payne效应顺序",
+          "sample": "-",
+          "unit": "-",
+          "value": "-"
+        },
+        {
+          "comparison_en": "SSBR 4602 ≈ SSBR 4601 < SSBR 3402 < Buna CB24",
+          "comparison_zh": "SSBR 4602 ≈ SSBR 4601 < SSBR 3402 < Buna CB24",
+          "evidence_ids": [
+            "M10",
+            "M11"
+          ],
+          "metric_en": "Payne effect order at highest-filled compounds",
+          "metric_zh": "高填料含量下的Payne效应顺序",
+          "sample": "-",
+          "unit": "-",
+          "value": "-"
+        }
+      ],
+      "summary_en": "Comprehensive evaluation of tensile properties, uncured Payne effect, and dynamic shear behavior of silica-filled SSBR and BR model compounds. Results indicate filler network formation begins at 15–17.5 vol.%, with Payne effect ordering shifting with filler content, dominated by polymer functionalization, styrene/vinyl content, and filler-filler interactions.",
+      "summary_zh": "综合评估了二氧化硅填充SSBR与BR模型化合物的拉伸性能、未硫化Payne效应及动态剪切行为。结果表明填料网络在15–17.5 vol.%处开始形成，Payne效应顺序随填料含量变化，受聚合物官能化、苯乙烯/乙烯基含量及填料-填料相互作用主导。"
+    }
+  },
+  "received_at": "2026-07-28T07:55:51.753885+00:00",
+  "request_signature": "0501c9b0845fbcd95f45536fd8beed6577eed3dc7c75f6cf96abb40eabd84409",
+  "schema_version": 1
+}

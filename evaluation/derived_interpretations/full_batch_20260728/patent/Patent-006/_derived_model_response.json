@@ -1,0 +1,55 @@
+{
+  "input_signature": "d553a00b02f0e6710d39c55c5c380a6f7870b71a43e81dc9004be12de6c4d12c",
+  "model": "qwen3.7-flash-2026-07-15",
+  "payload": {
+    "mechanical": {
+      "interpretations": [
+        {
+          "evidence_ids": [
+            "M01"
+          ],
+          "text_en": "The measured ΔG' of 360.75 kPa indicates that the silica filler in this patent measured example is uniformly dispersed within the rubber matrix.",
+          "text_zh": "测得ΔG'为360.75 kPa，表明该专利实施例中的白炭黑填料在橡胶基体中分散均匀。"
+        }
+      ],
+      "limitations_en": [
+        "Contains only a single patent measured example, lacking comparative baselines across different formulation ratios, curing systems, or dynamic mechanical frequencies.",
+        "Patent example results are typically optimized for specific experimental equipment and process windows; reproducibility and applicability during actual industrial scale-up require additional validation."
+      ],
+      "limitations_zh": [
+        "仅包含单一专利实施例的测量数据，缺乏不同配方比例、硫化体系或动态力学频率下的对比基准。",
+        "专利示例结果通常针对特定实验设备与工艺窗口优化，实际工业放大生产时的重现性与适用性需额外验证。"
+      ],
+      "methods": [
+        {
+          "condition_en": "Compound prepared by open-mill mixing for 10 minutes; plate vulcanization conditions: 150°C, 15 MPa, 35 minutes",
+          "condition_zh": "混炼胶经开炼10分钟制备；平板硫化条件：150℃、15 MPa、35分钟",
+          "evidence_ids": [
+            "M01"
+          ],
+          "name_en": "Rubber processing rheometer testing",
+          "name_zh": "橡胶加工流变仪测试"
+        }
+      ],
+      "results": [
+        {
+          "comparison_en": "-",
+          "comparison_zh": "-",
+          "evidence_ids": [
+            "M01"
+          ],
+          "metric_en": "Difference between maximum and minimum storage modulus (ΔG')",
+          "metric_zh": "最大与最小储能模量差值(ΔG')",
+          "sample": "-",
+          "unit": "kPa",
+          "value": "360.75"
+        }
+      ],
+      "summary_en": "This patent measured example prepares an end-epoxy functionalized S-SBR compound via open-mill mixing and plate vulcanization, utilizing a rubber processing rheometer to measure a maximum-to-minimum storage modulus difference (ΔG') of 360.75 kPa as an indicator of silica filler dispersion.",
+      "summary_zh": "该专利实施例通过开炼与平板硫化工艺制备端环氧功能化溶聚丁苯橡胶混炼胶，并利用橡胶加工流变仪测定其最大与最小储能模量差值(ΔG')为360.75 kPa，作为白炭黑填料分散均匀性的测量指标。"
+    }
+  },
+  "received_at": "2026-07-28T08:59:03.144478+00:00",
+  "request_signature": "1c459b2da2758827189d368e282cfe448c958a63851b24c6881c893fc282c803",
+  "schema_version": 1
+}

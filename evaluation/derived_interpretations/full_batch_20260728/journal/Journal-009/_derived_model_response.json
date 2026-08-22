@@ -1,0 +1,422 @@
+{
+  "input_signature": "6d6311d05b198192dbe29212892b9a322eb347b823d565587e32939867455278",
+  "model": "qwen3.7-flash-2026-07-15",
+  "payload": {
+    "dsc": {
+      "interpretations": [
+        {
+          "evidence_ids": [
+            "D03"
+          ],
+          "text_en": "A single glass transition temperature provides further evidence of the random distribution of monomers along the SBDR chain, ruling out blocky sequences.",
+          "text_zh": "单一玻璃化转变温度为单体沿SBDR链无规分布提供了直接证据，排除了嵌段序列的存在。"
+        }
+      ],
+      "limitations_en": [
+        "Specific Tg temperature values and the exact definition selected for Tg determination are not reported in the provided evidence.",
+        "Only qualitative observation is available; quantitative thermodynamic parameters are lacking."
+      ],
+      "limitations_zh": [
+        "提供的证据中未报告具体的Tg温度数值及所选用的Tg定义（如 onset 或 midpoint）。",
+        "仅能进行定性观察，缺乏定量热力学参数对比。"
+      ],
+      "methods": [
+        {
+          "condition_en": "Q2000 differential scanning calorimeter under nitrogen purging at a heating rate of 10 °C min⁻¹ from −100 °C to 100 °C",
+          "condition_zh": "Q2000 DSC仪器，氮气保护，升温速率10 °C/min，温度范围−100 °C至100 °C",
+          "evidence_ids": [
+            "D01",
+            "D02"
+          ],
+          "name_en": "Differential scanning calorimetry",
+          "name_zh": "差示扫描量热法"
+        }
+      ],
+      "results": [
+        {
+          "comparison_en": "Display only one glass transition temperature",
+          "comparison_zh": "仅显示一个玻璃化转变温度",
+          "evidence_ids": [
+            "D03",
+            "D04"
+          ],
+          "metric_en": "Glass transition temperature characteristic",
+          "metric_zh": "玻璃化转变温度特征",
+          "sample": "SBDR-0, SBDR-2, SBDR-5",
+          "unit": "-",
+          "value": "-"
+        }
+      ],
+      "summary_en": "Differential scanning calorimetry reveals a single glass transition temperature across all SBDR samples, confirming the random distribution of styrene and DPES monomers along the polymer backbone.",
+      "summary_zh": "差示扫描量热法测试表明所有SBDR样品仅呈现单一玻璃化转变温度，证实苯乙烯与DPES单体在聚合物链上呈无规分布。"
+    },
+    "mechanical": {
+      "interpretations": [
+        {
+          "evidence_ids": [
+            "M01",
+            "M04"
+          ],
+          "text_en": "Enhancements in tensile strength and elongation at break can be ascribed to strong covalent interactions between CB and the SBDR matrix and wide dispersion of CB particles, leading to excellent stress transfer.",
+          "text_zh": "拉伸强度和断裂伸长率的提升归因于CB与SBDR基体间的强共价相互作用及CB颗粒的广泛分散，从而实现优异的应力传递。"
+        },
+        {
+          "evidence_ids": [
+            "M08",
+            "M10"
+          ],
+          "text_en": "A higher loss factor at 0 °C serves as a proxy for wet skid resistance, indicating that functionalization by introducing DPES groups along the backbone improves wet skid resistance.",
+          "text_zh": "0 °C时较高的损耗因子作为湿抓地力的代理指标，表明引入DPES基团可改善湿地安全性。"
+        },
+        {
+          "evidence_ids": [
+            "M08",
+            "M09"
+          ],
+          "text_en": "Lower values of the loss factor at 60 °C serve as a proxy for lowered rolling resistance, attributed to strengthened interaction between CB and the DPES-functionalized rubber matrix as a result of covalent bond formation.",
+          "text_zh": "60 °C时较低的损耗因子作为滚动阻力的代理指标，其下降归因于共价键形成后CB与DPES功能化橡胶基体间相互作用的增强。"
+        },
+        {
+          "evidence_ids": [
+            "M12"
+          ],
+          "text_en": "Decreased (G∞'–G0') indicates wider dispersion of CB; higher DPES content leads to more covalent bonds at the interface, causing breakage of CB aggregates, increased distance between particles, and reduced particle interaction.",
+          "text_zh": "Payne效应减弱表明CB分散更广；更高DPES含量在界面处产生更多共价键，导致CB聚集体破裂、颗粒间距增大且粒子间相互作用降低。"
+        }
+      ],
+      "limitations_en": [
+        "The loss factor (tan δ) is used as a proxy for wet skid resistance and rolling resistance rather than direct tire testing.",
+        "Tensile strength and elongation at break are reported only as percentage increases relative to the baseline, without absolute values.",
+        "Full mechanical datasets are referenced in supplementary tables S3-S5 and Figures 10-12, which are not included in the provided source text."
+      ],
+      "limitations_zh": [
+        "损耗因子(tan δ)仅作为湿地抓地力和滚动阻力的代理指标，未提供直接轮胎测试数据。",
+        "拉伸强度与断裂伸长率仅报告了相对基准样品的百分比增幅，未提供绝对数值。",
+        "完整力学数据集引用自补充表S3-S5及图10-12，主文本证据中未包含全部原始数据。"
+      ],
+      "methods": [
+        {
+          "condition_en": "CMT 4104 electrical tensile instrument, following ISO 37-2005 and ISO 34/1-1994 protocols",
+          "condition_zh": "CMT 4104电子拉力机，遵循ISO 37-2005和ISO 34/1-1994标准",
+          "evidence_ids": [
+            "M03"
+          ],
+          "name_en": "Tensile and tear property testing",
+          "name_zh": "拉伸与撕裂性能测试"
+        },
+        {
+          "condition_en": "VA 3000 dynamic mechanical thermal analyzer, tension mode, rectangular specimen (12mm×12mm×1mm), temperature range −80 °C to 80 °C, heating rate 3 °C/min, frequency 1 Hz",
+          "condition_zh": "VA 3000分析仪，拉伸模式，矩形试样(12mm×12mm×1mm)，温度范围−80 °C至80 °C，升温速率3 °C/min，频率1 Hz",
+          "evidence_ids": [
+            "M03"
+          ],
+          "name_en": "Dynamic mechanical thermal analysis",
+          "name_zh": "动态机械热分析"
+        },
+        {
+          "condition_en": "Extraction of unbound free rubbers with toluene for 5 days and drying in a vacuum at 60 °C to maintain constant weight",
+          "condition_zh": "甲苯萃取未结合自由橡胶5天，60 °C真空干燥至恒重",
+          "evidence_ids": [
+            "M05",
+            "M11"
+          ],
+          "name_en": "Bound rubber content determination",
+          "name_zh": "结合胶含量测定"
+        },
+        {
+          "condition_en": "Rubber Process Analyzer 2000 rheometer at 60 °C and 1 Hz in a strain range from 0.28% to 400%",
+          "condition_zh": "RPA 2000流变仪，60 °C，1 Hz，应变范围0.28%至400%",
+          "evidence_ids": [
+            "M05"
+          ],
+          "name_en": "Strain-sweep experiments",
+          "name_zh": "应变扫描实验"
+        },
+        {
+          "condition_en": "MR-C3 rotorless rheometer at 150 °C and a test frequency of 1.67 Hz",
+          "condition_zh": "MR-C3无转子流变仪，150 °C，测试频率1.67 Hz",
+          "evidence_ids": [
+            "M05"
+          ],
+          "name_en": "Cure characteristics study",
+          "name_zh": "硫化特性研究"
+        }
+      ],
+      "results": [
+        {
+          "comparison_en": "Baseline sample",
+          "comparison_zh": "基准样品",
+          "evidence_ids": [
+            "M01"
+          ],
+          "metric_en": "Minimum torque / Maximum torque",
+          "metric_zh": "最小扭矩/最大扭矩",
+          "sample": "CB/SBDR–0",
+          "unit": "Nm",
+          "value": "20.4 / 45.7"
+        },
+        {
+          "comparison_en": "Contains 1.9 wt% DPES",
+          "comparison_zh": "含1.9 wt% DPES",
+          "evidence_ids": [
+            "M01"
+          ],
+          "metric_en": "Minimum torque / Maximum torque",
+          "metric_zh": "最小扭矩/最大扭矩",
+          "sample": "CB/SBDR–2",
+          "unit": "Nm",
+          "value": "21.1 / 54.5"
+        },
+        {
+          "comparison_en": "Contains 5.1 wt% DPES",
+          "comparison_zh": "含5.1 wt% DPES",
+          "evidence_ids": [
+            "M01"
+          ],
+          "metric_en": "Minimum torque / Maximum torque",
+          "metric_zh": "最小扭矩/最大扭矩",
+          "sample": "CB/SBDR–5",
+          "unit": "Nm",
+          "value": "22.1 / 57.3"
+        },
+        {
+          "comparison_en": "Baseline",
+          "comparison_zh": "基准",
+          "evidence_ids": [
+            "M06",
+            "M07"
+          ],
+          "metric_en": "Bound rubber content",
+          "metric_zh": "结合胶含量",
+          "sample": "CB/SBDR-0",
+          "unit": "wt %",
+          "value": "13.5"
+        },
+        {
+          "comparison_en": "Contains 1.9 wt% DPES",
+          "comparison_zh": "含1.9 wt% DPES",
+          "evidence_ids": [
+            "M06",
+            "M07"
+          ],
+          "metric_en": "Bound rubber content",
+          "metric_zh": "结合胶含量",
+          "sample": "CB/SBDR-2",
+          "unit": "wt %",
+          "value": "19.1"
+        },
+        {
+          "comparison_en": "Contains 5.1 wt% DPES",
+          "comparison_zh": "含5.1 wt% DPES",
+          "evidence_ids": [
+            "M06",
+            "M07"
+          ],
+          "metric_en": "Bound rubber content",
+          "metric_zh": "结合胶含量",
+          "sample": "CB/SBDR-5",
+          "unit": "wt %",
+          "value": "26.9"
+        },
+        {
+          "comparison_en": "Significant increase compared to SBDR-0",
+          "comparison_zh": "相对于SBDR-0显著提升",
+          "evidence_ids": [
+            "M02",
+            "M04"
+          ],
+          "metric_en": "Tensile strength / Elongation at break increase",
+          "metric_zh": "拉伸强度/断裂伸长率增幅",
+          "sample": "CB/SBDR-5 vs SBDR-0",
+          "unit": "%",
+          "value": "43.8 / 11.6"
+        },
+        {
+          "comparison_en": "Increases with an increase in DPES content",
+          "comparison_zh": "随DPES含量增加而升高",
+          "evidence_ids": [
+            "M08",
+            "M10"
+          ],
+          "metric_en": "Loss factor at 0 °C",
+          "metric_zh": "0 °C时损耗因子",
+          "sample": "SBDR vulcanizates",
+          "unit": "-",
+          "value": "-"
+        },
+        {
+          "comparison_en": "1.9 wt% and 5.1 wt% DPES led to decreases in tanδ",
+          "comparison_zh": "1.9 wt%和5.1 wt% DPES分别导致tanδ降低",
+          "evidence_ids": [
+            "M08",
+            "M09"
+          ],
+          "metric_en": "Decrease in loss factor at 60 °C",
+          "metric_zh": "60 °C时损耗因子降幅",
+          "sample": "SBDR-2 / SBDR-5",
+          "unit": "%",
+          "value": "18.3 / 30.8"
+        },
+        {
+          "comparison_en": "Decreased with increasing DPES content",
+          "comparison_zh": "随DPES含量增加而减小",
+          "evidence_ids": [
+            "M12"
+          ],
+          "metric_en": "Payne effect indicator (G∞'–G0')",
+          "metric_zh": "Payne效应指标(G∞'–G0')",
+          "sample": "CB/SBDR vulcanizates",
+          "unit": "-",
+          "value": "-"
+        }
+      ],
+      "summary_en": "Covalent grafting of DPES groups onto the SBDR matrix significantly improves carbon black dispersion and interfacial interaction. With increasing DPES content, tensile strength, elongation at break, and bound rubber content rise simultaneously while the Payne effect diminishes. Dynamic mechanical analysis indicates synergistic optimization of wet skid resistance and rolling resistance.",
+      "summary_zh": "通过引入DPES基团实现炭黑与SBDR基体的共价接枝，显著改善填料分散性并增强界面相互作用。随着DPES含量增加，硫化胶的拉伸强度、断裂伸长率及结合胶含量同步提升，Payne效应减弱；动态力学测试表明湿抓地力与滚动阻力得到协同优化。"
+    },
+    "nmr": {
+      "interpretations": [
+        {
+          "evidence_ids": [
+            "N03",
+            "N04"
+          ],
+          "text_en": "Disappearance of block St signals at 6.6 ppm and stable composition ratios verify random distribution of St and DPES along the SBDR chain with quantitative introduction of the three monomer units.",
+          "text_zh": "6.6 ppm处嵌段St峰的消失及稳定的组成比例证实St与DPES在SBDR链上呈无规分布，且三种单体单元被定量引入。"
+        }
+      ],
+      "limitations_en": [
+        "Quantitative monomer ratios are derived from peak area integrations without explicit numerical values provided in the evidence.",
+        "GPC-derived molecular weight parameters are excluded per protocol constraints and not included in this report."
+      ],
+      "limitations_zh": [
+        "定量单体比例基于峰面积积分推导，但证据中未提供具体数值。",
+        "凝胶渗透色谱(GPC)衍生的分子量参数已按协议排除，未纳入本报告。"
+      ],
+      "methods": [
+        {
+          "condition_en": "ARX400 spectrometer (400 MHz), 5 wt% concentration, CDCl3 solvent, tetramethylsilane internal reference",
+          "condition_zh": "ARX400谱仪(400 MHz)，5 wt%浓度，CDCl3溶剂，四甲基硅烷内标",
+          "evidence_ids": [
+            "N02"
+          ],
+          "name_en": "1H NMR spectroscopy",
+          "name_zh": "核磁共振氢谱"
+        },
+        {
+          "condition_en": "Using eqs (1)–(5) based on area ratios of peaks in ranges δ=5–5.6, 4.9–5, 4–4.3, and 6.5–7.26 ppm",
+          "condition_zh": "基于公式(1)-(5)及δ=5–5.6, 4.9–5, 4–4.3, 6.5–7.26 ppm区间的峰面积比",
+          "evidence_ids": [
+            "N01",
+            "N06"
+          ],
+          "name_en": "Monomer content calculation",
+          "name_zh": "单体含量计算"
+        }
+      ],
+      "results": [
+        {
+          "comparison_en": "Consistent with the monomer feed",
+          "comparison_zh": "与单体投料比一致",
+          "evidence_ids": [
+            "N04"
+          ],
+          "metric_en": "Monomer content consistency",
+          "metric_zh": "单体含量一致性",
+          "sample": "SBDR",
+          "unit": "-",
+          "value": "-"
+        },
+        {
+          "comparison_en": "Peaks at 6.6 ppm disappeared",
+          "comparison_zh": "6.6 ppm处峰消失",
+          "evidence_ids": [
+            "N03",
+            "N04"
+          ],
+          "metric_en": "Block St characteristic peak",
+          "metric_zh": "嵌段St特征峰",
+          "sample": "SBDR",
+          "unit": "-",
+          "value": "-"
+        },
+        {
+          "comparison_en": "Composition remained unchanged throughout the entire reaction process",
+          "comparison_zh": "整个反应过程中组成保持不变",
+          "evidence_ids": [
+            "N03"
+          ],
+          "metric_en": "Composition stability during reaction",
+          "metric_zh": "反应过程组成稳定性",
+          "sample": "SBDR-5",
+          "unit": "-",
+          "value": "-"
+        }
+      ],
+      "summary_en": "1H NMR spectral integration shows monomer contents consistent with feed ratios, and the disappearance of the block St peak at 6.6 ppm confirms quantitative incorporation of three monomers into the SBDR chain with random copolymerization of St and DPES.",
+      "summary_zh": "1H NMR谱图积分分析显示单体含量与投料比一致，且6.6 ppm处的嵌段St特征峰消失，证明三种单体定量引入SBDR链且St与DPES呈无规共聚。"
+    },
+    "tem": {
+      "interpretations": [
+        {
+          "evidence_ids": [
+            "T04",
+            "T07"
+          ],
+          "text_en": "Aggregations in SBDR-0 stem from weak interfacial interaction between CB and rubber matrix and strong interaction among CB particles. Higher DPES content enhances CB-rubber interaction and effectively breaks aggregates via covalent grafting.",
+          "text_zh": "SBDR-0中的团聚源于CB与橡胶基体间弱界面作用及CB粒子间强相互作用。DPES含量提高增强了CB-橡胶相互作用并通过共价接枝有效破坏聚集体。"
+        }
+      ],
+      "limitations_en": [
+        "TEM provides only qualitative visual assessment; precise filler size metrics rely on complementary SAXS Guinier analysis (Rg decreased from 24.15 to 18.16 nm) rather than direct TEM measurement.",
+        "No nominal filler size or quantitative dispersion metrics (e.g., cluster count, area fraction) are reported."
+      ],
+      "limitations_zh": [
+        "TEM仅提供定性视觉评估；精确的填料尺寸指标依赖于互补的小角X射线散射(SAXS)Guinier分析(Rg从24.15 nm降至18.16 nm)，而非直接TEM测量。",
+        "未报告炭黑的标称填料尺寸或定量的分散度指标（如簇数量、面积分数）。"
+      ],
+      "methods": [
+        {
+          "condition_en": "Tecnai G2 20 S-Twin electron microscope, ultramicrotomed samples, operated at accelerating voltage of 200 kV",
+          "condition_zh": "Tecnai G2 20 S-Twin电镜，超微切片样品，加速电压200 kV",
+          "evidence_ids": [
+            "T02",
+            "T03"
+          ],
+          "name_en": "Transmission electron microscopy",
+          "name_zh": "透射电子显微镜"
+        }
+      ],
+      "results": [
+        {
+          "comparison_en": "Clear CB aggregations observed",
+          "comparison_zh": "观察到清晰的CB团聚体",
+          "evidence_ids": [
+            "T04"
+          ],
+          "metric_en": "Carbon black dispersion state",
+          "metric_zh": "炭黑分散状态",
+          "sample": "SBDR-0",
+          "unit": "-",
+          "value": "-"
+        },
+        {
+          "comparison_en": "Great improvement in dispersion states when DPES content increased from 1.9 wt% to 5.1 wt%",
+          "comparison_zh": "DPES含量1.9 wt%至5.1 wt%时分散状态极大改善",
+          "evidence_ids": [
+            "T04"
+          ],
+          "metric_en": "Carbon black dispersion state",
+          "metric_zh": "炭黑分散状态",
+          "sample": "SBDR-2 / SBDR-5",
+          "unit": "-",
+          "value": "-"
+        }
+      ],
+      "summary_en": "Transmission electron microscopy visually demonstrates significant carbon black agglomeration in the unmodified SBDR matrix. Increasing DPES content from 1.9 wt% to 5.1 wt% markedly improves CB dispersion and reduces aggregate formation.",
+      "summary_zh": "透射电镜直观显示未改性SBDR基体中炭黑存在明显团聚；随DPES含量从1.9 wt%增至5.1 wt%，炭黑分散状态显著改善，团聚体大幅减少。"
+    }
+  },
+  "received_at": "2026-07-28T06:27:16.440509+00:00",
+  "request_signature": "7fa061085abf6f4db57b17b35eb96fffa53b798efe61af3b2ccefe022ce1a557",
+  "schema_version": 1
+}

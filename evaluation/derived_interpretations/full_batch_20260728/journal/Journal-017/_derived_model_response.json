@@ -1,0 +1,451 @@
+{
+  "input_signature": "2fca187f6a01836b6b5803f84f5ee8112364cc9abb492b568e4bebd16c5ca43c",
+  "model": "qwen3.7-flash-2026-07-15",
+  "payload": {
+    "dsc": {
+      "interpretations": [
+        {
+          "evidence_ids": [
+            "D02",
+            "D05"
+          ],
+          "text_en": "Increased cross-linking density limits molecular chain mobility between cross-link points, thereby raising Tg.",
+          "text_zh": "交联密度增加限制了交联点间分子链的运动，从而提升Tg。"
+        },
+        {
+          "evidence_ids": [
+            "D06"
+          ],
+          "text_en": "Higher cross-linking density reduces energy loss, shifting the loss peak to higher temperatures.",
+          "text_zh": "交联密度提高可减少能量损耗，使损耗峰向高温移动。"
+        },
+        {
+          "evidence_ids": [
+            "D05"
+          ],
+          "text_en": "Polyurethane thermal decomposition proceeds in two stages (hard and soft segment dissociation), which may complicate precise Tg isolation.",
+          "text_zh": "聚氨酯热分解分两阶段进行（硬段与软段解离），可能干扰纯Tg的精确分离。"
+        }
+      ],
+      "limitations_en": [
+        "DSC primarily reflects Tg characteristics of uncrosslinked or base polymers; theoretical predictions for cross-linked Tg differ from direct measurements.",
+        "Specific Tg numerical values are not provided, only trend descriptions."
+      ],
+      "limitations_zh": [
+        "DSC主要反映未交联或基础聚合物的Tg特征；交联后Tg的理论预测与实际测量存在差异。",
+        "未提供具体Tg数值，仅描述趋势。"
+      ],
+      "methods": [
+        {
+          "condition_en": "HTSSBR-PU samples with varying chain extender to cross-linking agent ratios",
+          "condition_zh": "不同扩链剂与交联剂比例的HTSSBR-PU样品",
+          "evidence_ids": [
+            "D03",
+            "D08"
+          ],
+          "name_en": "Differential Scanning Calorimetry (DSC)",
+          "name_zh": "差示扫描量热法(DSC)"
+        }
+      ],
+      "results": [
+        {
+          "comparison_en": "-",
+          "comparison_zh": "-",
+          "evidence_ids": [
+            "D03",
+            "D04"
+          ],
+          "metric_en": "Glass transition temperature (Tg)",
+          "metric_zh": "玻璃化转变温度(Tg)",
+          "sample": "HTSSBR",
+          "unit": "°C",
+          "value": "-"
+        },
+        {
+          "comparison_en": "Increases as the ratio of cross-linking agent increases",
+          "comparison_zh": "随交联剂比例增加而升高",
+          "evidence_ids": [
+            "D02",
+            "D03",
+            "D05"
+          ],
+          "metric_en": "Effect of cross-linking density on Tg",
+          "metric_zh": "交联密度对Tg的影响",
+          "sample": "HTSSBR-PU",
+          "unit": "-",
+          "value": "-"
+        },
+        {
+          "comparison_en": "Increases as the ratio of chain extender to cross-linking agent decreases",
+          "comparison_zh": "随交联剂比例降低而增大",
+          "evidence_ids": [
+            "D06"
+          ],
+          "metric_en": "Change in loss peak area",
+          "metric_zh": "损耗峰面积变化",
+          "sample": "HTSSBR-PU",
+          "unit": "-",
+          "value": "-"
+        }
+      ],
+      "summary_en": "Differential scanning calorimetry determines the glass transition temperature of HTSSBR and examines the effect of cross-linking density on Tg and thermal behavior. Increasing the cross-linking agent ratio restricts molecular chain mobility, raising Tg and reducing energy dissipation.",
+      "summary_zh": "差示扫描量热法测定HTSSBR的玻璃化转变温度，并考察交联密度对Tg及热行为的影响。交联剂比例增加会限制分子链运动，使Tg升高并减少能量损耗。"
+    },
+    "mechanical": {
+      "interpretations": [
+        {
+          "evidence_ids": [
+            "M03",
+            "M07",
+            "M08"
+          ],
+          "text_en": "Lower 60°C tan δ indicates reduced rolling resistance, contributing to energy savings.",
+          "text_zh": "60°C tan δ较低表明滚动阻力更低，有利于节能。"
+        },
+        {
+          "evidence_ids": [
+            "M06",
+            "M07",
+            "M08",
+            "M11"
+          ],
+          "text_en": "Higher 0°C tan δ indicates improved wet-skid resistance.",
+          "text_zh": "0°C tan δ较高表明湿地抓地力（湿滑阻力）更优。"
+        },
+        {
+          "evidence_ids": [
+            "M07",
+            "M08"
+          ],
+          "text_en": "Hard segments chemically link to form a uniform nano-reinforcing network that minimizes nano-scale friction, reducing dynamic energy loss and heat buildup.",
+          "text_zh": "硬段化学交联形成均匀纳米增强网络，最小化纳米级摩擦，从而降低动态能耗与生热。"
+        },
+        {
+          "evidence_ids": [
+            "M05"
+          ],
+          "text_en": "Superior wear resistance implies less operational wear, longer service life, cost savings, and environmental protection.",
+          "text_zh": "优异的耐磨性意味着工作磨损少、寿命长，可降低成本并保护环境。"
+        }
+      ],
+      "limitations_en": [
+        "Macro properties are mildly affected by cross-linking in the hard segment phase, causing a slight increase in hardness.",
+        "tan δ serves as a proxy for tire performance rather than direct tire track test data."
+      ],
+      "limitations_zh": [
+        "宏观性能受硬段相交联影响轻微，导致硬度略有上升。",
+        "tan δ为轮胎性能的代理指标，非直接轮胎路试数据。"
+      ],
+      "methods": [
+        {
+          "condition_en": "Strain 7%, frequency 10 Hz, 60°C",
+          "condition_zh": "应变7%，频率10 Hz，60°C",
+          "evidence_ids": [
+            "M03",
+            "M06"
+          ],
+          "name_en": "Dynamic Mechanical Analysis (DMA)",
+          "name_zh": "动态机械分析(DMA)"
+        }
+      ],
+      "results": [
+        {
+          "comparison_en": "+38.5% compared to SSBR composites (16.1 MPa)",
+          "comparison_zh": "较SSBR复合材料(16.1 MPa)增加38.5%",
+          "evidence_ids": [
+            "M01",
+            "M02",
+            "M04"
+          ],
+          "metric_en": "Tensile strength",
+          "metric_zh": "拉伸强度",
+          "sample": "HTSSBR-PU",
+          "unit": "MPa",
+          "value": "22.3"
+        },
+        {
+          "comparison_en": "+31.8% compared to SSBR composites (365%)",
+          "comparison_zh": "较SSBR复合材料(365%)增加31.8%",
+          "evidence_ids": [
+            "M01",
+            "M02",
+            "M04",
+            "M05"
+          ],
+          "metric_en": "Elongation at break",
+          "metric_zh": "断裂伸长率",
+          "sample": "HTSSBR-PU",
+          "unit": "%",
+          "value": "481"
+        },
+        {
+          "comparison_en": "+17.1% compared to SSBR composites (12.9 MPa)",
+          "comparison_zh": "较SSBR复合材料(12.9 MPa)增加17.1%",
+          "evidence_ids": [
+            "M01"
+          ],
+          "metric_en": "Tensile stress at 300%",
+          "metric_zh": "300%定伸应力",
+          "sample": "HTSSBR-PU",
+          "unit": "MPa",
+          "value": "15.1"
+        },
+        {
+          "comparison_en": "+12.8% compared to SSBR composites (40.6 kN·m−1)",
+          "comparison_zh": "较SSBR复合材料(40.6 kN·m−1)增加12.8%",
+          "evidence_ids": [
+            "M01"
+          ],
+          "metric_en": "Tear strength",
+          "metric_zh": "抗撕裂强度",
+          "sample": "HTSSBR-PU",
+          "unit": "kN·m−1",
+          "value": "45.8"
+        },
+        {
+          "comparison_en": "-22.5% compared to SSBR composites (20.9 °C)",
+          "comparison_zh": "较SSBR复合材料(20.9 °C)降低22.5%",
+          "evidence_ids": [
+            "M01"
+          ],
+          "metric_en": "Compression heat build-up",
+          "metric_zh": "压缩生热",
+          "sample": "HTSSBR-PU",
+          "unit": "°C",
+          "value": "16.2"
+        },
+        {
+          "comparison_en": "-85.4% compared to SSBR composites (74.0 mm3)",
+          "comparison_zh": "较SSBR复合材料(74.0 mm3)降低85.4%",
+          "evidence_ids": [
+            "M01",
+            "M04",
+            "M05"
+          ],
+          "metric_en": "Akron abrasion loss",
+          "metric_zh": "阿克隆磨耗损失",
+          "sample": "HTSSBR-PU",
+          "unit": "mm3",
+          "value": "10.8"
+        },
+        {
+          "comparison_en": "-42.3% compared to SSBR composites (0.130)",
+          "comparison_zh": "较SSBR复合材料(0.130)降低42.3%",
+          "evidence_ids": [
+            "M01",
+            "M03"
+          ],
+          "metric_en": "60°C tan δ",
+          "metric_zh": "60°C tan δ",
+          "sample": "HTSSBR-PU",
+          "unit": "-",
+          "value": "0.075"
+        },
+        {
+          "comparison_en": "+20.8% compared to SSBR composites (24)",
+          "comparison_zh": "较SSBR复合材料(24)增加20.8%",
+          "evidence_ids": [
+            "M01"
+          ],
+          "metric_en": "Pendulum-type friction coefficient",
+          "metric_zh": "摆式摩擦系数",
+          "sample": "HTSSBR-PU",
+          "unit": "-",
+          "value": "29"
+        },
+        {
+          "comparison_en": "Significantly lower than SSBR composites (4.89 J/r)",
+          "comparison_zh": "较SSBR复合材料(4.89 J/r)显著降低",
+          "evidence_ids": [
+            "M12"
+          ],
+          "metric_en": "Hysteresis loss",
+          "metric_zh": "滞后损失",
+          "sample": "HTSSBR-PU",
+          "unit": "J/r",
+          "value": "0.85"
+        },
+        {
+          "comparison_en": "Substantially lower than SSBR composites (88.3 °C)",
+          "comparison_zh": "较SSBR复合材料(88.3 °C)大幅降低",
+          "evidence_ids": [
+            "M03",
+            "M12"
+          ],
+          "metric_en": "Temperature rise",
+          "metric_zh": "温升",
+          "sample": "HTSSBR-PU",
+          "unit": "°C",
+          "value": "30.2"
+        }
+      ],
+      "summary_en": "Dynamic mechanical analysis and static testing demonstrate that the HTSSBR-PU super elastomer significantly outperforms conventional SSBR composites in tensile strength, elongation at break, tear strength, and wear resistance, while exhibiting substantially reduced compression heat build-up and 60°C tan δ, indicating lower rolling resistance and improved wet-skid performance.",
+      "summary_zh": "通过DMA与静态力学测试对比HTSSBR-PU超弹性体与传统SSBR复合材料，HTSSBR-PU在拉伸强度、断裂伸长率、抗撕裂性及耐磨性上均显著优于SSBR，同时压缩生热与60°C tan δ大幅降低，表明其具有更低的滚动阻力与更优的湿滑性能。"
+    },
+    "nmr": {
+      "interpretations": [
+        {
+          "evidence_ids": [
+            "N02"
+          ],
+          "text_en": "1H NMR confirms successful synthesis of HTSSBR with microstructure matching the intended design.",
+          "text_zh": "1H NMR证实了HTSSBR成功合成，且微结构符合预期设计。"
+        },
+        {
+          "evidence_ids": [
+            "D04"
+          ],
+          "text_en": "High 1,2-butadiene and low styrene ratios are key structural factors for tuning Tg into the target range.",
+          "text_zh": "高1,2-丁二烯与低苯乙烯比例是调控Tg至目标范围的关键结构因素。"
+        }
+      ],
+      "limitations_en": [
+        "NMR does not report GPC-derived molecular weight distributions or polydispersity indices.",
+        "Structural verification requires cross-validation with FT-IR and other techniques."
+      ],
+      "limitations_zh": [
+        "NMR不报告GPC衍生的分子量分布或多分散指数。",
+        "需结合FT-IR与其他手段交叉验证结构。"
+      ],
+      "methods": [
+        {
+          "condition_en": "Analysis using Bruker AV600 instrument",
+          "condition_zh": "Bruker AV600仪器分析",
+          "evidence_ids": [
+            "N03",
+            "N04"
+          ],
+          "name_en": "Proton Nuclear Magnetic Resonance (1H NMR)",
+          "name_zh": "质子核磁共振波谱(1H NMR)"
+        }
+      ],
+      "results": [
+        {
+          "comparison_en": "-",
+          "comparison_zh": "-",
+          "evidence_ids": [
+            "N01",
+            "N02"
+          ],
+          "metric_en": "1,2-butadiene content",
+          "metric_zh": "1,2-丁二烯含量",
+          "sample": "HTSSBR",
+          "unit": "%",
+          "value": "61.56"
+        },
+        {
+          "comparison_en": "-",
+          "comparison_zh": "-",
+          "evidence_ids": [
+            "N01",
+            "N02"
+          ],
+          "metric_en": "1,4-butadiene content",
+          "metric_zh": "1,4-丁二烯含量",
+          "sample": "HTSSBR",
+          "unit": "%",
+          "value": "14.69"
+        },
+        {
+          "comparison_en": "-",
+          "comparison_zh": "-",
+          "evidence_ids": [
+            "N01",
+            "N02"
+          ],
+          "metric_en": "Styrene content",
+          "metric_zh": "苯乙烯含量",
+          "sample": "HTSSBR",
+          "unit": "%",
+          "value": "23.75"
+        },
+        {
+          "comparison_en": "Anionic polymerization",
+          "comparison_zh": "-",
+          "evidence_ids": [
+            "N02"
+          ],
+          "metric_en": "Synthesis method",
+          "metric_zh": "合成方法",
+          "sample": "HTSSBR",
+          "unit": "-",
+          "value": "Anionic polymerization"
+        }
+      ],
+      "summary_en": "1H NMR combined with FT-IR characterizes the microstructure of HTSSBR to determine monomer unit contents. The design featuring high 1,2-butadiene and low styrene aims to achieve a widely tunable Tg.",
+      "summary_zh": "采用1H NMR结合FT-IR表征HTSSBR的微观结构，确定各单体单元含量。高1,2-丁二烯与低苯乙烯含量设计旨在实现宽温域可调的Tg。"
+    },
+    "tem": {
+      "interpretations": [
+        {
+          "evidence_ids": [
+            "M07",
+            "M08"
+          ],
+          "text_en": "TEM images visually demonstrate the nano-reinforcing network formed by hard segments, which effectively minimizes nano-scale friction within the polymer matrix.",
+          "text_zh": "TEM图像直观展示了硬段形成的纳米增强网络，该结构有效最小化了聚合物基体中的纳米级摩擦。"
+        },
+        {
+          "evidence_ids": [
+            "T03",
+            "T04"
+          ],
+          "text_en": "Microstructural uniformity contributes to enhanced macroscopic mechanical properties and dynamic stability.",
+          "text_zh": "微观结构的均匀性有助于提升宏观力学性能与动态稳定性。"
+        }
+      ],
+      "limitations_en": [
+        "TEM provides only qualitative morphological information without quantitative particle size or spatial distribution parameters.",
+        "Observation results are subject to sample preparation methods and slice thickness."
+      ],
+      "limitations_zh": [
+        "TEM仅提供定性形貌信息，未提供定量粒径或空间分布参数。",
+        "观察结果受制样工艺与切片厚度影响。"
+      ],
+      "methods": [
+        {
+          "condition_en": "Observation using Hitachi JEM-3010 instrument",
+          "condition_zh": "Hitachi JEM-3010仪器观测",
+          "evidence_ids": [
+            "T01",
+            "T02"
+          ],
+          "name_en": "Transmission Electron Microscopy (TEM)",
+          "name_zh": "透射电子显微镜(TEM)"
+        }
+      ],
+      "results": [
+        {
+          "comparison_en": "Reveals different phase separation and reinforcing network structures",
+          "comparison_zh": "显示不同的相分离与增强网络结构",
+          "evidence_ids": [
+            "T05"
+          ],
+          "metric_en": "Micro-morphology comparison",
+          "metric_zh": "微观形貌对比",
+          "sample": "SSBR composites vs HTSSBR-PU",
+          "unit": "-",
+          "value": "-"
+        },
+        {
+          "comparison_en": "Uniform and tunable distribution",
+          "comparison_zh": "均匀且可调分布",
+          "evidence_ids": [
+            "M07",
+            "M08"
+          ],
+          "metric_en": "Nano-reinforcing unit distribution",
+          "metric_zh": "纳米增强单元分布",
+          "sample": "HTSSBR-PU",
+          "unit": "-",
+          "value": "-"
+        }
+      ],
+      "summary_en": "Transmission electron microscopy observes the micro-morphology of HTSSBR-PU and SSBR composites to evaluate the distribution state of nano-reinforcing units and their impact on matrix friction.",
+      "summary_zh": "利用透射电子显微镜观察HTSSBR-PU与SSBR复合材料的微观形貌，评估纳米增强单元的分布状态及其对基体摩擦的影响。"
+    }
+  },
+  "received_at": "2026-07-28T09:24:31.024988+00:00",
+  "request_signature": "1b5ccc8e40115641874081684569b302420c3546114078e6cf440a4ea9c20fb8",
+  "schema_version": 1
+}

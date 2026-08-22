@@ -1,0 +1,4 @@
+﻿case_id,language,dataset_version,task_type,question,mode,category,difficulty,sample_count,response_time_ms,faithfulness,answer_relevancy,context_precision,context_recall,answer_correctness,citation_accuracy,recommendation_completeness,expected_sample_recall,source_coverage,retrieved_sources,retrieved_samples,answer_preview
+CUR-010,zh,2026-08-06.current-three-library.v1,synthesize,综合 Journal-071、Thesis-038 和 Patent-001 的证据，说明氨基官能化、硅氧烷添加剂和卤代硅烷端封路线改善 SSBR/白炭黑界面的机理与量化效果。,current,three_library,hard,5,37383,0.867,0.909,1.000,1.000,0.458,1.000,1.000,1.000,1.000,thesis|journal|patent,thesis::Thesis-038|journal::Journal-071|journal::Journal-071|thesis::Thesis-038|patent::Patent-001,"## 直接回答
+
+氨基官能化通过氢键作用、硅氧烷添加剂通过硅羟基缩合反应、卤代硅烷端封通过末端定向缩合键接，均可改善 SSBR/白炭黑界面相互作用与填料分散性，但三者的作用位点、结合方式和量化效果存在"

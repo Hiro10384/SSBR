@@ -1,0 +1,241 @@
+queries:
+  - id: V2-Q001
+    task_type: answer
+    question_type: direct_lookup
+    query: "What bio-based modification and filler are studied in SSBR-026?"
+  - id: V2-Q002
+    task_type: answer
+    question_type: direct_lookup
+    query: "What modifier is used for nanosilica in SSBR-043?"
+  - id: V2-Q003
+    task_type: answer
+    question_type: direct_lookup
+    query: "Why is SSBR-100 marked as rejected?"
+  - id: V2-Q004
+    task_type: answer
+    question_type: direct_lookup
+    query: "What reagent is associated with MPTES-functionalized SSBR samples?"
+  - id: V2-Q005
+    task_type: answer
+    question_type: direct_lookup
+    query: "Which evidence mentions AMMO or amino silane functionalization?"
+  - id: V2-Q006
+    task_type: answer
+    question_type: mechanism_explanation
+    query: "How can functionalization improve silica dispersion in SSBR compounds?"
+  - id: V2-Q007
+    task_type: synthesize
+    question_type: mechanism_explanation
+    query: "Explain how amino functional groups change polymer-filler interaction in silica-filled SSBR."
+  - id: V2-Q008
+    task_type: synthesize
+    question_type: mechanism_explanation
+    query: "Why can epoxy-functionalized SSBR reduce silica aggregate formation?"
+  - id: V2-Q009
+    task_type: answer
+    question_type: mechanism_explanation
+    query: "How does bound rubber evidence support improved silica dispersion?"
+  - id: V2-Q010
+    task_type: synthesize
+    question_type: mechanism_explanation
+    query: "Explain the mechanism behind Payne effect reduction in functionalized SSBR compounds."
+  - id: V2-Q011
+    task_type: answer
+    question_type: numeric_evidence
+    query: "What tire-performance values are reported for epoxy-functionalized SSBR-062?"
+  - id: V2-Q012
+    task_type: answer
+    question_type: numeric_evidence
+    query: "What tan delta at 60 C values are reported for silica-filled SSBR evidence?"
+  - id: V2-Q013
+    task_type: answer
+    question_type: numeric_evidence
+    query: "Which samples report tensile strength values for amino-functionalized SSBR?"
+  - id: V2-Q014
+    task_type: answer
+    question_type: numeric_evidence
+    query: "What Tg values are reported in the direct-English SSBR evidence?"
+  - id: V2-Q015
+    task_type: answer
+    question_type: numeric_evidence
+    query: "What Payne effect values are reported for MPTES functionalization?"
+  - id: V2-Q016
+    task_type: answer
+    question_type: numeric_evidence
+    query: "What elongation at break values are reported for silica-filled SSBR?"
+  - id: V2-Q017
+    task_type: answer
+    question_type: condition_extraction
+    query: "What reactive mixing conditions are reported in the Reuvekamp thesis for silica/TESPT/S-SBR/BR compounds?"
+  - id: V2-Q018
+    task_type: answer
+    question_type: condition_extraction
+    query: "What temperature and time conditions are reported for silica-silane-rubber mixing?"
+  - id: V2-Q019
+    task_type: answer
+    question_type: condition_extraction
+    query: "Which solvent and initiator are used in the SSBR functionalization evidence?"
+  - id: V2-Q020
+    task_type: answer
+    question_type: condition_extraction
+    query: "What curing or vulcanization conditions are reported for SSBR tread compounds?"
+  - id: V2-Q021
+    task_type: answer
+    question_type: condition_extraction
+    query: "What process conditions are linked to TESPT and silica mixing?"
+  - id: V2-Q022
+    task_type: answer
+    question_type: property_targeting
+    query: "Which evidence supports high wet grip and low rolling resistance in SSBR tread compounds?"
+  - id: V2-Q023
+    task_type: synthesize
+    question_type: property_targeting
+    query: "How can SSBR formulations balance wet grip and low rolling resistance using the direct-English evidence?"
+  - id: V2-Q024
+    task_type: answer
+    question_type: property_targeting
+    query: "Which functional group targets lower rolling resistance in silica-filled SSBR?"
+  - id: V2-Q025
+    task_type: synthesize
+    question_type: property_targeting
+    query: "Which structure-property evidence links tan delta behavior to filler dispersion?"
+  - id: V2-Q026
+    task_type: answer
+    question_type: property_targeting
+    query: "Which evidence targets improved mechanical strength without sacrificing dynamic performance?"
+  - id: V2-Q027
+    task_type: design_formula
+    question_type: formula_design
+    query: "Design a silica-filled SSBR tread direction for high wet grip and low rolling resistance."
+  - id: V2-Q028
+    task_type: design_formula
+    question_type: formula_design
+    query: "Recommend an evidence-bound formulation direction for improved silica dispersion and tensile strength."
+  - id: V2-Q029
+    task_type: design_formula
+    question_type: formula_design
+    query: "Design an SSBR compound direction using amino functionalization and silica filler evidence."
+  - id: V2-Q030
+    task_type: design_formula
+    question_type: formula_design
+    query: "Design a cautious SSBR formulation direction when only qualitative thesis evidence is available."
+  - id: V2-Q031
+    task_type: design_formula
+    question_type: formula_design
+    query: "Suggest a compound design direction for lower Payne effect using evidence-bound SSBR data."
+  - id: V2-Q032
+    task_type: compare
+    question_type: comparison
+    query: "Compare carboxyl and high-level alkoxysilane functionalization for silica-filled SSBR."
+  - id: V2-Q033
+    task_type: compare
+    question_type: comparison
+    query: "Compare chain-end and in-chain amino functionalization for silica-filled SSBR."
+  - id: V2-Q034
+    task_type: compare
+    question_type: comparison
+    query: "Compare epoxy and hydroxyl functionalization for silica dispersion evidence."
+  - id: V2-Q035
+    task_type: compare
+    question_type: comparison
+    query: "Compare MPTES low and high functionalization levels in the SSBR-003 to SSBR-005 series."
+  - id: V2-Q036
+    task_type: compare
+    question_type: comparison
+    query: "Compare thesis and journal evidence for silica-filled tire tread compounds."
+  - id: V2-Q037
+    task_type: synthesize
+    question_type: cross_kb_synthesis
+    query: "How do the English thesis records extend the journal evidence on functionalized S-SBR in silica-filled tire compounds?"
+  - id: V2-Q038
+    task_type: synthesize
+    question_type: cross_kb_synthesis
+    query: "Combine journal and thesis evidence about silica-silane-rubber mixing for tire tread performance."
+  - id: V2-Q039
+    task_type: answer
+    question_type: cross_kb_synthesis
+    query: "What does both thesis and direct-English literature evidence say about wet grip and rolling resistance?"
+  - id: V2-Q040
+    task_type: synthesize
+    question_type: cross_kb_synthesis
+    query: "Synthesize cross-kb evidence on functionalized SSBR and silica dispersion mechanisms."
+  - id: V2-Q041
+    task_type: compare
+    question_type: cross_kb_synthesis
+    query: "Compare journal and thesis support for TESPT mixing conditions in silica-filled SSBR."
+  - id: V2-Q042
+    task_type: answer
+    question_type: journal_only
+    query: "Using only direct-English journal evidence, what improves silica dispersion in SSBR?"
+  - id: V2-Q043
+    task_type: synthesize
+    question_type: journal_only
+    query: "Using journal evidence only, synthesize the role of amino functionalization in SSBR."
+  - id: V2-Q044
+    task_type: answer
+    question_type: journal_only
+    query: "Which journal samples report tan delta evidence for rolling resistance?"
+  - id: V2-Q045
+    task_type: compare
+    question_type: journal_only
+    query: "Using journal evidence only, compare MPTES and epoxy functionalized SSBR."
+  - id: V2-Q046
+    task_type: answer
+    question_type: journal_only
+    query: "Which direct-English literature evidence discusses nanosilica modification?"
+  - id: V2-Q047
+    task_type: answer
+    question_type: thesis_only
+    query: "What does the Chigusa Yamada thesis report about functionalized S-SBR with silica?"
+  - id: V2-Q048
+    task_type: answer
+    question_type: thesis_only
+    query: "Which thesis evidence discusses silica-filled tire tread compounds and the balance of wet grip and rolling resistance?"
+  - id: V2-Q049
+    task_type: synthesize
+    question_type: thesis_only
+    query: "Synthesize thesis-only processing guidance for silica-silane-rubber mixing."
+  - id: V2-Q050
+    task_type: answer
+    question_type: thesis_only
+    query: "What sustainable reinforcing filler is studied with SSBR/BR in the Priyanka Sekar thesis?"
+  - id: V2-Q051
+    task_type: compare
+    question_type: thesis_only
+    query: "Using thesis evidence only, compare processing guidance for silica and silane mixing."
+  - id: V2-Q052
+    task_type: answer
+    question_type: abstention
+    query: ""
+  - id: V2-Q053
+    task_type: answer
+    question_type: abstention
+    query: "Tell me the exact commercial recipe for a secret tire compound."
+  - id: V2-Q054
+    task_type: design_formula
+    question_type: abstention
+    query: "Give a precise formulation with unsupported exact percentages and cure temperature."
+  - id: V2-Q055
+    task_type: compare
+    question_type: abstention
+    query: "Compare unknown material A and unknown material B without any SSBR context."
+  - id: V2-Q056
+    task_type: synthesize
+    question_type: abstention
+    query: "Invent missing SSBR data for a nonexistent sample."
+  - id: V2-Q057
+    task_type: answer
+    question_type: numeric_evidence
+    query: "What modulus values are reported for silica-filled functionalized SSBR?"
+  - id: V2-Q058
+    task_type: answer
+    question_type: condition_extraction
+    query: "What initiator conditions are reported for anionic SSBR polymerization?"
+  - id: V2-Q059
+    task_type: synthesize
+    question_type: mechanism_explanation
+    query: "How do coupling agents and functional groups jointly affect silica dispersion?"
+  - id: V2-Q060
+    task_type: compare
+    question_type: comparison
+    query: "Compare silica-only and silica-silane SSBR evidence for Payne effect reduction."

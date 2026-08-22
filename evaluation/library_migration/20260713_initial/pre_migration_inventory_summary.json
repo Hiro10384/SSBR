@@ -1,0 +1,151 @@
+{
+  "generated_at": "2026-07-13T14:40:09.370252+00:00",
+  "project_root": "E:\\桌面\\SSBR",
+  "english_root": "E:\\桌面\\SSBR（英文版）",
+  "snapshot_path": "E:\\桌面\\SSBR\\.cache\\migration_snapshots\\20260713_212913_three_library_pre_migration",
+  "document_record_count": 197,
+  "current_library_counts": {
+    "journal": 67,
+    "thesis": 79,
+    "extended": 51
+  },
+  "proposed_library_counts_before_dedup": {
+    "journal": 99,
+    "cn_thesis": 53,
+    "en_thesis": 45
+  },
+  "quality_status_counts": {
+    "pending_review": 194,
+    "quarantined": 3
+  },
+  "raw_pdf_count": 330,
+  "readable_pdf_count": 330,
+  "unique_pdf_sha256_count": 305,
+  "duplicate_group_count": 35,
+  "bilingual_precheck": {
+    "rows": 197,
+    "present_in_both": 146,
+    "zh_only": 51,
+    "en_only": 0
+  },
+  "vector_inventory": {
+    "ssbr_summaries_v2": {
+      "exists": true,
+      "count": 2804,
+      "path": "E:\\桌面\\SSBR\\.cache\\chroma_db_v2"
+    },
+    "ssbr_theses_v2": {
+      "exists": true,
+      "count": 13942,
+      "path": "E:\\桌面\\SSBR\\Thesis\\chroma_db_v2"
+    },
+    "ssbr_extended_v2": {
+      "exists": true,
+      "count": 3651,
+      "path": "E:\\桌面\\SSBR\\.cache\\chroma_db_v2_extended"
+    }
+  },
+  "database_inventory": {
+    "legacy": {
+      "server_encoding": "SQL_ASCII",
+      "tables": [
+        {
+          "schema": "public",
+          "table": "alembic_version",
+          "rows": 1
+        },
+        {
+          "schema": "public",
+          "table": "ingestion_commits",
+          "rows": 1
+        },
+        {
+          "schema": "public",
+          "table": "ingestion_drafts",
+          "rows": 13
+        },
+        {
+          "schema": "public",
+          "table": "ingestion_events",
+          "rows": 141
+        },
+        {
+          "schema": "public",
+          "table": "ingestion_files",
+          "rows": 3
+        },
+        {
+          "schema": "public",
+          "table": "ingestion_jobs",
+          "rows": 19
+        }
+      ]
+    },
+    "utf8_registry": {
+      "server_encoding": "UTF8",
+      "tables": [
+        {
+          "schema": "public",
+          "table": "alembic_version",
+          "rows": 1
+        },
+        {
+          "schema": "public",
+          "table": "document_aliases",
+          "rows": 0
+        },
+        {
+          "schema": "public",
+          "table": "document_assets",
+          "rows": 0
+        },
+        {
+          "schema": "public",
+          "table": "document_evidence",
+          "rows": 0
+        },
+        {
+          "schema": "public",
+          "table": "document_records",
+          "rows": 0
+        },
+        {
+          "schema": "public",
+          "table": "ingestion_commits",
+          "rows": 1
+        },
+        {
+          "schema": "public",
+          "table": "ingestion_drafts",
+          "rows": 13
+        },
+        {
+          "schema": "public",
+          "table": "ingestion_events",
+          "rows": 141
+        },
+        {
+          "schema": "public",
+          "table": "ingestion_files",
+          "rows": 3
+        },
+        {
+          "schema": "public",
+          "table": "ingestion_jobs",
+          "rows": 19
+        },
+        {
+          "schema": "public",
+          "table": "migration_batches",
+          "rows": 0
+        }
+      ]
+    }
+  },
+  "artifacts": {
+    "pre_migration_inventory": "E:\\桌面\\SSBR\\evaluation\\library_migration\\20260713_initial\\pre_migration_inventory.csv",
+    "raw_source_inventory": "E:\\桌面\\SSBR\\evaluation\\library_migration\\20260713_initial\\raw_source_inventory.csv",
+    "duplicate_groups": "E:\\桌面\\SSBR\\evaluation\\library_migration\\20260713_initial\\duplicate_groups.csv",
+    "bilingual_pre_migration_consistency": "E:\\桌面\\SSBR\\evaluation\\library_migration\\20260713_initial\\bilingual_pre_migration_consistency.csv"
+  }
+}

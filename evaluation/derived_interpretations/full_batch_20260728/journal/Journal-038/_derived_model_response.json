@@ -1,0 +1,160 @@
+{
+  "input_signature": "fafdc1c835ecd5c11c51f4ad2a6063b7c6af33cad5e65735c441be38fb35ff64",
+  "model": "qwen3.7-flash-2026-07-15",
+  "payload": {
+    "mechanical": {
+      "interpretations": [
+        {
+          "evidence_ids": [
+            "M03"
+          ],
+          "text_en": "Vinyl groups on LPB participate in sulfur curing, consuming sulfur and increasing the average relative molecular weight between adjacent crosslinking points (⟨Mc⟩n) of the matrix rubber, thereby decreasing modulus and torque.",
+          "text_zh": "LPB侧基乙烯基参与硫磺硫化反应消耗部分硫磺，导致基体橡胶相邻交联点间数均相对分子量(⟨Mc⟩n)增加，模量与扭矩下降。"
+        },
+        {
+          "evidence_ids": [
+            "M04",
+            "M08",
+            "M12"
+          ],
+          "text_en": "The Payne effect arises from filler network deformation and bound rubber recovery; LPB improves silica dispersion, weakening the critical strain amplitude for the Payne effect.",
+          "text_zh": "Payne效应源于填料网络变形与结合胶恢复；LPB改善二氧化硅分散性，降低Payne效应临界应变振幅。"
+        },
+        {
+          "evidence_ids": [
+            "M01"
+          ],
+          "text_en": "tanδ values at 0°C and 60°C serve as viscoelastic proxies, correlating respectively with wet skid resistance and rolling resistance performance.",
+          "text_zh": "0℃与60℃下的tanδ值作为粘弹性代理指标，分别关联湿抓地力与滚动阻力表现。"
+        },
+        {
+          "evidence_ids": [
+            "M03"
+          ],
+          "text_en": "Torque differences between AL and AV grades are attributed to variations in molecular weight and 1,2-vinyl content, with higher vinyl content and longer chain lengths corresponding to higher torque.",
+          "text_zh": "AL与AV牌号扭矩差异归因于分子量与1,2-乙烯基含量不同，较高乙烯基含量与较长链长对应更高扭矩。"
+        }
+      ],
+      "limitations_en": [
+        "tanδ serves solely as a viscoelastic proxy for tire rolling resistance and wet skid resistance, with no direct tire test data provided.",
+        "Specific tanδ numerical values at 0°C and 60°C are referenced in Table 4 but not explicitly listed in the provided text.",
+        "DMA testing temperature range is limited to 50–100°C, which may not fully capture the complete glass transition or high-temperature behavior.",
+        "Crosslinking density (⟨Mc⟩n) is inferred indirectly from maximum torque rather than directly measured via chemical titration or swelling methods."
+      ],
+      "limitations_zh": [
+        "tanδ仅作为轮胎滚动阻力与湿抓地力的粘弹性代理指标，未提供直接轮胎测试数据。",
+        "表4中0℃与60℃的具体tanδ数值未在正文文本中列出。",
+        "DMA测试温度范围限定为50–100℃，可能无法完整反映全温域玻璃化转变或高温行为。",
+        "交联密度(⟨Mc⟩n)通过最大扭矩间接推断，未采用化学滴定或溶胀法直接测定。"
+      ],
+      "methods": [
+        {
+          "condition_en": "Room temperature and 100°C, 500 mm min⁻¹, ASTM D638",
+          "condition_zh": "室温与100℃, 500 mm min⁻¹, ASTM D638",
+          "evidence_ids": [
+            "M05"
+          ],
+          "name_en": "Tensile testing",
+          "name_zh": "拉伸测试"
+        },
+        {
+          "condition_en": "Tension mode, 50–100°C, heating rate 3 K min⁻¹, frequency 10 Hz, static strain 5%, dynamic strain 0.25%",
+          "condition_zh": "拉伸模式, 50–100℃, 升温速率3 K min⁻¹, 频率10 Hz, 静态应变5%, 动态应变0.25%",
+          "evidence_ids": [
+            "M06"
+          ],
+          "name_en": "Dynamic mechanical analysis (DMA)",
+          "name_zh": "动态力学分析(DMA)"
+        },
+        {
+          "condition_en": "Strain sweep 0%–100%, fixed frequency 1 Hz, temperature 60°C",
+          "condition_zh": "应变扫描0%–100%, 固定频率1 Hz, 温度60℃",
+          "evidence_ids": [
+            "M09"
+          ],
+          "name_en": "Payne effect testing (RPA)",
+          "name_zh": "Payne效应测试(RPA)"
+        }
+      ],
+      "results": [
+        {
+          "comparison_en": "-",
+          "comparison_zh": "-",
+          "evidence_ids": [
+            "M02"
+          ],
+          "metric_en": "Hardness",
+          "metric_zh": "硬度",
+          "sample": "TDAE, AL, AV, L-Sa, L-Sb, L-Sc, V-Sa, V-Sb, V-Sc",
+          "unit": "Shore A",
+          "value": "68, 64, 66, 66, 69, 72, 69, 73, 75"
+        },
+        {
+          "comparison_en": "-",
+          "comparison_zh": "-",
+          "evidence_ids": [
+            "M02"
+          ],
+          "metric_en": "DIN abrasion volume",
+          "metric_zh": "DIN磨耗体积",
+          "sample": "TDAE, AL, AV, L-Sa, L-Sb, L-Sc, V-Sa, V-Sb, V-Sc",
+          "unit": "cm3",
+          "value": "0.089, 0.084, 0.086, 0.081, 0.079, 0.075, 0.079, 0.074, 0.072"
+        },
+        {
+          "comparison_en": "-",
+          "comparison_zh": "-",
+          "evidence_ids": [
+            "M02"
+          ],
+          "metric_en": "100% modulus",
+          "metric_zh": "100%定伸应力",
+          "sample": "TDAE, AL, AV, L-Sa, L-Sb, L-Sc, V-Sa, V-Sb, V-Sc",
+          "unit": "MPa",
+          "value": "4.8, 4.0, 4.2, 4.2, 4.3, 4.6, 4.5, 4.7, 5.1"
+        },
+        {
+          "comparison_en": "High tanδ at 0°C and low tanδ at 60°C correlate with better rolling resistance, wet skid resistance, and tractive force",
+          "comparison_zh": "高0℃ tanδ与低60℃ tanδ关联更优的滚动阻力、湿抓地力与牵引力表现",
+          "evidence_ids": [
+            "M01"
+          ],
+          "metric_en": "tanδ at 0°C and 60°C",
+          "metric_zh": "0℃与60℃ tanδ值",
+          "sample": "-",
+          "unit": "-",
+          "value": "-"
+        },
+        {
+          "comparison_en": "No significant difference",
+          "comparison_zh": "无显著差异",
+          "evidence_ids": [
+            "M11"
+          ],
+          "metric_en": "Tensile strength difference (room temp vs 100°C)",
+          "metric_zh": "拉伸强度温差差异",
+          "sample": "TDAE vs LPB",
+          "unit": "-",
+          "value": "-"
+        },
+        {
+          "comparison_en": "LPB weakens critical strain amplitude",
+          "comparison_zh": "LPB减弱临界应变振幅",
+          "evidence_ids": [
+            "M12"
+          ],
+          "metric_en": "Payne effect critical strain amplitude",
+          "metric_zh": "Payne效应临界应变振幅",
+          "sample": "LPB vs TDAE",
+          "unit": "-",
+          "value": "-"
+        }
+      ],
+      "summary_en": "This study investigated the influence of liquid polybutadiene (LPB) replacing TDAE on the crosslinking network and mechanical properties of SSBR/BR vulcanizates. Results indicate that LPB improves silica dispersion, weakens the critical strain amplitude for the Payne effect, and reduces the tensile strength difference between room temperature and 100°C. Dynamic mechanical analysis shows that tanδ at 0°C and 60°C serve as proxies for wet skid resistance and rolling resistance, respectively. Vinyl groups on LPB participate in sulfur curing, consuming sulfur and increasing the average molecular weight between crosslinks (⟨Mc⟩n) of the matrix, thereby decreasing modulus and torque. Different LPB grades exhibit varying torque responses due to differences in molecular weight and vinyl content. Overall, LPB acts as an eco-friendly plasticizer without compromising the physical and mechanical properties of SSBR/BR.",
+      "summary_zh": "本文研究了液态聚丁二烯（LPB）替代TDAE对SSBR/BR硫化胶交联网络及力学性能的影响。结果表明，LPB的引入可改善二氧化硅分散性，降低Payne效应临界应变振幅，并减小室温与100℃下的拉伸强度差异。动态力学测试表明，材料在0℃和60℃的tanδ值分别作为湿抓地力和滚动阻力的代理指标。LPB中的侧基乙烯基参与硫磺硫化，消耗部分硫磺导致基体橡胶相邻交联点间数均相对分子量(⟨Mc⟩n)增加，模量和扭矩下降。不同牌号LPB因分子量和乙烯基含量差异表现出不同的扭矩响应。总体而言，LPB作为环保增塑剂未损害SSBR/BR的物理机械性能。"
+    }
+  },
+  "received_at": "2026-07-28T07:30:03.915621+00:00",
+  "request_signature": "1cd234b67ce0c67530a5f9104356aa44feffdf85c2e57181ad4699a8feb163c8",
+  "schema_version": 1
+}

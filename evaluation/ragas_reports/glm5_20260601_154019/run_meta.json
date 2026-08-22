@@ -1,0 +1,8 @@
+﻿{
+    "pid":  12568,
+    "output_dir":  "E:\\desk\\SSBR\\evaluation\\ragas_reports\\glm5_20260601_154019",
+    "stdout":  "E:\\desk\\SSBR\\evaluation\\ragas_reports\\glm5_20260601_154019\\ragas_run.log",
+    "stderr":  "E:\\desk\\SSBR\\evaluation\\ragas_reports\\glm5_20260601_154019\\ragas_run.err.log",
+    "started":  "2026-06-01T15:40:19",
+    "model":  "glm-5"
+}

@@ -1,0 +1,4 @@
+﻿case_id,language,dataset_version,task_type,question,mode,category,difficulty,sample_count,response_time_ms,faithfulness,answer_relevancy,context_precision,context_recall,answer_correctness,citation_accuracy,recommendation_completeness,expected_sample_recall,source_coverage,retrieved_sources,retrieved_samples,answer_preview
+CUR-007,zh,2026-08-06.current-three-library.v1,synthesize,请综合 Journal-029 的 BEP 与 Thesis-035 的 ESSBR 两种无 VOC 白炭黑界面改性路线。,current,journal_thesis,hard,5,45746,1.000,0.536,0.333,1.000,0.536,1.000,1.000,1.000,1.000,journal|thesis,journal::Journal-029|thesis::Thesis-035|thesis::Thesis-035|journal::Journal-029|thesis::Thesis-035,"## 证据约束回答
+
+- SYS-02:二氧化硅/ESSBR/SSBR/BR 纳米复合材料 | 拉伸强度 | 不同复合材料样品 | 最高达到 22.8 MPa (样品 g) | 与 TESPD 改性的"

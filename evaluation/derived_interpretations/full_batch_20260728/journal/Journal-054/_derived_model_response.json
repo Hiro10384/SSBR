@@ -1,0 +1,326 @@
+{
+  "input_signature": "e29f00f8e55a3d9e437f6d4b084755a4bb195f334dbdaba4b5825d1542f5e2a2",
+  "model": "qwen3.7-flash-2026-07-15",
+  "payload": {
+    "mechanical": {
+      "interpretations": [
+        {
+          "evidence_ids": [
+            "M05",
+            "M09",
+            "M10"
+          ],
+          "text_en": "Ring-opening reaction between silica hydroxyls and ESSBR epoxy groups effectively damages filler aggregates and enhances interfacial interaction, limiting rubber chain slip across the entire strain range and reducing energy dissipation.",
+          "text_zh": "二氧化硅羟基与ESSBR环氧基的开环反应有效破坏填料聚集体并增强界面相互作用，限制全应变范围内橡胶分子链滑移，从而降低能量耗散。"
+        },
+        {
+          "evidence_ids": [
+            "M05",
+            "M09"
+          ],
+          "text_en": "APTES incorporation further improves silica dispersion and increases cross-linking density, optimizing mechanical properties but decreasing elongation at break.",
+          "text_zh": "APTES的引入进一步改善二氧化硅分散并提高交联密度，使力学性能达到最优，但导致断裂伸长率下降。"
+        },
+        {
+          "evidence_ids": [
+            "M01",
+            "M03"
+          ],
+          "text_en": "Tan δ at 0 °C serves as a proxy for tire wet-skid resistance, where higher values indicate better wet safety; tan δ at 7% strain acts as a proxy for rolling resistance, where lower values imply reduced rolling resistance and fuel consumption.",
+          "text_zh": "0°C下的tan δ作为轮胎湿地抓地力的代理指标，数值越高表明湿地安全性越好；7%应变下的tan δ作为滚动阻力的代理指标，数值越低意味着滚阻与油耗更低。"
+        },
+        {
+          "evidence_ids": [
+            "M08",
+            "M09"
+          ],
+          "text_en": "Weak interfacial interaction and poor dispersion in SSBR/TESPD/silica cause intensified filler-filler friction at increasing strains, manifesting as high tan δ, whereas strong interfacial interactions suppress energy loss at low strains.",
+          "text_zh": "SSBR/TESPD/silica中弱界面作用与差分散导致应变增加时填料-填料摩擦加剧，表现为高tan δ；而强界面作用抑制了低应变下的能量损失。"
+        }
+      ],
+      "limitations_en": [
+        "Tan δ values serve solely as proxies for wet-skid resistance and rolling resistance, without direct full-scale tire road testing validation.",
+        "Cross-linking density is inferred from dynamic mechanical trends and tan δ peak heights rather than directly quantified via solvent swelling or titration.",
+        "Only four specific formulation variants were evaluated, leaving broader compositional spaces unexplored."
+      ],
+      "limitations_zh": [
+        "tan δ数据仅作为湿地抓地力与滚动阻力的代理指标，未进行全尺寸轮胎直接路试验证。",
+        "交联密度仅通过动态力学趋势与tan δ峰高推断，未通过溶胀法或滴定法直接定量。",
+        "仅评估四种特定配方变体，更广泛的组分空间尚未探索。"
+      ],
+      "methods": [
+        {
+          "condition_en": "Standard uniaxial tension & Shore durometer measurement",
+          "condition_zh": "标准单轴拉伸与邵氏硬度计测量",
+          "evidence_ids": [
+            "M02"
+          ],
+          "name_en": "Tensile & Hardness Testing",
+          "name_zh": "拉伸与硬度测试"
+        },
+        {
+          "condition_en": "Strain/temperature sweeps to measure storage modulus (E'), loss factor (tan δ), and dynamic shear modulus change (ΔG')",
+          "condition_zh": "应变/温度扫描测定储能模量(E')、损耗因子(tan δ)与动态剪切模量变化(ΔG')",
+          "evidence_ids": [
+            "M01",
+            "M03",
+            "M04",
+            "M07",
+            "M08",
+            "M09",
+            "M10"
+          ],
+          "name_en": "Dynamic Mechanical Analysis (DMA)",
+          "name_zh": "动态热机械分析(DMA)"
+        }
+      ],
+      "results": [
+        {
+          "comparison_en": "-",
+          "comparison_zh": "-",
+          "evidence_ids": [
+            "M02"
+          ],
+          "metric_en": "Tensile Strength",
+          "metric_zh": "拉伸强度",
+          "sample": "SSBR/TESPD/silica",
+          "unit": "MPa",
+          "value": "17.1 ± 0.6"
+        },
+        {
+          "comparison_en": "-",
+          "comparison_zh": "-",
+          "evidence_ids": [
+            "M02"
+          ],
+          "metric_en": "Tensile Strength",
+          "metric_zh": "拉伸强度",
+          "sample": "ESSBR/silica",
+          "unit": "MPa",
+          "value": "16.8 ± 0.5"
+        },
+        {
+          "comparison_en": "-",
+          "comparison_zh": "-",
+          "evidence_ids": [
+            "M02"
+          ],
+          "metric_en": "Tensile Strength",
+          "metric_zh": "拉伸强度",
+          "sample": "ESSBR/APTES/silica",
+          "unit": "MPa",
+          "value": "15.4 ± 0.9"
+        },
+        {
+          "comparison_en": "-",
+          "comparison_zh": "-",
+          "evidence_ids": [
+            "M02"
+          ],
+          "metric_en": "Tensile Strength",
+          "metric_zh": "拉伸强度",
+          "sample": "ESSBR/silica/APTES",
+          "unit": "MPa",
+          "value": "18.7 ± 0.6"
+        },
+        {
+          "comparison_en": "-",
+          "comparison_zh": "-",
+          "evidence_ids": [
+            "M02"
+          ],
+          "metric_en": "Elongation at Break",
+          "metric_zh": "断裂伸长率",
+          "sample": "SSBR/TESPD/silica",
+          "unit": "%",
+          "value": "388 ± 22"
+        },
+        {
+          "comparison_en": "-",
+          "comparison_zh": "-",
+          "evidence_ids": [
+            "M02"
+          ],
+          "metric_en": "Elongation at Break",
+          "metric_zh": "断裂伸长率",
+          "sample": "ESSBR/silica",
+          "unit": "%",
+          "value": "304 ± 10"
+        },
+        {
+          "comparison_en": "-",
+          "comparison_zh": "-",
+          "evidence_ids": [
+            "M02"
+          ],
+          "metric_en": "Elongation at Break",
+          "metric_zh": "断裂伸长率",
+          "sample": "ESSBR/APTES/silica",
+          "unit": "%",
+          "value": "253 ± 21"
+        },
+        {
+          "comparison_en": "-",
+          "comparison_zh": "-",
+          "evidence_ids": [
+            "M02"
+          ],
+          "metric_en": "Elongation at Break",
+          "metric_zh": "断裂伸长率",
+          "sample": "ESSBR/silica/APTES",
+          "unit": "%",
+          "value": "255 ± 22"
+        },
+        {
+          "comparison_en": "Enhanced by 133% vs SSBR/TESPD/silica and 15% vs ESSBR/silica",
+          "comparison_zh": "较SSBR/TESPD/silica提升133%，较ESSBR/silica提升15%",
+          "evidence_ids": [
+            "M01"
+          ],
+          "metric_en": "Tan δ @ 0 °C",
+          "metric_zh": "0°C下损耗因子",
+          "sample": "ESSBR/APTES/silica",
+          "unit": "-",
+          "value": "1.329"
+        },
+        {
+          "comparison_en": "14% reduction compared to SSBR/TESPD/silica and ESSBR/silica",
+          "comparison_zh": "较SSBR/TESPD/silica与ESSBR/silica降低14%",
+          "evidence_ids": [
+            "M03"
+          ],
+          "metric_en": "Tan δ @ 7% strain",
+          "metric_zh": "7%应变下损耗因子",
+          "sample": "ESSBR/APTES/silica",
+          "unit": "-",
+          "value": "-"
+        },
+        {
+          "comparison_en": "Weak filler-rubber interaction and poor dispersion",
+          "comparison_zh": "填料-橡胶界面作用弱，分散差",
+          "evidence_ids": [
+            "M07"
+          ],
+          "metric_en": "Payne Effect (ΔG')",
+          "metric_zh": "Payne效应(ΔG')",
+          "sample": "SSBR/TESPD/silica",
+          "unit": "-",
+          "value": "Highest"
+        },
+        {
+          "comparison_en": "Better dispersion and increased filler-rubber interaction",
+          "comparison_zh": "分散较好，填料-橡胶相互作用增强",
+          "evidence_ids": [
+            "M07"
+          ],
+          "metric_en": "Payne Effect (ΔG')",
+          "metric_zh": "Payne效应(ΔG')",
+          "sample": "ESSBR/silica",
+          "unit": "-",
+          "value": "Lowest"
+        }
+      ],
+      "summary_en": "Modification with silane coupling agent APTES and epoxidation significantly improved silica dispersion and interfacial interaction in SSBR/ESSBR matrices. Pre-dispersion modification (ESSBR/APTES/silica) yielded optimal mechanical and dynamic mechanical responses, while post-addition (ESSBR/silica/APTES) showed slightly inferior dispersion. Tan δ at 0 °C and 7% strain served as proxies for wet-skid resistance and rolling resistance, respectively, demonstrating enhanced wet safety alongside maintained low rolling resistance. Increased cross-linking density and disrupted filler networks optimized modulus and hardness, albeit at the expense of elongation at break.",
+      "summary_zh": "通过硅烷偶联剂APTES与环氧化改性，显著改善了二氧化硅在SSBR/ESSBR基体中的分散性与界面相互作用。APTES预分散（ESSBR/APTES/silica）表现出最优的力学性能与动态力学响应，而后再添加法（ESSBR/silica/APTES）分散性略逊。损耗因子在0°C和7%应变下分别作为湿地抓地力与滚动阻力的代理指标，显示改性体系在保持低滚阻的同时提升了湿地安全性。交联密度提升与填料网络破坏共同驱动了模量与硬度的优化，但牺牲了部分断裂伸长率。"
+    },
+    "tem": {
+      "interpretations": [
+        {
+          "evidence_ids": [
+            "T01",
+            "T02"
+          ],
+          "text_en": "TEM morphological observations corroborate DMA-derived dispersion conclusions: pre-dispersion modification (APTES/silica) yields superior filler distribution compared to post-addition (silica/APTES).",
+          "text_zh": "TEM形貌观察证实了DMA得出的分散结论：预分散改性（APTES/silica）产生的填料分布优于后添加法（silica/APTES）。"
+        },
+        {
+          "evidence_ids": [
+            "T01"
+          ],
+          "text_en": "Visually observed filler network continuity correlates with storage modulus (E') trends above Tg, confirming that severe aggregation restricts molecular chain mobility.",
+          "text_zh": "视觉可见的填料网络连续性高于Tg时的储能模量(E')趋势，证实严重团聚限制了分子链的运动能力。"
+        }
+      ],
+      "limitations_en": [
+        "Assessment relies on qualitative visual inspection without quantitative particle size distribution, filler spacing metrics, or statistical image analysis.",
+        "Limited to two-dimensional cross-sectional snapshots; three-dimensional filler network topology cannot be fully resolved."
+      ],
+      "limitations_zh": [
+        "评估依赖定性视觉检查，缺乏定量粒径分布、填料间距度量或统计图像分析。",
+        "仅限于二维截面快照，无法完全解析三维填料网络拓扑结构。"
+      ],
+      "methods": [
+        {
+          "condition_en": "Nanocomposite cross-sectional morphology imaging",
+          "condition_zh": "纳米复合材料截面形貌成像",
+          "evidence_ids": [
+            "T02",
+            "T03",
+            "T04"
+          ],
+          "name_en": "Transmission Electron Microscopy (TEM)",
+          "name_zh": "透射电子显微镜(TEM)"
+        }
+      ],
+      "results": [
+        {
+          "comparison_en": "Baseline reference",
+          "comparison_zh": "基准对照",
+          "evidence_ids": [
+            "T02",
+            "T04"
+          ],
+          "metric_en": "Silica Dispersion Quality",
+          "metric_zh": "二氧化硅分散质量",
+          "sample": "SSBR/TESPD/silica",
+          "unit": "-",
+          "value": "Poor dispersion / High aggregation"
+        },
+        {
+          "comparison_en": "Enhanced by epoxidation ring-opening reaction",
+          "comparison_zh": "经环氧化开环反应改善",
+          "evidence_ids": [
+            "T02",
+            "T04"
+          ],
+          "metric_en": "Silica Dispersion Quality",
+          "metric_zh": "二氧化硅分散质量",
+          "sample": "ESSBR/silica",
+          "unit": "-",
+          "value": "Improved dispersion"
+        },
+        {
+          "comparison_en": "Best among tested samples",
+          "comparison_zh": "测试样品中最佳",
+          "evidence_ids": [
+            "T02",
+            "T04"
+          ],
+          "metric_en": "Silica Dispersion Quality",
+          "metric_zh": "二氧化硅分散质量",
+          "sample": "ESSBR/APTES/silica",
+          "unit": "-",
+          "value": "Optimal dispersion"
+        },
+        {
+          "comparison_en": "Inferior to ESSBR/APTES/silica",
+          "comparison_zh": "劣于ESSBR/APTES/silica",
+          "evidence_ids": [
+            "T02",
+            "T04"
+          ],
+          "metric_en": "Silica Dispersion Quality",
+          "metric_zh": "二氧化硅分散质量",
+          "sample": "ESSBR/silica/APTES",
+          "unit": "-",
+          "value": "Inferior dispersion"
+        }
+      ],
+      "summary_en": "Transmission electron microscopy images visually demonstrate how different modification strategies affect silica dispersion status. Synergistic effects of epoxidation and APTES pre-dispersion significantly suppress filler agglomeration, while post-addition methods yield comparatively weaker dispersion. TEM observations align closely with DMA-derived conclusions regarding filler network integrity and storage modulus trends.",
+      "summary_zh": "透射电镜图像直观展示了不同改性策略对二氧化硅分散状态的影响。环氧化改性与APTES预分散协同作用显著抑制了填料团聚，而后添加法分散效果相对较弱。TEM观察结果与DMA推导的填料网络完整性及储能模量趋势高度一致。"
+    }
+  },
+  "received_at": "2026-07-28T07:47:17.064670+00:00",
+  "request_signature": "c6f14ed6cf7d1fd0f33f5991df598acf901504c82d1a3140e898a7344f38ab2f",
+  "schema_version": 1
+}

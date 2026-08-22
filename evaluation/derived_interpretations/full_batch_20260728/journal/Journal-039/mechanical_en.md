@@ -1,0 +1,83 @@
+---
+schema_version: 1
+visible_id: Journal-039
+internal_id: a1fa83a5-1e9c-57a3-ab92-33d5f0a030cd
+library: journal
+document_type: journal_article
+interpretation_type: mechanical
+locale: en
+availability: available
+evidence_status: direct_text
+source_sha256: 169695f8c234e7a860df40628dc207add5304a9f4f6256b046121af119a699c6
+full_text_sha256: 8ccb7c641d10a41ae6ad5425eb8abcf5d4afa987923d8404694418f8fb4ab2ba
+skill_name: ssbr-canonical-mechanical
+skill_version: 1.0.1
+pipeline_version: ssbr-derived-v1.1
+evidence_count: 12
+---
+# Journal-039 Mechanical, DMA, and Payne Interpretation
+
+## Document Identity and Scope
+
+- **Canonical document ID:** Journal-039
+- **Library:** journal
+- **Scope:** static mechanical, dynamic mechanical, and Payne-effect evidence with reported test conditions
+- **Evidence status:** available
+
+## Professional Summary
+
+This study systematically evaluates the mechanical properties, crosslinking density, and dynamic mechanical behavior of silica-reinforced natural rubber composites modified with epoxidized natural rubber (ENR). Results indicate that ENR incorporation significantly enhances tensile strength, modulus, hardness, and crosslinking density while reducing elongation at break. The ENR50/NR=20/80 formulation exhibits optimal overall performance, showing superior anti-wet skid proxy (Tanδ at 0 °C) compared to the TESPT control and comparable rolling resistance proxy (Tanδ at 60 °C). Bound rubber content increases with ENR, confirming ring-opening reactions between epoxy groups and silica silanols that strengthen the rubber-filler interface.
+
+## Methods and Conditions
+
+| Method | Conditions | Evidence |
+|---|---|---|
+| Tensile and Hardness Testing | Measure tensile strength, elongation at break, modulus at 100% and 300%, Shore A hardness, and crosslinking density | M01@PDF_PAGE:11 |
+| Dynamic Mechanical Thermal Analysis (DMTA) | Measure tan δ values at 0 °C and 60 °C (used as proxies for anti-wet skid and rolling resistance) | M03@PDF_PAGE:11, M04@PDF_PAGE:10 |
+
+## Structured Results and Comparisons
+
+| Metric | Sample/System | Value | Unit | Comparison/Condition | Evidence |
+|---|---|---|---|---|---|
+| Tensile Strength | - | NR:11.1; NR/TESPT:21.8; ENR50/NR=20/80:18.1; ENR50/NR=40/60:17.5; ENR33/NR=20/80:13.3; ENR33/NR=40/60:15.1 | MPa | ENR50/NR=20/80 increased by 63.1% vs NR but lower than NR/TESPT; higher ENR ratio or ENR33 reduces strength | M01@PDF_PAGE:11, M02@PDF_PAGE:11 |
+| Elongation at Break | - | NR:460; NR/TESPT:537; ENR50/NR=20/80:472; ENR50/NR=40/60:383; ENR33/NR=20/80:387; ENR33/NR=40/60:381 | % | Decreases with ENR addition and higher ratios | M01@PDF_PAGE:11 |
+| Modulus at 100% | - | NR:0.9; NR/TESPT:1.8; ENR50/NR=20/80:3.2; ENR50/NR=40/60:4.1; ENR33/NR=20/80:2.6; ENR33/NR=40/60:2.9 | MPa | ENR significantly higher than NR and NR/TESPT; ENR50/NR=40/60 is highest | M01@PDF_PAGE:11 |
+| Modulus at 300% | - | NR:4.9; NR/TESPT:9.1; ENR50/NR=20/80:10.4; ENR50/NR=40/60:13.9; ENR33/NR=20/80:9.6; ENR33/NR=40/60:11.6 | MPa | ENR samples generally exceed NR/TESPT; ENR50/NR=40/60 is highest | M01@PDF_PAGE:11 |
+| Shore A Hardness | - | NR:41; NR/TESPT:61; ENR50/NR=20/80:67; ENR50/NR=40/60:72; ENR33/NR=20/80:61; ENR33/NR=40/60:61 | - | ENR50 increases hardness; ENR33 approaches NR/TESPT levels | M01@PDF_PAGE:11 |
+| Crosslinking Density | - | NR:1.9; NR/TESPT:6.8; ENR50/NR=20/80:7.8; ENR50/NR=40/60:9.1; ENR33/NR=20/80:6.4; ENR33/NR=40/60:6.5 | 10-5 mol/cm3 | ENR significantly increases crosslinking density; ENR50/NR=40/60 peaks | M01@PDF_PAGE:11 |
+| Bound Rubber Content | - | NR:42.3; NR/TESPT:67.1; ENR50/NR=20/80:59.3; ENR50/NR=40/60:66.0; ENR33/NR=20/80:53.7; ENR33/NR=40/60:58.4 | % | Bound rubber content rises significantly upon ENR introduction, confirming enhanced interfacial chemical bonding | M07@PDF_PAGE:9 |
+| Tan δ at 0 °C (Anti-wet Skid Proxy) | - | NR:0.167; NR/TESPT:0.139; ENR50/NR=20/80:0.339; ENR50/NR=40/60:0.528; ENR33/NR=20/80:0.294; ENR33/NR=40/60:0.393 | - | All ENR samples significantly exceed NR/TESPT, indicating improved anti-wet skid proxy performance | M04@PDF_PAGE:10 |
+| Tan δ at 60 °C (Rolling Resistance Proxy) | - | NR:0.193; NR/TESPT:0.119; ENR50/NR=20/80:0.192; ENR50/NR=40/60:0.186; ENR33/NR=20/80:0.172; ENR33/NR=40/60:0.156 | - | ENR samples are lower than NR and approach NR/TESPT, indicating rolling resistance does not significantly worsen | M04@PDF_PAGE:10 |
+
+## Evidence-Bounded Professional Interpretation
+
+- Epoxy groups on ENR undergo ring-opening reactions with silanol groups on silica surfaces, strengthening the rubber-filler interface and forming a denser crosslinking network. This increases strength, modulus, and hardness but restricts molecular chain migration, reducing elongation at break. (M02@PDF_PAGE:11)
+- ENR50's high epoxy degree induces stronger polarity and phase separation from NR, while forming strong chemical bonds with silica, imparting high rigidity at low strains. ENR33 improves silica dispersion and weakens the filler-filler network structure. (M09@PDF_PAGE:9)
+- Tan δ at 0 °C (anti-wet skid proxy) generally exceeds NR/TESPT, indicating improved wet skid performance. Tan δ at 60 °C (rolling resistance proxy) decreases with ENR addition, approaching NR/TESPT levels, suggesting rolling resistance does not significantly worsen. (M03@PDF_PAGE:11, M04@PDF_PAGE:10)
+- Bound rubber content increases significantly upon ENR incorporation, confirming that chemical bonding between epoxy groups and silica promotes filler dispersion and interfacial interaction. (M05@PDF_PAGE:5, M06@PDF_PAGE:8, M07@PDF_PAGE:9, M10@PDF_PAGE:5)
+
+## Professional Boundaries and Limitations
+
+- Values are included only when explicitly reported in text or tables; curves were not digitized. Tan delta remains a source-defined proxy and is not a direct tire test.
+- Tan δ is used solely as a proxy for tire anti-wet skid and rolling resistance; no direct tire testing data is provided.
+- The high polarity of ENR50 may induce phase separation from NR, potentially compromising material homogeneity.
+- No quantitative particle size distribution or direct filler size measurements are reported.
+- Crosslinking density is indirectly calculated via swelling methods; NMR relaxation-derived Mc is not measured.
+- This file uses only the current canonical package and does not inherit facts from legacy sample interpretations.
+
+## Source Traceability
+
+| Page | Evidence | SHA-256 |
+|---|---|---|
+| PDF_PAGE:11 | TABLE 6 Mechanical properties and crosslinking density of ENR/NR/silica composites Tensile strength (MPa) Elongation at break (%) Sample NR 11.1 460 0.9 4.9 41 1.9 NR/TESPT 21.8 537 1.8 9.1 61 6.8 ENR50/NR = 20/80 18.1 472 3.2 10.4 67 7.8 ENR50/NR = 40/60 17.5 383 4.1 13.9 72 9.1 ENR33/NR = 20/80 13.3 387 2.6 9.6 61 6.4 ENR33/NR = 40/60 15.1 381 2.9 11.6 61 6.5 Modulus at 100% (MPa) Modulus at 300% (MPa) Shore A hardness Crosslinking density (10-5 mol/cm3) | c1ba97da9d8d40b5dadf01d59f8c8eebfdc15956036223d13cf9088df45aa891 |
+| PDF_PAGE:11 | Figure 10 and Table 6 perform the mechanical properties of the composites, showing that the tensile strength, hardness and the modulus at 100% and 300% strain increased and the elongation at break decreased with the incorporation of ENR. Compared with ENR33, the addi- tion of ENR50 significantly enhances the mechanical properties of the composites. As more epoxy groups react with the silanol on the surface of silica, it greatly strengthens the combination between rubber matrix and silica and further forms a stronger crosslinking network. The composite with ENR50/NR ratio of 20/80 has the better mechanical properties, and its tensile strength increase by 63.1% compared with the NR composites, however still lower when compared with the composites with TESPT. Tensile strength is related to rubber–filler interaction force. The more ENR is added, the better the bonding between silica and rubber molecular chains will be.49 However, this strengthening bonding also forms a more rigid network structure and limits the migration of molecular chains when subjected to external forces. This gives the composite higher crosslinking density, hardness, strength, and progressively lower elongation at break. | 075cdb89a18eb977e6755f9c54f849bb784614e5c4189057b6bb3c12d942113e |
+| PDF_PAGE:11 | The peak temperature of the loss factor is closely related to the glass transition temperature of the rubber matrix.44,45 From Figure 9(b), the glass transition temper- ature of NR composite is about -50 C, but with the increase of ENR/NR ratio, the second peak appears in the curve at about 0 C, which is related to the glass tran- sition temperature of ENR, indicating that phase separa- tion occurs inside the composite. Tanδ at 0 C usually represents the tire anti-wet skid performance and Tanδ at 60 C represents the rolling resistance.46,47 As shown in Figure 9(b) and Table 5, with the incorporation of ENR, the 0 C Tanδ value of ENR/NR/silica composite exceed that of NR/TESPT and the 60 C Tanδ value decreases compared with NR/silica composites and was similar to NR/TESPT composites, indicating that the anti-wet skid | 669cd946be3b966bb043824c94313072390ba4a4c167f97422002096d4f649e0 |
+| PDF_PAGE:10 | TABLE 5 0 C Tanδ and 60 C Tanδ of ENR/NR/silica composites Sample NR NR/TESPT ENR50/NR = 20/80 ENR50/NR = 40/60 ENR33/NR = 20/80 ENR33/NR = 40/60 0 C Tanδ 0.167 0.139 0.339 0.528 0.294 0.393 60 C Tanδ 0.193 0.119 0.192 0.186 0.172 0.156 | cf77491b5dc836483c511ad58d2dcc65334251cceea1ee763682c6c3305e650b |
+| PDF_PAGE:5 | WANG ET AL. 5 of 13 TABLE 2 Bound rubber content of silica/ENR50 compound Sample Silica/NR 150 C Silica/ENR50 90 C Silica/ENR50 110 C Silica/ENR50 130 C Silica/ENR50 150 C Bound rubber (%) 47.2 56.8 62.7 63.4 64.2 FIGURE 2 TGA plot of silica/ENR50 compound [Color figure can be viewed at wileyonlinelibrary.com] 3.2.1 \| Bound rubber of silica/ENR50 compound 3.2.2 \| Thermogravimetric analysis of silica/ ENR50 compound Figure 2 represents the TGA plots of silica/NR and silica/ ENR50 compound. For the silica/NR compound, the first onset temperature was 128.07 C with a 1.17% weight loss and the second onset temperature was 360.57 C with a 70.59% weight loss. For the silica/ENR50 compound with heat treatment temperature 90 C, the first onset | f88a32027e50f067e3948795802f0eaa2d8eeb7654f8148bb9f1e0eef923d13d |
+| PDF_PAGE:8 | silica/ENR50/130 C 55.05 31.23 14.73 silica/ENR50/150 C 59.42 26.60 13.99 As shown in Table 4, the bound rubber content of ENR/NR/silica samples are higher than that of NR sam- ples and the bound rubber content increases with the | 4d8fe53eecf6a454c8cf2ba2f6f3f8b1d3987ca6840ef0aa696a30dae8e12284 |
+| PDF_PAGE:9 | TABLE 4 Bound rubber content of ENR/NR/silica composites Sample NR NR/TESPT ENR50/NR = 20/80 ENR50/NR = 40/60 ENR33/NR = 20/80 ENR33/NR = 40/60 Bound rubber (%) 42.3 67.1 59.3 66.0 53.7 58.4 | 46f8c3a73264352d0eab84c1e598edd56a0efc039b31a64b35af6517838ac59e |
+| PDF_PAGE:8 | TABLE 3 Element constitution of silica and silica/ENR50 compound after extraction Element constitution (%) Sample C O Si Silica 6.71 59.39 33.90 silica/ENR50/90 C 45.91 36.15 17.94 silica/ENR50/110 C 51.21 32.69 16.11 silica. In this section, the dispersion mechanism of silica and application prospect of ENR composite with NR and silica are investigated. 3.3.1 \| Bound rubber of ENR/NR/silica composites | 2cc243900e4dce8bf004a49a6875225a5c7b2de5c95e871acd3347962c95a015 |
+| PDF_PAGE:9 | As can be seen from Figure 7(a), the incorporation of ENR33 results in composites that have lower Payne effect compared with NR composites and higher Payne effect when comparing with NR/TESPT composites, which demonstrates that the addition of ENR promotes the uni- form dispersion of silica, reduces the aggregation of silica and weakens the structure of filler–filler network.42 On the contrary, when ENR50 was added in NR composite, the ΔG0 of the composite increased. It is assumed that the polarity of ENR50 derived from its high epoxy degree caused the phase separation between ENR50 and NR, and formed a stronger chemical combination with silica, which gave the rubber composite greater rigidity at low strain. As shown in Figure 7(b), after the addition of ENR, the Tanδ of the composite at 7% strain, which usu- ally represents the energy dissipation and heat generation during the actual operation of the tire,16,17 decreased | 501b942bda805fb75b9e50c852fd881d52e0da2164b0436a3ff822aec3cf2aa6 |
+| PDF_PAGE:5 | Bound rubber content refers to the rubber bound to the surface of the filler. The higher the content, the better interaction between rubber and silica. Table 2 shows the bound rubber content of silica/NR and silica/ENR50 compound at different heat treatment temperatures. It can be observed from the table that with the addition of ENR, the bound rubber content was significantly increased and the bound rubber content increases with the increasement of heat treatment temperature. This phenomenon is attributed to that higher temperature can accelerate the reaction between the epoxy group on the ENR molecular chain and the silicon hydroxyl group on the surface of silica, thus promoting the dispersion of sil- ica and forming a stronger and more uniform interaction between rubber and silica. 3.2.3 \| FTIR analysis of silica/ENR50 compound after extraction Figure 3 represents the ATR–FTIR spectra of the silica/ ENR50 compound after extraction, which is used to char- acterize the structural information of the surface organic components of the sample. As shown in Figure 3, 2963, 2925, and 2855 cm-1, respectively represent the methyl asymmetrical stretching vibration, methylene asymmetri- cal stretching vibration, and the methylene symmetrical stretching vibration and 1252 and 870 cm-1 are attrib- uted to respectively the symmetrical stretching vibration of epoxy ring and the asymmetrical stretching vibration of epoxy ring.34–37 By comparing the spectra of silica and ENR, it is observed that new absorptions peak appears at 2855, 2925, 2963 cm-1 and the absorption peak at 870 and 1252 cm-1 disappears in the silica/ENR50 com- pound after extraction, means that the ENR molecular chain has been grafted to the surface of silica through the ring-opening reaction between the epoxy group a | c5ce6d288e4b866d6a366282f1ae777d871205b2e30f354070f362476952406a |
+| PDF_PAGE:5 | TABLE 2 Bound rubber content of silica/ENR50 compound Sample Silica/NR 150 C Silica/ENR50 90 C Silica/ENR50 110 C Silica/ENR50 130 C Silica/ENR50 150 C Bound rubber (%) 47.2 56.8 62.7 63.4 64.2 temperature was 138.31 C with a 1.25% weight loss and the second onset temperature was 370.83 C with a 69.53% weight loss. These results showed that with the addition of ENR and the increase of heat treatment tem- perature, the second onset temperature had slight change but the weight loss reduced gradually, in which the weight loss of silica/ENR50 compound with heat treat- ment temperature 150 C was 67.94%. It can be observed from the bound rubber that ENR enhances the bonding between ENR and silica through ring-opening reaction between epoxy groups and silica hydroxyl groups, and the chemical combination will be stronger at higher heat treatment temperature. Part of ENR was tightly trapped by silica particles and turned into ash under the high temperature of TGA, thus increasing the weight of resid- ual ash. Therefore, the results demonstrated that the addition of ENR and the increase of heat treatment tem- perature improved the combination of silica and rubber matrix. | 993d44d438bf0316b2d2926efabc2d297d6ff713981cadfdd6ab9436e5a88631 |
+| PDF_PAGE:2 | Epoxidized natural rubber (ENR) is a new kind of NR prepared by the in situ reaction of NR, formic acid, and hydrogen peroxide,20 which has considerable damping capacity, great air tightness, high oil resistance,21–23 and retains the strain-induced crystallization of NR. Therefore, ENR has a broad application prospect in the field of interface modification due to its polar epoxy group and nonpolar C=C bond group on the molecular chain. During recent decades, Cataldo and Manna synthesized ENR/silica nano- composites with ENR as rubber matrix and silica without silane coupling agent, which significantly enhances the dis- persion of silica in the rubber matrix due to the strong interaction between ENR and silica.24,25 Xu and Karnda used ENR as the coupling agent between NR and silica and concluded that the introduction of ENR improved the rubber–filler interaction and promoted the dispersion of sil- ica, thus elevating the mechanical properties and anti-wet skid performance and rolling resistance of the material.26,27 | 155db3886520a345f4482606e9942107e01ef30e575be32a92e33bd9b27ec1e5 |

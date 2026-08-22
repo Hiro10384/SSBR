@@ -1,0 +1,42 @@
+{
+  "availability": {
+    "dsc": "insufficient_evidence",
+    "mechanical": "available",
+    "nmr": "insufficient_evidence",
+    "tem": "not_reported"
+  },
+  "candidate_counts": {
+    "dsc": 1,
+    "mechanical": 4,
+    "nmr": 2,
+    "tem": 0
+  },
+  "evidence_hashes": [
+    "162b26063784b190712c71f9edf26b213c202d3e5a30357114bac32b475bed33",
+    "29980096751d6c9355c39b299354eef29fb0cf00643f17a817909ac42ef8476c",
+    "499eeab18f34813d3fbd0f7f50c88e7fd4a82c29c7f2cc835e3bb766e252ecf6",
+    "4a4f5386ffaeca16d0e054127ce13a14910c17ee9873642c7660fb849a920bc4",
+    "532ed8bd49b321fc3feb481f73f670aa8b5b21c5991410046c7cce04d3a6111d",
+    "b3c4f38b3089adfab423f59e0726c254fca7894b48f7cc3e3e34038c8b0efefb",
+    "d42877803110806a1b7592b5ce69446511d535b587db8dc0466c7b0247ddec41"
+  ],
+  "generated_at": "2026-07-28T09:29:53.523376+00:00",
+  "implementation_signature": "4e2dcced9e17a0b148d02a62666c6249c5f50a0657d3991c6c2fde673baa3a81",
+  "input_signature": "95ae38d2c96bf9bf728ea09310d36b663d40e52e96beb15f6249d499315a17b8",
+  "internal_id": "c862b3d5-3613-5c9a-bd0f-92c3603ee815",
+  "library": "patent",
+  "mode": "model",
+  "model": "qwen3.7-flash-2026-07-15",
+  "model_payload_sha256": "f0e2f61f2882ffcda892ece36381c10c72ad6c2f20be65cc7ffa6a5d7044812d",
+  "pipeline_version": "ssbr-derived-v1.1",
+  "schema_version": 1,
+  "skill_version": "1.0.1",
+  "validation": {
+    "available_documents": 3,
+    "file_count": 12,
+    "ok": true,
+    "page_locator_count": 99,
+    "placeholder_documents": 9
+  },
+  "visible_id": "Patent-015"
+}

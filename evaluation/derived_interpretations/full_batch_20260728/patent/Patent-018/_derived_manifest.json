@@ -1,0 +1,49 @@
+{
+  "availability": {
+    "dsc": "insufficient_evidence",
+    "mechanical": "not_reported",
+    "nmr": "available",
+    "tem": "not_reported"
+  },
+  "candidate_counts": {
+    "dsc": 2,
+    "mechanical": 0,
+    "nmr": 12,
+    "tem": 0
+  },
+  "evidence_hashes": [
+    "2ed6c9919ba82da08eb1f6a464f161124a2ce826655f377080a6839e138fd13f",
+    "38fabe557ac9e482477774253954dc07bec8f121b3c6fe45213a29638a61a60f",
+    "4ebfe42700387ffe0d59106f1ee0358f6f0465a4fb60a8290c4a2e90c2617fbd",
+    "501808f659f4b752be34e997a7e1efc824c694edb61e854b3a1e123afa5eef0d",
+    "561da74df4e05ffb53d549fba838710adea8297dfd65710d2c97fe5e2a1b457b",
+    "60e0a04f24bb73dd6cb5729270771d39a838863d02a4d20c4920c63277ddf411",
+    "971c0c67c265ffcfd7724b898f1f5c15aa7617f6d9fc9431480039c379999a4a",
+    "97ee3dcf2bda9df676f45ebf016316fec6c760eb8b5320ffb047dcf187312d99",
+    "a2c032ad217b1f0a732a1a3f8874d90fed9d09d623a45a5d8c0d49c3e0628070",
+    "b02ca721a6e889fb1eb9cc400a139a012ef6e8db62966c942c9541e5a21f7c7a",
+    "b3df17a4cb2878942feca57d5933b27c80a9b0c8fed8a0764cb1ececda37197e",
+    "bf8373d14584bf166a96957b53a922b8328ac300da26d01dc6954c345b9296bd",
+    "d4ce244b77f44ba7699f50cc0aa2494279c7a44567d4a101fdd02f90882b0077",
+    "ff7dbb9a26694f9a8c64a1fe616c9a559492b0ed7ff8a413b9532415125102f8"
+  ],
+  "generated_at": "2026-07-28T09:29:57.518018+00:00",
+  "implementation_signature": "4e2dcced9e17a0b148d02a62666c6249c5f50a0657d3991c6c2fde673baa3a81",
+  "input_signature": "dac410b05cd7b9c35e8d3840b53a3ad1653cf4fb0c71cb4bba4b6800921ea626",
+  "internal_id": "8510bb8e-f37e-541a-b3f0-62fba006a8d7",
+  "library": "patent",
+  "mode": "model",
+  "model": "qwen3.7-flash-2026-07-15",
+  "model_payload_sha256": "1009c4085511ee752cacfba88aec46688c3f21ce1062a90d478534be24ae996b",
+  "pipeline_version": "ssbr-derived-v1.1",
+  "schema_version": 1,
+  "skill_version": "1.0.1",
+  "validation": {
+    "available_documents": 3,
+    "file_count": 12,
+    "ok": true,
+    "page_locator_count": 102,
+    "placeholder_documents": 9
+  },
+  "visible_id": "Patent-018"
+}

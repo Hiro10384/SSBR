@@ -1,0 +1,347 @@
+{
+  "input_signature": "6b7095846288339ac768bd97f5177c15088e5be8d0b82de72887c3d5f6829b2a",
+  "model": "qwen3.7-flash-2026-07-15",
+  "payload": {
+    "dsc": {
+      "interpretations": [
+        {
+          "evidence_ids": [
+            "D09"
+          ],
+          "text_en": "According to Flory-Huggins theory, polymer compatibility improves at lower molecular weights; DCPD resins achieve high Tg at lower molecular weights, and with appropriate aromatic modification should provide good compatibility compared to higher-molecular-weight hydrocarbon resins.",
+          "text_zh": "根据Flory-Huggins理论，较低分子量的聚合物相容性更好；DCPD树脂能在较低分子量下实现高Tg，配合适当芳香改性可提供良好相容性。"
+        },
+        {
+          "evidence_ids": [
+            "D01",
+            "D11"
+          ],
+          "text_en": "Rubber-resin compatibility was quantified according to the Fox equation, and a fitting model demonstrated clear relationships between resin properties, Tg shift, and tan delta peak height.",
+          "text_zh": "通过Fox方程量化橡胶-树脂相容性，拟合模型显示树脂特性与Tg位移及tan delta峰高存在明确关联。"
+        },
+        {
+          "evidence_ids": [
+            "D10"
+          ],
+          "text_en": "As the NR proportion decreased, the resin content in the BR phase increased, evidenced by a clear shift in the Tg of butadiene rubber; resin unaccounted for by Tg shift is assumed to exist as an incompatible portion in the blend.",
+          "text_zh": "当NR比例下降时，BR相中的树脂比例相应增加，表现为丁苯橡胶Tg的明显位移；未被Tg位移解释的树脂部分被假设为共混物中的不相容组分。"
+        }
+      ],
+      "limitations_en": [
+        "DSC was used solely to establish baseline Tg for neat resins; blend compatibility assessment relied primarily on DSR/DMA dynamic mechanical data.",
+        "The compatibility fitting model is based on curve-fitting assumptions and does not account for detailed multi-phase interaction complexities.",
+        "Assuming resin unaccounted for by Tg shift exists entirely as an incompatible portion is a simplified assumption."
+      ],
+      "limitations_zh": [
+        "DSC仅用于测定纯树脂的基准Tg，共混体系的相容性评估主要依赖DSR/DMA的动态力学数据。",
+        "相容性拟合模型基于曲线拟合假设，未考虑复杂的多相相互作用细节。",
+        "将未被Tg位移解释的树脂直接定义为不相容组分属于简化假设。"
+      ],
+      "methods": [
+        {
+          "condition_en": "Resin Tg measurement per ASTM E1356-08",
+          "condition_zh": "依据ASTM E1356-08标准测定树脂Tg",
+          "evidence_ids": [
+            "D03"
+          ],
+          "name_en": "Differential Scanning Calorimetry (DSC)",
+          "name_zh": "差示扫描量热法(DSC)"
+        }
+      ],
+      "results": [
+        {
+          "comparison_en": "Higher resin Tg contributes to increased Tg shift",
+          "comparison_zh": "树脂Tg升高促进Tg位移增大",
+          "evidence_ids": [
+            "D01",
+            "D12"
+          ],
+          "metric_en": "Effect of resin Tg on blend Tg shift",
+          "metric_zh": "树脂Tg对共混物Tg位移的影响",
+          "sample": "SSBR-BR-树脂体系",
+          "unit": "-",
+          "value": "-"
+        },
+        {
+          "comparison_en": "Lower molecular weight resulted in an elevated Tg shift in the blend",
+          "comparison_zh": "较低分子量导致共混物Tg位移升高",
+          "evidence_ids": [
+            "D01",
+            "D05",
+            "D12"
+          ],
+          "metric_en": "Effect of resin molecular weight (Mw) on Tg shift",
+          "metric_zh": "树脂分子量(Mw)对Tg位移的影响",
+          "sample": "SSBR-BR-树脂体系",
+          "unit": "-",
+          "value": "-"
+        },
+        {
+          "comparison_en": "Increased aromaticity contributed to increasing the Tg shift",
+          "comparison_zh": "芳香度增加提升Tg位移",
+          "evidence_ids": [
+            "D12"
+          ],
+          "metric_en": "Effect of resin aromaticity on Tg shift",
+          "metric_zh": "树脂芳香度对Tg位移的影响",
+          "sample": "SSBR-BR-树脂体系",
+          "unit": "-",
+          "value": "-"
+        },
+        {
+          "comparison_en": "Decreasing Mz helped to increase the height of the tan delta peak",
+          "comparison_zh": "降低Mz有助于提高tan delta峰高",
+          "evidence_ids": [
+            "D12"
+          ],
+          "metric_en": "Effect of resin molecular weight (Mz) on tan delta peak height",
+          "metric_zh": "树脂分子量(Mz)对tan delta峰高的影响",
+          "sample": "SSBR-BR-树脂体系",
+          "unit": "-",
+          "value": "-"
+        }
+      ],
+      "summary_en": "This study employed differential scanning calorimetry (DSC, ASTM E1356-08) to determine the glass transition temperature (Tg) of hydrocarbon resins. Combined with dynamic mechanical data, a fitting model based on the Fox equation was established to quantify the relationship between resin Tg, aromaticity, molecular weight, and the Tg shift and tan delta peak height in rubber blends. Results indicate that lower molecular weight and higher aromaticity/resin Tg significantly increase the blend Tg shift, thereby enhancing SSBR-BR phase compatibility.",
+      "summary_zh": "本研究使用差示扫描量热法（DSC，ASTM E1356-08）测定烃类树脂的玻璃化转变温度（Tg）。结合动态力学数据，建立了基于Fox方程的拟合模型，揭示树脂Tg、芳香度、分子量与橡胶共混物Tg位移及tan delta峰高的定量关系。结果表明，较低分子量和较高芳香度/树脂Tg可显著提升共混物的Tg位移，从而增强SSBR-BR体系的相容性。"
+    },
+    "mechanical": {
+      "interpretations": [
+        {
+          "evidence_ids": [
+            "M07",
+            "M08"
+          ],
+          "text_en": "The Tg order from DSR remained consistent with DMA, indicating DSR can serve as a quick screening tool for uncured compounds to identify suitable resins.",
+          "text_zh": "DSR测得的Tg顺序与DMA基本一致，表明DSR可用于未硫化胶的快速树脂筛选。"
+        },
+        {
+          "evidence_ids": [
+            "M02",
+            "M09"
+          ],
+          "text_en": "A larger tan delta peak shift per unit of resin added indicates better compatibility; incompatible resins cause excessive broadening leading to poor physical properties.",
+          "text_zh": "tan delta峰位移越大表示相容性越好；不相容树脂会导致峰过度展宽并损害物理性能。"
+        },
+        {
+          "evidence_ids": [
+            "M07",
+            "M08"
+          ],
+          "text_en": "Tan delta values gradually increased in the region above Tg by 30–40℃ for uncured compounds, as expected.",
+          "text_zh": "未硫化胶在Tg以上30–40℃区域的tan delta值逐渐升高，符合预期。"
+        },
+        {
+          "evidence_ids": [
+            "M02"
+          ],
+          "text_en": "Despite similarities between DSR and DMA, DSR analysis specifically for dynamic testing of uncured compounds is not commonly used in the tire industry.",
+          "text_zh": "尽管DSR与DMA原理相似，但DSR用于未硫化胶动态测试在轮胎工业中并不常见。"
+        }
+      ],
+      "limitations_en": [
+        "DSR for dynamic testing of uncured compounds is not a standard practice in the tire industry.",
+        "Tan delta serves only as a proxy for wet traction and rolling resistance, not direct tire road test data.",
+        "Different test strains between DSR (0.2%) and DMA (5%) may affect direct comparability of the data.",
+        "Tg was uniformly defined by the tan delta peak temperature for simplicity rather than the physically more representative loss modulus peak position."
+      ],
+      "limitations_zh": [
+        "DSR用于未硫化胶动态测试并非轮胎行业常规方法。",
+        "tan delta仅作为湿抓地力和滚动阻力的代理指标，非直接轮胎路试数据。",
+        "DSR与DMA测试应变不同（0.2% vs 5%），可能影响数据的直接可比性。",
+        "为简化分析统一采用tan delta峰值温度定义Tg，而非物理上更合理的损耗模量峰值位置。"
+      ],
+      "methods": [
+        {
+          "condition_en": "Uncured compounds, 0.2% strain",
+          "condition_zh": "未硫化胶，应变0.2%",
+          "evidence_ids": [
+            "M02",
+            "M06"
+          ],
+          "name_en": "Dynamic Shear Rheometer (DSR)",
+          "name_zh": "动态剪切流变仪(DSR)"
+        },
+        {
+          "condition_en": "Cured compounds, 5% strain, Metravib instrument",
+          "condition_zh": "硫化胶，应变5%，Metravib仪器",
+          "evidence_ids": [
+            "M02",
+            "M04",
+            "M06"
+          ],
+          "name_en": "Dynamic Mechanical Analysis (DMA)",
+          "name_zh": "动态热机械分析(DMA)"
+        },
+        {
+          "condition_en": "Brabender mixer, temperature to 150℃ hold 3 min, cool stand ≥8 h before second pass, cured at 160℃",
+          "condition_zh": "Brabender密炼机，升温至150℃保持3分钟，冷却静置至少8小时后二次混炼，160℃硫化",
+          "evidence_ids": [
+            "M03",
+            "M11"
+          ],
+          "name_en": "Mixing Process",
+          "name_zh": "混炼工艺"
+        },
+        {
+          "condition_en": "ASTM D412, D2240, Die B tear (ASTM D624), ARDL angle abrasion",
+          "condition_zh": "ASTM D412, D2240, Die B撕裂(ASTM D624), ARDL角度磨耗",
+          "evidence_ids": [
+            "M04"
+          ],
+          "name_en": "Physical Property Testing",
+          "name_zh": "物理性能测试"
+        }
+      ],
+      "results": [
+        {
+          "comparison_en": "Comparison across different formulations",
+          "comparison_zh": "不同配方样品对比",
+          "evidence_ids": [
+            "M05"
+          ],
+          "metric_en": "Tg–DMA (cured)",
+          "metric_zh": "DMA玻璃化转变温度(Tg)",
+          "sample": "-",
+          "unit": "°C",
+          "value": "57.3, 51.25, 49.65, 50.25, 46.1"
+        },
+        {
+          "comparison_en": "Comparison across different formulations",
+          "comparison_zh": "不同配方样品对比",
+          "evidence_ids": [
+            "M05"
+          ],
+          "metric_en": "Tg–DSR (uncured)",
+          "metric_zh": "DSR玻璃化转变温度(Tg)",
+          "sample": "-",
+          "unit": "°C",
+          "value": "59.67, 44.13, 43.18, 43.16, 44.16"
+        },
+        {
+          "comparison_en": "Comparison across different formulations",
+          "comparison_zh": "不同配方样品对比",
+          "evidence_ids": [
+            "M05"
+          ],
+          "metric_en": "Delta Tg (DSR minus DMA)",
+          "metric_zh": "Tg差值(DSR减DMA)",
+          "sample": "-",
+          "unit": "°C",
+          "value": "2.37, 7.12, 6.47, 7.09, 1.94"
+        },
+        {
+          "comparison_en": "Resin-containing compounds significantly better than TDAE oil control",
+          "comparison_zh": "含树脂配方显著优于TDAE油对照",
+          "evidence_ids": [
+            "M08"
+          ],
+          "metric_en": "Tear strength",
+          "metric_zh": "撕裂强度",
+          "sample": "含树脂配方 vs TDAE油对照",
+          "unit": "-",
+          "value": "-"
+        },
+        {
+          "comparison_en": "Addition of resins improves abrasion resistance, especially NEVEX 100 and LX-3100",
+          "comparison_zh": "添加树脂改善耐磨性，NEVEX 100和LX-3100效果尤佳",
+          "evidence_ids": [
+            "M08",
+            "M12"
+          ],
+          "metric_en": "Angle abrasion",
+          "metric_zh": "角度磨耗",
+          "sample": "NEVEX 100, LX-3100",
+          "unit": "-",
+          "value": "-"
+        },
+        {
+          "comparison_en": "Four resins showed very similar performance, aligned with DSR predictions",
+          "comparison_zh": "四种树脂表现相似，与DSR预测一致",
+          "evidence_ids": [
+            "M12"
+          ],
+          "metric_en": "Wet-grip performance",
+          "metric_zh": "湿抓地力表现",
+          "sample": "四种树脂配方",
+          "unit": "-",
+          "value": "-"
+        }
+      ],
+      "summary_en": "This study evaluated the compatibility of hydrocarbon resins (NEVEX 100, LX-3100, PMR-85, PMR-100) in tire tread compounds. Uncured compound DSR (0.2% strain) and cured compound DMA (5% strain) were used to predict rolling resistance and wet traction, alongside physical property testing. Results show resin addition significantly improves tear strength and abrasion resistance. The Tg order from DSR matches DMA, supporting DSR as a rapid screening tool for uncured compounds. Tan delta peak shift serves as a compatibility indicator, though it remains a proxy for actual tire performance.",
+      "summary_zh": "本研究评估了NEVEX 100、LX-3100、PMR-85和PMR-100等烃类树脂在轮胎胎面胶中的相容性。通过未硫化胶的DSR（0.2%应变）和硫化胶的DMA（5%应变）预测滚动阻力与湿抓地力，并结合物理性能测试验证。结果表明添加树脂可显著提高撕裂强度和耐磨性，且DSR测得的Tg顺序与DMA一致，可作为未硫化胶的快速筛选工具。tan delta峰位移被用作相容性指标，但需注意其仅为轮胎性能的代理指标。"
+    },
+    "nmr": {
+      "interpretations": [
+        {
+          "evidence_ids": [
+            "N01"
+          ],
+          "text_en": "NMR-derived parameters for aromaticity, unsaturation, and saturation serve as key structural indicators linking resin chemistry to macroscopic properties such as Tg shift and tan delta response.",
+          "text_zh": "NMR测定的芳香度、不饱和度与饱和度参数是关联树脂化学结构与宏观性能（如Tg位移和tan delta响应）的关键结构指标。"
+        }
+      ],
+      "limitations_en": [
+        "The provided evidence only specifies the NMR methodology and measured parameters, lacking specific numerical values or relaxation-derived Mc data.",
+        "The solvent used differs from the carbon tetrachloride specified in ASTM D5292, which may require additional calibration or affect spectral interpretation."
+      ],
+      "limitations_zh": [
+        "提供的证据仅包含NMR测试方法与测定项目，未提供具体数值或弛豫衍生的Mc数据。",
+        "所用溶剂与ASTM D5292标准规定的四氯化碳不同，可能影响谱图解析或需额外校正。"
+      ],
+      "methods": [
+        {
+          "condition_en": "Per ASTM D5292 standard (using an alternative solvent instead of carbon tetrachloride)",
+          "condition_zh": "依据ASTM D5292标准（以四氯化碳替代溶剂进行测定）",
+          "evidence_ids": [
+            "N01"
+          ],
+          "name_en": "Proton Nuclear Magnetic Resonance (NMR)",
+          "name_zh": "质子核磁共振波谱(NMR)"
+        }
+      ],
+      "results": [
+        {
+          "comparison_en": "-",
+          "comparison_zh": "-",
+          "evidence_ids": [
+            "N01"
+          ],
+          "metric_en": "Resin aromaticity",
+          "metric_zh": "树脂芳香度",
+          "sample": "-",
+          "unit": "-",
+          "value": "-"
+        },
+        {
+          "comparison_en": "-",
+          "comparison_zh": "-",
+          "evidence_ids": [
+            "N01"
+          ],
+          "metric_en": "Resin unsaturation",
+          "metric_zh": "树脂不饱和度",
+          "sample": "-",
+          "unit": "-",
+          "value": "-"
+        },
+        {
+          "comparison_en": "-",
+          "comparison_zh": "-",
+          "evidence_ids": [
+            "N01"
+          ],
+          "metric_en": "Resin saturation",
+          "metric_zh": "树脂饱和度",
+          "sample": "-",
+          "unit": "-",
+          "value": "-"
+        }
+      ],
+      "summary_en": "This study utilized proton nuclear magnetic resonance (NMR) spectroscopy to characterize the chemical structure of hydrocarbon resins, specifically quantifying aromaticity, unsaturation, and saturation. This method provides foundational structural data linking resin chemistry to thermodynamic compatibility and dynamic mechanical behavior in rubber blends.",
+      "summary_zh": "本研究采用质子核磁共振（NMR）技术表征烃类树脂的化学结构，重点测定芳香度、不饱和度和饱和度。该方法为理解树脂化学组成与其在橡胶共混物中的热力学相容性及动态力学行为提供了基础结构数据。"
+    }
+  },
+  "received_at": "2026-07-28T07:39:50.820256+00:00",
+  "request_signature": "cd7e2b896c98206894f116a2560f5a64f7b76d06ec5d952a97b5b41221eb5b1a",
+  "schema_version": 1
+}

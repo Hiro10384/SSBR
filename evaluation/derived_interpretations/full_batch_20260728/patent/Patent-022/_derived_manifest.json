@@ -1,0 +1,54 @@
+{
+  "availability": {
+    "dsc": "insufficient_evidence",
+    "mechanical": "available",
+    "nmr": "not_reported",
+    "tem": "not_reported"
+  },
+  "candidate_counts": {
+    "dsc": 11,
+    "mechanical": 9,
+    "nmr": 0,
+    "tem": 0
+  },
+  "evidence_hashes": [
+    "1619ca15bcb7d8cab35e8abb39188943257460221a0b620a77ee2adab0d58439",
+    "17248be0439a98cce347b3e7722b331c9bc2a4b4b220f9258a2eaedea4356cbb",
+    "1a82da9e51b8ca380af042d58e33670eb82e1f5fe36a018a28d1af5305be784c",
+    "258ea5514fcfd68dc57f85b52e0a63ac1b67104b223c9cf16bc259513118a064",
+    "355e560b0ea4138e9b0072e37311c12edc75848285761e63d0d212f849e097f3",
+    "3ef4535d2cda8bbf518bc009c1a8eed5c7dacd66b164e5a246de1404c1a101f0",
+    "48df9fb093fee413061f77f5ea6e8626f9c8e4963ff16fcff062444562021182",
+    "5cb189dbeed3f0f2669fec16e4f38c2cd1e97872fbb56dab83bb7f8c2684f0f6",
+    "6016e683f3a689ba0159d4b85c6522ae6d81b87fe7735c317435bcb4bffaec64",
+    "63d47fce97cdc0180a4d5131b8471e0e0ba6543200c7729638f050ac0b28aded",
+    "6449285dc78945e8a10613394ea5f8c4d6183f3ab7aa04e58824f522059cb2e1",
+    "7f0517914bb6655d90ec7d21f01ffcbb11482348a7c83c2b0a0e60c13c36359d",
+    "a08aa3719ddf489fa1e9002a407399233bf0f2fd4a4cf917a51bcef26f8283f9",
+    "a74736c75bccca7c10b218b3df54e5116886ca72944c7d8bea4c945f11beb2e5",
+    "aea35cc4a6759245279b92a8b75e8806bcdee6e1d8304b3d8a92395676cc0fb4",
+    "b1c300bbc3ea94ad7d49204206e91c489d41092146e7316a2f9703fbd17ba5fc",
+    "cd8f71e8f38ebca05661e0e7cbc241e93846a6b601a894e8b38ec8cbdfa74bdc",
+    "e5b6aea9faea7387c58fc8c7747cca710d41a15fc1e58fcc79d3ead0ee1816ec",
+    "efad4f3eac088ab6b5d343f89b726c54056768ab2a3aa3c9ceb32878149abdf4"
+  ],
+  "generated_at": "2026-07-28T09:30:00.175667+00:00",
+  "implementation_signature": "4e2dcced9e17a0b148d02a62666c6249c5f50a0657d3991c6c2fde673baa3a81",
+  "input_signature": "bf905e286d2084d762ca9e4e4c51a6272b8c89f828f501bc9a158bfe7f86b60e",
+  "internal_id": "d22c5320-5231-585e-9aa4-2af8d143bc45",
+  "library": "patent",
+  "mode": "model",
+  "model": "qwen3.7-flash-2026-07-15",
+  "model_payload_sha256": "ea5948f747ff171b770423d0da45231798861303e67eb8e1ee6a9fe335a8e21c",
+  "pipeline_version": "ssbr-derived-v1.1",
+  "schema_version": 1,
+  "skill_version": "1.0.1",
+  "validation": {
+    "available_documents": 3,
+    "file_count": 12,
+    "ok": true,
+    "page_locator_count": 171,
+    "placeholder_documents": 9
+  },
+  "visible_id": "Patent-022"
+}

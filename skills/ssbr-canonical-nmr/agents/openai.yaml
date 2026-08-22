@@ -1,0 +1,4 @@
+interface:
+  display_name: "Canonical SSBR NMR"
+  short_description: "Analyze canonical SSBR NMR source evidence."
+  default_prompt: "Use $ssbr-canonical-nmr to extract and interpret NMR evidence from this canonical SSBR package."

@@ -1,0 +1,96 @@
+{
+  "input_signature": "1d0ecd1671d2aa1bb78a6642a41403954bf0619e7170ef7982737945074c1815",
+  "model": "qwen3.7-flash-2026-07-15",
+  "payload": {
+    "mechanical": {
+      "interpretations": [
+        {
+          "evidence_ids": [
+            "M03",
+            "M04"
+          ],
+          "text_en": "Polar siloxane and hydroxyl groups undergo physical coupling and chemical condensation with silica surface hydroxyls via Si-69/Si-75, improving powder uptake and filler dispersion, thereby reducing the Payne effect and cyclic deformation hysteresis loss.",
+          "text_zh": "极性硅氧烷与羟基通过硅-69/75与白炭黑表面羟基发生物理偶合与化学缩合，改善“吃粉”性与填料分散，从而降低佩恩效应与周期形变滞后损失。"
+        }
+      ],
+      "limitations_en": [
+        "The provided evidence lacks specific physical and dynamic mechanical test values (e.g., tensile strength, modulus, tan δ)",
+        "Only qualitative trends and ratio ranges are provided without quantitative comparative data",
+        "Patent claim nature means actual tire rolling resistance requires direct testing for validation"
+      ],
+      "limitations_zh": [
+        "提供的证据未包含具体的物理性能与动态力学测试数值（如拉伸强度、定伸应力、tan δ等）",
+        "仅给出定性趋势与配比范围，缺乏定量对比数据",
+        "专利权利要求性质，实际轮胎滚动阻力需直接测试验证"
+      ],
+      "methods": [
+        {
+          "condition_en": "Internal mixer <120°C (3 min), filler added twice (<120°C, 90 s each), additives <140°C (2-3 min); open mill roll gap 1.5 mm → 0.8 mm, temp 50-60°C; compression mold cure 160°C/18 min, sheet thickness ~2.2 mm",
+          "condition_zh": "密炼<120℃(3min)，加填料分两次(<120℃, 90s/次)，防老剂/促进剂<140℃(2-3min)；开炼辊距1.5mm→0.8mm，辊温50-60℃；平板硫化160℃/18min，胶片厚约2.2mm",
+          "evidence_ids": [
+            "M01"
+          ],
+          "name_en": "Internal Mixer/Open Mill and Vulcanization Process",
+          "name_zh": "密炼/开炼与硫化工艺"
+        }
+      ],
+      "results": [
+        {
+          "comparison_en": "Insufficient or excessive amounts degrade performance",
+          "comparison_zh": "不足或过量均导致性能下降",
+          "evidence_ids": [
+            "M02"
+          ],
+          "metric_en": "Optimal Epoxy Polysiloxane : Active Lithium Ratio",
+          "metric_zh": "环氧聚硅氧烷∶活性锂适宜比例",
+          "sample": "-",
+          "unit": "mol",
+          "value": "0.5～1:1"
+        },
+        {
+          "comparison_en": "Provides low-temperature flexibility and chemical stability",
+          "comparison_zh": "提供低温柔顺性与化学稳定性",
+          "evidence_ids": [
+            "M03"
+          ],
+          "metric_en": "Terminal Dimethylsiloxane Block Molecular Weight",
+          "metric_zh": "端基二甲基硅氧烷嵌段分子量",
+          "sample": "-",
+          "unit": "-",
+          "value": "3000～4000"
+        },
+        {
+          "comparison_en": "Explicitly higher than the <1% content bound to SSBR molecules in prior art",
+          "comparison_zh": "明确高于现有技术结合于SSBR分子中不足1%的含量",
+          "evidence_ids": [
+            "M04"
+          ],
+          "metric_en": "Relative Polar Group Equivalent Level",
+          "metric_zh": "极性基团当量相对水平",
+          "sample": "-",
+          "unit": "-",
+          "value": "-"
+        },
+        {
+          "comparison_en": "Proper modification reduces Payne effect, hysteresis heat, and rolling resistance; excess lowers melt viscosity, tensile strength, and elongation at break",
+          "comparison_zh": "适量改性降低佩恩效应、滞后生热与滚动阻力；过量导致生胶粘度偏小、拉伸强度与断裂伸长率偏低",
+          "evidence_ids": [
+            "M02",
+            "M03",
+            "M04"
+          ],
+          "metric_en": "Vulcanizate Physical & Dynamic Mechanical Property Trends",
+          "metric_zh": "硫化胶物理与动态力学性能趋势",
+          "sample": "-",
+          "unit": "-",
+          "value": "-"
+        }
+      ],
+      "summary_en": "The patent discloses the mixing and vulcanization process of epoxy polysiloxane-modified SSBR, indicating an optimal molar ratio of epoxy polysiloxane to active lithium of 0.5–1:1. The modified SSBR features terminal dimethylsiloxane blocks (MW 3000–4000) and hydroxyl groups, with a polar group equivalent significantly higher than prior art (<1%). This enhances silica dispersion, reduces the Payne effect, hysteresis loss, and rolling resistance, while improper dosing degrades processability, tensile strength, and elongation at break.",
+      "summary_zh": "专利公开了环氧聚硅氧烷改性SSBR的混炼与硫化工艺，并指出适宜的环氧聚硅氧烷与活性锂摩尔比为0.5～1:1。改性SSBR端基含分子量3000～4000的二甲基硅氧烷嵌段及羟基，极性基团当量显著高于现有技术（不足1%），可提升白炭黑分散性，降低佩恩效应、滞后损失与滚动阻力，但用量不当会导致加工性、拉伸强度及断裂伸长率下降。"
+    }
+  },
+  "received_at": "2026-07-28T08:58:01.607420+00:00",
+  "request_signature": "0fc122cce09d3a81c2bb8b7d9943673cb72f43988051a4a150646aff31271cb7",
+  "schema_version": 1
+}

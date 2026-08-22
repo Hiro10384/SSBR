@@ -1,0 +1,82 @@
+[
+  {
+    "question": "综合 Journal-071、Thesis-038 和 Patent-001 的证据，说明氨基官能化、硅氧烷添加剂和卤代硅烷端封路线改善 SSBR/白炭黑界面的机理与量化效果。",
+    "answer": "## 证据约束回答\n\n- SYS-02:硅氧烷化聚硅氧烷 (VTPH) 改性 SSBR 体系 | tanδ (0 ℃) | V4 组 | 0.877 | V4 > V5 (0.850) | PDF p.57,低（图表估读）,reported | | | tanδ (60 ℃) | V5 组 | 0.097 | V5 > V4 (0.079) | PDF p.57,低（图表估读）,reported | | | 阿克隆磨耗体积 | V4 组 (VTPH1) | 0.511 cm3 | 对比 V0 下降 37% | PDF p.57,中（经整理或换算）,reported\n- 实施例1中白炭黑/端基官能化SSBR-1硫化胶的0 ℃ tanδ为0.417,高于非官能化对照样的0.269,表明抗湿滑性提高[PDF p.8]。\n- F-SSBR复合材料在60°C下的tan δ降低,表明滚动阻力减小\n- Therefore, the tensile strength of α, ω27 28 SSBR/silica composite enhanced by the macromolecular chain entanglement was29 30 31 weakened compared with that of α-SSBR/silica composite, leading to the slightly 32 33 decreased mechanical properties. However, the tensile13 14 15 strength, elongation at break and tear strength of α, ω-SSBR slightly decreased 16 17 compared with those of α-SSBR. On 46 47 the basis of （参考文献：《通过引入氨基官能团改善溶聚丁苯橡胶中白炭黑的分散性》；作者：Chongzhi Sun、Shipeng Wen、Hongwei Ma、Yang Li、Liang Chen、Zhao Wang、Binbin Yuan、Li Liu；来源：期刊论文；年份：2018；证据位置：第12页）\n- α,ω-SSBR表现出最高的Payne效应,归因于强界面作用形成的更强填料网络,而非分散不良。\n- 阐明了硅氧烷基团与白炭黑表面硅羟基反应改善分散性及动态力学性能的机理(PDF p.18,中（经整理或换算）,reported)\n- 实施例3中白炭黑/端基官能化SSBR-3的结合胶含量为59.52%,高于非官能化对照样的14.69%,表明填料-聚合物相互作用增强[PDF p.10]。\n- α,ω-SSBR/白炭黑复合材料的紧密结合橡胶层厚度最大(25.6 nm),界面相互作用最强。\n- 通过活性阴离子聚合将含氨基的1,1-二苯基乙烯(DPE)衍生物引入SSBR链中或链端,利用氨基与白炭黑表面羟基的氢键作用显著改善白炭黑分散并提升轮胎胎面胶的综合性能。\n- 表征方法:FT-IR, 1H NMR 表征,门尼粘度,硫化特性,机械力学性能,Payne 效应,动态力学性能,阿克隆磨耗测试",
+    "contexts": [
+      "【thesis::Thesis-038 | 硅氧烷官能化聚合物的制备及其改性白炭黑补强 SSBR 性能的研究】\nSYS-02:硅氧烷化聚硅氧烷 (VTPH) 改性 SSBR 体系 | tanδ (0°C) | V4 组 | 0.877 | V4 > V5 (0.850) | PDF p.57,L3,reported | | | tanδ (60°C) | V5 组 | 0.097 | V5 > V4 (0.079) | PDF p.57,L3,reported | | | 阿克隆磨耗体积 | V4 组 (VTPH1) | 0.511 cm3 | 对比 V0 下降 37% | PDF p.57,L2,reported |\nSYS-01:硅氧烷化聚丁二烯 (TMPB) 改性 SSBR 体系 | 综合性能 | TMPB 甲氧基接枝率为 3.8% (TMPB2) | 物理机械性能、白炭黑分散性、动态力学性能、耐磨性能最佳 | 优于其他接枝率 | PDF p.3,L1,reported | | | 拉伸强度 | 添加 2 份 TMPB1 | 从 13.0 MPa 提升到 16.7 MPa | 机械性能显著提升 | PDF p.45,L2,reported | | | Payne 效应 (△G ́) | T4 组 (TMPB2) | G ́max=3728.95 KPa 最低,△G ́最小 | 分散性最好 | PDF p.41,L2,reported |\nSYS-03:硅氧烷化聚氟硅氧烷 (VTFS) 改性 SSBR 体系 | 阿克隆磨耗体积 | F4 组 (VTFS3) | 0.431 cm3 | 对比 F0 下降 47% | PDF p.71,L2,reported | | | 拉伸强度 | 加入 VTFS2 | 最大为 16.1 MPa | 机械性能明显提升 | PDF p.72,L2,reported |\n阐明了硅氧烷基团与白炭黑表面硅羟基反应改善分散性及动态力学性能的机理(PDF p.18,L2,reported)\n- **表征方法**:FT-IR, 1H NMR 表征,门尼粘度,硫化特性,机械力学性能,Payne 效应,动态力学性能,阿克隆磨耗测试",
+      "【journal::Journal-071 | 通过引入氨基官能团改善溶聚丁苯橡胶中白炭黑的分散性】\n通过活性阴离子聚合将含氨基的1,1-二苯基乙烯(DPE)衍生物引入SSBR链中或链端,利用氨基与白炭黑表面羟基的氢键作用显著改善白炭黑分散并提升轮胎胎面胶的综合性能。\n- α,ω-SSBR/白炭黑复合材料的紧密结合橡胶层厚度最大(25.6 nm),界面相互作用最强。\n- F-SSBR/白炭黑复合材料表现出更高的拉伸强度、撕裂强度和更低的滚动阻力。\nF-SSBR/白炭黑复合材料的拉伸强度、断裂伸长率和撕裂强度均优于原始SSBR,硬度更低,弹性更好。\nα,ω-SSBR表现出最高的Payne效应,归因于强界面作用形成的更强填料网络,而非分散不良。\nF-SSBR复合材料在60°C下的tan δ降低,表明滚动阻力减小;\n引入氨基后,白炭黑聚集体尺寸从约200 nm显著降低至90-125 nm,三维TXM和SEM均证实分散性大幅提升。\nF-SSBR复合材料在60°C下的tan δ降低,表明滚动阻力减小;",
+      "【patent::Patent-001 | 端基官能化溶聚丁苯橡胶填充白炭黑复合材料的制备方法】\n实施例1中白炭黑/端基官能化SSBR-1硫化胶的0°C tanδ为0.417,高于非官能化对照样的0.269,表明抗湿滑性提高[PDF p.8]。\n实施例1中白炭黑/端基官能化SSBR-1硫化胶的60°C tanδ为0.069,低于非官能化对照样的0.076,表明滚动阻力降低[PDF p.8]。\n然后将占橡胶质量3~10wt%的纳米白炭黑粉体与环己烷混合后加入胶液中,在70~100°C加热回流反应2~5小时,脱除溶剂后于60~120°C再反应0.5~6小时并干燥,使分子末端与填料牢固键接[PDF p.1][PDF p.2][PDF p.5]。\n- **Payne效应(ΔG'):** 实施例4的G'-ε%曲线显示白炭黑/端基官能化SSBR-4的Payne效应低于非官能化SSBR-4,表明填料分散性更好且填料-聚合物相互作用更强[PDF p.12][PDF p.14]。\n实施例2中白炭黑/端基官能化SSBR-2硫化胶的拉伸强度为17.6 MPa,高于非官能化对照样的14.3 MPa[PDF p.9]。\n实施例3中白炭黑/端基官能化SSBR-3的结合胶含量为59.52%,高于非官能化对照样的14.69%,表明填料-聚合物相互作用增强[PDF p.10]。\n- **拉伸强度:** 17.6 MPa.",
+      "【Journal-071 | Improvement of silica dispersion in solution polymerized styrene-butadiene rubber via introducing amino functional groups | PDF p.12 | 指标: filler | 条件: 42 F-SSBR and silica filled F-SSBR composites at small strain (0.2%), respectively.】\nTherefore, the tensile strength of α, ω27 28 SSBR/silica composite enhanced by the macromolecular chain entanglement was29 30 31 weakened compared with that of α-SSBR/silica composite, leading to the slightly 32 33 decreased mechanical properties.\nHowever, the tensile13 14 15 strength, elongation at break and tear strength of α, ω-SSBR slightly decreased 16 17 compared with those of α-SSBR.\nOn 46 47 the basis of time-temperature superposition principle,35,36 the Tan δ value in the 48 49 temperature range of 55 to 65 oC is closely related to the rolling resistance (RR) of the 50 51 tire and the Tan δ at 0 oC is closely related to the wet-skid resistance of the tire.\nThe 43 44 45 peak position of Tan δ is related to the glass transition temperature (Tg) of rubbers.\n42 F-SSBR and silica filled F-SSBR composites at small strain (0.2%), respectively."
+    ],
+    "ground_truth": "期刊路线中，氨基与硅羟基形成氢键，使白炭黑聚集体由约 200 nm 降至 90–125 nm。学位论文路线用 TMPB、VTPH、VTFS 的甲氧基改善界面：TMPB 接枝率 3.8% 时综合性能最佳，VTPH1 的 0°C/60°C tan δ 为 0.877/0.079，VTFS3 磨耗体积 0.431 cm3、较对照下降 47%。专利路线用卤代硅烷端封后与 3–10 wt% 纳米白炭黑定向反应；实施例 1 的 0°C/60°C tan δ 为 0.417/0.069。三类证据分别强调氢键锚定、甲氧基硅氧烷添加和共价端封工艺，均通过增强橡胶–填料作用、抑制填料聚集改善动态性能。",
+    "ground_truth_context": [
+      "Journal-071：氨基与白炭黑表面羟基氢键作用，使聚集体由约 200 nm 降至 90–125 nm。",
+      "Thesis-038：TMPB 接枝率 3.8% 时综合性能最佳；VTPH1 的 tan δ@0°C=0.877、tan δ@60°C=0.079；VTFS3 磨耗体积 0.431 cm3，较对照下降 47%。",
+      "Patent-001：卤代硅烷端封 SSBR 与 3–10 wt% 纳米白炭黑定向反应；实施例 1 的 tan δ@0°C=0.417、tan δ@60°C=0.069。"
+    ],
+    "expected_samples": [
+      "journal::Journal-071",
+      "thesis::Thesis-038",
+      "patent::Patent-001"
+    ],
+    "expected_sources": [
+      "journal",
+      "thesis",
+      "patent"
+    ],
+    "category": "three_library",
+    "difficulty": "hard",
+    "retrieved_samples": [
+      "thesis::Thesis-038",
+      "journal::Journal-071",
+      "journal::Journal-071",
+      "thesis::Thesis-038",
+      "patent::Patent-001"
+    ],
+    "retrieved_sources": [
+      "thesis",
+      "journal",
+      "patent"
+    ],
+    "response_time_ms": 48794,
+    "sample_count": 5,
+    "mode": "current",
+    "case_id": "CUR-010",
+    "language": "zh",
+    "task_type": "synthesize",
+    "context_provenance": "generation_evidence_packets",
+    "post_generation_validation": {
+      "valid": true,
+      "unsupported_numbers": [],
+      "packet_count": 4,
+      "claim_grounding": {
+        "valid": true,
+        "claim_count": 10,
+        "cited_claim_count": 10,
+        "citation_coverage": 1.0,
+        "valid_evidence_ids": [
+          "ev-5db596dc27aa4d91",
+          "ev-summary-215eff8f612c",
+          "ev-summary-5b571f93ddfa",
+          "ev-summary-95c99dcf0bd9"
+        ],
+        "used_evidence_ids": [
+          "ev-summary-95c99dcf0bd9",
+          "ev-summary-5b571f93ddfa",
+          "ev-summary-215eff8f612c",
+          "ev-5db596dc27aa4d91"
+        ],
+        "invalid_citations": [],
+        "uncited_claims": [],
+        "numeric_validation": {
+          "valid": true,
+          "unsupported_numbers": [],
+          "packet_count": 4
+        },
+        "used_evidence_excerpt_fallback": true
+      },
+      "grounding_repair_attempted": true,
+      "used_evidence_bounded_fallback": false
+    }
+  }
+]

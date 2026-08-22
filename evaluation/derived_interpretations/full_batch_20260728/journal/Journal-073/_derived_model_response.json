@@ -1,0 +1,354 @@
+{
+  "input_signature": "9181f777d6b565c3b178854c41b269d8d2632b3dbceebca0b09ac0fed67dfd83",
+  "model": "qwen3.7-flash-2026-07-15",
+  "payload": {
+    "dsc": {
+      "interpretations": [
+        {
+          "evidence_ids": [
+            "D04",
+            "D05",
+            "D06"
+          ],
+          "text_en": "Vulcanizate Tg consistently exceeds raw rubber Tg, confirming that compounding and vulcanization restrict macromolecular chain mobility.",
+          "text_zh": "硫化胶Tg普遍高于生胶，证实混炼与硫化过程限制了高分子链的运动能力。"
+        },
+        {
+          "evidence_ids": [
+            "D03",
+            "D07",
+            "D09"
+          ],
+          "text_en": "T-SB and A-SB modified samples exhibit greater Tg increments post-vulcanization, reflecting stronger polarity and more pronounced rubber-filler interfacial interactions that further constrain segmental motion.",
+          "text_zh": "T-SB与A-SB改性样品在硫化后呈现更高的Tg增量，反映其更强的极性与更显著的橡胶-填料界面相互作用进一步约束了链段活动。"
+        }
+      ],
+      "limitations_en": [
+        "DSC reflects bulk thermodynamic transitions only, unable to distinguish contributions from interfacially constrained polymer phases versus free bulk phases",
+        "No heating rates, cooling curves, or DMA data are provided to correlate Tg with dynamic mechanical loss (tan delta)",
+        "The specific criterion used to define Tg (e.g., inflection point, midpoint, or onset) is not explicitly stated in the evidence"
+      ],
+      "limitations_zh": [
+        "DSC仅反映整体热力学转变，无法区分界面受限聚合物相与自由本体相的贡献",
+        "未提供升温速率、冷却曲线或DMA数据以关联Tg与动态力学损耗(tan delta)",
+        "玻璃化转变温度的具体判定标准（如拐点、中点或起始点）未在证据中明确说明"
+      ],
+      "methods": [
+        {
+          "condition_en": "Perkin Elmer calorimeter, 3 mg sample mass",
+          "condition_zh": "Perkin Elmer量热仪，样品质量3 mg",
+          "evidence_ids": [
+            "D08",
+            "D11",
+            "D12"
+          ],
+          "name_en": "Differential scanning calorimetry (DSC) analysis",
+          "name_zh": "差示扫描量热法(DSC)分析"
+        }
+      ],
+      "results": [
+        {
+          "comparison_en": "Baseline",
+          "comparison_zh": "基准",
+          "evidence_ids": [
+            "D01"
+          ],
+          "metric_en": "Rubber Tg",
+          "metric_zh": "生胶Tg",
+          "sample": "SB",
+          "unit": "°C",
+          "value": "-39.2"
+        },
+        {
+          "comparison_en": "Slightly lower than SB",
+          "comparison_zh": "较SB略低",
+          "evidence_ids": [
+            "D01"
+          ],
+          "metric_en": "Rubber Tg",
+          "metric_zh": "生胶Tg",
+          "sample": "T-SB",
+          "unit": "°C",
+          "value": "-40.5"
+        },
+        {
+          "comparison_en": "Lowest value",
+          "comparison_zh": "最低值",
+          "evidence_ids": [
+            "D01"
+          ],
+          "metric_en": "Rubber Tg",
+          "metric_zh": "生胶Tg",
+          "sample": "A-SB",
+          "unit": "°C",
+          "value": "-43.6"
+        },
+        {
+          "comparison_en": "Increased by 2.5°C from raw rubber",
+          "comparison_zh": "较生胶升高2.5°C",
+          "evidence_ids": [
+            "D01"
+          ],
+          "metric_en": "Vulcanizate Tg",
+          "metric_zh": "硫化胶Tg",
+          "sample": "SB",
+          "unit": "°C",
+          "value": "-36.7"
+        },
+        {
+          "comparison_en": "Increased by 6.4°C from raw rubber",
+          "comparison_zh": "较生胶升高6.4°C",
+          "evidence_ids": [
+            "D01"
+          ],
+          "metric_en": "Vulcanizate Tg",
+          "metric_zh": "硫化胶Tg",
+          "sample": "T-SB",
+          "unit": "°C",
+          "value": "-34.1"
+        },
+        {
+          "comparison_en": "Increased by 9.1°C from raw rubber",
+          "comparison_zh": "较生胶升高9.1°C",
+          "evidence_ids": [
+            "D01"
+          ],
+          "metric_en": "Vulcanizate Tg",
+          "metric_zh": "硫化胶Tg",
+          "sample": "A-SB",
+          "unit": "°C",
+          "value": "-34.5"
+        }
+      ],
+      "summary_en": "Differential scanning calorimetry (DSC) was used to determine the glass transition temperature (Tg) of raw rubbers and vulcanizates. Results show that Tg values increase post-vulcanization for all samples, with T-SB and A-SB modifications exhibiting larger Tg increments attributed to crosslink network restrictions on chain mobility and enhanced polar filler interactions.",
+      "summary_zh": "采用差示扫描量热法(DSC)测定了原始橡胶与硫化胶的玻璃化转变温度(Tg)。结果显示，硫化后所有样品的Tg均高于对应生胶，且经T-SB和A-SB改性的样品表现出更大的Tg增量，归因于交联网络限制链段运动及极性填料相互作用的增强。"
+    },
+    "mechanical": {
+      "interpretations": [
+        {
+          "evidence_ids": [
+            "M06",
+            "M07",
+            "M08",
+            "M10"
+          ],
+          "text_en": "Higher bound rubber content provides more adsorption sites on the filler surface, strengthening rubber-filler attachment and forming a superior reinforced structure that increases tear strength.",
+          "text_zh": "结合胶含量越高，填料表面吸附位点越多，橡胶-填料连接越强，从而形成更强的补强结构并提高撕裂强度。"
+        },
+        {
+          "evidence_ids": [
+            "M04",
+            "M05",
+            "M12"
+          ],
+          "text_en": "Vinyltrimethoxysilane/APTES modification improves silica dispersion in the composite matrix, reduces the Payne effect, and facilitates effective stress transfer to silica particles.",
+          "text_zh": "乙烯基三甲氧基硅烷/APTES改性改善了白炭黑在复合材料中的分散性，降低了Payne效应，促进了应力向二氧化硅颗粒的有效传递。"
+        },
+        {
+          "evidence_ids": [
+            "M11",
+            "M12"
+          ],
+          "text_en": "High tear strength provides excellent resistance to crack initiation and propagation, which, combined with optimized hardness levels, collectively enhances wear resistance.",
+          "text_zh": "高撕裂强度赋予材料优异的抗裂纹形成与扩展能力，结合优化的硬度水平，共同实现耐磨性的提升。"
+        }
+      ],
+      "limitations_en": [
+        "Quantitative Payne effect data or dynamic mechanical analysis (DMA) results are absent to validate viscoelastic damping characteristics",
+        "Wear mechanisms rely primarily on qualitative SEM morphology descriptions without direct tire rolling resistance or abrasion test quantitative comparisons",
+        "Hardness and tear strength conclusions are trend-based, lacking specific numerical ranges"
+      ],
+      "limitations_zh": [
+        "未提供定量Payne效应数据或动态机械分析(DMA)结果以验证粘弹性阻尼特性",
+        "磨损机制主要依赖SEM形貌定性描述，缺乏直接轮胎滚动阻力或磨耗试验的定量对比",
+        "硬度和撕裂强度仅给出趋势性结论，缺少具体数值范围"
+      ],
+      "methods": [
+        {
+          "condition_en": "Specific solvent or temperature conditions not specified",
+          "condition_zh": "未指定具体溶剂或温度条件",
+          "evidence_ids": [
+            "M01",
+            "M03"
+          ],
+          "name_en": "Bound rubber content determination",
+          "name_zh": "结合胶含量测定"
+        },
+        {
+          "condition_en": "Conducted using Gotech AL-3000 tensile testing machine",
+          "condition_zh": "使用Gotech AL-3000拉伸试验机",
+          "evidence_ids": [
+            "M02",
+            "M10"
+          ],
+          "name_en": "Tear strength measurement",
+          "name_zh": "撕裂强度测试"
+        },
+        {
+          "condition_en": "Shore A durometer",
+          "condition_zh": "邵氏A硬度计",
+          "evidence_ids": [
+            "M09"
+          ],
+          "name_en": "Vulcanizate hardness measurement",
+          "name_zh": "硫化胶硬度测试"
+        }
+      ],
+      "results": [
+        {
+          "comparison_en": "Baseline sample",
+          "comparison_zh": "基准样品",
+          "evidence_ids": [
+            "M01"
+          ],
+          "metric_en": "Bound rubber content",
+          "metric_zh": "结合胶含量",
+          "sample": "SB",
+          "unit": "%",
+          "value": "19.12"
+        },
+        {
+          "comparison_en": "Significantly higher than SB",
+          "comparison_zh": "较SB显著提高",
+          "evidence_ids": [
+            "M01"
+          ],
+          "metric_en": "Bound rubber content",
+          "metric_zh": "结合胶含量",
+          "sample": "T-SB",
+          "unit": "%",
+          "value": "46.31"
+        },
+        {
+          "comparison_en": "Highest value, indicating strongest rubber-filler attachment",
+          "comparison_zh": "最高值，表明最强的橡胶-填料附着",
+          "evidence_ids": [
+            "M01"
+          ],
+          "metric_en": "Bound rubber content",
+          "metric_zh": "结合胶含量",
+          "sample": "A-SB",
+          "unit": "%",
+          "value": "62.76"
+        },
+        {
+          "comparison_en": "Increases with higher bound rubber content",
+          "comparison_zh": "随结合胶含量增加而升高",
+          "evidence_ids": [
+            "M09"
+          ],
+          "metric_en": "Hardness trend",
+          "metric_zh": "硬度变化趋势",
+          "sample": "-",
+          "unit": "-",
+          "value": "-"
+        },
+        {
+          "comparison_en": "Desirable hardness decrease concurrent with wear loss reduction",
+          "comparison_zh": "硬度适度下降伴随磨耗损失降低",
+          "evidence_ids": [
+            "M11",
+            "M12"
+          ],
+          "metric_en": "Wear behavior correlation",
+          "metric_zh": "磨耗行为关联",
+          "sample": "-",
+          "unit": "-",
+          "value": "-"
+        }
+      ],
+      "summary_en": "This study evaluates the mechanical properties and filler dispersion of end-functionalized solution-polymerized SBR (SB, T-SB, A-SB) by measuring bound rubber content, tear strength, and hardness, alongside SEM wear surface analysis. Results indicate that silane modification significantly increases bound rubber content and rubber-filler interaction, thereby enhancing tear strength and wear resistance.",
+      "summary_zh": "本文通过测定结合胶含量、撕裂强度与硬度，结合磨损表面SEM观察，评估了端基官能化溶聚丁苯橡胶（SB、T-SB、A-SB）的力学性能与填料分散性。结果表明，硅烷改性显著提高了结合胶含量与橡胶-填料相互作用，从而增强撕裂强度并改善耐磨性。"
+    },
+    "nmr": {
+      "interpretations": [
+        {
+          "evidence_ids": [
+            "N07",
+            "N08"
+          ],
+          "text_en": "The area under each proton peak in the 1H-NMR spectrum is directly proportional to its corresponding proton count, providing quantitative basis for copolymer composition and sequence distribution.",
+          "text_zh": "1H-NMR谱中各质子峰的面积直接正比于其对应的质子数量，为共聚物组成与序列分布提供了定量依据。"
+        },
+        {
+          "evidence_ids": [
+            "N05",
+            "N12"
+          ],
+          "text_en": "Appearance of pure APTES characteristic signal peaks in the A-SSBR spectrum, corroborated by FT-IR results, confirms successful reaction and grafting of the silane coupling agent to the rubber chain ends.",
+          "text_zh": "A-SSBR谱图中出现纯APTES的特征信号峰，结合FT-IR结果，确证了硅烷偶联剂已成功反应并接枝至橡胶分子链末端。"
+        }
+      ],
+      "limitations_en": [
+        "1H-NMR provides only local chemical environment and functional group information, making it difficult to resolve stereoregularity or long-range sequence distribution",
+        "Mentioned molecular weight and dispersity data are excluded from this domain, leaving a gap in complete degree of polymerization and rheological correlation",
+        "No relaxation time measurements or diffusion experiments were conducted, precluding acquisition of crosslink density (Mc) or segmental dynamics parameters"
+      ],
+      "limitations_zh": [
+        "1H-NMR仅提供局部化学环境与官能团信息，难以解析立体规整度或长程序列分布",
+        "文中提及的分子量与分散度数据被排除在此领域外，导致缺乏完整的聚合度与流变学关联",
+        "未进行弛豫时间测量或扩散实验，无法获取交联密度(Mc)或链段动力学参数"
+      ],
+      "methods": [
+        {
+          "condition_en": "Bruker Avance II 500 spectrometer",
+          "condition_zh": "Bruker Avance II 500 spectrometer",
+          "evidence_ids": [
+            "N02",
+            "N03"
+          ],
+          "name_en": "1H Nuclear Magnetic Resonance Spectrometry",
+          "name_zh": "1H核磁共振波谱分析"
+        }
+      ],
+      "results": [
+        {
+          "comparison_en": "Relative monomer quantities determined via proton peak area integration",
+          "comparison_zh": "通过质子峰面积积分确定单体相对数量",
+          "evidence_ids": [
+            "N06",
+            "N07",
+            "N08"
+          ],
+          "metric_en": "Copolymer microstructure verification",
+          "metric_zh": "共聚物微观结构验证",
+          "sample": "SB, T-SB, A-SB",
+          "unit": "-",
+          "value": "-"
+        },
+        {
+          "comparison_en": "5 characteristic APTES hydrogen peaks detected, matching pure APTES spectra",
+          "comparison_zh": "检测到5个APTES氢特征峰，与纯APTES谱图匹配",
+          "evidence_ids": [
+            "N04",
+            "N05",
+            "N10"
+          ],
+          "metric_en": "End-group functionalization confirmation",
+          "metric_zh": "端基官能化确认",
+          "sample": "A-SSB",
+          "unit": "-",
+          "value": "-"
+        },
+        {
+          "comparison_en": "Identifiable across all sample spectra",
+          "comparison_zh": "在所有样品谱图中均可识别",
+          "evidence_ids": [
+            "N04",
+            "N06"
+          ],
+          "metric_en": "Methine chemical shifts",
+          "metric_zh": "次甲基化学位移",
+          "sample": "SB, T-SB, A-SB",
+          "unit": "-",
+          "value": "-"
+        }
+      ],
+      "summary_en": "500 MHz 1H-NMR spectroscopy was employed to verify synthesis correctness, copolymer microstructure, and end-group functionalization of solution-polymerized SBR. Proton peak area integration validated monomer ratios, while characteristic chemical shifts confirmed successful grafting of APTES silane end-groups, excluding GPC molecular weight data per protocol.",
+      "summary_zh": "利用500 MHz 1H-NMR谱仪对溶聚丁苯橡胶的合成正确性、共聚物微观结构及端基官能化进行了表征。通过质子峰面积积分验证了单体比例，并通过特征化学位移确认了APTES硅烷端基的成功接枝，排除了GPC分子量数据的干扰。"
+    }
+  },
+  "received_at": "2026-07-28T08:03:12.282897+00:00",
+  "request_signature": "ef5bb3a4ccc0b97d1999d48708ed0616ddd475747bb179b297694747da256b7c",
+  "schema_version": 1
+}

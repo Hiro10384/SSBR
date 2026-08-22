@@ -1,0 +1,363 @@
+{
+  "input_signature": "d0c52f1e4e594c1a7a91cf53201096cbefaf2c1c97c4db05b3a5e4258b34334e",
+  "model": "qwen3.7-flash-2026-07-15",
+  "payload": {
+    "dsc": {
+      "interpretations": [
+        {
+          "evidence_ids": [
+            "M02"
+          ],
+          "text_en": "High Tg across all composites correlates with the microstructure of SSBR (high 1,2-butadiene content) and oil-free formulation.",
+          "text_zh": "所有复合材料的高Tg与SSBR的高1,2-丁二烯结构含量及无油配方密切相关。"
+        },
+        {
+          "evidence_ids": [
+            "M02"
+          ],
+          "text_en": "Slightly elevated Tg in CB/SSBR and modified silica/SSBR composites reflects restricted polymer chain mobility caused by high cross-linking density and strong filler-rubber interfaces.",
+          "text_zh": "CB/SSBR和改性二氧化硅/SSBR复合材料Tg略高，反映了高交联密度和强填料-橡胶界面限制聚合物链运动。"
+        }
+      ],
+      "limitations_en": [
+        "Evidence does not provide specific numerical Tg values for each sample, only relative trends.",
+        "Fixed DSC heating rate of 10 °C/min may introduce measurement deviations compared to other rates.",
+        "Secondary transitions or physical aging effects on Tg determination were not distinguished."
+      ],
+      "limitations_zh": [
+        "证据未提供各样品的具体Tg数值，仅给出相对高低趋势。",
+        "DSC升温速率固定为10 °C/min，不同升温速率可能导致Tg测量偏差。",
+        "未区分二次转变或物理老化对Tg测定的潜在影响。"
+      ],
+      "methods": [
+        {
+          "condition_en": "Mettler Toledo instrument, sample ~10 mg, heated from -50 to 30 °C at 10 °C/min under nitrogen atmosphere, Tg identified by midpoint of transition region",
+          "condition_zh": "Mettler Toledo仪器，样品约10 mg，氮气气氛下以10 °C/min从-50加热至30 °C，Tg取转变区中点",
+          "evidence_ids": [
+            "D01",
+            "D04",
+            "D05"
+          ],
+          "name_en": "Differential Scanning Calorimetry (DSC)",
+          "name_zh": "差示扫描量热法 (DSC)"
+        }
+      ],
+      "results": [],
+      "summary_en": "Differential scanning calorimetry (DSC) was used to determine the glass transition temperature (Tg) of SSBR composites. All composites exhibited relatively high Tg values, attributed to the high 1,2-butadiene structure content in SSBR and the absence of rubber processing oils. Composites containing carbon black or modified silica showed slightly higher Tg than the neat silica composite, primarily due to increased cross-linking densities and stronger filler-rubber interfacial interactions.",
+      "summary_zh": "采用差示扫描量热法（DSC）测定了SSBR复合材料的玻璃化转变温度（Tg）。所有复合材料均表现出较高的Tg，归因于SSBR中较高的1,2-丁二烯结构含量及无填充油体系。添加炭黑或改性二氧化硅的复合材料Tg略高于纯二氧化硅复合材料，主要源于更高的交联密度和更强的填料-橡胶界面相互作用。"
+    },
+    "mechanical": {
+      "interpretations": [
+        {
+          "evidence_ids": [
+            "M01",
+            "M06"
+          ],
+          "text_en": "CB/SSBR composite exhibits the highest tan δ at 60 °C, indicating high rolling resistance.",
+          "text_zh": "CB/SSBR复合材料在60 °C时具有最高的tan δ值，表明其滚动阻力较高。"
+        },
+        {
+          "evidence_ids": [
+            "M06"
+          ],
+          "text_en": "SiO2-KH590/SSBR composite shows the lowest tan δ at 0 °C, suggesting suboptimal wet skid resistance.",
+          "text_zh": "SiO2-KH590/SSBR复合材料在0 °C时tan δ最低，表明其湿地抓地力表现不佳。"
+        },
+        {
+          "evidence_ids": [
+            "M06"
+          ],
+          "text_en": "SiO2-g-MC/SSBR composite demonstrates a balanced tan δ profile (high at 0 °C, low at 60 °C), making it more suitable for green tire production.",
+          "text_zh": "SiO2-g-MC/SSBR复合材料在0 °C和60 °C的tan δ值之间取得良好平衡，更适合绿色轮胎生产。"
+        },
+        {
+          "evidence_ids": [
+            "M04",
+            "M03"
+          ],
+          "text_en": "SiO2/SSBR composite has the lowest tensile strength due to large silica agglomerates acting as stress concentration areas.",
+          "text_zh": "SiO2/SSBR复合材料拉伸强度最低，原因是存在大尺寸二氧化硅团聚体作为应力集中区。"
+        },
+        {
+          "evidence_ids": [
+            "M03",
+            "M09"
+          ],
+          "text_en": "Modified silica/SSBR composites show homogeneous dispersion and smaller filler size, resulting in remarkable tensile strength and RI values superior to CB/SSBR.",
+          "text_zh": "改性二氧化硅/SSBR复合材料分散均匀且粒径较小，表现出优异的拉伸强度和高于CB/SSBR的补强指数。"
+        }
+      ],
+      "limitations_en": [
+        "DMTA tan δ serves only as a proxy for rolling resistance and wet grip, without direct tire test data.",
+        "Static tensile tests were conducted only before aging, lacking comparative data on thermo-oxidative aging degradation.",
+        "Reinforcing index (RI) is an empirical ratio and cannot fully capture reinforcement mechanisms under complex stress states."
+      ],
+      "limitations_zh": [
+        "DMTA tan δ仅作为滚动阻力和湿地抓地力的代理指标，未提供直接轮胎测试结果。",
+        "静态拉伸测试仅在老化前进行，缺乏长期热氧老化后的性能衰减数据对比。",
+        "补强指数（RI）为经验比值，不能完全反映复杂应力状态下的实际增强机制。"
+      ],
+      "methods": [
+        {
+          "condition_en": "VA3000 instrument, tension mode, 10 Hz, strain amplitude 0.1%, temperature range -80 to 80 °C, heating rate 3 °C/min",
+          "condition_zh": "VA3000仪器，拉伸模式，10 Hz，应变振幅0.1%，温度范围-80至80 °C，升温速率3 °C/min",
+          "evidence_ids": [
+            "M10",
+            "M11"
+          ],
+          "name_en": "Dynamic Mechanical Thermal Analysis (DMTA)",
+          "name_zh": "动态热机械分析 (DMTA)"
+        },
+        {
+          "condition_en": "RPA 2000 instrument, strain amplitude 0.1 to 400%, 1 Hz, 60 °C",
+          "condition_zh": "RPA 2000仪器，应变振幅0.1至400%，1 Hz，60 °C",
+          "evidence_ids": [
+            "M05",
+            "M11"
+          ],
+          "name_en": "Rubber Processing Analysis (RPA)",
+          "name_zh": "橡胶加工分析仪 (RPA)"
+        },
+        {
+          "condition_en": "CMT4104 instrument, 25 °C, tensile rate 500 mm/min, average of five parallel samples",
+          "condition_zh": "CMT4104仪器，25 °C，拉伸速率500 mm/min，5个平行样品取平均",
+          "evidence_ids": [
+            "M05"
+          ],
+          "name_en": "Static Tensile Testing",
+          "name_zh": "静态拉伸测试"
+        }
+      ],
+      "results": [
+        {
+          "comparison_en": "-",
+          "comparison_zh": "-",
+          "evidence_ids": [
+            "M02"
+          ],
+          "metric_en": "Tan δ at 0 °C",
+          "metric_zh": "0 °C时的tan δ",
+          "sample": "SiO2-g-MC",
+          "unit": "-",
+          "value": "1.033"
+        },
+        {
+          "comparison_en": "-",
+          "comparison_zh": "-",
+          "evidence_ids": [
+            "M02"
+          ],
+          "metric_en": "Tan δ at 60 °C",
+          "metric_zh": "60 °C时的tan δ",
+          "sample": "SiO2-g-MC",
+          "unit": "-",
+          "value": "0.084"
+        },
+        {
+          "comparison_en": "-",
+          "comparison_zh": "-",
+          "evidence_ids": [
+            "M02"
+          ],
+          "metric_en": "Tan δ at 0 °C",
+          "metric_zh": "0 °C时的tan δ",
+          "sample": "CB",
+          "unit": "-",
+          "value": "1.032"
+        },
+        {
+          "comparison_en": "-",
+          "comparison_zh": "-",
+          "evidence_ids": [
+            "M02"
+          ],
+          "metric_en": "Tan δ at 60 °C",
+          "metric_zh": "60 °C时的tan δ",
+          "sample": "CB",
+          "unit": "-",
+          "value": "0.105"
+        },
+        {
+          "comparison_en": "-",
+          "comparison_zh": "-",
+          "evidence_ids": [
+            "M03"
+          ],
+          "metric_en": "Tensile strength",
+          "metric_zh": "拉伸强度",
+          "sample": "SiO2-g-MC",
+          "unit": "MPa",
+          "value": "20.6±1.5"
+        },
+        {
+          "comparison_en": "-",
+          "comparison_zh": "-",
+          "evidence_ids": [
+            "M03"
+          ],
+          "metric_en": "Tensile strength",
+          "metric_zh": "拉伸强度",
+          "sample": "SiO2",
+          "unit": "MPa",
+          "value": "14.7±1.5"
+        },
+        {
+          "comparison_en": "-",
+          "comparison_zh": "-",
+          "evidence_ids": [
+            "M03"
+          ],
+          "metric_en": "Elongation at break",
+          "metric_zh": "断裂伸长率",
+          "sample": "SiO2-g-MC",
+          "unit": "%",
+          "value": "415±18"
+        },
+        {
+          "comparison_en": "-",
+          "comparison_zh": "-",
+          "evidence_ids": [
+            "M03"
+          ],
+          "metric_en": "Elongation at break",
+          "metric_zh": "断裂伸长率",
+          "sample": "SiO2",
+          "unit": "%",
+          "value": "399±23"
+        },
+        {
+          "comparison_en": "-",
+          "comparison_zh": "-",
+          "evidence_ids": [
+            "M03"
+          ],
+          "metric_en": "Modulus at 100% strain",
+          "metric_zh": "100%应变模量",
+          "sample": "SiO2-g-MC",
+          "unit": "MPa",
+          "value": "1.8±0.03"
+        },
+        {
+          "comparison_en": "-",
+          "comparison_zh": "-",
+          "evidence_ids": [
+            "M03"
+          ],
+          "metric_en": "Modulus at 300% strain",
+          "metric_zh": "300%应变模量",
+          "sample": "SiO2-g-MC",
+          "unit": "MPa",
+          "value": "10.9±0.2"
+        },
+        {
+          "comparison_en": "-",
+          "comparison_zh": "-",
+          "evidence_ids": [
+            "M03"
+          ],
+          "metric_en": "Reinforcing index (RI)",
+          "metric_zh": "补强指数 (RI)",
+          "sample": "SiO2-g-MC",
+          "unit": "-",
+          "value": "6.1"
+        },
+        {
+          "comparison_en": "-",
+          "comparison_zh": "-",
+          "evidence_ids": [
+            "M03"
+          ],
+          "metric_en": "Reinforcing index (RI)",
+          "metric_zh": "补强指数 (RI)",
+          "sample": "SiO2",
+          "unit": "-",
+          "value": "4.4"
+        }
+      ],
+      "summary_en": "This study evaluated dynamic mechanical and static mechanical properties of modified silica/SSBR composites via DMTA, RPA, and tensile testing. Results indicate that SiO2-g-MC/SSBR achieves a favorable balance between tan δ at 0 °C and 60 °C, making it suitable for green tires; modified fillers significantly enhance tensile strength, modulus, and reinforcing index (RI) compared to unmodified SiO2 and CB.",
+      "summary_zh": "本文通过DMTA、RPA和静态拉伸测试评估了改性二氧化硅/SSBR复合材料的动态力学与静态机械性能。结果表明，SiO2-g-MC/SSBR复合材料在0 °C和60 °C的tan δ值之间取得了良好平衡，适合绿色轮胎应用；改性填料显著提高了复合材料的拉伸强度、模量和补强指数（RI），优于未改性SiO2和CB填料。"
+    },
+    "nmr": {
+      "interpretations": [
+        {
+          "evidence_ids": [
+            "N01",
+            "N03"
+          ],
+          "text_en": "The disappearance of the thiol proton peak and appearance of sulfide-linked methylene peaks confirm successful functionalization of MC with KH590.",
+          "text_zh": "巯基质子峰的消失和硫化键亚甲基峰的出现证实了MC与KH590功能化的成功完成。"
+        },
+        {
+          "evidence_ids": [
+            "M02",
+            "N06"
+          ],
+          "text_en": "NMR-derived cross-linking density provides insight into network structure, correlating with the enhanced mechanical performance and slightly elevated Tg observed in modified composites.",
+          "text_zh": "NMR测得的交联密度为理解网络结构提供了依据，与改性复合材料中观察到的增强机械性能和略升高的Tg相一致。"
+        }
+      ],
+      "limitations_en": [
+        "1H-NMR was used solely for small-molecule reactant characterization, without direct analysis of SSBR backbone microstructural distribution.",
+        "Transverse relaxation NMR for cross-linking density relies on fitting model assumptions and may be interfered by filler dispersion state.",
+        "Absence of GPC-derived molecular weight or distribution parameters limits quantitative assessment of network defects."
+      ],
+      "limitations_zh": [
+        "1H-NMR仅用于小分子反应物表征，未直接分析SSBR主链微观结构分布。",
+        "横弛豫NMR测定交联密度依赖拟合模型假设，可能受填料分散状态干扰。",
+        "未报告GPC衍生的分子量或分布参数，限制了网络缺陷的定量评估。"
+      ],
+      "methods": [
+        {
+          "condition_en": "Bruker AV400 spectrometer, deuterated chloroform (CDCl3) solvent, tetramethylsilane (TMS) internal standard",
+          "condition_zh": "Bruker AV400光谱仪，氘代氯仿 (CDCl3) 溶剂，四甲基硅烷 (TMS) 内标",
+          "evidence_ids": [
+            "N04"
+          ],
+          "name_en": "1H Nuclear Magnetic Resonance (1H-NMR)",
+          "name_zh": "核磁共振氢谱 (1H-NMR)"
+        },
+        {
+          "condition_en": "Signal decay data fitted by non-linear Marquardt-Levenberg Algorithm in IIC Analysis software; average of five parallel measurements",
+          "condition_zh": "信号衰减数据经IIC Analysis软件中的非线性Marquardt-Levenberg算法拟合，取5次平行测量平均值",
+          "evidence_ids": [
+            "N05",
+            "N06"
+          ],
+          "name_en": "Transverse Relaxation Cross-linking Density Determination",
+          "name_zh": "横弛豫交联密度测定"
+        }
+      ],
+      "results": [
+        {
+          "comparison_en": "-",
+          "comparison_zh": "-",
+          "evidence_ids": [
+            "N03"
+          ],
+          "metric_en": "1H-NMR chemical shifts for KH590-MC",
+          "metric_zh": "KH590-MC的1H-NMR化学位移",
+          "sample": "KH590-MC",
+          "unit": "ppm",
+          "value": "3.59, 2.66, 3.01"
+        },
+        {
+          "comparison_en": "Confirms complete thiol-ene addition",
+          "comparison_zh": "确认巯基-烯加成反应完全",
+          "evidence_ids": [
+            "N03"
+          ],
+          "metric_en": "Disappearance of KH590 characteristic peak",
+          "metric_zh": "KH590特征峰消失",
+          "sample": "KH590-MC",
+          "unit": "ppm",
+          "value": "2.47"
+        }
+      ],
+      "summary_en": "Proton nuclear magnetic resonance (1H-NMR) spectroscopy was employed to characterize chemical structural changes in KH590, MC, and their reaction product KH590-MC, confirming the completion of the thiol-ene addition reaction. Additionally, transverse relaxation time NMR combined with non-linear fitting algorithms was used to determine the cross-linking density of the composites.",
+      "summary_zh": "利用核磁共振氢谱（1H-NMR）表征了KH590、MC及其反应产物KH590-MC的化学结构变化，证实了巯基-烯加成反应的完全进行。此外，采用横弛豫时间NMR技术结合非线性拟合算法测定了复合材料的交联密度。"
+    }
+  },
+  "received_at": "2026-07-28T07:17:59.743982+00:00",
+  "request_signature": "9abe24df6ff481afb40725661032c960e578628b6e81fd46711e02c0c32270c6",
+  "schema_version": 1
+}

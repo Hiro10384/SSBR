@@ -1,0 +1,248 @@
+{
+  "input_signature": "a69230c68c7eb541433729798cd207fccbd20ab310fed5e68235a80af91f3aa7",
+  "model": "qwen3.7-flash-2026-07-15",
+  "payload": {
+    "mechanical": {
+      "interpretations": [
+        {
+          "evidence_ids": [
+            "M01",
+            "M02",
+            "M03"
+          ],
+          "text_en": "DPG was successfully grafted onto the silica surface, forming hydrogen bonds between its amino group and surface hydroxyl groups, which improved rubber-filler compatibility and interfacial interactions, thereby enhancing mechanical properties.",
+          "text_zh": "DPG成功接枝到二氧化硅表面，通过氨基与二氧化硅表面羟基形成氢键，增强了橡胶-填料相容性和界面相互作用，从而提升力学性能。"
+        },
+        {
+          "evidence_ids": [
+            "M04",
+            "M07"
+          ],
+          "text_en": "tanδ at 0 °C and 60 °C serve as proxies for wet skid resistance and rolling resistance, respectively, with high 0 °C tanδ and low 60 °C tanδ being targets for high-performance tire rubber.",
+          "text_zh": "tanδ在0 °C和60 °C的值分别作为湿抓地力和滚动阻力的代理指标，高0 °C tanδ和低60 °C tanδ是高性能轮胎橡胶的目标。"
+        },
+        {
+          "evidence_ids": [
+            "M11",
+            "M12"
+          ],
+          "text_en": "DNS-DPG-3 exhibits the strongest rubber-filler interactions and homogeneous dispersion, resulting in the lowest abrasion loss and weakened Payne effect.",
+          "text_zh": "DNS-DPG-3表现出最强的橡胶-填料相互作用和均匀的分散状态，导致其具有最低的磨耗损失和减弱的Payne效应。"
+        }
+      ],
+      "limitations_en": [
+        "Exact numerical values for tensile, tear, and elongation properties are not provided in the supplied text and rely on Supporting Information figures.",
+        "tanδ is used as a proxy for wet skid resistance and rolling resistance rather than direct tire testing.",
+        "Bound rubber and dynamic mechanical evaluations are limited to the specific formulation range tested."
+      ],
+      "limitations_zh": [
+        "主要文本未提供拉伸、撕裂和伸长率的精确数值，数据依赖于补充信息图表。",
+        "使用tanδ作为湿抓地力和滚动阻力的代理指标，而非直接轮胎测试。",
+        "结合胶和动态力学性能仅针对特定配方范围评估。"
+      ],
+      "methods": [
+        {
+          "condition_en": "GOTECH TCS-2000, speed 500 mm/min, ASTM D412/D624",
+          "condition_zh": "GOTECH TCS-2000, 速度 500 mm/min, ASTM D412/D624",
+          "evidence_ids": [
+            "M06"
+          ],
+          "name_en": "Universal testing machine measurement",
+          "name_zh": "万能材料试验机测试"
+        },
+        {
+          "condition_en": "Room temperature, 0.5 g sample, toluene immersion 7 days, acetone immersion 2 days",
+          "condition_zh": "室温, 0.5 g 试样, 甲苯浸泡 7 天, 丙酮浸泡 2 天",
+          "evidence_ids": [
+            "M10"
+          ],
+          "name_en": "Bound rubber determination",
+          "name_zh": "结合胶测定"
+        },
+        {
+          "condition_en": "DISCOVERY-HR2 rheometer, tension mode, -100 ~ 100 °C, heating rate 5 °C/min, angular frequency 10 rad/s",
+          "condition_zh": "DISCOVERY-HR2 流变仪, 拉伸模式, -100 ~ 100 °C, 升温速率 5 °C/min, 角频率 10 rad/s",
+          "evidence_ids": [
+            "M05"
+          ],
+          "name_en": "Dynamic mechanical analysis",
+          "name_zh": "动态热机械分析"
+        }
+      ],
+      "results": [
+        {
+          "comparison_en": "Maximum among all samples",
+          "comparison_zh": "所有样品中最高",
+          "evidence_ids": [
+            "M01"
+          ],
+          "metric_en": "Tensile strength",
+          "metric_zh": "拉伸强度",
+          "sample": "SSBR/BR/DNS-DPG-3",
+          "unit": "-",
+          "value": "-"
+        },
+        {
+          "comparison_en": "Overall trend first increases then decreases, DNS-DPG-3 highest",
+          "comparison_zh": "整体呈先升后降趋势，DNS-DPG-3最高",
+          "evidence_ids": [
+            "M01"
+          ],
+          "metric_en": "Elongation at break",
+          "metric_zh": "断裂伸长率",
+          "sample": "SSBR/BR/DNS-DPG-3",
+          "unit": "-",
+          "value": "-"
+        },
+        {
+          "comparison_en": "Overall trend first increases then decreases, DNS-DPG-3 highest",
+          "comparison_zh": "整体呈先升后降趋势，DNS-DPG-3最高",
+          "evidence_ids": [
+            "M01"
+          ],
+          "metric_en": "Tear strength",
+          "metric_zh": "撕裂强度",
+          "sample": "SSBR/BR/DNS-DPG-3",
+          "unit": "-",
+          "value": "-"
+        },
+        {
+          "comparison_en": "Slightly higher than DNS-DPG-0",
+          "comparison_zh": "略高于DNS-DPG-0",
+          "evidence_ids": [
+            "M02"
+          ],
+          "metric_en": "Reinforcing index",
+          "metric_zh": "增强指数",
+          "sample": "DNS-DPG-3, DNS-DPG-4",
+          "unit": "-",
+          "value": "-"
+        },
+        {
+          "comparison_en": "Highest",
+          "comparison_zh": "最高",
+          "evidence_ids": [
+            "M02"
+          ],
+          "metric_en": "Bound rubber content",
+          "metric_zh": "结合胶含量",
+          "sample": "DNS-DPG-3",
+          "unit": "-",
+          "value": "-"
+        },
+        {
+          "comparison_en": "Highest, representing best wet skid resistance",
+          "comparison_zh": "最高，代表最佳湿抓地力",
+          "evidence_ids": [
+            "M04",
+            "M07"
+          ],
+          "metric_en": "tanδ at 0 °C",
+          "metric_zh": "0 °C下tanδ",
+          "sample": "SSBR/BR/DNS-DPG-1",
+          "unit": "-",
+          "value": "-"
+        },
+        {
+          "comparison_en": "Relatively high",
+          "comparison_zh": "相对较高",
+          "evidence_ids": [
+            "M04"
+          ],
+          "metric_en": "tanδ at 60 °C",
+          "metric_zh": "60 °C下tanδ",
+          "sample": "SSBR/BR/DNS-DPG-1",
+          "unit": "-",
+          "value": "-"
+        },
+        {
+          "comparison_en": "Minimum",
+          "comparison_zh": "最低",
+          "evidence_ids": [
+            "M11"
+          ],
+          "metric_en": "Akron abrasion loss",
+          "metric_zh": "Akron磨耗损失",
+          "sample": "SSBR/BR/DNS-DPG-3",
+          "unit": "-",
+          "value": "-"
+        },
+        {
+          "comparison_en": "Weakest; decreases with increasing DPG content below 135.25 mmol/kg",
+          "comparison_zh": "最弱；DPG含量低于135.25 mmol/kg时随含量增加而减弱",
+          "evidence_ids": [
+            "M12"
+          ],
+          "metric_en": "Payne effect",
+          "metric_zh": "Payne效应",
+          "sample": "SSBR/BR/DNS-DPG-3",
+          "unit": "-",
+          "value": "-"
+        }
+      ],
+      "summary_en": "This study investigated the effect of diphenyl guanidine (DPG)-functionalized nanosilica (DNS-DPG) fillers on the mechanical properties of SSBR/BR rubber composites. Tensile strength, elongation at break, and tear strength initially increased then decreased with higher DPG modification, peaking at DNS-DPG-3. DPG modification enhanced rubber-filler interfacial interactions and bound rubber content, improving dispersion and reducing the Payne effect. Dynamic mechanical analysis showed DNS-DPG-1 exhibited the highest tanδ at 0 °C, indicating optimal wet skid resistance, while DNS-DPG-3 showed the minimum Akron abrasion loss.",
+      "summary_zh": "本文研究了二苯胍（DPG）功能化纳米二氧化硅（DNS-DPG）作为填料对SSBR/BR橡胶复合材料力学性能的影响。随着DPG修饰量的增加，拉伸强度、断裂伸长率和撕裂强度均呈先升后降趋势，其中DNS-DPG-3样品表现最优。DPG改性增强了橡胶与填料的界面相互作用及结合胶含量，改善了分散性并降低了Payne效应。动态力学分析表明，DNS-DPG-1在0°C下的tanδ最高，湿抓地力最佳；DNS-DPG-3的Akron磨耗损失最小。"
+    },
+    "tem": {
+      "interpretations": [
+        {
+          "evidence_ids": [
+            "T04"
+          ],
+          "text_en": "DPG was successfully grafted onto the nanosilica surface via liquid-phase in situ surface chemical modification, effectively preventing particle agglomeration and significantly reducing the average particle size.",
+          "text_zh": "DPG通过液相原位表面化学修饰成功接枝到纳米二氧化硅表面，有效防止了颗粒团聚并显著降低了平均粒径。"
+        }
+      ],
+      "limitations_en": [
+        "TEM observations represent visual assessment of selected samples without full distribution or nominal filler size metrics.",
+        "Only typical images for DNS-DPG-0 and DNS-DPG-3 are presented, with morphological data for other modification ratios not directly shown."
+      ],
+      "limitations_zh": [
+        "TEM观测为选定样品的视觉评估，未提供全分布或名义填料尺寸。",
+        "仅展示了DNS-DPG-0和DNS-DPG-3的典型图像，其他改性比例未直接呈现形貌数据。"
+      ],
+      "methods": [
+        {
+          "condition_en": "JEM 2010plus microscope, samples dispersed in absolute ethanol and dropped onto copper grids",
+          "condition_zh": "JEM 2010plus电镜, 样品分散于无水乙醇后滴加至铜网",
+          "evidence_ids": [
+            "T03"
+          ],
+          "name_en": "Transmission electron microscopy observation",
+          "name_zh": "透射电子显微镜观察"
+        }
+      ],
+      "results": [
+        {
+          "comparison_en": "Shows signs of agglomeration",
+          "comparison_zh": "显示团聚迹象",
+          "evidence_ids": [
+            "T02"
+          ],
+          "metric_en": "DNS-DPG-0 particle size",
+          "metric_zh": "DNS-DPG-0粒径",
+          "sample": "DNS-DPG-0",
+          "unit": "nm",
+          "value": "30-40"
+        },
+        {
+          "comparison_en": "Seemed to be free of aggregates",
+          "comparison_zh": "似乎无团聚",
+          "evidence_ids": [
+            "T02"
+          ],
+          "metric_en": "DNS-DPG-3 particle size",
+          "metric_zh": "DNS-DPG-3粒径",
+          "sample": "DNS-DPG-3",
+          "unit": "nm",
+          "value": "20-30"
+        }
+      ],
+      "summary_en": "Transmission electron microscopy (TEM) was used to characterize the morphology and particle size of diphenyl guanidine (DPG)-modified nanosilica (DNS-DPG). Results showed that unmodified DNS-DPG-0 particles measured 30-40 nm with signs of agglomeration, whereas DNS-DPG-3 with higher DPG dosage reduced to 20-30 nm and appeared free of aggregates. This indicates that DPG grafting effectively prevented nanosilica agglomeration and significantly reduced the average particle size.",
+      "summary_zh": "透射电子显微镜（TEM）用于表征二苯胍（DPG）改性纳米二氧化硅（DNS-DPG）的形貌和粒径。结果显示，未改性的DNS-DPG-0颗粒尺寸为30-40 nm且存在团聚迹象，而DPG修饰量较高的DNS-DPG-3颗粒尺寸减小至20-30 nm且无明显团聚。这表明DPG接枝有效防止了纳米二氧化硅的团聚并显著降低了平均粒径。"
+    }
+  },
+  "received_at": "2026-07-28T06:58:54.643014+00:00",
+  "request_signature": "66f9856cd7052af3cecf07d4119bb45d6241e7d01b1bdeae70521c59883024ff",
+  "schema_version": 1
+}

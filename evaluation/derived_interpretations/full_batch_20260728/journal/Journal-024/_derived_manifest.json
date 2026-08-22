@@ -1,0 +1,36 @@
+{
+  "availability": {
+    "dsc": "not_reported",
+    "mechanical": "not_reported",
+    "nmr": "insufficient_evidence",
+    "tem": "not_reported"
+  },
+  "candidate_counts": {
+    "dsc": 0,
+    "mechanical": 0,
+    "nmr": 1,
+    "tem": 0
+  },
+  "evidence_hashes": [
+    "db611db737e4ba410b6f7e7c53e6d6c885c0da45b7480e55202e219fd28ede0e"
+  ],
+  "generated_at": "2026-07-28T09:24:59.442864+00:00",
+  "implementation_signature": "4e2dcced9e17a0b148d02a62666c6249c5f50a0657d3991c6c2fde673baa3a81",
+  "input_signature": "90449fa89206fa66de4184279cc88ce72742640e580044c0f634d7ef13f7e7c3",
+  "internal_id": "28297c75-bd45-51af-8d6d-19b67545fb85",
+  "library": "journal",
+  "mode": "model",
+  "model": "qwen3.7-flash-2026-07-15",
+  "model_payload_sha256": "",
+  "pipeline_version": "ssbr-derived-v1.1",
+  "schema_version": 1,
+  "skill_version": "1.0.1",
+  "validation": {
+    "available_documents": 0,
+    "file_count": 12,
+    "ok": true,
+    "page_locator_count": 6,
+    "placeholder_documents": 12
+  },
+  "visible_id": "Journal-024"
+}

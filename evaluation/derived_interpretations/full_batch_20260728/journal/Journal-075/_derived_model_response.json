@@ -1,0 +1,318 @@
+{
+  "input_signature": "d401fc03cd4776432d2d5c08e24459776b12f012d31e355374bead0d62110719",
+  "model": "qwen3.7-flash-2026-07-15",
+  "payload": {
+    "mechanical": {
+      "interpretations": [
+        {
+          "evidence_ids": [
+            "M06",
+            "M09"
+          ],
+          "text_en": "Selective distribution of silica between phases shifts from the ESSBR to ENR phase as ENR epoxidation degree increases, with converging Tg values indicating improved compatibility.",
+          "text_zh": "二氧化硅在两相中的选择性分布随ENR环氧度增加从ESSBR相向ENR相转移，两相Tg相互靠近表明相容性改善。"
+        },
+        {
+          "evidence_ids": [
+            "M02",
+            "M07",
+            "M08"
+          ],
+          "text_en": "Strong filler-rubber interaction restricts molecular chain slippage on the silica surface, lowering energy dissipation (tan δ) and increasing M280 at moderate epoxidation degrees; excessive epoxidation weakens this interaction, reducing modulus.",
+          "text_zh": "强填料-橡胶相互作用限制分子链在二氧化硅表面的滑移，降低能量耗散（tan δ）并在适度环氧度下提高M280；过高环氧度削弱该作用导致模量下降。"
+        },
+        {
+          "evidence_ids": [
+            "M07"
+          ],
+          "text_en": "Higher cross-linking density in S-Si75-SSBR/NR partially offsets the negative impact of poor filler dispersion on M280, preventing it from being the lowest.",
+          "text_zh": "S-Si75-SSBR/NR较高的交联密度部分抵消了其较差填料分散对M280的不利影响，使其并非最低。"
+        }
+      ],
+      "limitations_en": [
+        "M300 was discarded due to excessive standard deviation near elongation at break; M280 was substituted to evaluate tensile properties.",
+        "tan δ serves solely as a proxy for rolling resistance and wet-skid performance, not direct tire road test data.",
+        "Modulus variations conflate filler network breakdown and cross-linking density effects, making complete decoupling difficult."
+      ],
+      "limitations_zh": [
+        "M300因接近断裂伸长率而标准差过大被弃用，改用M280评估拉伸性能。",
+        "tan δ仅作为滚动阻力与湿滑性能的代理指标，非直接轮胎路试数据。",
+        "模量变化同时受填料网络破坏与交联密度效应耦合影响，难以完全解耦。"
+      ],
+      "methods": [
+        {
+          "condition_en": "Tension mode, 0.1% strain, 10 Hz frequency, 3 °C/min heating rate, −60 to 80 °C temperature range",
+          "condition_zh": "拉伸模式，0.1%应变，10 Hz频率，3 °C/min升温速率，−60至80 °C温度范围",
+          "evidence_ids": [
+            "M03"
+          ],
+          "name_en": "Dynamic Mechanical Thermal Analysis (DMTA)",
+          "name_zh": "动态热机械分析 (DMTA)"
+        },
+        {
+          "condition_en": "CMT4104 electronic tensile testing machine, room temperature, 500 mm/min tensile rate, GB/T528−2009 standard",
+          "condition_zh": "CMT4104电子拉力试验机，室温，500 mm/min拉伸速率，GB/T528−2009标准",
+          "evidence_ids": [
+            "M12"
+          ],
+          "name_en": "Static Tensile Testing",
+          "name_zh": "静态拉伸测试"
+        }
+      ],
+      "results": [
+        {
+          "comparison_en": "Dual Tg peaks converge toward each other with increasing epoxidation degree; S-ESSBR12/ENR24 shows a single Tg peak",
+          "comparison_zh": "双峰Tg随环氧度增加向彼此靠近；S-ESSBR12/ENR24显示单峰Tg",
+          "evidence_ids": [
+            "M01",
+            "M09"
+          ],
+          "metric_en": "Glass transition temperature (Tg) by DMTA",
+          "metric_zh": "玻璃化转变温度 (Tg) 由DMTA测定",
+          "sample": "S-ESSBR12/ENR6 / S-ESSBR12/ENR12 / S-ESSBR12/ENR18 / S-ESSBR12/ENR24 / S-Si75-SSBR/NR",
+          "unit": "°C",
+          "value": "5.0/−48.8 / 3.5/−45.4 / 2.8/−44.0 / −2.7/* / −10.8/*"
+        },
+        {
+          "comparison_en": "All S-ESSBR12/ENR samples exhibit higher values than S-Si75-SSBR/NR",
+          "comparison_zh": "所有S-ESSBR12/ENR样品均高于S-Si75-SSBR/NR",
+          "evidence_ids": [
+            "M01",
+            "M09"
+          ],
+          "metric_en": "tan δ at 0 °C",
+          "metric_zh": "0 °C时的tan δ值",
+          "sample": "S-ESSBR12/ENR6 / S-ESSBR12/ENR12 / S-ESSBR12/ENR18 / S-ESSBR12/ENR24 / S-Si75-SSBR/NR",
+          "unit": "-",
+          "value": "0.84 / 0.95 / 1.09 / 1.04 / 0.50"
+        },
+        {
+          "comparison_en": "Highest in S-ESSBR12/ENR6",
+          "comparison_zh": "S-ESSBR12/ENR6最高",
+          "evidence_ids": [
+            "M02",
+            "M07"
+          ],
+          "metric_en": "Modulus at 100% strain (M100)",
+          "metric_zh": "100%应变模量 (M100)",
+          "sample": "S-ESSBR12/ENR系列",
+          "unit": "-",
+          "value": "-"
+        },
+        {
+          "comparison_en": "Increases then decreases with epoxidation degree; highest in S-ESSBR12/ENR18",
+          "comparison_zh": "随环氧度增加先升后降，S-ESSBR12/ENR18最高",
+          "evidence_ids": [
+            "M02",
+            "M07",
+            "M08"
+          ],
+          "metric_en": "Modulus at 280% strain (M280)",
+          "metric_zh": "280%应变模量 (M280)",
+          "sample": "S-ESSBR12/ENR系列",
+          "unit": "-",
+          "value": "-"
+        },
+        {
+          "comparison_en": "Highest in S-ESSBR12/ENR18",
+          "comparison_zh": "S-ESSBR12/ENR18最高",
+          "evidence_ids": [
+            "M02",
+            "M07"
+          ],
+          "metric_en": "Reinforcing Index (RI)",
+          "metric_zh": "增强指数 (RI)",
+          "sample": "S-ESSBR12/ENR系列",
+          "unit": "-",
+          "value": "-"
+        },
+        {
+          "comparison_en": "Value not provided; proximity to M300 causes large standard deviation",
+          "comparison_zh": "未提供具体数值，因接近M300导致标准差大",
+          "evidence_ids": [
+            "M02"
+          ],
+          "metric_en": "Elongation at break",
+          "metric_zh": "断裂伸长率",
+          "sample": "S-Si75-SSBR/NR / S-ESSBR12/ENR24",
+          "unit": "%",
+          "value": "-"
+        },
+        {
+          "comparison_en": "Lowest in S-ESSBR12/ENR18; reduces by 23% compared to S-Si75-SSBR/NR",
+          "comparison_zh": "S-ESSBR12/ENR18最低，较S-Si75-SSBR/NR降低23%",
+          "evidence_ids": [
+            "M02",
+            "M04"
+          ],
+          "metric_en": "tan δ at 7% strain (rolling resistance proxy)",
+          "metric_zh": "7%应变下的tan δ值 (滚动阻力代理)",
+          "sample": "S-ESSBR12/ENR18 vs S-Si75-SSBR/NR",
+          "unit": "-",
+          "value": "-"
+        },
+        {
+          "comparison_en": "Enhanced by 118% in S-ESSBR12/ENR18 compared to S-Si75-SSBR/NR",
+          "comparison_zh": "S-ESSBR12/ENR18较S-Si75-SSBR/NR提升118%",
+          "evidence_ids": [
+            "M05"
+          ],
+          "metric_en": "tan δ at 0 °C (wet-skid resistance proxy)",
+          "metric_zh": "0 °C tan δ值 (湿滑性能代理)",
+          "sample": "S-ESSBR12/ENR18 vs S-Si75-SSBR/NR",
+          "unit": "-",
+          "value": "-"
+        }
+      ],
+      "summary_en": "Static mechanical and dynamic thermo-mechanical properties of silica-reinforced nanocomposites based on epoxidized solution-polymerized styrene butadiene rubber and epoxidized natural rubber are strongly governed by filler dispersion and interfacial interactions. Increasing ENR epoxidation degree shifts silica phase-selective distribution from the ESSBR to ENR phase, with converging Tg values indicating improved compatibility. S-ESSBR12/ENR18 exhibits optimal filler-rubber interaction, peak modulus and reinforcing index, and demonstrates the best balance when evaluated as a proxy for rolling resistance and wet-skid performance.",
+      "summary_zh": "基于环氧化溶聚丁苯橡胶与环氧化天然橡胶的纳米复合材料静态力学与动态热机械性能显著受填料分散状态及界面相互作用调控。随着ENR环氧度增加，二氧化硅相选择性分布由ESSBR相向ENR相转移，两相Tg趋近表明相容性改善。S-ESSBR12/ENR18表现出最优的填料-橡胶相互作用、最高的模量与增强指数，并作为滚动阻力与湿滑性能的代理指标显示出最佳平衡。"
+    },
+    "nmr": {
+      "interpretations": [
+        {
+          "evidence_ids": [
+            "N01",
+            "N06"
+          ],
+          "text_en": "Quantitative integration of peak areas in specific chemical shift regions, combined with preset equations, accurately derives the epoxidation degree of ENR, verifying the reaction extent.",
+          "text_zh": "通过定量积分特定化学位移区域的峰面积，结合预设方程可准确推导ENR的环氧度，验证了环氧化反应程度。"
+        }
+      ],
+      "limitations_en": [],
+      "limitations_zh": [],
+      "methods": [
+        {
+          "condition_en": "Bruker AV400 spectrometer",
+          "condition_zh": "Bruker AV400波谱仪",
+          "evidence_ids": [
+            "N04"
+          ],
+          "name_en": "Hydrogen Nuclear Magnetic Resonance (1H NMR)",
+          "name_zh": "氢核磁共振波谱 (1H NMR)"
+        }
+      ],
+      "results": [
+        {
+          "comparison_en": "Used in epoxidation degree calculation formula",
+          "comparison_zh": "用于环氧度计算公式",
+          "evidence_ids": [
+            "N01",
+            "N06"
+          ],
+          "metric_en": "Integrated area of epoxy groups (Aepoxy)",
+          "metric_zh": "环氧基团积分面积 (Aepoxy)",
+          "sample": "ENR",
+          "unit": "-",
+          "value": "-"
+        },
+        {
+          "comparison_en": "Used in epoxidation degree calculation formula",
+          "comparison_zh": "用于环氧度计算公式",
+          "evidence_ids": [
+            "N01"
+          ],
+          "metric_en": "Integrated areas of unsaturated 1,2-vinyl and 1,4-butadiene units",
+          "metric_zh": "不饱和1,2-乙烯基与1,4-丁二烯单元积分面积",
+          "sample": "ENR",
+          "unit": "-",
+          "value": "A(1,2) / A(1,4)"
+        },
+        {
+          "comparison_en": "Substitute parameter used for epoxidation degree calculation",
+          "comparison_zh": "替代参数用于环氧度计算",
+          "evidence_ids": [
+            "N06"
+          ],
+          "metric_en": "Integrated area of double bonds (Adouble bond)",
+          "metric_zh": "双键积分面积 (Adouble bond)",
+          "sample": "ENR",
+          "unit": "-",
+          "value": "-"
+        }
+      ],
+      "summary_en": "1H NMR spectroscopy quantitatively integrates peak areas of epoxy groups, unsaturated 1,2-vinyl units, and 1,4-butadiene units to precisely calculate the epoxidation degree of ENR. This method provides direct chemical structural characterization for material formulation design.",
+      "summary_zh": "利用1H NMR光谱定量积分环氧基团、不饱和1,2-乙烯基单元及1,4-丁二烯单元的峰面积，用于精确计算ENR的环氧度。该方法为材料配方设计提供了直接的化学结构表征依据。"
+    },
+    "tem": {
+      "interpretations": [
+        {
+          "evidence_ids": [
+            "T03"
+          ],
+          "text_en": "Epoxy groups may undergo side reactions with accelerators, potentially reducing curing efficiency, which influences rheological torque responses.",
+          "text_zh": "环氧基团可能与促进剂发生副反应，从而降低硫化效率，这影响了流变扭矩响应。"
+        },
+        {
+          "evidence_ids": [
+            "T03"
+          ],
+          "text_en": "Minimum torque (ML) reflects filler-filler interaction strength; torque difference (ΔM) characterizes cross-linking extent influenced by filler dispersion, with trends highly consistent with direct TEM/AFM morphological observations.",
+          "text_zh": "最小扭矩(ML)反映填料-填料相互作用强度；扭矩差(ΔM)表征受填料分散影响的交联程度，两者趋势与TEM/AFM直接形貌观测高度吻合。"
+        }
+      ],
+      "limitations_en": [
+        "TEM provides only 2D projection morphology and does not directly yield nominal silica particle size data.",
+        "Rheological torque parameters (ML, ΔM) are indirect proxies for filler dispersion and cross-linking extent, requiring reliance on microscopy imaging for final morphological validation."
+      ],
+      "limitations_zh": [
+        "TEM仅提供二维投影形貌，不直接提供二氧化硅名义粒径数据。",
+        "流变扭矩参数(ML, ΔM)为填料分散与交联程度的间接代理指标，需依赖显微成像进行最终形态学验证。"
+      ],
+      "methods": [
+        {
+          "condition_en": "Tecnai G2 20 S-TWIN, 200 kV accelerating voltage, ultrathin sectioning of vulcanizates at −100 °C",
+          "condition_zh": "Tecnai G2 20 S-TWIN，加速电压200 kV，硫化物在−100 °C超薄切片制样",
+          "evidence_ids": [
+            "T04"
+          ],
+          "name_en": "Transmission Electron Microscopy (TEM)",
+          "name_zh": "透射电子显微镜 (TEM)"
+        }
+      ],
+      "results": [
+        {
+          "comparison_en": "Best dispersion in S-ESSBR12; other samples affected by phase-selective distribution",
+          "comparison_zh": "S-ESSBR12分散最佳；其他样品受相选择性分布影响",
+          "evidence_ids": [
+            "T01",
+            "T02"
+          ],
+          "metric_en": "Silica dispersion morphology observation",
+          "metric_zh": "二氧化硅分散形貌观察",
+          "sample": "S-ESSBR12 / S-ESSBR12/ENR6 / S-ESSBR12/ENR12 / S-ESSBR12/ENR18 / S-ESSBR12/ENR24 / S-Si75-SSBR/NR",
+          "unit": "-",
+          "value": "-"
+        },
+        {
+          "comparison_en": "Lower ML in S-ESSBR12/ENR compounds indicates weakened filler-filler interaction and improved dispersion",
+          "comparison_zh": "S-ESSBR12/ENR化合物ML较低，表明填料-填料相互作用减弱、分散改善",
+          "evidence_ids": [
+            "T03"
+          ],
+          "metric_en": "Minimum torque (ML)",
+          "metric_zh": "最小扭矩 (ML)",
+          "sample": "S-ESSBR12/ENR系列 vs S-Si75-SSBR/NR",
+          "unit": "-",
+          "value": "-"
+        },
+        {
+          "comparison_en": "Highest in S-Si75-SSBR/NR; decreases then increases in S-ESSBR12/ENR series",
+          "comparison_zh": "S-Si75-SSBR/NR最高；S-ESSBR12/ENR系列先降后升",
+          "evidence_ids": [
+            "T03"
+          ],
+          "metric_en": "Torque difference (ΔM)",
+          "metric_zh": "扭矩差 (ΔM)",
+          "sample": "S-ESSBR12/ENR系列 vs S-Si75-SSBR/NR",
+          "unit": "-",
+          "value": "-"
+        }
+      ],
+      "summary_en": "Transmission electron microscopy reveals silica dispersion morphology and phase-selective distribution characteristics in matrices with varying ENR epoxidation degrees. The dark phase represents silica particles, while the bright phase is the rubber matrix. S-ESSBR12 exhibits optimal dispersion due to a single rubber phase avoiding selective distribution. Rheological torque parameters (ML, ΔM) align with TEM morphological observations, indirectly confirming the link between filler dispersion and cross-linking extent.",
+      "summary_zh": "透射电镜观察揭示了二氧化硅在不同环氧度ENR基体中的分散形貌与相选择性分布特征。暗相代表二氧化硅颗粒，亮相为橡胶基体。S-ESSBR12因单一橡胶相避免了选择性分布而呈现最佳分散；流变扭矩参数（ML, ΔM）与TEM形貌观测结果一致，间接印证了填料分散与交联程度的关联。"
+    }
+  },
+  "received_at": "2026-07-28T08:05:47.707433+00:00",
+  "request_signature": "fe82bd5d46a1a8d6c844e1cf6a98be8c4ed91210a9acec17e56f01d29616ea9a",
+  "schema_version": 1
+}

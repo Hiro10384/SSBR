@@ -1,0 +1,243 @@
+[
+  {
+    "question": "Thesis-035 如何评价 ESSBR 作为无 VOC 大分子偶联剂的收益和局限？",
+    "answer": "## ESSBR 作为无 VOC 大分子偶联剂的收益与局限评价\n\n### 收益\n\n- 完全消除 VOC 排放：将 ESSBR 用作大分子偶联剂可完全消除挥发性有机化合物排放。\n- 综合性能优于传统硅烷偶联剂：与 TESPD 改性的二氧化硅/橡胶纳米复合材料相比具有更好的性能，拉伸强度最高达 22.8 MPa；有望取代含 VOC 排放的传统硅烷偶联剂 TESPD。\n- 改善湿滑与滚动阻力：有利于绿色轮胎胎面用 SiO2/SSBR/BR 纳米复合材料获得更好的抗湿滑性能和更低的滚动阻力；环氧化后 0°C 的 tanδ 值上升，抗湿滑性能随环氧化程度提高而增强。\n- 改善填料分散：环氧化后 Payne 效应（G′）明显减小，白炭黑通常不会出现聚集，填料聚集趋势明显减小。\n\n### 局限\n\n- 加工性变差：高环氧度的橡胶加工性变差，因此只能作为大分子偶联剂使用，不能作为基体胶。\n- 门尼粘度升高：门尼粘度随环氧化程度增加明显提升，混炼工艺难度增大。具体数据：SSBR2557 为 54.2，ESSBR 1% 为 54.7，3% 为 56.5，5% 为 58.8，7% 为 61.1",
+    "contexts": [
+      "【thesis::Thesis-035 | 环氧化溶聚丁苯橡胶/纳米填料复合材料的制备及性能研究】\n[SYS-02:二氧化硅/ESSBR/SSBR/BR 纳米复合材料] - **改性/官能化路线**:用 ESSBR 部分取代 SSBR,利用环氧基团与硅羟基反应 / SYS-02:二氧化硅/ESSBR/SSBR/BR 纳米复合材料 | 拉伸强度 | 不同复合材料样品 | 最高达到 22.8 MPa (样品 g) | 与 TESPD 改性的二氧化硅/橡胶纳米复合材料相比,具有更好的性能 | PDF p.98,L1,reported | / - **潜在代价**:高环氧度橡胶加工性变差,门尼粘度升高,混炼工艺难度增大 | [应用价值与限制] 高环氧度的橡胶加工性变差,所以作为大分子偶联剂使用,不能作为基体胶\n制备具有不同环氧度的环氧化溶聚丁苯橡胶(ESSBR),将其用作大分子偶联剂以完全消除挥发性有机化合物(VOC)排放。\nSYS-01:环氧化溶聚丁苯橡胶(ESSBR)制备 | 0°C tanδ | 不同环氧度 | 环氧化后 0°C的 tanδ值上升 | 抗湿滑性能随着环氧化程度的提高而增强 | PDF p.73,L2,reported | | | 门尼粘度 | 不同环氧度 | SSBR2557 为 54.2,ESSBR 1% 为 54.7,3% 为 56.5,5% 为 58.8,7% 为 61.1,随环氧化程度增加明显提升 | 环氧化后门尼粘度升高 | PDF p.70,L1,reported | | | Payne 效应 (G') | 环氧化后 | G′明显减小 | 白炭黑在环氧化溶聚丁苯橡胶中通常不会出现聚集的情况,填料聚集趋势明显减小 | PDF p.70,L2,reported |\nESSBR 作为高分子偶联剂,有利于绿色轮胎胎面用 SiO2/SSBR/BR 纳米复合材料获得更好的抗湿滑性能和更低的滚动阻力,且无 VOCs 排放,有望取代传统含有 VOCs 排放的硅烷偶联剂 TESPD。\n[SYS-01:环氧化溶聚丁苯橡胶(ESSBR)制备] - **表征方法**:傅里叶变换红外光谱(FTIR),核磁共振(NMR),门尼粘度测试,动态力学分析(DMA)"
+    ],
+    "ground_truth": "ESSBR 的环氧基与白炭黑硅羟基发生开环反应且不产生 VOC，可作为大分子偶联剂部分取代 SSBR，并有望替代传统 TESPD。相关 SiO2/ESSBR/SSBR/BR 复合材料拉伸强度最高达到 22.8 MPa，兼具良好抗湿滑和低滚阻；但环氧度升高会使门尼黏度从基胶 54.2 持续上升，因此高环氧度 ESSBR 加工性较差，只适合作为偶联剂而非基体胶。",
+    "ground_truth_context": [
+      "Thesis-035：ESSBR 环氧基与白炭黑硅羟基开环反应，制造过程没有 VOC 排放，可作为大分子偶联剂替代 TESPD。",
+      "SiO2/ESSBR/SSBR/BR 复合材料的拉伸强度最高达到 22.8 MPa，并具有良好抗湿滑和低滚阻性能。",
+      "门尼黏度随环氧度由 SSBR2557 的 54.2 上升至 ESSBR 7% 的 61.1；高环氧度材料只适合作为偶联剂，不能作为基体胶。"
+    ],
+    "expected_samples": [
+      "thesis::Thesis-035"
+    ],
+    "expected_sources": [
+      "thesis"
+    ],
+    "category": "thesis_pure",
+    "difficulty": "medium",
+    "retrieved_samples": [
+      "thesis::Thesis-035",
+      "thesis::Thesis-035",
+      "thesis::Thesis-035"
+    ],
+    "retrieved_sources": [
+      "thesis"
+    ],
+    "response_time_ms": 9495,
+    "sample_count": 3,
+    "mode": "current",
+    "case_id": "CUR-004",
+    "language": "zh",
+    "task_type": "answer",
+    "context_provenance": "generation_evidence_packets",
+    "post_generation_validation": {
+      "valid": true,
+      "unsupported_numbers": [],
+      "packet_count": 1,
+      "claim_grounding": {
+        "valid": true,
+        "claim_count": 6,
+        "cited_claim_count": 6,
+        "citation_coverage": 1.0,
+        "valid_evidence_ids": [
+          "ev-summary-db276fc4b3e7"
+        ],
+        "used_evidence_ids": [
+          "ev-summary-db276fc4b3e7"
+        ],
+        "invalid_citations": [],
+        "uncited_claims": [],
+        "numeric_validation": {
+          "valid": true,
+          "unsupported_numbers": [],
+          "packet_count": 1
+        }
+      },
+      "initial_claim_grounding": {
+        "valid": true,
+        "claim_count": 6,
+        "cited_claim_count": 6,
+        "citation_coverage": 1.0,
+        "valid_evidence_ids": [
+          "ev-summary-db276fc4b3e7"
+        ],
+        "used_evidence_ids": [
+          "ev-summary-db276fc4b3e7"
+        ],
+        "invalid_citations": [],
+        "uncited_claims": [],
+        "numeric_validation": {
+          "valid": true,
+          "unsupported_numbers": [],
+          "packet_count": 1
+        }
+      },
+      "grounding_repair_attempted": false,
+      "rag_v2_sufficiency": {
+        "status": "sufficient",
+        "missing_requirements": [],
+        "allowed_answer_modes": [
+          "evidence-bound answer"
+        ],
+        "blocked_claim_types": [],
+        "rationale": "All hard evidence requirements for this query plan are satisfied.",
+        "coverage": {},
+        "formula_decision_coverage": {},
+        "output_mode": "strict",
+        "scoped_conflicts": [],
+        "warnings": []
+      }
+    }
+  },
+  {
+    "question": "Patent-002 的 ESSBR 制备证据与 Thesis-035 的复合材料应用证据如何互补？",
+    "answer": "## 证据约束回答\n\n- [SYS-02:二氧化硅/ESSBR/SSBR/BR 纳米复合材料] - 改性/官能化路线:用 ESSBR 部分取代 SSBR,利用环氧基团与硅羟基反应 / SYS-02:二氧化硅/ESSBR/SSBR/BR 纳米复合材料 | 0 ℃ tanδ | 轮胎胎面应用条件 | 抗湿滑性能优秀 | 有利于绿色轮胎胎面用 SiO2/SSBR/BR 纳米复合材料获得更好的抗湿滑性能 | PDF p.110,中（经整理或换算）,reported | | | 拉伸强度 | 不同复合材料样品 | 最高达到 22.8 MPa (样品 g) | 与 TESPD 改性的二氧化硅... 化溶聚丁苯橡胶(ESSBR)制备] - 研究目的:制备一系列不同环氧度的环氧化溶聚丁苯橡胶,探究反应条件及分子结构对反应的影响。\n- 环氧化溶聚丁苯橡胶、环氧度、过氧甲酸、原位环氧化、白炭黑相容性、绿色轮胎 / 实施例1中,使用甲苯溶剂、50°C反应2小时制得的环氧化溶聚丁苯橡胶干燥后测得环氧度为32.68% [PDF p.4]。\n- [权利要求 1: 环氧化溶聚丁苯橡胶的制备方法] - 在装有搅拌器、回流冷凝器、温度计和恒压滴液漏斗的容器中,加入配方量的溶聚丁苯橡胶、环戊烷或甲苯,室温下搅拌,待溶聚丁苯橡胶完全溶解后加热到反应温度[PDF p.2] - 加入配方量的甲酸,按1ml/min的速率滴加配方量的过氧化氢,控制反应温度[PDF p.2] - 待反应结束后,用蒸馏水将环氧化溶聚丁苯橡胶洗至中性[PDF p.3] - 环戊烷为溶剂时,70°C下蒸去环戊烷\n- / 实施例2中,使用环戊烷溶剂、40°C反应2小时制得的环氧化溶聚丁苯橡胶干燥后测得环氧度为14.73% [PDF p.4]。\n- / 实施例3中,使用环戊烷溶剂、40°C反应2小时且甲酸与过氧化氢用量较低时,制得的环氧化溶聚丁苯橡胶干燥后测得环氧度为6.87% [PDF p.4]。\n- SYS-01:环氧化溶聚丁苯橡胶(ESSBR)制备 | 0 ℃ tanδ | 不同环氧度 | 环氧化后 0°C的 tanδ值上升 | 抗湿滑性能随着环氧化程度的提高而增强 | PDF p.73,中（经整理或换算）,reported | | | 门尼粘度 | 不同环氧度 | SSBR2557 为 54.2,ESSBR 1% 为 54.7,3% 为 56.5,5% 为 58.8,7% 为 61.1,随环氧化程度增加明显提升 | 环氧化后门尼粘度升高 | PDF p.70,高（直接报告）,reported\n- 本发明制备的环氧化溶聚丁苯橡胶通过引入环氧基团增加分子链极性,增强与填料之间的相互作用力,提高橡胶基体与补强剂(如白炭黑)的相容性,可用于制备具有低滚动阻力、高抗湿滑性及优良耐磨性能的高性能绿色轮胎 [PDF p.1][PDF p.3]。\n- ## 保护范围边界与局限",
+    "contexts": [
+      "【thesis::Thesis-035 | 环氧化溶聚丁苯橡胶/纳米填料复合材料的制备及性能研究】\n[SYS-02:二氧化硅/ESSBR/SSBR/BR 纳米复合材料] - **改性/官能化路线**:用 ESSBR 部分取代 SSBR,利用环氧基团与硅羟基反应 / SYS-02:二氧化硅/ESSBR/SSBR/BR 纳米复合材料 | 0°C tanδ | 轮胎胎面应用条件 | 抗湿滑性能优秀 | 有利于绿色轮胎胎面用 SiO2/SSBR/BR 纳米复合材料获得更好的抗湿滑性能 | PDF p.110,L2,reported | | | 拉伸强度 | 不同复合材料样品 | 最高达到 22.8 MPa (样品 g) | 与 TESPD 改性的二氧化硅 … 化溶聚丁苯橡胶(ESSBR)制备] - **研究目的**:制备一系列不同环氧度的环氧化溶聚丁苯橡胶,探究反应条件及分子结构对反应的影响。 / [SYS-01:环氧化溶聚丁苯橡胶(ESSBR)制备] - **变量与对照**:环氧度(1%, 3%, 5%, 7% 等),反应时间,温度\n[SYS-01:环氧化溶聚丁苯橡胶(ESSBR)制备] - **表征方法**:傅里叶变换红外光谱(FTIR),核磁共振(NMR),门尼粘度测试,动态力学分析(DMA)\nSYS-01:环氧化溶聚丁苯橡胶(ESSBR)制备 | 0°C tanδ | 不同环氧度 | 环氧化后 0°C的 tanδ值上升 | 抗湿滑性能随着环氧化程度的提高而增强 | PDF p.73,L2,reported | | | 门尼粘度 | 不同环氧度 | SSBR2557 为 54.2,ESSBR 1% 为 54.7,3% 为 56.5,5% 为 58.8,7% 为 61.1,随环氧化程度增加明显提升 | 环氧化后门尼粘度升高 | PDF p.70,L1,reported |\n[构效关系与机理] ESSBR 与 SSBR/BR 基体具有良好的相容性,可以与橡胶基体交联,可以有效形成 SiO2-ESSBR-橡胶基体化学键(PDF p.110,L4,reported)",
+      "【patent::Patent-002 | 环氧化溶聚丁苯橡胶的制备方法】\n环氧化溶聚丁苯橡胶、环氧度、过氧甲酸、原位环氧化、白炭黑相容性、绿色轮胎 / 实施例1中,使用甲苯溶剂、50°C反应2小时制得的环氧化溶聚丁苯橡胶干燥后测得环氧度为32.68% [PDF p.4]。 / 实施例2中,使用环戊烷溶剂、40°C反应2小时制得的环氧化溶聚丁苯橡胶干燥后测得环氧度为14.73% [PDF p.4]。 / 实施例3中,使用环戊烷溶剂、40°C反应2小时且甲酸与过氧化氢用量较低时,制得的环氧化溶聚丁苯橡胶干燥后测得环氧度为6.87% [PDF p.4]。\n[权利要求 1: 环氧化溶聚丁苯橡胶的制备方法] - 在装有搅拌器、回流冷凝器、温度计和恒压滴液漏斗的容器中,加入配方量的溶聚丁苯橡胶、环戊烷或甲苯,室温下搅拌,待溶聚丁苯橡胶完全溶解后加热到反应温度[PDF p.2] - 加入配方量的甲酸,按1ml/min的速率滴加配方量的过氧化氢,控制反应温度[PDF p.2] - 待反应结束后,用蒸馏水将环氧化溶聚丁苯橡胶洗至中性[PDF p.3] - 环戊烷为溶剂时,70°C下蒸去环戊烷;\n本发明制备的环氧化溶聚丁苯橡胶通过引入环氧基团增加分子链极性,增强与填料之间的相互作用力,提高橡胶基体与补强剂(如白炭黑)的相容性,可用于制备具有低滚动阻力、高抗湿滑性及优良耐磨性能的高性能绿色轮胎 [PDF p.1][PDF p.3]。\n## 保护范围边界与局限\n[实施例1] 将6.034g SSBR和85.0ml甲苯加入500ml容器中,室温搅拌溶解后加热至50°C,加入3.21ml甲酸,按1ml/min速率滴加7.64ml过氧化氢,在50°C下反应2小时;\n- 在装有搅拌器、回流冷凝器、温度计和恒压滴液漏斗的容器中,加入配方量的溶聚丁苯橡胶、环戊烷或甲苯,室温下搅拌,待溶聚丁苯橡胶完全溶解后加热到反应温度[PDF p.2] - 加入配方量的甲酸,按1ml/min的速率滴加配方量的过氧化氢,控制反应温度[PDF p.2] - 待反应结束后,用蒸馏水将环氧化溶聚丁苯橡胶洗至中性[PDF p.3] - 环戊烷为溶剂时,70°C下蒸去环戊烷;\n[实施例2] 将120.0g SSBR和1440ml环戊烷加入2000ml容器中,室温搅拌溶解后加热至40°C,加入63.8ml甲酸,按3ml/min速率滴加76.0ml过氧化氢,在40°C下反应2小时;"
+    ],
+    "ground_truth": "Patent-002 用 H2O2/甲酸原位生成过氧甲酸，对 SSBR 双键进行环氧化；其实施例在 40–50°C 反应 2 h，得到 6.87%、14.73% 和 32.68% 等环氧度，证明可调的制备路线。Thesis-035 进一步把 ESSBR 用作无 VOC 大分子偶联剂，报告白炭黑复合材料拉伸强度最高 22.8 MPa，并指出高环氧度会提高门尼黏度、只宜作为偶联剂。专利回答“如何制备”，论文回答“如何应用及其性能边界”。",
+    "ground_truth_context": [
+      "Patent-002：H2O2 与甲酸原位生成过氧甲酸，在 40–50°C 对 SSBR 反应 2 h。",
+      "Patent-002 实施例报告环氧度 6.87%、14.73% 和 32.68%，表明环氧程度可调。",
+      "Thesis-035：ESSBR 作为无 VOC 大分子偶联剂，复合材料拉伸强度最高 22.8 MPa；高环氧度会提高门尼黏度且不宜作基体胶。"
+    ],
+    "expected_samples": [
+      "thesis::Thesis-035",
+      "patent::Patent-002"
+    ],
+    "expected_sources": [
+      "thesis",
+      "patent"
+    ],
+    "category": "thesis_patent",
+    "difficulty": "hard",
+    "retrieved_samples": [
+      "thesis::Thesis-035",
+      "thesis::Thesis-035",
+      "thesis::Thesis-035",
+      "thesis::Thesis-035",
+      "patent::Patent-002"
+    ],
+    "retrieved_sources": [
+      "thesis",
+      "patent"
+    ],
+    "response_time_ms": 42312,
+    "sample_count": 5,
+    "mode": "current",
+    "case_id": "CUR-009",
+    "language": "zh",
+    "task_type": "synthesize",
+    "context_provenance": "generation_evidence_packets",
+    "post_generation_validation": {
+      "valid": true,
+      "unsupported_numbers": [],
+      "packet_count": 2,
+      "claim_grounding": {
+        "valid": true,
+        "claim_count": 8,
+        "cited_claim_count": 8,
+        "citation_coverage": 1.0,
+        "valid_evidence_ids": [
+          "ev-summary-220ef01c2765",
+          "ev-summary-c7fc2d49976a"
+        ],
+        "used_evidence_ids": [
+          "ev-summary-c7fc2d49976a",
+          "ev-summary-220ef01c2765"
+        ],
+        "invalid_citations": [],
+        "uncited_claims": [],
+        "numeric_validation": {
+          "valid": true,
+          "unsupported_numbers": [],
+          "packet_count": 2
+        },
+        "used_evidence_excerpt_fallback": true
+      },
+      "grounding_repair_attempted": true,
+      "used_evidence_bounded_fallback": false
+    }
+  },
+  {
+    "question": "综合 Journal-071、Thesis-038 和 Patent-001 的证据，说明氨基官能化、硅氧烷添加剂和卤代硅烷端封路线改善 SSBR/白炭黑界面的机理与量化效果。",
+    "answer": "## 直接回答\n\n三份文献分别证实了三条不同的界面改善路线：氨基官能化依靠氢键作用、硅氧烷添加剂依靠与白炭黑表面硅羟基的化学反应、卤代硅烷端封依靠分子末端与填料的牢固键接，均能改善白炭黑分散性并带来抗湿滑性、滚动阻力或力学性能的量化提升。\n\n## 逐来源证据\n\n### Journal-071（氨基官能化路线）\n\n通过活性阴离子聚合将含氨基的 1,1-二苯基乙烯（DPE）衍生物引入 SSBR 链中或链端，利用氨基与白炭黑表面羟基的氢键作用显著改善白炭黑分散并提升轮胎胎面胶的综合性能。量化效果：F-SSBR 复合材料在 60°C 下的 tan δ 降低，表明滚动阻力减小；α-SSBR 在 0°C 下 tan δ 较高，抗湿滑性更好；F-SSBR/白炭黑复合材料的拉伸强度、断裂伸长率和撕裂强度均优于原始 SSBR，硬度更低、弹性更好。值得注意的是，α,ω-SSBR 表现出最高的 Payne 效应，文献将其归因于强界面作用形成的更强填料网络，而非分散不良。\n\n### （硅氧烷添加剂路线）\n\n阐明了硅氧烷基团与白炭黑表面硅羟基反应改善分散性及动态力学性能的机理。在硅氧烷化聚丁二烯（TMPB）改性 SSBR 体系中，TMPB 接枝率设 2.5%、3.8%、5.4%、7.5% 四档，其中添加 2 份 TMPB1 时拉伸强度从 13.0 MPa 提升至 16.7 MPa，且白炭黑分散性、动态力学性能、耐磨性能最佳。在硅氧烷化聚硅氧烷（VTPH）体系中，V4 组 0°C tan δ 为 0.877（优于 V5 组的 0.850），V5 组 60°C tan δ 为 0.097（高于 V4 组的 0.079），V4 组阿克隆磨耗体积 0.511 cm³，较 V0 下降 37%；硅氧烷化聚氟硅氧烷（VTFS）体系中 F4 组磨耗体积 0.431 cm³，较 F0 下降 47%[ev-summary-95c99dc",
+    "contexts": [
+      "【thesis::Thesis-038 | 硅氧烷官能化聚合物的制备及其改性白炭黑补强 SSBR 性能的研究】\n[SYS-01:硅氧烷化聚丁二烯 (TMPB) 改性 SSBR 体系] - **变量与对照**:TMPB 接枝率 (2.5%, 3.8%, 5.4%, 7.5%) / [SYS-01:硅氧烷化聚丁二烯 (TMPB) 改性 SSBR 体系] - **表征方法**:FT-IR, 1H NMR 表征,门尼粘度,硫化特性,机械力学性能,Payne 效应,动态力学性能,阿克隆磨耗测试 / SYS-01:硅氧烷化聚丁二烯 (TMPB) 改性 SSBR 体系 | 硅氧烷接枝率 | 四种 TMPB 聚合物 | 分别为 2.5%、3.8%、5.4%、7.5% | - … 白炭黑分散性、动态力学性能、耐磨性能最佳 | 优于其他接枝率 | PDF p.3,L1,reported | | | 拉伸强度 | 添加 2 份 TMPB1 | 从 13.0 MPa 提升到 16.7 MPa | 机械性能显著提升 | PDF p.45,L2,reported |\nSYS-02:硅氧烷化聚硅氧烷 (VTPH) 改性 SSBR 体系 | tanδ (0°C) | V4 组 | 0.877 | V4 > V5 (0.850) | PDF p.57,L3,reported | | | tanδ (60°C) | V5 组 | 0.097 | V5 > V4 (0.079) | PDF p.57,L3,reported | | | 阿克隆磨耗体积 | V4 组 (VTPH1) | 0.511 cm3 | 对比 V0 下降 37% | PDF p.57,L2,reported |\nSYS-03:硅氧烷化聚氟硅氧烷 (VTFS) 改性 SSBR 体系 | 阿克隆磨耗体积 | F4 组 (VTFS3) | 0.431 cm3 | 对比 F0 下降 47% | PDF p.71,L2,reported |\n阐明了硅氧烷基团与白炭黑表面硅羟基反应改善分散性及动态力学性能的机理(PDF p.18,L2,reported)",
+      "【journal::Journal-071 | 通过引入氨基官能团改善溶聚丁苯橡胶中白炭黑的分散性】\n通过活性阴离子聚合将含氨基的1,1-二苯基乙烯(DPE)衍生物引入SSBR链中或链端,利用氨基与白炭黑表面羟基的氢键作用显著改善白炭黑分散并提升轮胎胎面胶的综合性能 / [5.] F-SSBR复合材料在60°C下的tan δ降低,表明滚动阻力减小 / [5.] α-SSBR在0°C下tan δ较高,抗湿滑性更好\n[4.] F-SSBR/白炭黑复合材料的拉伸强度、断裂伸长率和撕裂强度均优于原始SSBR,硬度更低,弹性更好。\n[3.] α,ω-SSBR表现出最高的Payne效应,归因于强界面作用形成的更强填料网络,而非分散不良。\n[3.] Payne效应增强 评价:良好",
+      "【patent::Patent-001 | 端基官能化溶聚丁苯橡胶填充白炭黑复合材料的制备方法】\n[权利要求 1: 一种端基官能化溶聚丁苯橡胶填充白炭黑复合材料的制备方法] - 在氮气保护下加入溶剂环己烷、质量比为1:3~4的苯乙烯和丁二烯的混合物、双锂引发剂的四氢呋喃溶液,50°C反应3小时后,然后升温到65~75°C,加入卤代硅烷偶联剂进行封端反应,反应0.5~2小时后出料得到端基官能化溶聚丁苯橡胶液 - 所述的卤代硅烷偶联剂与双锂引发剂的摩尔比为0.5~5:1 - 将质量为上述端基官能化溶聚丁苯橡胶液中的端基官能化溶聚丁苯橡胶的3~10wt%的纳米白炭黑粉体与环己烷溶剂混合,充分搅拌,加入到步骤(1)中得到的端基官能化溶聚丁苯橡胶液中 - 在搅拌的作用下,70~100°C加热回流反应2~5个小时 - 之后脱除环己烷,再于60~120°C下反应0.5~6个小时,干燥得到端基官能化溶聚丁苯橡胶填充白炭黑复合材料 [PDF p.2]\n实施例1中白炭黑/端基官能化SSBR-1硫化胶的0°C tanδ为0.417,高于非官能化对照样的0.269,表明抗湿滑性提高[PDF p.8]。\n实施例1中白炭黑/端基官能化SSBR-1硫化胶的60°C tanδ为0.069,低于非官能化对照样的0.076,表明滚动阻力降低[PDF p.8]。\n然后将占橡胶质量3~10wt%的纳米白炭黑粉体与环己烷混合后加入胶液中,在70~100°C加热回流反应2~5小时,脱除溶剂后于60~120°C再反应0.5~6小时并干燥,使分子末端与填料牢固键接[PDF p.1][PDF p.2][PDF p.5]。\n- **Payne效应(ΔG'):** 实施例4的G'-ε%曲线显示白炭黑/端基官能化SSBR-4的Payne效应低于非官能化SSBR-4,表明填料分散性更好且填料-聚合物相互作用更强[PDF p.12][PDF p.14]。\n实施例2中白炭黑/端基官能化SSBR-2硫化胶的拉伸强度为17.6 MPa,高于非官能化对照样的14.3 MPa[PDF p.9]。\n实施例3中白炭黑/端基官能化SSBR-3的结合胶含量为59.52%,高于非官能化对照样的14.69%,表明填料-聚合物相互作用增强[PDF p.10]。\n- **拉伸强度:** 17.6 MPa."
+    ],
+    "ground_truth": "期刊路线中，氨基与硅羟基形成氢键，使白炭黑聚集体由约 200 nm 降至 90–125 nm。学位论文路线用 TMPB、VTPH、VTFS 的甲氧基改善界面：TMPB 接枝率 3.8% 时综合性能最佳，VTPH1 的 0°C/60°C tan δ 为 0.877/0.079，VTFS3 磨耗体积 0.431 cm3、较对照下降 47%。专利路线用卤代硅烷端封后与 3–10 wt% 纳米白炭黑定向反应；实施例 1 的 0°C/60°C tan δ 为 0.417/0.069。三类证据分别强调氢键锚定、甲氧基硅氧烷添加和共价端封工艺，均通过增强橡胶–填料作用、抑制填料聚集改善动态性能。",
+    "ground_truth_context": [
+      "Journal-071：氨基与白炭黑表面羟基氢键作用，使聚集体由约 200 nm 降至 90–125 nm。",
+      "Thesis-038：TMPB 接枝率 3.8% 时综合性能最佳；VTPH1 的 tan δ@0°C=0.877、tan δ@60°C=0.079；VTFS3 磨耗体积 0.431 cm3，较对照下降 47%。",
+      "Patent-001：卤代硅烷端封 SSBR 与 3–10 wt% 纳米白炭黑定向反应；实施例 1 的 tan δ@0°C=0.417、tan δ@60°C=0.069。"
+    ],
+    "expected_samples": [
+      "journal::Journal-071",
+      "thesis::Thesis-038",
+      "patent::Patent-001"
+    ],
+    "expected_sources": [
+      "journal",
+      "thesis",
+      "patent"
+    ],
+    "category": "three_library",
+    "difficulty": "hard",
+    "retrieved_samples": [
+      "thesis::Thesis-038",
+      "journal::Journal-071",
+      "journal::Journal-071",
+      "thesis::Thesis-038",
+      "patent::Patent-001"
+    ],
+    "retrieved_sources": [
+      "thesis",
+      "journal",
+      "patent"
+    ],
+    "response_time_ms": 38069,
+    "sample_count": 5,
+    "mode": "current",
+    "case_id": "CUR-010",
+    "language": "zh",
+    "task_type": "synthesize",
+    "context_provenance": "generation_evidence_packets",
+    "post_generation_validation": {
+      "valid": true,
+      "unsupported_numbers": [],
+      "packet_count": 3,
+      "claim_grounding": {
+        "valid": true,
+        "claim_count": 3,
+        "cited_claim_count": 3,
+        "citation_coverage": 1.0,
+        "valid_evidence_ids": [
+          "ev-summary-215eff8f612c",
+          "ev-summary-5b571f93ddfa",
+          "ev-summary-95c99dcf0bd9"
+        ],
+        "used_evidence_ids": [
+          "ev-summary-215eff8f612c",
+          "ev-summary-95c99dcf0bd9",
+          "ev-summary-5b571f93ddfa"
+        ],
+        "invalid_citations": [],
+        "uncited_claims": [],
+        "numeric_validation": {
+          "valid": true,
+          "unsupported_numbers": [],
+          "packet_count": 3
+        }
+      },
+      "grounding_repair_attempted": false,
+      "used_evidence_bounded_fallback": false
+    }
+  }
+]

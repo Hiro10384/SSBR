@@ -1,0 +1,6 @@
+﻿metric,V47-DeepSeek-Judge,V48-Qwen-Judge,delta
+Faithfulness,0.960,0.987,+0.027
+Answer Relevancy,0.957,0.850,-0.107
+Context Precision,1.000,1.000,+0.000
+Context Recall,0.917,0.808,-0.108
+Answer Correctness,0.859,0.813,-0.046

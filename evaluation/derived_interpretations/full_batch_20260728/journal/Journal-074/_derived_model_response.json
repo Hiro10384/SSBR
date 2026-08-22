@@ -1,0 +1,326 @@
+{
+  "input_signature": "3be1fa488fa89d7194849658217e65c576ec86fea0039322d14722bdbf8646ff",
+  "model": "qwen3.7-flash-2026-07-15",
+  "payload": {
+    "dsc": {
+      "interpretations": [
+        {
+          "evidence_ids": [
+            "D04",
+            "D08"
+          ],
+          "text_en": "Increasing Tg is attributed to increasing polarity caused by introduction of epoxy groups.",
+          "text_zh": "Tg升高归因于环氧基团引入导致的分子链极性增加。"
+        }
+      ],
+      "limitations_en": [
+        "Extracted text does not list absolute Tg temperature values measured by DSC, describing only the trend and linear association."
+      ],
+      "limitations_zh": [
+        "提取文本未列出DSC测得的绝对Tg温度数值，仅描述变化趋势与线性关联。"
+      ],
+      "methods": [
+        {
+          "condition_en": "Q214 calorimeter, NETZSCH Co., heated from ×40 to 60°C with heating rate of 10 K/min",
+          "condition_zh": "Q214 calorimeter, NETZSCH Co.，温度从×40升至60°C，升温速率10 K/min",
+          "evidence_ids": [
+            "D01",
+            "D02",
+            "D07"
+          ],
+          "name_en": "Differential scanning calorimeter (DSC)",
+          "name_zh": "差示扫描量热法（DSC）"
+        }
+      ],
+      "results": [
+        {
+          "comparison_en": "As epoxy degree increases from 0% to 10.09%, Tg gradually increases",
+          "comparison_zh": "环氧度从0%增至10.09%时，Tg逐渐升高",
+          "evidence_ids": [
+            "D04",
+            "D08",
+            "D09"
+          ],
+          "metric_en": "Trend of Tg with reaction time and epoxy degree",
+          "metric_zh": "Tg随反应时间与环氧度的变化趋势",
+          "sample": "ESSBR",
+          "unit": "-",
+          "value": "-"
+        },
+        {
+          "comparison_en": "Linear relationship",
+          "comparison_zh": "呈线性关系",
+          "evidence_ids": [
+            "D03",
+            "D04"
+          ],
+          "metric_en": "Mathematical relationship between Tg and epoxy degree",
+          "metric_zh": "Tg与环氧度的数学关系",
+          "sample": "ESSBR",
+          "unit": "-",
+          "value": "-"
+        },
+        {
+          "comparison_en": "Tg calculated from annealing in molecular dynamics is consistent with experimental value",
+          "comparison_zh": "分子动力学退火计算的Tg与实验值一致",
+          "evidence_ids": [
+            "D04"
+          ],
+          "metric_en": "Consistency between simulated and experimental Tg",
+          "metric_zh": "模拟Tg与实验值一致性",
+          "sample": "ESSBR",
+          "unit": "-",
+          "value": "-"
+        }
+      ],
+      "summary_en": "Differential scanning calorimetry (DSC) was used to measure the glass transition temperature (Tg) of epoxidized SSBR, analyzing its quantitative relationship with epoxy degree and the impact of increased polarity on chain segment mobility.",
+      "summary_zh": "采用DSC测定环氧化SSBR的玻璃化转变温度（Tg），分析其与环氧度的定量关系及极性变化对链段运动的影响。"
+    },
+    "mechanical": {
+      "interpretations": [
+        {
+          "evidence_ids": [
+            "M04",
+            "M07",
+            "M10"
+          ],
+          "text_en": "Presence of epoxy groups and silane coupling agents promotes dispersion of SiO2 and GO, preventing agglomeration.",
+          "text_zh": "环氧基团与硅烷偶联剂的存在促进了SiO2和GO的分散，抑制团聚。"
+        },
+        {
+          "evidence_ids": [
+            "M04",
+            "M07"
+          ],
+          "text_en": "During vulcanization, disulfide bond in TESPT breaks and forms a cross-linking system with rubber chains, physically separating GO sheets and preventing SiO2 agglomeration.",
+          "text_zh": "硫化过程中TESPT的二硫键断裂，与橡胶链形成交联网络，物理分离GO片层并阻止SiO2团聚。"
+        },
+        {
+          "evidence_ids": [
+            "M11"
+          ],
+          "text_en": "Molecular simulation has potential as a powerful tool to gain insight into the mechanism of dynamic mechanical properties of filler-reinforced polymers.",
+          "text_zh": "分子模拟可作为洞察填料增强聚合物动态力学性能机制的有力工具。"
+        }
+      ],
+      "limitations_en": [
+        "Extracted evidence does not provide specific numerical values for tensile strength, Young's modulus, or elongation at break, relying solely on relative trends and simulation proxies, which limits direct quantitative comparison."
+      ],
+      "limitations_zh": [
+        "提取证据中未提供拉伸强度、杨氏模量和断裂伸长率的具体数值，仅包含相对趋势与模拟代理指标，限制直接定量对比。"
+      ],
+      "methods": [
+        {
+          "condition_en": "Tensile mode, strain amplitude 0.1%, frequency 10 Hz, temperature raised from ×80 to 80°C",
+          "condition_zh": "拉伸模式，应变振幅0.1%，频率10 Hz，温度从×80升至80°C",
+          "evidence_ids": [
+            "M01"
+          ],
+          "name_en": "Dynamic thermomechanical analyzer (DMTA)",
+          "name_zh": "动态热机械分析（DMTA）"
+        },
+        {
+          "condition_en": "CMT4104, speed 500 mm/min, each sample tested five times and averaged",
+          "condition_zh": "CMT4104，速度500 mm/min，每组样品测试5次取平均",
+          "evidence_ids": [
+            "M01",
+            "M12"
+          ],
+          "name_en": "Electric tensile testing machine",
+          "name_zh": "电子拉力试验机"
+        }
+      ],
+      "results": [
+        {
+          "comparison_en": "Increase with increasing epoxy degree",
+          "comparison_zh": "随环氧度增加而升高",
+          "evidence_ids": [
+            "M02",
+            "M10"
+          ],
+          "metric_en": "Trend of tensile strength and Young's modulus for SiO2@TESPT@GO systems (B1–B4)",
+          "metric_zh": "添加SiO2@TESPT@GO体系（B1–B4）的拉伸强度与杨氏模量趋势",
+          "sample": "B1–B4",
+          "unit": "-",
+          "value": "-"
+        },
+        {
+          "comparison_en": "Tensile strength shows overall upward trend, elongation at break shows overall downward trend",
+          "comparison_zh": "拉伸强度整体上升，断裂伸长率整体下降",
+          "evidence_ids": [
+            "M02",
+            "M10"
+          ],
+          "metric_en": "Trend of tensile strength and elongation at break for SiO2@KH550@GO systems (C1–C4)",
+          "metric_zh": "添加SiO2@KH550@GO体系（C1–C4）的拉伸强度与断裂伸长率趋势",
+          "sample": "C1–C4",
+          "unit": "-",
+          "value": "-"
+        },
+        {
+          "comparison_en": "Strength and modulus increase then decrease; elongation at break decreases then increases",
+          "comparison_zh": "强度与模量先升后降，断裂伸长率先降后升",
+          "evidence_ids": [
+            "M09"
+          ],
+          "metric_en": "Mechanical property changes for systems with only SiO2 (A1–A4)",
+          "metric_zh": "仅添加SiO2体系（A1–A4）的力学性能变化",
+          "sample": "A1–A4",
+          "unit": "-",
+          "value": "-"
+        },
+        {
+          "comparison_en": "Rg increases with stretching and decreases with compression; high epoxidation system at 60°C keeps up with stretch/compression process, explaining highest tan δ",
+          "comparison_zh": "Rg随拉伸增加、压缩减小；高环氧度在60°C下链尺寸变化能跟上形变过程，导致tan δ最高",
+          "evidence_ids": [
+            "M03",
+            "M07"
+          ],
+          "metric_en": "Simulated radius of gyration (Rg) and tan δ behavior",
+          "metric_zh": "模拟回转半径（Rg）与tan δ行为",
+          "sample": "高环氧度体系/60°C",
+          "unit": "-",
+          "value": "-"
+        }
+      ],
+      "summary_en": "Dynamic and static mechanical properties of SiO2@GO/epoxidized SSBR composites were evaluated via DMTA and tensile testing, combined with molecular simulations to reveal the regulatory mechanisms of epoxy degree, silane coupling agent type, and filler dispersion on performance.",
+      "summary_zh": "基于DMTA与拉伸测试评估SiO2@GO/环氧化溶聚丁苯橡胶复合材料的动态与静态力学性能，结合分子模拟揭示环氧度、硅烷偶联剂类型及填料分散对性能的调控机制。"
+    },
+    "nmr": {
+      "interpretations": [
+        {
+          "evidence_ids": [
+            "M05",
+            "N04"
+          ],
+          "text_en": "1,2-butadiene does not undergo epoxidation due to high energy barrier (ΔG = 19.625 kcal/mol); epoxidation preferentially occurs on trans-1,4-butadiene of main chain, then cis-1,4-butadiene.",
+          "text_zh": "1,2-丁二烯因高能垒（ΔG = 19.625 kcal/mol）不发生环氧化；环氧化优先发生在主链反式-1,4-丁二烯，其次为顺式-1,4-丁二烯。"
+        },
+        {
+          "evidence_ids": [
+            "M05",
+            "N06"
+          ],
+          "text_en": "Reaction time exceeding 5 h at 40°C causes partial ring opening of epoxy groups to form hydroxyl groups (spikes around 3.70 ppm); reaction time should be controlled within 5 h to ensure minimal side reactions.",
+          "text_zh": "反应时间超过5 h（40°C）会导致部分环氧基开环生成羟基（3.70 ppm处尖峰），需控制反应时间以最小化副反应。"
+        }
+      ],
+      "limitations_en": [
+        "Extracted evidence provides only compositional assignments and peak trends, without reporting quantitative kinetic parameters or NMR relaxation-derived Mc."
+      ],
+      "limitations_zh": [
+        "提取证据仅提供组成分配与峰位趋势，未报告定量动力学参数或NMR弛豫衍生的Mc。"
+      ],
+      "methods": [
+        {
+          "condition_en": "400 MHz, AVANCE NEO, Bruker Biospin Co., solvent CDCl3",
+          "condition_zh": "400 MHz, AVANCE NEO, Bruker Biospin Co.，溶剂CDCl3",
+          "evidence_ids": [
+            "N01",
+            "N02"
+          ],
+          "name_en": "1H nuclear magnetic resonance (1H NMR)",
+          "name_zh": "质子核磁共振（1H NMR）"
+        }
+      ],
+      "results": [
+        {
+          "comparison_en": "Proportions of styrene, 1,2-butadiene, trans-1,4-butadiene, and cis-1,4-butadiene",
+          "comparison_zh": "苯乙烯、1,2-丁二烯、反式-1,4-丁二烯和顺式-1,4-丁二烯的比例",
+          "evidence_ids": [
+            "N03"
+          ],
+          "metric_en": "Monomer mole ratios in SSBR2466",
+          "metric_zh": "SSBR2466单体摩尔比",
+          "sample": "SSBR2466",
+          "unit": "%",
+          "value": "12.35%, 58.88%, 15.32%, 13.44%"
+        },
+        {
+          "comparison_en": "Peak area first increases then decreases",
+          "comparison_zh": "峰面积先增大后减小",
+          "evidence_ids": [
+            "N06"
+          ],
+          "metric_en": "Change of epoxy peak area with reaction time",
+          "metric_zh": "环氧峰面积随反应时间变化",
+          "sample": "ESSBR",
+          "unit": "-",
+          "value": "-"
+        }
+      ],
+      "summary_en": "1H NMR characterization was employed to determine monomer composition ratios and reaction progress of epoxidized SSBR, combined with energy barrier calculations to elucidate regioselectivity of epoxidation and conditions for controlling side reactions.",
+      "summary_zh": "通过1H NMR表征环氧化SSBR的单体组成比例与反应进程，结合能垒计算阐明环氧化的区域选择性及副反应控制条件。"
+    },
+    "tem": {
+      "interpretations": [
+        {
+          "evidence_ids": [
+            "T02",
+            "T04",
+            "T06"
+          ],
+          "text_en": "Epoxy groups and silane coupling agents jointly promote dispersion of SiO2 and GO in rubber matrix.",
+          "text_zh": "环氧基团与硅烷偶联剂共同促进SiO2和GO在橡胶基体中的分散。"
+        },
+        {
+          "evidence_ids": [
+            "T03"
+          ],
+          "text_en": "Inhomogeneity of fillers easily leads to stress concentration, ultimately decreasing mechanical properties; good dispersion mitigates this issue.",
+          "text_zh": "填料分布不均易导致应力集中，进而降低力学性能；良好分散可缓解此问题。"
+        }
+      ],
+      "limitations_en": [
+        "TEM analysis is qualitative morphological assessment; no quantitative filler size distribution or dispersion metrics are extracted from the provided evidence."
+      ],
+      "limitations_zh": [
+        "TEM分析为定性形貌评估，提取证据中未提供定量填料粒径分布或分散度指标。"
+      ],
+      "methods": [
+        {
+          "condition_en": "JEM-2100, JEOL Ltd., observe dispersion and morphology of filler in SSBR matrix",
+          "condition_zh": "JEM-2100, JEOL Ltd.，观察SSBR基体中填料的分散与形貌",
+          "evidence_ids": [
+            "T01"
+          ],
+          "name_en": "Transmission electron microscope (TEM)",
+          "name_zh": "透射电子显微镜（TEM）"
+        }
+      ],
+      "results": [
+        {
+          "comparison_en": "SiO2 particle size significantly reduced after epoxidation, dispersion greatly improved",
+          "comparison_zh": "环氧改性后SiO2颗粒尺寸显著减小，分散性大幅改善",
+          "evidence_ids": [
+            "T02",
+            "T03"
+          ],
+          "metric_en": "Impact of epoxidation modification on SiO2 dispersion",
+          "metric_zh": "环氧改性对SiO2分散的影响",
+          "sample": "A1 vs A4",
+          "unit": "-",
+          "value": "-"
+        },
+        {
+          "comparison_en": "Dispersion effect of SiO2@TESPT@GO is better than that of SiO2@KH550@GO",
+          "comparison_zh": "SiO2@TESPT@GO分散效果优于SiO2@KH550@GO",
+          "evidence_ids": [
+            "T02",
+            "T06"
+          ],
+          "metric_en": "Comparison of dispersion effects between different silane coupling agent systems",
+          "metric_zh": "不同硅烷偶联剂体系的分散效果对比",
+          "sample": "B4 vs C4",
+          "unit": "-",
+          "value": "-"
+        }
+      ],
+      "summary_en": "Transmission electron microscopy (TEM) was utilized to observe filler dispersion morphology in the SSBR matrix across different modified systems, verifying the synergistic effect of epoxy groups and silane coupling agents in inhibiting agglomeration.",
+      "summary_zh": "利用TEM观察不同改性体系在SSBR基体中的填料分散形貌，验证环氧基团与硅烷偶联剂对抑制团聚的协同作用。"
+    }
+  },
+  "received_at": "2026-07-28T08:03:16.085142+00:00",
+  "request_signature": "c03556d3fe1dcef3969cf74402ea8dcfc4c44c18ef3ab0b986c705a2d472d268",
+  "schema_version": 1
+}

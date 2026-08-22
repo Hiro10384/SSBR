@@ -1,0 +1,4 @@
+interface:
+  display_name: "SSBR Chinese Patent Synthesis"
+  short_description: "Create evidence-grounded Chinese SSBR patent summaries"
+  default_prompt: "Use $ssbr-chinese-patent-synthesis to extract this patent with OCR fallback and produce a page-cited Chinese evidence summary."

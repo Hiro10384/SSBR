@@ -1,0 +1,170 @@
+{
+  "input_signature": "8a26a3657181a4ada52ebd14d143f52053f13c3ff68cc4b24f9cb90a56eca5c6",
+  "model": "qwen3.7-flash-2026-07-15",
+  "payload": {
+    "mechanical": {
+      "interpretations": [
+        {
+          "evidence_ids": [
+            "M04"
+          ],
+          "text_en": "BR functionalization is the dominating influencing parameter, improving rubber-filler interaction. This increases reinforcement index and reduces tan δ at 60 °C (lab predictor for rolling resistance) while keeping tan δ at 0 °C (lab predictor for wet grip) similar to non-functionalized BR.",
+          "text_zh": "BR的功能化是主导影响因素，改善了橡胶-填料相互作用，从而提高了动态和机械性能，降低了60°C下的tan δ（滚动阻力实验室预测指标），同时保持0°C下的tan δ（湿抓地力预测指标）与非功能化BR相似。"
+        },
+        {
+          "evidence_ids": [
+            "M04",
+            "M11"
+          ],
+          "text_en": "The Tg of the whole blend compound dominates the dynamic-mechanical behavior. Rebound decreases with rising compound-Tg by increasing SSBR content. For BR, functionalization has the dominating influence on tan δ, while the effect of Tg plays a minor role.",
+          "text_zh": "共混物的Tg主导动态力学行为，Tg升高导致回弹率下降；BR的功能化对tan δ的影响大于Tg的作用。"
+        },
+        {
+          "evidence_ids": [
+            "M05"
+          ],
+          "text_en": "BR is added only with amounts of 10–30 phr. The SBR phase remains dominating, so the contribution of BR might not be clearly visible due to too low amounts. This explains why the higher vinyl content and Tg of BR-884 did not lead to a better wet performance indicator as expected.",
+          "text_zh": "BR添加量仅为10-30 phr，SBR相仍占主导地位，因此BR的贡献可能因添加量过低而无法清晰显现，这解释了为何预期中BR-884的高乙烯基含量和高Tg未能显著提升湿抓地力指标。"
+        }
+      ],
+      "limitations_en": [
+        "Low BR loading (10–30 phr) causes the SBR phase to dominate, limiting independent assessment of BR effects",
+        "tan δ serves only as a laboratory predictor proxy, not direct tire road test data",
+        "Only one SSBR grade (SBR-4602) was tested, restricting generalizability"
+      ],
+      "limitations_zh": [
+        "BR添加量较低（10-30 phr），SBR相占主导，限制了BR对性能影响的独立评估",
+        "tan δ仅作为实验室预测代理指标，非直接轮胎路试数据",
+        "仅测试了一种SSBR（SBR-4602），结果推广性受限"
+      ],
+      "methods": [
+        {
+          "condition_en": "Tension mode, GABO EPLEXOR rheometer, 150 N force head, DIN 53513 standard, specimen dimensions 50×10×2 mm",
+          "condition_zh": "张力模式, GABO EPLEXOR测振仪, 150 N测力头, DIN 53513标准, 试样尺寸50×10×2 mm",
+          "evidence_ids": [
+            "M08"
+          ],
+          "name_en": "Dynamic Mechanical Analysis (DMA)",
+          "name_zh": "动态力学分析(DMA)"
+        },
+        {
+          "condition_en": "Zwick Z1.0 tensile tester, ISO 37 Type 2 dumbbell specimens, crosshead speed 500 mm/min, pre-tension 0.1 N, average of five samples",
+          "condition_zh": "Zwick Z1.0拉伸机, ISO 37 Type 2哑铃型试样, 十字头速度500 mm/min, 预张力0.1 N, 5个试样平均值",
+          "evidence_ids": [
+            "M02",
+            "M03"
+          ],
+          "name_en": "Stress-strain testing",
+          "name_zh": "应力-应变测试"
+        },
+        {
+          "condition_en": "Frequency 1 Hz, temperature 60 °C, 1 min delay between sweeps, strain range 0.56–100% for unvulcanized, 0.56–40% for vulcanized composites",
+          "condition_zh": "频率1 Hz, 温度60 °C, 延迟1分钟, 未硫化应变范围0.56–100%, 硫化应变范围0.56–40%",
+          "evidence_ids": [
+            "M09"
+          ],
+          "name_en": "Payne effect measurement",
+          "name_zh": "Payne效应测试"
+        },
+        {
+          "condition_en": "RPA determined t95 (1.67 Hz, 0.5° strain, 160 °C, 20 min); compression molded in hydraulic press at 160 °C/100 bar",
+          "condition_zh": "RPA测定t95 (1.67 Hz, 0.5°应变, 160 °C, 20 min); 液压机160 °C/100 bar模压成型",
+          "evidence_ids": [
+            "M12"
+          ],
+          "name_en": "Vulcanization",
+          "name_zh": "硫化处理"
+        }
+      ],
+      "results": [
+        {
+          "comparison_en": "Increases with SSBR content; BR-884 blends show slightly lower values than BR-363 at equivalent ratios",
+          "comparison_zh": "随SSBR含量增加而升高，BR-884共混物在相同比例下略低于BR-363",
+          "evidence_ids": [
+            "M04"
+          ],
+          "metric_en": "tan δ at 0°C (wet grip lab predictor proxy)",
+          "metric_zh": "tan δ at 0°C (湿抓地力实验室预测代理)",
+          "sample": "4602/363 70/30: 0.359; 80/20: 0.429; 90/10: 0.524; 4602/884 70/30: 0.353; 80/20: 0.422; 90/10: 0.527; Ref 100/0: 0.726",
+          "unit": "-",
+          "value": "-"
+        },
+        {
+          "comparison_en": "Composites with BR-884 show notably lower values (advantage) at BR contents >20 phr",
+          "comparison_zh": "含BR-884的共混物在BR含量>20 phr时表现出更低的值（优势）",
+          "evidence_ids": [
+            "M04"
+          ],
+          "metric_en": "tan δ at 60°C (rolling resistance lab predictor proxy)",
+          "metric_zh": "tan δ at 60°C (滚动阻力实验室预测代理)",
+          "sample": "4602/363 70/30: 0.117; 80/20: 0.124; 90/10: 0.110; 4602/884 70/30: 0.107; 80/20: 0.110; 90/10: 0.112; Ref 100/0: 0.130",
+          "unit": "-",
+          "value": "-"
+        },
+        {
+          "comparison_en": "Addition of BR leads to a decrease in moduli",
+          "comparison_zh": "添加BR导致模量下降",
+          "evidence_ids": [
+            "M06"
+          ],
+          "metric_en": "High-strain modulus trend",
+          "metric_zh": "高应变模量趋势",
+          "sample": "SBR/BR共混物 vs 纯SBR",
+          "unit": "MPa",
+          "value": "-"
+        }
+      ],
+      "summary_en": "This study investigates the influence of SSBR blended with different BR types (BR-363 and functionalized BR-884) on composite dynamic mechanical properties, stress-strain behavior, and tire performance indicators. Results indicate that BR functionalization is the dominant factor, significantly improving filler interaction and reducing tan δ at 60 °C (a rolling resistance proxy), while the blend Tg governs overall dynamic-mechanical behavior. Due to low BR loading (10–30 phr), the SBR phase dominates, masking BR's influence on wet grip indicators.",
+      "summary_zh": "本文研究了SSBR与不同BR类型（BR-363与功能化BR-884）共混物对复合材料动态力学性能、应力应变行为及轮胎性能指标的影响。结果表明，BR的功能化是主导因素，能显著改善填料相互作用并降低60°C下的tan δ（滚动阻力代理），而玻璃化转变温度(Tg)主导了共混物的整体动态力学行为。由于BR添加量较低（10-30 phr），SBR相占主导，BR对湿抓地力指标的影响不明显。"
+    },
+    "tem": {
+      "interpretations": [
+        {
+          "evidence_ids": [
+            "T01"
+          ],
+          "text_en": "Bi-functionalized SBRs with polar groups at one chain-end show remarkably low tan δ values and the lowest G′ values (best filler micro-dispersion) compared to main-chain side modifications, attributed to improved compatibility with polar silica.",
+          "text_zh": "极性基团位于分子链末端的双官能团化SSBR相比主链两侧修饰的体系，展现出更低的tan δ值和更优的填料微分散效果，归因于与极性二氧化硅相容性的提升。"
+        }
+      ],
+      "limitations_en": [
+        "Evidence provides only qualitative dispersion confirmation without specific particle size distributions or quantitative dispersion metrics",
+        "TEM results are cited from reference [9], not directly measured in this study"
+      ],
+      "limitations_zh": [
+        "证据仅提供定性分散确认，未报告具体的粒径分布或定量分散参数",
+        "TEM结果引用自文献[9]，非本实验直接测量数据"
+      ],
+      "methods": [
+        {
+          "condition_en": "Used to verify filler micro-dispersion state",
+          "condition_zh": "用于验证填料微观分散状态",
+          "evidence_ids": [
+            "T01"
+          ],
+          "name_en": "Transmission electron microscopy (TEM)",
+          "name_zh": "透射电子显微镜观察"
+        }
+      ],
+      "results": [
+        {
+          "comparison_en": "Exhibits lowest G′ values and best dispersion",
+          "comparison_zh": "显示最低G′值与最佳分散",
+          "evidence_ids": [
+            "T01"
+          ],
+          "metric_en": "Filler micro-dispersion quality",
+          "metric_zh": "填料微分散质量",
+          "sample": "双官能团化SSBR（链端极性基团）",
+          "unit": "-",
+          "value": "-"
+        }
+      ],
+      "summary_en": "Transmission electron microscopy (TEM) measurements confirm that bi-functionalized SSBRs (with polar groups at one chain-end) exhibit the lowest storage modulus G′ and optimal filler micro-dispersion, indicating that chain-end modification effectively enhances polymer-polar silica compatibility.",
+      "summary_zh": "透射电子显微镜（TEM）测量证实，双官能团化SSBR（极性基团位于链端）表现出最低的储能模量G′和最佳的填料微分散状态，表明链端修饰有效提升了聚合物与极性二氧化硅的相容性。"
+    }
+  },
+  "received_at": "2026-07-28T07:47:02.285677+00:00",
+  "request_signature": "2d1ff065c631c70cf54354570198e983943771ca42d1a6bedc7b579a22fc6424",
+  "schema_version": 1
+}

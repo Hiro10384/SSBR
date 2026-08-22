@@ -1,0 +1,120 @@
+{
+  "input_signature": "7d1fbbb1e3779fe9765e3b6fa728e882e0a89c3eca1099570116819d43650fc7",
+  "model": "qwen3.7-flash-2026-07-15",
+  "payload": {
+    "mechanical": {
+      "interpretations": [
+        {
+          "evidence_ids": [
+            "M01"
+          ],
+          "text_en": "The patent claims that increasing the mass fraction of the polymer component in the composition (≥20 mass%) optimizes the comprehensive mechanical and durability performance of the crosslinked polymer.",
+          "text_zh": "专利主张通过提高聚合物组分在组合物中的质量分数（≥20质量%）可优化交联聚合物的综合力学与耐久性表现。"
+        }
+      ],
+      "limitations_en": [
+        "No specific test standards, strain rates, or absolute numerical performance data are provided; results are presented as qualitative patent claims rather than measured experimental outcomes."
+      ],
+      "limitations_zh": [
+        "未提供具体的测试标准、应变率或绝对数值性能数据；结果以定性专利主张形式呈现，缺乏实测实验数据支撑。"
+      ],
+      "methods": [
+        {
+          "condition_en": "Polymer component content preferably ≥20 mass%, more preferably ≥30 mass%, particularly preferably ≥40 mass%",
+          "condition_zh": "聚合物组分含量优选≥20质量%，更优选≥30质量%，特别优选≥40质量%",
+          "evidence_ids": [
+            "M01"
+          ],
+          "name_en": "Composition formulation condition",
+          "name_zh": "组合物配方条件"
+        }
+      ],
+      "results": [
+        {
+          "comparison_en": "At this content level, tensile strength, tensile elongation, crack-growth resistance, and abrasion resistance are improved.",
+          "comparison_zh": "达到该含量时，拉伸强度、拉伸伸长率、抗裂纹增长性及耐磨性得到改善",
+          "evidence_ids": [
+            "M01"
+          ],
+          "metric_en": "Mechanical property improvement threshold",
+          "metric_zh": "力学性能改善阈值",
+          "sample": "-",
+          "unit": "mass%",
+          "value": "≥20"
+        }
+      ],
+      "summary_en": "The patent outlines the impact of the polymer component mass fraction in the composition on the mechanical properties of the resulting crosslinked polymer.",
+      "summary_zh": "专利阐述了聚合物组合物中聚合物组分的质量分数对交联聚合物力学性能的影响规律。"
+    },
+    "nmr": {
+      "interpretations": [
+        {
+          "evidence_ids": [
+            "N01",
+            "N02",
+            "N03"
+          ],
+          "text_en": "The patent establishes 500 MHz 1H-NMR as the definitive analytical technique for quantifying both bound styrene and vinyl contents, positioning these spectroscopic metrics as critical control parameters for balancing tire grip and wear resistance.",
+          "text_zh": "专利将500 MHz 1H-NMR确立为定量结合苯乙烯与乙烯基含量的核心分析手段，并将这些光谱指标作为平衡轮胎抓地力与耐磨性的关键控制参数。"
+        }
+      ],
+      "limitations_en": [
+        "The document does not report actual NMR spectral data, integration protocols, reference standards, or measured numerical values for styrene/vinyl content; it only defines the instrumental setup and analytical targets."
+      ],
+      "limitations_zh": [
+        "文档未提供实际的NMR谱图数据、积分协议、参考标准或苯乙烯/乙烯基含量的实测数值；仅定义了仪器设置与分析目标。"
+      ],
+      "methods": [
+        {
+          "condition_en": "500 MHz",
+          "condition_zh": "500 MHz",
+          "evidence_ids": [
+            "N01"
+          ],
+          "name_en": "1H-NMR determination of bound styrene content",
+          "name_zh": "1H-NMR测定结合苯乙烯含量"
+        },
+        {
+          "condition_en": "500 MHz",
+          "condition_zh": "500 MHz",
+          "evidence_ids": [
+            "N03"
+          ],
+          "name_en": "1H-NMR determination of vinyl content",
+          "name_zh": "1H-NMR测定乙烯基含量"
+        }
+      ],
+      "results": [
+        {
+          "comparison_en": "Below this range may cause significant decrease in grip properties",
+          "comparison_zh": "低于此范围可能导致抓地力大幅下降",
+          "evidence_ids": [
+            "N02"
+          ],
+          "metric_en": "Vinyl content design window (grip lower bound)",
+          "metric_zh": "乙烯基含量设计窗口（抓地力下限）",
+          "sample": "-",
+          "unit": "%",
+          "value": "<30"
+        },
+        {
+          "comparison_en": "Above this range may cause deterioration in abrasion resistance",
+          "comparison_zh": "高于此范围可能导致耐磨性恶化",
+          "evidence_ids": [
+            "N02"
+          ],
+          "metric_en": "Vinyl content design window (abrasion upper bound)",
+          "metric_zh": "乙烯基含量设计窗口（耐磨性上限）",
+          "sample": "-",
+          "unit": "%",
+          "value": ">65"
+        }
+      ],
+      "summary_en": "The document specifies the use of 500 MHz 1H-NMR technology to determine the bound styrene content and vinyl content in the conjugated diene-based polymer.",
+      "summary_zh": "文件指定使用500 MHz 1H-NMR技术测定共轭二烯基聚合物中的结合苯乙烯含量与乙烯基含量。"
+    }
+  },
+  "received_at": "2026-07-28T09:04:45.701052+00:00",
+  "request_signature": "2d69be35bda4d2af7d3131b53836cb67cfb19ee6c5e5c6abf1827dd95d367788",
+  "schema_version": 1
+}

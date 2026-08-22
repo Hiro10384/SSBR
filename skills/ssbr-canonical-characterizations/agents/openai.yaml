@@ -1,0 +1,4 @@
+interface:
+  display_name: "Canonical SSBR Characterizations"
+  short_description: "Build four bilingual SSBR interpretation files."
+  default_prompt: "Use $ssbr-canonical-characterizations to generate and validate the bilingual four-domain interpretation bundle for this canonical SSBR package."

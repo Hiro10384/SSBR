@@ -1,0 +1,80 @@
+---
+schema_version: 1
+visible_id: Journal-051
+internal_id: 8be1b1df-4c8b-5302-8301-fcd10a1becd1
+library: journal
+document_type: journal_article
+interpretation_type: mechanical
+locale: zh
+availability: available
+evidence_status: direct_text
+source_sha256: b76784dae56dc3c25534e52c8f11d214eb19f3dd36c731ec8bfda1692dc949cf
+full_text_sha256: 38403b5e4c3d71defb69dfa32749a74cffa478c8824c291fb832f5dd4ede3393
+skill_name: ssbr-canonical-mechanical
+skill_version: 1.0.1
+pipeline_version: ssbr-derived-v1.1
+evidence_count: 12
+---
+# Journal-051 力学、DMA 与 Payne 效应专业解读
+
+## 文献身份与分析范围
+
+- **规范文献 ID：** Journal-051
+- **文献库：** journal
+- **分析范围：** 静态力学、动态力学、Payne 效应及其明确报告的测试条件
+- **证据状态：** available
+
+## 专业摘要
+
+通过聚多巴胺改性二氧化硅并接枝环氧基弹性体(ESSBR)，显著改善了填料分散性与橡胶基体界面相互作用。ESSBR接枝量的增加提升了复合材料的拉伸强度与撕裂强度，同时因界面约束增强导致断裂伸长率下降。动态力学分析显示，改性有效削弱了Payne效应，tanδ峰值升高证实分散改善，且0°C与60°C下的tanδ变化分别对应湿抓地力与滚动阻力的优化趋势。
+
+## 方法与条件
+
+| 方法 | 条件 | 证据 |
+|---|---|---|
+| 静态力学性能测试 | GoTech-AI-7000-MGD万能试验机，ISO 37-2005标准 | M04@PDF_PAGE:3 |
+| 动态流变性能分析 | RPA2000橡胶加工分析仪，60°C，1 Hz | M04@PDF_PAGE:3 |
+
+## 结构化结果与比较
+
+| 指标 | 样品/体系 | 数值 | 单位 | 比较与条件 | 证据 |
+|---|---|---|---|---|---|
+| 拉伸强度 | ESBR/SiO2@ESSBR-10 vs ESBR/SiO2 | - | - | 较未改性复合材料提高43.9% | M01@PDF_PAGE:5, M06@PDF_PAGE:1, M07@PDF_PAGE:1, M11@PDF_PAGE:7 |
+| 撕裂强度 | ESBR/SiO2@ESSBR-10 vs ESBR/SiO2 | - | - | 较未改性复合材料提高24% | M01@PDF_PAGE:5, M06@PDF_PAGE:1, M07@PDF_PAGE:1, M11@PDF_PAGE:7 |
+| 断裂伸长率 | ESBR/SiO2@ESSBR-10 vs ESBR/SiO2 | - | - | 较未改性复合材料降低21.8% | M01@PDF_PAGE:5, M06@PDF_PAGE:1, M07@PDF_PAGE:1, M11@PDF_PAGE:7 |
+| 界面张力 (γij) | SiO2/ESBR, SiO2@ESSBR/ESBR | 62.54, 7.85 | mN/m | ESSBR改性后显著降低 | M05@PDF_PAGE:4 |
+| 粘附功 (Wij) | SiO2/ESBR, SiO2@ESSBR/ESBR | 45.87, 69.54 | mN/m | ESSBR改性后显著提高 | M05@PDF_PAGE:4 |
+| 应变7%下0°C时的tanδ | ESBR/SiO2, ESBR/SiO2@ESSBR-2.5, ESBR/SiO2@ESSBR-5, ESBR/SiO2@ESSBR-7.5 | 0.193, 0.205, 0.206, 0.227 | - | 湿抓地力代理指标，随ESSBR接枝量增加而上升 | M02@PDF_PAGE:6, M08@PDF_PAGE:6, M09@PDF_PAGE:6, M10@PDF_PAGE:6 |
+| 应变7%下60°C时的tanδ | ESBR/SiO2, ESBR/SiO2@ESSBR-2.5, ESBR/SiO2@ESSBR-5, ESBR/SiO2@ESSBR-7.5 | 0.082, 0.080, 0.079, 0.078 | - | 滚动阻力代理指标，随ESSBR接枝量增加呈下降/低位稳定趋势 | M02@PDF_PAGE:6, M03@PDF_PAGE:6, M08@PDF_PAGE:6, M10@PDF_PAGE:6 |
+| 初始储能模量(G')及Payne效应 | ESBR/SiO2, ESBR/SiO2@ESSBR系列 | - | - | 未改性填料网络强、Payne效应显著；ESSBR改性后G'初始值下降，Payne效应减弱 | M03@PDF_PAGE:6, M11@PDF_PAGE:7, M12@PDF_PAGE:6 |
+
+## 证据约束下的专业解释
+
+- ESSBR通过共价键接枝到聚多巴胺改性二氧化硅表面，增强了填料与橡胶基体间的界面相互作用，改善了分散性。界面作用增强限制了外力下聚合物链的滑移，从而提高了拉伸和撕裂强度，但降低了断裂伸长率。 （M01@PDF_PAGE:5, M06@PDF_PAGE:1, M11@PDF_PAGE:7）
+- tanδ峰值反映填料分散状态。ESSBR包覆SiO2后tanδ峰值升高，表明填料分散改善，与RPA分析结论一致。界面相容性增强使玻璃化转变温度(Tg)向高温移动，进而提升0°C时的tanδ值及湿抓地性能。 （M09@PDF_PAGE:6, M10@PDF_PAGE:6, M12@PDF_PAGE:6）
+- 在轮胎工业中，tanδ被用作滚动阻力和湿抓地力的代理指标。随着ESSBR含量增加，0°C tanδ上升增强湿抓地力，而60°C tanδ的变化影响滚动阻力评估。 （M03@PDF_PAGE:6, M08@PDF_PAGE:6, M10@PDF_PAGE:6）
+
+## 专业边界与限制
+
+- 数值只在正文或表格明确报告时收录；未进行曲线数字化。tan δ 仅作为文献所述的性能代理，不能替代直接轮胎测试。
+- 拉伸强度、撕裂强度和断裂伸长率仅报告了相对于未改性复合材料的百分比变化，未提供绝对数值。
+- tanδ作为轮胎性能（滚动阻力、湿抓地力）的代理指标，并非直接轮胎测试数据。
+- 动态力学分析条件（频率10 Hz，应变0.1%/0.5%）与实际轮胎服役条件存在差异，限制了对真实工况性能的直接外推。
+- 本文件只使用同一规范文献包内的全文证据，不继承旧样本解读事实。
+
+## 来源追溯
+
+| Page | Evidence | SHA-256 |
+|---|---|---|
+| PDF_PAGE:5 | TABLE 4 \| Rheology performance of different ESBR/SiO2@ESSBR composites. MH-­ ML/ dN·m tc10/ min tc90/ min ML/ dN·m MH/ dN·m Sample ESBR/ SiO2 3.15 19.81 2.23 23.21 20.98 ESBR/ SiO2@ ESSBR-­2.5 2.92 16.54 2.28 25.47 23.12 2.71 15.62 2.33 26.17 23.84 ESBR/ SiO2@ ESSBR-­5 ESBR/ SiO2@ ESSBR-­7.5 2.66 14.80 2.40 28.89 26.49 tear strength increase with rising ESSBR content. The im- provement in tensile and tear strength is primarily attributed to the superior dispersion of SiO2@ESSBR compared to SiO2. When the ESSBR content reaches 10%, enhanced interfacial interactions between the filler and rubber molecular chains become the key factor driving further mechanical property enhancement. Elongation at break decreases with increas- ing ESSBR content, exhibiting an opposite trend to tensile strength. As the interface interaction between SiO2@ESSBR and ESBR intensifies, the slip of polymer chains under ex- ternal force is restricted, thereby reducing the elongation at break of the composite material. Compared to ESBR/SiO2, the tensile strength and tear strength of ESBR/SiO2@ESSBR-­10 increased by 43.9% and 24%, respectively, while the elongation at break decreased by 21.8%. | 604d3ffa190cf8888540146c5627fe53e216e18117b232e49fb6f87ddf2a2497 |
+| PDF_PAGE:6 | TABLE 5 \| Tanδ values at a strain of 7%, temperatures of 0°C and 60°C, and Tg of different ESBR/SiO2@ESSBR composites. Tanδ at a strain Tanδ at 0°C Tanδ at Sample of 7% 60°C Tg (°C) ESBR/SiO2 0.410 0.193 0.082 −31.1 ESBR/ SiO2@ ESSBR-­2.5 0.403 0.205 0.080 −29.2 ESBR/ SiO2@ ESSBR-­5 0.401 0.206 0.079 −28.1 0.398 0.227 0.078 −27.0 ESBR/ SiO2@ ESSBR-­7.5 | 02255fad06a6204d90f143cbc49feb2ee1653be23424603c55292a75e15ff68d |
+| PDF_PAGE:6 | ESBR. The strain dependence of the storage modulus (G′) and loss factor (Tanδ) for the ESBR/SiO2@ESSBR composite is shown in Figure 4. Due to filler agglomeration, the strong filler network within the rubber results in a highly strain-­ dependent G′ with a high initial value. When strain reaches a critical threshold, G′ decreases rapidly with increasing strain—a phenomenon known as the Payne effect. As shown in Figure 4a, the initial G' of ESBR/SiO2 exhibits the high- est value with a pronounced Payne effect, indicating poor dispersion of unmodified SiO2 and a strong filler-­filler net- work. Following ESSBR modification, the Payne effect in the composite markedly diminishes, with improved SiO2 disper- sion and enhanced interfacial interactions between SiO2 and ESBR. As ESSBR content increases, the initial G′ value of the ESBR/SiO2@ESSBR composite continues to decrease. This occurs because improved SiO2 dispersion weakens the filler-­ filler network, thereby reducing the G′ value. composites with different ESSBR contents exhibit little differ- ence. The energy loss in the composite primarily stems from the viscosity of macromolecular chains, making the filler-­filler net- work difficult to disrupt. As strain increases, the filler network gradually decomposes, and friction between fillers becomes the main source of energy loss. Unmodified SiO2 exhibits poor dispersion in ESBR/SiO2, resulting in a strong filler-­filler net- work and a sharp increase in Tanδ with increasing strain. As ESSBR content increases, SiO2 dispersion improves, reducing the strain dependence of Tanδ. In the tire industry, Tanδ at 7% strain is closely correlated with the rolling resistance of rubber compounds [7, 31, 32]. Table 5 demonstrates that the organically hybridized SiO2@ESSBR material reduce | 9c4c6ed3ab0a4196fbca50fac59bbeb5a75492da79c0bc335a00630ccac9a94e |
+| PDF_PAGE:3 | Mechanical property testing was conducted on a GoTech-­AI-­7000-­MGD universal testing machine in accordance with the ISO 37-­2005 standard. The dynamic rheo- logical properties of the rubber compounds were analyzed using an RPA2000 rubber process analyzer (Alpha Technologies, USA) at 60°C and 1 Hz. Dynamic mechanical analysis of the compos- ites was performed in tension mode over a temperature range of −65°C to 65°C, with a heating rate of 2°C/min, a dynamic strain of 0.1%, a static strain of 0.5%, and a constant frequency of 10 Hz. | 6b6bf051dcafa76660274f5bb0f642accf543d9c137d0c72eee6d05c5d3926c9 |
+| PDF_PAGE:4 | TABLE 3 \| Interfacial tension and work of adhesion date of the components. Interfacial tension, γij Work of adhesion, Wij (mN/m) Sample (mN/m) SiO2/ESBR 62.54 45.87 SiO2@ESSBR/ESBR 7.85 69.54 Water Glycol Total (γ) Dispersion component (γd) Polar component (γp) 4 of 9 Journal of Applied Polymer Science, 2026 | c57944d791f95474a27907b7e25b5abc0b75c91a552ec16e9046118758711d3d |
+| PDF_PAGE:1 | The results show that ESSBR was successfully grafted onto the polydopamine-­modified silica surface through covalent bonds, enhancing the interfacial interactions between the filler and the rubber matrix while improving hydrophobicity and dispersibility. With an increase in the grafting amount of ESSBR, the tensile strength and tear strength of the rubber compos- ites improved, the Payne effect weakened, rolling resistance decreased, and wet skid resistance enhanced. Compared to ESBR/ SiO2 composites, the tensile strength, tear resistance, and wet skid resistance increased by 43.9%, 24%, and 27%, respectively, while rolling resistance decreased by 7.31%. | 952f19e25acc2f23f8996b0d0f928710d5d06e7e6e0b8a11850aa5faf05433d6 |
+| PDF_PAGE:1 | With an increase in the grafting amount of ESSBR, the tensile strength and tear strength of the rubber compos- ites improved, the Payne effect weakened, rolling resistance decreased, and wet skid resistance enhanced. Compared to ESBR/ SiO2 composites, the tensile strength, tear resistance, and wet skid resistance increased by 43.9%, 24%, and 27%, respectively, while rolling resistance decreased by 7.31%. This study provides an effective strategy for designing high-­performance rubber materials for environmentally friendly green tire treads. | cb7b2d2c11cc4886bf08b76ab7c13b9425f847709c0f18832bf171220bf990a5 |
+| PDF_PAGE:6 | In the tire in- dustry, higher Tanδ at 0°C correlates with better wet traction, while lower Tanδ at 60°C indicates reduced rolling resistance. As ESSBR content increases, Tanδ at 0°C rises, enhancing the composite's wet grip performance. The Tanδ area calculated by integration over the −20°C to 20°C range exhibits the same trend. | a4487f0c3a956be3fdd6645ca49e2157f0138095ac031913b9d5cfa676bfec16 |
+| PDF_PAGE:6 | As ESSBR content increases, Tanδ at 0°C rises, enhancing the composite's wet grip performance. The Tanδ area calculated by integration over the −20°C to 20°C range exhibits the same trend. Enhanced interfacial compatibility shifts the glass tran- sition temperature (Tg) to higher temperatures, thereby in- creasing Tanδ values at 0°C. | 93a39489d0134bcbd3604299d5b6bb6e36e9b8844419367d88e237901a190699 |
+| PDF_PAGE:6 | After coat- ing SiO2 surfaces with ESSBR, the Tanδ peak of ESBR/SiO2@ ESSBR composites increases, indicating improved filler disper- sion. This aligns with RPA analysis conclusions. In the tire in- dustry, higher Tanδ at 0°C correlates with better wet traction, while lower Tanδ at 60°C indicates reduced rolling resistance. | 72d2f9f1246fe2a6395dd33f8bb36d158fa8310ccd0e3e741619aa536e8153cf |
+| PDF_PAGE:7 | The modified composite exhib- ited increased crosslinking density, a weakened Payne effect, and reduced vulcanization time. Compared to the ESBR/SiO2 composite, the tensile strength, tear resistance, and wet skid resistance were improved by 43.9%, 24%, and 27%, respectively, while the rolling resistance was reduced by 7.31%. SEM analy- sis revealed uniform filler dispersion and enhanced interfacial | c827e7c4ddb955b437e9c29096a43480944ff2ab83e3defd0cc2e72016441b6e |
+| PDF_PAGE:6 | The peak of Tanδ re- flects filler dispersion. Since ESBR/SiO2 exhibits the lowest Tanδ peak, it demonstrates the poorest filler dispersion. After coat- ing SiO2 surfaces with ESSBR, the Tanδ peak of ESBR/SiO2@ ESSBR composites increases, indicating improved filler disper- sion. | 7576439b306f1a11afb0fb6c8548066fadcf027ceaf491d9b9ccc1f87469ce1f |

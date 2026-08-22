@@ -1,0 +1,51 @@
+{
+  "availability": {
+    "dsc": "insufficient_evidence",
+    "mechanical": "available",
+    "nmr": "not_reported",
+    "tem": "available"
+  },
+  "candidate_counts": {
+    "dsc": 3,
+    "mechanical": 12,
+    "nmr": 0,
+    "tem": 1
+  },
+  "evidence_hashes": [
+    "0815c7209a1d45100c4d57ed8014b50fb48c16a55b3fb1cfce204144e370047f",
+    "2cf3e37102d9a3416914fa3e28ff8feb96061a3915c41102d6f1241aec239a44",
+    "2d812c8255df61c183b2af00209f15d4c2c29c6c3f8002d64d6a36cde46a53a0",
+    "39bb571d471f94b32ba6b5f3d7284f272c7e12a41f3873d9caa390ffac7d2cb3",
+    "39f7709f13bc4d81d9dbdafb6b5b46a531ba7760a3282694471be24803fb8a1a",
+    "50895f027b2f17446715328f62394f0b7d766b00eff87676a29cc0dda32743df",
+    "5097a5a0bb7f04aa2293cbaf49af16b29e063c1af753538d63673360a4d2c909",
+    "6c75b53b536bfb4577ee94986a6ee5a9a1a3ce64a0368b89127ff9c4426df7ba",
+    "6e392b0b29e93c9da2dbb6432ba60f56ab6fac915da41ff85e0dc323f41ac03f",
+    "7c4d5cedeaf27bc9950c878c28323b5b1bdffb55cd28abc1936bc962c7ebc8b6",
+    "978d6636dc293286a72496dc7c49d9e65e63214a7d4eadcbbc19bfccf8df177c",
+    "9e5f600e4fd505164409572159d35dbfd83b25f5020fceaea1e6daa5fb4768ea",
+    "b841869af363f0c83cbc63b62b46b21a7e54de384e86eba466d9bdc417313950",
+    "df571bc6a182191af918a71c59a07e4cf8d1f5445551634d3098fb22029615ff",
+    "df7b10aa42264c84a7f7b9ab2566bd4e25ffb525b5e7f62bbc023bb1d8f260be",
+    "fd58b047f6af3d0d3050c6e7dcd5756c2373976863e5b8dbcc266340db146c59"
+  ],
+  "generated_at": "2026-07-28T09:25:33.941476+00:00",
+  "implementation_signature": "4e2dcced9e17a0b148d02a62666c6249c5f50a0657d3991c6c2fde673baa3a81",
+  "input_signature": "ed07ecd87a975ac46c8a603b2900dc796bb23234dd36a9a9c4305162be4f2642",
+  "internal_id": "717ed182-2687-55db-982a-9f850346b22c",
+  "library": "journal",
+  "mode": "model",
+  "model": "qwen3.7-flash-2026-07-15",
+  "model_payload_sha256": "c35d6ecc520c07516d043a20e297ed94c8614e70ebb99faf437e7e21e39b0af0",
+  "pipeline_version": "ssbr-derived-v1.1",
+  "schema_version": 1,
+  "skill_version": "1.0.1",
+  "validation": {
+    "available_documents": 6,
+    "file_count": 12,
+    "ok": true,
+    "page_locator_count": 111,
+    "placeholder_documents": 6
+  },
+  "visible_id": "Journal-058"
+}

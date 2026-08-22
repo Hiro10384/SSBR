@@ -1,0 +1,107 @@
+{
+  "input_signature": "a56d7d35b95bd91d162d0dd538508b37e637dc2bc624605ea734b1a347a9ac20",
+  "model": "qwen3.7-flash-2026-07-15",
+  "payload": {
+    "dsc": {
+      "interpretations": [
+        {
+          "evidence_ids": [
+            "D03",
+            "D07",
+            "D10"
+          ],
+          "text_en": "Traditional DSC and DMA methods are limited by method-dependent variability and lack of predictive capacity; the AAMD simulation combined with ML approach demonstrates high consistency and significant computational speed advantages in predicting Tg for SSBR across varying composition ratios, accelerating experimental research.",
+          "text_zh": "传统DSC和DMA方法受限于方法依赖性变异和缺乏预测能力；本研究采用的AAMD模拟结合ML方法在预测不同组成比例SSBR的Tg时表现出高度一致性与显著的计算速度优势，可加速实验研究进程。"
+        }
+      ],
+      "limitations_en": [
+        "Traditional experimental methods (DSC/DMA) exhibit method-dependent variability and lack predictive capacity",
+        "High computational cost of AAMD simulations limits the initial obtainable sample size (only 40 sets)"
+      ],
+      "limitations_zh": [
+        "传统实验方法（DSC/DMA）存在方法依赖性变异和缺乏预测能力",
+        "AAMD模拟计算成本高导致初始可用样本量有限（仅40组）"
+      ],
+      "methods": [
+        {
+          "condition_en": "Equilibrated at 298 K and 0.1 MPa in NPT ensemble for 20 ns; 20 ns equilibration at each temperature gradient with staged cooling at 15 K intervals",
+          "condition_zh": "NPT系综298 K、0.1 MPa下平衡20 ns；每温度梯度平衡20 ns，以15 K间隔阶梯降温",
+          "evidence_ids": [
+            "D08",
+            "D09"
+          ],
+          "name_en": "Temperature-volume method with linear fitting of specific volume-temperature relationship",
+          "name_zh": "温度-体积法结合比容-温度线性拟合"
+        }
+      ],
+      "results": [
+        {
+          "comparison_en": "Outperforms Ridge, LASSO, and SVR models",
+          "comparison_zh": "优于Ridge、LASSO和SVR模型",
+          "evidence_ids": [
+            "D03"
+          ],
+          "metric_en": "XGBoost model performance (R-squared Train/Test/RMSE)",
+          "metric_zh": "XGBoost模型性能（训练集R²/测试集R²/RMSE）",
+          "sample": "-",
+          "unit": "-",
+          "value": "0.9857/0.9710/0.736"
+        },
+        {
+          "comparison_en": "Lower than XGBoost and SVR",
+          "comparison_zh": "低于XGBoost和SVR",
+          "evidence_ids": [
+            "D03"
+          ],
+          "metric_en": "Ridge model performance (R-squared Train/Test/RMSE)",
+          "metric_zh": "Ridge模型性能（训练集R²/测试集R²/RMSE）",
+          "sample": "-",
+          "unit": "-",
+          "value": "0.8610/0.8449/2.542"
+        },
+        {
+          "comparison_en": "Lower than XGBoost and SVR",
+          "comparison_zh": "低于XGBoost和SVR",
+          "evidence_ids": [
+            "D03"
+          ],
+          "metric_en": "LASSO model performance (R-squared Train/Test/RMSE)",
+          "metric_zh": "LASSO模型性能（训练集R²/测试集R²/RMSE）",
+          "sample": "-",
+          "unit": "-",
+          "value": "0.8588/0.8448/2.548"
+        },
+        {
+          "comparison_en": "Second to XGBoost but better than Ridge and LASSO",
+          "comparison_zh": "次于XGBoost但优于Ridge和LASSO",
+          "evidence_ids": [
+            "D03"
+          ],
+          "metric_en": "SVR model performance (R-squared Train/Test/RMSE)",
+          "metric_zh": "SVR模型性能（训练集R²/测试集R²/RMSE）",
+          "sample": "-",
+          "unit": "-",
+          "value": "0.9756/0.9651/1.057"
+        },
+        {
+          "comparison_en": "Expanded from initial 40 AAMD simulation sets using the NNI algorithm",
+          "comparison_zh": "由初始40组AAMD模拟数据经NNI算法扩充而来",
+          "evidence_ids": [
+            "D11",
+            "D12"
+          ],
+          "metric_en": "Number of valid datasets after augmentation",
+          "metric_zh": "数据增强后有效数据集数量",
+          "sample": "-",
+          "unit": "-",
+          "value": "800"
+        }
+      ],
+      "summary_en": "This study focuses on predicting the glass transition temperature (Tg) of SSBR by combining molecular dynamics simulations with machine learning. While traditional experimental methods like DSC and DMA are noted for their method-dependent variability and lack of predictive capacity, the work employs all-atom molecular dynamics (AAMD) simulations to calculate Tg via linear fitting of the specific volume-temperature relationship. An initial dataset of 40 simulation sets was augmented to 800 using the NNI algorithm to train XGBoost, Ridge, LASSO, and SVR models. Results demonstrate high consistency between ML predictions and AAMD simulations, alongside a significant computational speed advantage.",
+      "summary_zh": "本文主要探讨结合分子动力学模拟与机器学习技术预测SSBR玻璃化转变温度（Tg）的方法。研究指出传统实验方法（如DSC和DMA）存在方法依赖变异性和缺乏预测能力等局限，因此采用全原子分子动力学模拟（AAMD）计算Tg，并通过线性拟合比容-温度关系确定Tg值。基于初始40组模拟数据及NNI算法扩充至800组数据集，训练了XGBoost、Ridge、LASSO和SVR模型，结果显示ML预测结果与AAMD模拟高度一致且计算速度显著更快。"
+    }
+  },
+  "received_at": "2026-07-28T07:47:54.059244+00:00",
+  "request_signature": "5943f0da3ecdb734631f90dc78a188c39377912d0d83f85372f7476dd0ac65de",
+  "schema_version": 1
+}

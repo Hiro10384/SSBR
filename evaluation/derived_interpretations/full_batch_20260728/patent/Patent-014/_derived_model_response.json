@@ -1,0 +1,149 @@
+{
+  "input_signature": "c89d6577d69f7bda051c0aab6c88ab451ec6d7dd0da332fde11c433e781f015b",
+  "model": "qwen3.7-flash-2026-07-15",
+  "payload": {
+    "mechanical": {
+      "interpretations": [
+        {
+          "evidence_ids": [
+            "M01"
+          ],
+          "text_en": "Patent experimental examples indicate that formulation adjustments improve wet grip and low-temperature stiffness at the expense of some wear resistance and elongation, accompanied by a slight rise in the rolling resistance indicator, reflecting typical tire tread compound performance trade-offs.",
+          "text_zh": "专利实验示例表明，通过配方调整在提升湿抓地力和低温刚性的同时，牺牲了部分耐磨性和伸长率，并伴随滚动阻力指示值的轻微上升，呈现典型的轮胎胎面胶性能权衡特征。"
+        }
+      ],
+      "limitations_en": [
+        "Data derived from patent experimental examples without detailed test standards or methods.",
+        "Dynamic mechanical indicators (tan δ) serve as performance proxies rather than actual tire road test results.",
+        "No statistical significance analysis or replicate experimental data provided.",
+        "Limited sample scope covering only one control and eight experimental formulations."
+      ],
+      "limitations_zh": [
+        "数据来源于专利实验实施例，未提供具体测试标准与方法细节。",
+        "动态力学指标（tan δ）仅为性能指示代理，非实际轮胎道路测试结果。",
+        "未提供统计显著性分析或重复实验数据。",
+        "样品范围有限，仅涵盖单一对照组与八个实验配方。"
+      ],
+      "methods": [
+        {
+          "condition_en": "Standard rubber specimen testing",
+          "condition_zh": "标准橡胶试样测试",
+          "evidence_ids": [
+            "M01"
+          ],
+          "name_en": "Tensile and Modulus Testing",
+          "name_zh": "拉伸与定伸测试"
+        },
+        {
+          "condition_en": "Standard abrasion test",
+          "condition_zh": "标准磨耗试验",
+          "evidence_ids": [
+            "M01"
+          ],
+          "name_en": "DIN Abrasion Testing",
+          "name_zh": "DIN磨耗测试"
+        },
+        {
+          "condition_en": "Tan δ measured at 0°C and 30°C, storage modulus G' measured at -20°C",
+          "condition_zh": "0°C与30°C下测定tan δ，-20°C下测定储能模量G'",
+          "evidence_ids": [
+            "M01"
+          ],
+          "name_en": "Dynamic Mechanical Analysis (DMA)",
+          "name_zh": "动态力学分析(DMA)"
+        }
+      ],
+      "results": [
+        {
+          "comparison_en": "Experimental blends show higher modulus than control",
+          "comparison_zh": "实验共混物模量高于对照组",
+          "evidence_ids": [
+            "M01"
+          ],
+          "metric_en": "300% Modulus",
+          "metric_zh": "300%定伸模量",
+          "sample": "Control vs A-H",
+          "unit": "-",
+          "value": "7.9 vs 8.5-10.1"
+        },
+        {
+          "comparison_en": "Experimental blends show slightly lower or comparable strength to control",
+          "comparison_zh": "实验共混物强度略低于或接近对照组",
+          "evidence_ids": [
+            "M01"
+          ],
+          "metric_en": "Tensile Strength",
+          "metric_zh": "拉伸强度",
+          "sample": "Control vs A-H",
+          "unit": "-",
+          "value": "20.7 vs 16.8-19.9"
+        },
+        {
+          "comparison_en": "Experimental blends show significantly reduced elongation",
+          "comparison_zh": "实验共混物伸长率显著降低",
+          "evidence_ids": [
+            "M01"
+          ],
+          "metric_en": "Elongation",
+          "metric_zh": "断裂伸长率",
+          "sample": "Control vs A-H",
+          "unit": "-",
+          "value": "599 vs 471-546"
+        },
+        {
+          "comparison_en": "Experimental blends show increased abrasion loss (reduced wear resistance)",
+          "comparison_zh": "实验共混物磨耗量增加（耐磨性下降）",
+          "evidence_ids": [
+            "M01"
+          ],
+          "metric_en": "DIN Abrasion",
+          "metric_zh": "DIN磨耗量",
+          "sample": "Control vs A-H",
+          "unit": "-",
+          "value": "48 vs 62-113"
+        },
+        {
+          "comparison_en": "Experimental blends show significantly improved wet grip indicator",
+          "comparison_zh": "实验共混物湿抓地力指示值显著提高",
+          "evidence_ids": [
+            "M01"
+          ],
+          "metric_en": "Wet Grip Indicator Tan δ at 0°C",
+          "metric_zh": "湿抓地力指示值(0°C tan δ)",
+          "sample": "Control vs A-H",
+          "unit": "-",
+          "value": "0.27 vs 0.51-0.60"
+        },
+        {
+          "comparison_en": "Experimental blends show slightly increased rolling resistance indicator",
+          "comparison_zh": "实验共混物滚动阻力指示值略有上升",
+          "evidence_ids": [
+            "M01"
+          ],
+          "metric_en": "Rolling Resistance Indicator Tan δ at 30°C",
+          "metric_zh": "滚动阻力指示值(30°C tan δ)",
+          "sample": "Control vs A-H",
+          "unit": "-",
+          "value": "0.18 vs 0.19-0.27"
+        },
+        {
+          "comparison_en": "Experimental blends show substantially increased low-temperature storage modulus",
+          "comparison_zh": "实验共混物低温储能模量大幅增加",
+          "evidence_ids": [
+            "M01"
+          ],
+          "metric_en": "Winter Performance G' at -20°C",
+          "metric_zh": "低温性能(-20°C G')",
+          "sample": "Control vs A-H",
+          "unit": "-",
+          "value": "8 vs 29-54"
+        }
+      ],
+      "summary_en": "Patent experimental data indicate that functionalized elastomer blends (A-H) exhibit significantly higher 300% modulus compared to the control, but reduced tensile strength, elongation, and wear resistance (DIN abrasion). Dynamic mechanical indicators show substantially improved wet grip (tan δ at 0°C) and low-temperature performance (G' at -20°C), with a slight increase in rolling resistance indicator (tan δ at 30°C).",
+      "summary_zh": "专利实验数据表明，官能化弹性体共混物（A-H）与对照组相比，300%定伸模量显著提升，但拉伸强度、断裂伸长率和耐磨性（DIN磨耗）有所下降。动态力学指标显示，湿抓地力指示值（0°C tan δ）和低温性能（-20°C G'）大幅改善，而滚动阻力指示值（30°C tan δ）略有上升。"
+    }
+  },
+  "received_at": "2026-07-28T09:02:04.725267+00:00",
+  "request_signature": "0bb8d7513ac5fc507d38074160b78fde65bf7dadc6782f1020a5eca3fb23de69",
+  "schema_version": 1
+}

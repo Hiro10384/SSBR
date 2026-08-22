@@ -1,0 +1,124 @@
+{
+  "averages": {
+    "faithfulness": 0.8652380952380951,
+    "answer_relevancy": 0.6601942459305843,
+    "context_precision": 0.8499999999216665,
+    "context_recall": 0.8333333333333334,
+    "answer_correctness": 0.5566793756406628,
+    "citation_accuracy": 1.0,
+    "expected_sample_recall": 1.0,
+    "source_coverage": 1.0
+  },
+  "cases": [
+    {
+      "case_id": "CUR-001",
+      "faithfulness": 0.8666666666666667,
+      "answer_relevancy": 0.7826997558147225,
+      "context_precision": 0.9999999999,
+      "context_recall": 0.3333333333333333,
+      "answer_correctness": 0.5701584537615905,
+      "citation_accuracy": 1.0,
+      "expected_sample_recall": 1.0,
+      "source_coverage": 1.0
+    },
+    {
+      "case_id": "CUR-002",
+      "faithfulness": 1.0,
+      "answer_relevancy": 0.9982785987336887,
+      "context_precision": 0.9999999999,
+      "context_recall": 1.0,
+      "answer_correctness": 0.39487193715764646,
+      "citation_accuracy": 1.0,
+      "expected_sample_recall": 1.0,
+      "source_coverage": 1.0
+    },
+    {
+      "case_id": "CUR-003",
+      "faithfulness": 1.0,
+      "answer_relevancy": 0.5374586988040625,
+      "context_precision": 0.9999999999,
+      "context_recall": 1.0,
+      "answer_correctness": 0.8030095072549358,
+      "citation_accuracy": 1.0,
+      "expected_sample_recall": 1.0,
+      "source_coverage": 1.0
+    },
+    {
+      "case_id": "CUR-004",
+      "faithfulness": 1.0,
+      "answer_relevancy": 0.73103407070518,
+      "context_precision": 0.9999999999,
+      "context_recall": 0.6666666666666666,
+      "answer_correctness": 0.5086816481119234,
+      "citation_accuracy": 1.0,
+      "expected_sample_recall": 1.0,
+      "source_coverage": 1.0
+    },
+    {
+      "case_id": "CUR-005",
+      "faithfulness": 1.0,
+      "answer_relevancy": 0.5806190447942584,
+      "context_precision": 0.9999999999,
+      "context_recall": 1.0,
+      "answer_correctness": 0.8565974698987326,
+      "citation_accuracy": 1.0,
+      "expected_sample_recall": 1.0,
+      "source_coverage": 1.0
+    },
+    {
+      "case_id": "CUR-006",
+      "faithfulness": 0.8571428571428571,
+      "answer_relevancy": 0.6345690716661222,
+      "context_precision": 0.9999999999,
+      "context_recall": 1.0,
+      "answer_correctness": 0.5004964878507658,
+      "citation_accuracy": 1.0,
+      "expected_sample_recall": 1.0,
+      "source_coverage": 1.0
+    },
+    {
+      "case_id": "CUR-007",
+      "faithfulness": 1.0,
+      "answer_relevancy": 0.564983717472675,
+      "context_precision": 0.49999999995,
+      "context_recall": 0.6666666666666666,
+      "answer_correctness": 0.5913134147538168,
+      "citation_accuracy": 1.0,
+      "expected_sample_recall": 1.0,
+      "source_coverage": 1.0
+    },
+    {
+      "case_id": "CUR-008",
+      "faithfulness": 0.07142857142857142,
+      "answer_relevancy": 0.49119514033298456,
+      "context_precision": 0.0,
+      "context_recall": 0.6666666666666666,
+      "answer_correctness": 0.3655528889409757,
+      "citation_accuracy": 1.0,
+      "expected_sample_recall": 1.0,
+      "source_coverage": 1.0
+    },
+    {
+      "case_id": "CUR-009",
+      "faithfulness": 1.0,
+      "answer_relevancy": 0.6540297680192285,
+      "context_precision": 0.9999999999666667,
+      "context_recall": 1.0,
+      "answer_correctness": 0.4613518864378616,
+      "citation_accuracy": 1.0,
+      "expected_sample_recall": 1.0,
+      "source_coverage": 1.0
+    },
+    {
+      "case_id": "CUR-010",
+      "faithfulness": 0.8571428571428571,
+      "answer_relevancy": 0.6270745929629205,
+      "context_precision": 0.9999999999,
+      "context_recall": 1.0,
+      "answer_correctness": 0.5147600622383797,
+      "citation_accuracy": 1.0,
+      "expected_sample_recall": 1.0,
+      "source_coverage": 1.0
+    }
+  ]
+}

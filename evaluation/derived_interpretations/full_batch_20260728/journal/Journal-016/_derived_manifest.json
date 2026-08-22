@@ -1,0 +1,62 @@
+{
+  "availability": {
+    "dsc": "not_reported",
+    "mechanical": "available",
+    "nmr": "available",
+    "tem": "available"
+  },
+  "candidate_counts": {
+    "dsc": 0,
+    "mechanical": 12,
+    "nmr": 12,
+    "tem": 7
+  },
+  "evidence_hashes": [
+    "01df14f7a5de2dc324c7e9117bfa3712aecebc4bb5e6b4ec2e04c78e5d44eb65",
+    "0e0e6ff8fc638c64a9edd2bd485ef62594de06cc5129f7508f28226df0974137",
+    "341665566b683b04336f30b665999bdc538767c41ba742aa5ca759ca82847760",
+    "344b129fd519546a4a5ba5804f5a9a1d7a9f3fcda139bad17f7f2f7cadfd2069",
+    "37f5ada79a7f0733a01cd002e5234e44a519ba7ee3b075d8a25432e55ac60679",
+    "4bfc9c18c77aaaa5bc5aaedbdba724087a714d5a130ca66814b82e0ece6f39ea",
+    "4d3b6a176c7f48624e808769b0ab27d83307f6d937ed6916a616f41f3526ba0b",
+    "4f41fb5490e9cf2499872374b126a7631a94ac5a118cdd76644ad4f182ad9c85",
+    "50963d9e86d85a647ef92f95fd7d4b0224c8ebd76b4cf7d569bf1535ef753b27",
+    "50aedbcc01c6073601da3dfb09f8a5dc2e4fb47dc6deb3da2910b6c2975bf042",
+    "609792576216e34419c1dc49e88da20dbdf5c1a7621221de3839efb37d0ea221",
+    "6237844b4e5e9aad49b69389e7671721994cd543e884f5a63a4aef4fabee934e",
+    "6c210eaf7534ceaee57ae42439510b1cb5a59003b8da431fd15b51e3fbb7d1d7",
+    "7276f29d2c420fe82cc7f5d0fa7f44e7a19cb8700a9d643f74b35fca6170fcc7",
+    "91d77ec9cab8c1001027315afe690451a638fd57d2edfacbdc69275db5452d31",
+    "94a1df0e03ecd9c79dbe1ac0e917ae2ec3fd8272c28c4aa659e12278ddbe2d2d",
+    "a03c13a420dc1aaae047674a79c3fa51799c74502c89ee28eaa2de7113132bfa",
+    "a28a8a74b620a8fced8687eac767aa6d013b32e7b47968e153e38a85b7a733e0",
+    "a437e541ff068d8f5f308f29e878f3181496fc362c2267175432c4f9336e9450",
+    "a94a53e87c6a54ca6de916d8eaf334ace87a37615e07270c7c188831708837e1",
+    "b24a9c6c69c4841f72941f56cfa3d15f3b68ed8f8caac9eba090f25c9369b893",
+    "b86dd9ed498731c1cb09c8844f389d023468f93d59766e57883030f7c098eb36",
+    "b9be62dc3a0fff8dc819c01b72cb1de43ff9c1bea72c8bdda787295cdade2572",
+    "e61a3c6213d5328d3a50c1b5ef66d95852656af3f28d3d432ea52c8b40b9c33d",
+    "ee9bb6546e5dbb2338b7a42ca57e173b9b5cca63e1cc7b3013a2a09ae5dc9d9a",
+    "f99f487d282e78bfc126618924daba81fcea867fc7ab6931be04be6f60236524",
+    "ff3c6342529071a1e77cb8acbee4a5fa5a3e438e65c0417cbe8400a8b8186e52"
+  ],
+  "generated_at": "2026-07-28T09:24:56.574798+00:00",
+  "implementation_signature": "4e2dcced9e17a0b148d02a62666c6249c5f50a0657d3991c6c2fde673baa3a81",
+  "input_signature": "59a95629d0a27a76d5e0d586f9e4f1813d575755d50a346c57f918b87259cc3f",
+  "internal_id": "0e458016-fdd8-5486-bee4-ec20271fb729",
+  "library": "journal",
+  "mode": "model",
+  "model": "qwen3.7-flash-2026-07-15",
+  "model_payload_sha256": "bc3725cba2ca2c10781c19eb8929c2f9450279bb5813921e09ea95905396acc0",
+  "pipeline_version": "ssbr-derived-v1.1",
+  "schema_version": 1,
+  "skill_version": "1.0.1",
+  "validation": {
+    "available_documents": 9,
+    "file_count": 12,
+    "ok": true,
+    "page_locator_count": 189,
+    "placeholder_documents": 3
+  },
+  "visible_id": "Journal-016"
+}

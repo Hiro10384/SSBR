@@ -1,0 +1,4 @@
+interface:
+  display_name: "Canonical SSBR DSC"
+  short_description: "Analyze canonical SSBR DSC source evidence."
+  default_prompt: "Use $ssbr-canonical-dsc to extract and interpret DSC and glass-transition evidence from this canonical SSBR package."

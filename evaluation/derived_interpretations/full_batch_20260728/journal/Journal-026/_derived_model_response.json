@@ -1,0 +1,405 @@
+{
+  "input_signature": "80bc3c94f3fbef95bccabcc1ed3ee1cf2cb4191d15c399703a0459dc617c07c1",
+  "model": "qwen3.7-flash-2026-07-15",
+  "payload": {
+    "mechanical": {
+      "interpretations": [
+        {
+          "evidence_ids": [
+            "M02"
+          ],
+          "text_en": "The values of tan δ at 0 °C and 60 °C serve as proxies for wet skid resistance and rolling resistance, respectively, rather than direct tire tests.",
+          "text_zh": "0 °C 和 60 °C 下的 tan δ 值分别作为抗湿滑性和滚动阻力的代理指标，而非直接轮胎测试。"
+        },
+        {
+          "evidence_ids": [
+            "M05"
+          ],
+          "text_en": "Unmodified nanosilica exhibits poor static mechanical properties due to poor dispersibility and weak interfacial adhesion; HMDS modification greatly increases tensile strength and elongation-at-break by enhancing dispersibility and interfacial adhesion.",
+          "text_zh": "未改性纳米二氧化硅因分散性差和界面结合弱导致静态力学性能较差；HMDS 改性通过增强分散性和界面结合大幅提高了拉伸强度和断裂伸长率。"
+        },
+        {
+          "evidence_ids": [
+            "M05"
+          ],
+          "text_en": "The HMDS–SiO2–EVA composite modified system maintains similar tensile strength to HMDS–SiO2 but achieves an elastic modulus of 10.9 MPa at 300% strain, qualifying it for tire tread rubber mechanical properties.",
+          "text_zh": "HMDS–SiO2–EVA 复合改性体系在保持与 HMDS–SiO2 相近拉伸强度的同时，凭借更高的弹性模量（300% 应变下 10.9 MPa）满足轮胎胎面胶的机械性能要求。"
+        },
+        {
+          "evidence_ids": [
+            "M10"
+          ],
+          "text_en": "HMDS endows increased wet skid resistance while EVA ensures lower rolling resistance; their synergy gives the HMDS–SiO2–EVA filled system ideal comprehensive mechanical and wear properties.",
+          "text_zh": "HMDS 赋予材料更高的抗湿滑性，EVA 确保更低的滚动阻力，两者协同使 HMDS–SiO2–EVA 填充体系具备理想的综合力学与耐磨性能。"
+        },
+        {
+          "evidence_ids": [
+            "M06",
+            "T05"
+          ],
+          "text_en": "The increase in vulcanizing parameters (MH – ML) indicates elevated cross-link density, which correlates with high wet skid resistance and wear resistance, further contributing to reduced rolling resistance.",
+          "text_zh": "硫化参数 (MH – ML) 的增加表明交联密度提升，这与高抗湿滑性和耐磨性相关，进一步降低了滚动阻力。"
+        }
+      ],
+      "limitations_en": [
+        "Relies on tan δ as a proxy for wet skid resistance and rolling resistance without providing direct tire bench or road test data.",
+        "Evaluates only a single formulation under static/quasi-dynamic mechanical and single-condition Akron abrasion, lacking long-term aging, dynamic fatigue, and multi-condition wear data.",
+        "Vulcanizing parameters (MH – ML) serve only as an indirect proxy for cross-link density, without direct determination of the cross-linked network structure via swelling or NMR."
+      ],
+      "limitations_zh": [
+        "依赖 tan δ 作为抗湿滑性和滚动阻力的代理指标，未提供直接轮胎台架或道路测试数据。",
+        "仅评估了单一配方体系与静态/准动态力学及单次阿克隆磨耗条件，缺乏长期老化、动态疲劳及多工况磨损数据。",
+        "硫化参数 (MH – ML) 仅作为交联密度的间接代理，未通过溶胀法或核磁共振直接测定交联网络结构。"
+      ],
+      "methods": [
+        {
+          "condition_en": "Rotational rheometer (Discovery-HR2; TA Company, USA); temperature range –70 to 100 °C; strain range 0.1 to 100%, axial force 13 N, temperature 60 °C",
+          "condition_zh": "旋转流变仪 (Discovery-HR2; TA Company, USA)，温度范围 –70 至 100 °C；应变范围 0.1 至 100%，轴向力 13 N，温度 60 °C",
+          "evidence_ids": [
+            "M04"
+          ],
+          "name_en": "Dynamic viscoelasticity and strain-storage modulus measurement",
+          "name_zh": "动态粘弹性与应变-储能模量测试"
+        },
+        {
+          "condition_en": "Measurement of tan δ values at 0 °C and 60 °C and Akron volume loss",
+          "condition_zh": "测定 0 °C 和 60 °C 下的 tan δ 值及阿克隆体积损失",
+          "evidence_ids": [
+            "M01",
+            "M02"
+          ],
+          "name_en": "Loss factor and Akron abrasion testing",
+          "name_zh": "损耗因子与阿克隆磨耗测试"
+        }
+      ],
+      "results": [
+        {
+          "comparison_en": "Baseline unmodified system",
+          "comparison_zh": "基准未改性体系",
+          "evidence_ids": [
+            "M01"
+          ],
+          "metric_en": "tan δ (0 °C)",
+          "metric_zh": "tan δ (0 °C)",
+          "sample": "SSBR/BR/-SiO2",
+          "unit": "-",
+          "value": "0.165"
+        },
+        {
+          "comparison_en": "Increased compared to unmodified system",
+          "comparison_zh": "较未改性体系升高",
+          "evidence_ids": [
+            "M01"
+          ],
+          "metric_en": "tan δ (0 °C)",
+          "metric_zh": "tan δ (0 °C)",
+          "sample": "SSBR/BR/HMDS–SiO2",
+          "unit": "-",
+          "value": "0.212"
+        },
+        {
+          "comparison_en": "Highest, indicating optimal wet skid resistance proxy",
+          "comparison_zh": "最高，表明最佳抗湿滑性代理指标",
+          "evidence_ids": [
+            "M01"
+          ],
+          "metric_en": "tan δ (0 °C)",
+          "metric_zh": "tan δ (0 °C)",
+          "sample": "SSBR/BR/HMDS–SiO2–EVA",
+          "unit": "-",
+          "value": "0.220"
+        },
+        {
+          "comparison_en": "Baseline unmodified system",
+          "comparison_zh": "基准未改性体系",
+          "evidence_ids": [
+            "M01"
+          ],
+          "metric_en": "tan δ (60 °C)",
+          "metric_zh": "tan δ (60 °C)",
+          "sample": "SSBR/BR/-SiO2",
+          "unit": "-",
+          "value": "0.053"
+        },
+        {
+          "comparison_en": "Increased compared to unmodified system",
+          "comparison_zh": "较未改性体系升高",
+          "evidence_ids": [
+            "M01"
+          ],
+          "metric_en": "tan δ (60 °C)",
+          "metric_zh": "tan δ (60 °C)",
+          "sample": "SSBR/BR/HMDS–SiO2",
+          "unit": "-",
+          "value": "0.073"
+        },
+        {
+          "comparison_en": "Lowest, indicating optimal low rolling resistance proxy",
+          "comparison_zh": "最低，表明最佳低滚动阻力代理指标",
+          "evidence_ids": [
+            "M01"
+          ],
+          "metric_en": "tan δ (60 °C)",
+          "metric_zh": "tan δ (60 °C)",
+          "sample": "SSBR/BR/HMDS–SiO2–EVA",
+          "unit": "-",
+          "value": "0.050"
+        },
+        {
+          "comparison_en": "Baseline unmodified system",
+          "comparison_zh": "基准未改性体系",
+          "evidence_ids": [
+            "M01"
+          ],
+          "metric_en": "Akron volume loss",
+          "metric_zh": "阿克隆体积损失",
+          "sample": "SSBR/BR/-SiO2",
+          "unit": "cm3",
+          "value": "0.124"
+        },
+        {
+          "comparison_en": "Decreased compared to unmodified system",
+          "comparison_zh": "较未改性体系降低",
+          "evidence_ids": [
+            "M01"
+          ],
+          "metric_en": "Akron volume loss",
+          "metric_zh": "阿克隆体积损失",
+          "sample": "SSBR/BR/HMDS–SiO2",
+          "unit": "cm3",
+          "value": "0.105"
+        },
+        {
+          "comparison_en": "Lowest, indicating best wear resistance",
+          "comparison_zh": "最低，表明最佳耐磨性",
+          "evidence_ids": [
+            "M01"
+          ],
+          "metric_en": "Akron volume loss",
+          "metric_zh": "阿克隆体积损失",
+          "sample": "SSBR/BR/HMDS–SiO2–EVA",
+          "unit": "cm3",
+          "value": "0.096"
+        },
+        {
+          "comparison_en": "Higher than HMDS–SiO2 system, meeting mechanical property requirements for tire tread rubber",
+          "comparison_zh": "高于 HMDS–SiO2 体系，符合轮胎胎面胶机械性能要求",
+          "evidence_ids": [
+            "M05"
+          ],
+          "metric_en": "Elastic modulus (at 300% strain)",
+          "metric_zh": "弹性模量 (300% 应变)",
+          "sample": "SSBR/BR/HMDS–SiO2–EVA",
+          "unit": "MPa",
+          "value": "10.9"
+        },
+        {
+          "comparison_en": "Baseline unmodified system",
+          "comparison_zh": "基准未改性体系",
+          "evidence_ids": [
+            "M06"
+          ],
+          "metric_en": "Vulcanizing parameter (MH – ML)",
+          "metric_zh": "硫化参数 (MH – ML)",
+          "sample": "Unmodified SiO2",
+          "unit": "dN m",
+          "value": "2.46"
+        },
+        {
+          "comparison_en": "Increased compared to unmodified system",
+          "comparison_zh": "较未改性体系升高",
+          "evidence_ids": [
+            "M06"
+          ],
+          "metric_en": "Vulcanizing parameter (MH – ML)",
+          "metric_zh": "硫化参数 (MH – ML)",
+          "sample": "HMDS–SiO2",
+          "unit": "dN m",
+          "value": "2.69"
+        }
+      ],
+      "summary_en": "This study investigated the effects of in situ surface-modified nanosilica with HMDS and carboxylated EVA on the mechanical properties and wear resistance of SSBR/BR rubber nanocomposites. Dynamic viscoelasticity, strain-storage modulus, and Akron abrasion were evaluated across different filler systems. Results indicate that dual-phase surface capping significantly improved silica dispersion and interfacial adhesion within the rubber matrix, yielding materials that maintain favorable wet skid resistance (tan δ at 0 °C) while reducing rolling resistance (tan δ at 60 °C), achieving an elastic modulus of 10.9 MPa at 300% strain suitable for tire treads, alongside superior wear resistance.",
+      "summary_zh": "本文研究了HMDS和羧基化EVA原位改性纳米二氧化硅对SSBR/BR橡胶纳米复合材料力学性能与耐磨性的影响。测试了不同填料体系的动态粘弹性、应变-储能模量及阿克隆磨耗。结果表明，双相表面封端显著改善了二氧化硅在橡胶基体中的分散性与界面结合，使材料在保持良好抗湿滑性（tan δ 0°C）的同时降低了滚动阻力（tan δ 60°C），并获得了符合轮胎胎面要求的弹性模量（300%应变下10.9 MPa）与优异的耐磨性。"
+    },
+    "tem": {
+      "interpretations": [
+        {
+          "evidence_ids": [
+            "T03"
+          ],
+          "text_en": "TEM shows that both unmodified and surface-capped nanosilica maintain a network structure with minimal morphological changes to the initial ~10 nm particles, but HMDS reaction consumes part of the surface hydroxyls, reducing the degree of particle agglomeration.",
+          "text_zh": "TEM 显示未改性与表面封端纳米二氧化硅均保持网络结构，初始形貌（约 10 nm）受改性影响较小，但 HMDS 反应消耗部分表面羟基，降低了颗粒团聚程度。"
+        },
+        {
+          "evidence_ids": [
+            "T02"
+          ],
+          "text_en": "The decrease in hydroxyl numbers and BET specific surface area indicates that HMDS and EVA successfully partially shield polar hydroxyls on the silica surface, thereby reducing nanosilica polarity and improving compatibility with the nonpolar rubber matrix.",
+          "text_zh": "羟基数量与 BET 比表面积的下降表明 HMDS 和 EVA 成功部分屏蔽了二氧化硅表面的极性羟基，从而降低纳米二氧化硅极性并提高其与非极性橡胶基体的相容性。"
+        },
+        {
+          "evidence_ids": [
+            "T02"
+          ],
+          "text_en": "EVA is physically coated and anchored on the nano-silica surface with little effect on the internal silica structure, but effectively prevents aggregation, achieving a narrow particle size distribution and uniform state.",
+          "text_zh": "EVA 以物理涂层形式锚定在纳米二氧化硅表面，对二氧化硅内部结构影响甚微，但能有效防止团聚，实现窄粒径分布与均匀状态。"
+        },
+        {
+          "evidence_ids": [
+            "T02"
+          ],
+          "text_en": "The reduction in oil factors could be beneficial to increasing the machinability of the prepared rubber-matrix nanocomposites.",
+          "text_zh": "油因子的降低有利于提高制备橡胶纳米复合材料的加工性能。"
+        }
+      ],
+      "limitations_en": [
+        "TEM characterization was performed on dried powder states from ethanol dispersions, reflecting the original agglomeration state of fillers before compounding rather than the actual dispersion morphology in the final vulcanized rubber matrix.",
+        "Only macroscopic structural parameters such as hydroxyl number, oil factor, and BET specific surface area are provided, lacking quantitative image analysis metrics (e.g., average aspect ratio, fractal dimension).",
+        "Precise boundaries between primary particles and secondary aggregates are not distinguished; the reduction in secondary aggregate size relies primarily on qualitative descriptions and shifts in distribution curve peaks."
+      ],
+      "limitations_zh": [
+        "TEM 表征在乙醇分散液干燥后的粉末状态下进行，反映的是填料复配前的原始团聚状态，而非最终硫化橡胶基体中的实际分散形貌。",
+        "仅提供了羟基数量、油因子和 BET 比表面积的宏观结构参数，缺乏基于图像分析的定量粒径统计（如平均长径比、分形维数等）。",
+        "未区分一次粒子与二次团聚体的精确边界，二次团聚尺寸的减小主要依赖定性描述与分布曲线峰值偏移。"
+      ],
+      "methods": [
+        {
+          "condition_en": "TEM (TEM-2100 plus Electron Microscope, Jeol, Japan); samples dispersed in ethanol, ultrasonically cleaned for 15 min, drop-casted onto copper grids and air-dried",
+          "condition_zh": "TEM (TEM-2100 plus Electron Microscope, Jeol, Japan)；样品分散于乙醇中超声清洗 15 min，滴加至铜网后空气干燥",
+          "evidence_ids": [
+            "T01"
+          ],
+          "name_en": "Transmission electron microscopy morphology observation",
+          "name_zh": "透射电子显微镜形貌观察"
+        }
+      ],
+      "results": [
+        {
+          "comparison_en": "All three systems maintain an initial particle size of ~10 nm",
+          "comparison_zh": "三种体系均保持约 10 nm 的初始粒径",
+          "evidence_ids": [
+            "T03"
+          ],
+          "metric_en": "Initial particle size",
+          "metric_zh": "初始颗粒尺寸",
+          "sample": "Unmodified SiO2 / HMDS–SiO2 / HMDS–SiO2–EVA",
+          "unit": "nm",
+          "value": "~10"
+        },
+        {
+          "comparison_en": "Baseline unmodified system",
+          "comparison_zh": "基准未改性体系",
+          "evidence_ids": [
+            "T02"
+          ],
+          "metric_en": "Hydroxyl number",
+          "metric_zh": "羟基数量",
+          "sample": "Unmodified SiO2",
+          "unit": "count/m2",
+          "value": "1.57 × 10¹⁸"
+        },
+        {
+          "comparison_en": "Decreased compared to unmodified system",
+          "comparison_zh": "较未改性体系降低",
+          "evidence_ids": [
+            "T02"
+          ],
+          "metric_en": "Hydroxyl number",
+          "metric_zh": "羟基数量",
+          "sample": "HMDS–SiO2",
+          "unit": "count/m2",
+          "value": "0.75 × 10¹⁸"
+        },
+        {
+          "comparison_en": "Lowest, indicating maximum shielding of surface hydroxyls",
+          "comparison_zh": "最低，表明表面羟基被最大程度屏蔽",
+          "evidence_ids": [
+            "T02"
+          ],
+          "metric_en": "Hydroxyl number",
+          "metric_zh": "羟基数量",
+          "sample": "HMDS–SiO2–EVA",
+          "unit": "count/m2",
+          "value": "0.61 × 10¹⁸"
+        },
+        {
+          "comparison_en": "Baseline unmodified system",
+          "comparison_zh": "基准未改性体系",
+          "evidence_ids": [
+            "T02"
+          ],
+          "metric_en": "Oil factor",
+          "metric_zh": "油因子",
+          "sample": "Unmodified SiO2",
+          "unit": "mL/100 g",
+          "value": "226"
+        },
+        {
+          "comparison_en": "Decreased compared to unmodified system",
+          "comparison_zh": "较未改性体系降低",
+          "evidence_ids": [
+            "T02"
+          ],
+          "metric_en": "Oil factor",
+          "metric_zh": "油因子",
+          "sample": "HMDS–SiO2",
+          "unit": "mL/100 g",
+          "value": "190"
+        },
+        {
+          "comparison_en": "Decreased compared to unmodified system",
+          "comparison_zh": "较未改性体系降低",
+          "evidence_ids": [
+            "T02"
+          ],
+          "metric_en": "Oil factor",
+          "metric_zh": "油因子",
+          "sample": "HMDS–SiO2–EVA",
+          "unit": "mL/100 g",
+          "value": "195"
+        },
+        {
+          "comparison_en": "Unimodal distribution, major peak around 30 nm",
+          "comparison_zh": "单峰分布，主要位于 30 nm 附近",
+          "evidence_ids": [
+            "T02"
+          ],
+          "metric_en": "Particle size distribution major peak",
+          "metric_zh": "粒径分布主峰",
+          "sample": "Unmodified SiO2",
+          "unit": "nm",
+          "value": "~30"
+        },
+        {
+          "comparison_en": "Secondary aggregate particle size decreased after HMDS modification",
+          "comparison_zh": "经 HMDS 改性后二次团聚体尺寸减小",
+          "evidence_ids": [
+            "T03"
+          ],
+          "metric_en": "Secondary aggregate size trend",
+          "metric_zh": "二次团聚体尺寸趋势",
+          "sample": "HMDS–SiO2",
+          "unit": "-",
+          "value": "-"
+        },
+        {
+          "comparison_en": "Declines drastically after HMDS modification, further decreases after EVA encapsulation",
+          "comparison_zh": "经 HMDS 改性后急剧下降，EVA 包覆后进一步降低",
+          "evidence_ids": [
+            "T02"
+          ],
+          "metric_en": "BET specific surface area trend",
+          "metric_zh": "BET 比表面积趋势",
+          "sample": "HMDS–SiO2–EVA",
+          "unit": "-",
+          "value": "-"
+        }
+      ],
+      "summary_en": "Transmission electron microscopy (TEM) characterized the morphology and structural parameters of unmodified and HMDS/EVA surface-capped nanosilica. Results show that both modifications caused minimal changes to the initial ~10 nm particle morphology and network structure, but effectively reduced secondary aggregate sizes. HMDS and EVA capping partially shielded surface hydroxyls, decreasing hydroxyl numbers from 1.57×10¹⁸ count/m² to 0.61×10¹⁸ count/m², with a drastic decline in BET specific surface area and reduced oil factors. These structural changes confirm that modifiers enhance silica compatibility and interfacial interaction with the nonpolar rubber matrix.",
+      "summary_zh": "利用透射电子显微镜（TEM）表征了未改性及HMDS/EVA表面封端纳米二氧化硅的形貌与结构参数。结果显示，两种改性均未显著改变约 10 nm 的初始颗粒形貌与网络结构，但有效降低了二次团聚尺寸。HMDS与EVA的封端作用部分屏蔽了表面羟基，使羟基数量从 1.57×10¹⁸ count/m² 降至 0.61×10¹⁸ count/m²，BET比表面积显著下降，油因子降低。这些结构变化证实了改性剂增强了二氧化硅与非极性橡胶基体的相容性及界面相互作用。"
+    }
+  },
+  "received_at": "2026-07-28T06:43:24.697193+00:00",
+  "request_signature": "3e436afa9bd8aacd80b97d4de6c2e663c693cdcb88903fbfefe79f8021f4a96e",
+  "schema_version": 1
+}

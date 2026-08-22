@@ -1,0 +1,98 @@
+{
+  "title": "Contribution of silica–rubber interactions on the viscoelastic behaviors of modiﬁed solution-polymerized styrene butadiene rubbers (M-S-SBRs) ﬁlled with silica",
+  "authors": [
+    "Liangliang Qu",
+    "Lijing Wang",
+    "Ximing Xie",
+    "Guozhu Yu",
+    "Shaohua Bu"
+  ],
+  "year": 2014,
+  "doi": null,
+  "one_sentence_summary": "This study investigates the contribution of silica-rubber interactions on the viscoelastic behaviors of modified solution-polymerized styrene butadiene rubbers (M-S-SBRs) filled with silica through surface energy calculations and dynamic mechanical analysis.",
+  "highlights": [
+    "Modified S-SBRs with different molar contents of polar groups were prepared",
+    "Silica-rubber interaction strength calculated via surface energies and work of adhesion",
+    "Payne effect magnitude decreases with increasing temperature (60-120 C)",
+    "TEM images show finer dispersion of silica in M-S-SBR compared to unmodified S-SBR",
+    "DSC analysis reveals variations in Tg and heat capacity (DCp) based on modification level"
+  ],
+  "polymer_type": "Solution-polymerized styrene butadiene rubber (S-SBR), Modified S-SBR (M-S-SBR)",
+  "functionalization": {
+    "type": "Grafting",
+    "reagent": "未可靠提取",
+    "grafting_group": "Polar groups",
+    "grafting_group_smiles": null,
+    "core_functional_group_name": "Polar groups",
+    "core_functional_group_smiles": null,
+    "degree": "0 - 2.4 wt%",
+    "method": "Grafting"
+  },
+  "filler_system": "Silica (50 phr), TESPT (Coupling agent)",
+  "application": "Tire tread materials",
+  "key_findings": [
+    {
+      "title": "Silica-Rubber Interaction Impact",
+      "rating": "High",
+      "description": "Different molar contents of polar groups in M-S-SBRs significantly affect filler-rubber compatibility and viscoelasticity."
+    },
+    {
+      "title": "Payne Effect Temperature Dependence",
+      "rating": "Medium",
+      "description": "Magnitude of Payne effect decreases with increasing temperature from 60 C to 120 C."
+    },
+    {
+      "title": "Filler Dispersion Quality",
+      "rating": "High",
+      "description": "TEM images indicate finer dispersion of silica in M-S-SBR/Silica compounds compared to unmodified S-SBR."
+    },
+    {
+      "title": "Thermal Properties Analysis",
+      "rating": "Medium",
+      "description": "DSC measurements show changes in glass transition temperatures and heat capacity (DCp) correlating with modification degree."
+    }
+  ],
+  "mechanism": "Improved silica dispersion increases the amount of filler particles interacting with rubber chains; stronger silica-rubber interactions reduce filler-filler network breakdown (Payne effect); immobilization of rubber portion around filler increases effective filler volume beyond mass/density calculation.",
+  "performance_rows": [
+    {
+      "category": "Dynamic Mechanical",
+      "metric": "Tan delta max",
+      "value": "1.07",
+      "unit": "-",
+      "rating": "Medium"
+    },
+    {
+      "category": "Glass Transition",
+      "metric": "Tg",
+      "value": "5.9",
+      "unit": "C",
+      "rating": "Medium"
+    },
+    {
+      "category": "Heat Capacity",
+      "metric": "DCp",
+      "value": "0.23",
+      "unit": "J g-1 K-1",
+      "rating": "Medium"
+    }
+  ],
+  "completeness": {
+    "mechanical": true,
+    "dsc": true,
+    "nmr": false,
+    "tem": true
+  },
+  "source_note": "Document ID: SSBR-V2-E2E-QU2014-SQLASCII. Source: RSC Advances, 2014, Vol 4, Page 64354. PDF Pages: 10. Text quality: good.",
+  "keywords": [
+    "SSBR",
+    "Silica",
+    "Viscoelasticity",
+    "Functionalization",
+    "Filler Dispersion",
+    "DMA",
+    "Payne Effect",
+    "Tire Tread",
+    "DSC",
+    "TEM"
+  ]
+}

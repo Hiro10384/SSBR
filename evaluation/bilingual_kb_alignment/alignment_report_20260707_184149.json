@@ -1,0 +1,77 @@
+{
+  "generated_at": "2026-07-07T18:41:48",
+  "apply": false,
+  "cn_project_root": "E:\\桌面\\SSBR",
+  "en_project_root": "E:\\桌面\\SSBR（英文版）",
+  "knowledge_bases": {
+    "main": {
+      "description": "67 primary SSBR sample interpretations",
+      "cn_root": "E:\\桌面\\SSBR\\dataset\\interpretations",
+      "en_root": "E:\\桌面\\SSBR（英文版）\\english_literature_kb\\interpretations",
+      "before": {
+        "cn_document_count": 67,
+        "en_document_count": 67,
+        "unique_document_count": 67,
+        "overlap_count": 67,
+        "cn_only_ids": [],
+        "en_only_ids": []
+      },
+      "created_files": [],
+      "missing_source_warnings": [],
+      "after": {
+        "cn_document_count": 67,
+        "en_document_count": 67,
+        "unique_document_count": 67,
+        "overlap_count": 67,
+        "remaining_file_diff_count": 0,
+        "remaining_file_diffs": {}
+      }
+    },
+    "thesis": {
+      "description": "Chinese and English thesis knowledge bases",
+      "cn_root": "E:\\桌面\\SSBR\\Thesis",
+      "en_root": "E:\\桌面\\SSBR（英文版）\\Thesis",
+      "before": {
+        "cn_document_count": 79,
+        "en_document_count": 79,
+        "unique_document_count": 79,
+        "overlap_count": 79,
+        "cn_only_ids": [],
+        "en_only_ids": []
+      },
+      "created_files": [],
+      "missing_source_warnings": [],
+      "after": {
+        "cn_document_count": 79,
+        "en_document_count": 79,
+        "unique_document_count": 79,
+        "overlap_count": 79,
+        "remaining_file_diff_count": 0,
+        "remaining_file_diffs": {}
+      }
+    },
+    "extended": {
+      "description": "Extended literature knowledge bases",
+      "cn_root": "E:\\桌面\\SSBR\\Extended",
+      "en_root": "E:\\桌面\\SSBR（英文版）\\english_literature_kb_extended\\interpretations",
+      "before": {
+        "cn_document_count": 49,
+        "en_document_count": 49,
+        "unique_document_count": 49,
+        "overlap_count": 49,
+        "cn_only_ids": [],
+        "en_only_ids": []
+      },
+      "created_files": [],
+      "missing_source_warnings": [],
+      "after": {
+        "cn_document_count": 49,
+        "en_document_count": 49,
+        "unique_document_count": 49,
+        "overlap_count": 49,
+        "remaining_file_diff_count": 0,
+        "remaining_file_diffs": {}
+      }
+    }
+  }
+}

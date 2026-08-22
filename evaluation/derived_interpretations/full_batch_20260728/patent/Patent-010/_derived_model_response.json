@@ -1,0 +1,220 @@
+{
+  "input_signature": "e20e47c17912953cb3cc57768ea6c9d12a1dbba88ce4b5160feff90732d3f888",
+  "model": "qwen3.7-flash-2026-07-15",
+  "payload": {
+    "dsc": {
+      "interpretations": [
+        {
+          "evidence_ids": [
+            "D05",
+            "D08"
+          ],
+          "text_en": "The patent sets Tg intervals for different components to tune wet grip and dry handling over a wide temperature range; resin Tg must be significantly above ambient temperature to ensure compatibility and modulus contribution.",
+          "text_zh": "专利通过设定不同组分的Tg区间以调控最终充气轮胎在宽温域下的湿抓地力与干操控性能；树脂Tg需显著高于环境温度以保证相容性与模量贡献。"
+        }
+      ],
+      "limitations_en": [
+        "Listed Tg values are primarily commercial datasheet parameters or patent claim ranges, not independently measured data from this patent",
+        "Three different DSC standards (ASTM D6604, D7426, E1356) are cited for different material classes, lacking a unified reporting protocol",
+        "No actual DSC curves or phase separation analysis for specific compounded examples are provided"
+      ],
+      "limitations_zh": [
+        "所列Tg值多为商用产品数据表参数或专利权利要求范围，非本专利独立实测数据",
+        "不同材料类别引用了三种不同的DSC测试标准（ASTM D6604、D7426、E1356），缺乏统一报告协议",
+        "未提供具体配方样品的实际DSC曲线或相分离行为分析"
+      ],
+      "methods": [
+        {
+          "condition_en": "DSC, ASTM D6604 or equivalent",
+          "condition_zh": "DSC，ASTM D6604或等效方法",
+          "evidence_ids": [
+            "D05"
+          ],
+          "name_en": "Resin Tg measurement",
+          "name_zh": "树脂Tg测定"
+        },
+        {
+          "condition_en": "DSC, peak midpoint method, heating rate 10ºC/min, ASTM D7426 or equivalent",
+          "condition_zh": "DSC，峰值中点法，升温速率10ºC/min，ASTM D7426或等效方法",
+          "evidence_ids": [
+            "D07"
+          ],
+          "name_en": "Elastomer/composition Tg measurement",
+          "name_zh": "弹性体/组合物Tg测定"
+        },
+        {
+          "condition_en": "DSC, ASTM E1356 or equivalent",
+          "condition_zh": "DSC，ASTM E1356或等效方法",
+          "evidence_ids": [
+            "D10"
+          ],
+          "name_en": "TDAE oil Tg measurement",
+          "name_zh": "TDAE油Tg测定"
+        }
+      ],
+      "results": [
+        {
+          "comparison_en": "-",
+          "comparison_zh": "-",
+          "evidence_ids": [
+            "D01"
+          ],
+          "metric_en": "Styrene-Butadiene 1 Tg",
+          "metric_zh": "Styrene-Butadiene 1 Tg",
+          "sample": "Styrene-Butadiene 1 (SLR6430)",
+          "unit": "°C",
+          "value": "-34"
+        },
+        {
+          "comparison_en": "-",
+          "comparison_zh": "-",
+          "evidence_ids": [
+            "D01"
+          ],
+          "metric_en": "Styrene-Butadiene 2 Tg",
+          "metric_zh": "Styrene-Butadiene 2 Tg",
+          "sample": "Styrene-Butadiene 2 (Tufdene E680)",
+          "unit": "°C",
+          "value": "-25"
+        },
+        {
+          "comparison_en": "-",
+          "comparison_zh": "-",
+          "evidence_ids": [
+            "D01"
+          ],
+          "metric_en": "Styrene-Butadiene 3 Tg",
+          "metric_zh": "Styrene-Butadiene 3 Tg",
+          "sample": "Styrene-Butadiene 3 (SLR3402)",
+          "unit": "°C",
+          "value": "-60"
+        },
+        {
+          "comparison_en": "-",
+          "comparison_zh": "-",
+          "evidence_ids": [
+            "D01"
+          ],
+          "metric_en": "Styrene-Butadiene 4 Tg",
+          "metric_zh": "Styrene-Butadiene 4 Tg",
+          "sample": "Styrene-Butadiene 4 (HPR 355H)",
+          "unit": "°C",
+          "value": "-27"
+        },
+        {
+          "comparison_en": "-",
+          "comparison_zh": "-",
+          "evidence_ids": [
+            "D01"
+          ],
+          "metric_en": "Resin 6 Tg",
+          "metric_zh": "Resin 6 Tg",
+          "sample": "Resin 6 (Sylvatraxx4401)",
+          "unit": "°C",
+          "value": "+39"
+        },
+        {
+          "comparison_en": "-",
+          "comparison_zh": "-",
+          "evidence_ids": [
+            "D01"
+          ],
+          "metric_en": "Resin 7 Tg",
+          "metric_zh": "Resin 7 Tg",
+          "sample": "Resin 7 (Oppera PR383)",
+          "unit": "°C",
+          "value": "54"
+        },
+        {
+          "comparison_en": "Patent specification",
+          "comparison_zh": "专利规格",
+          "evidence_ids": [
+            "D02",
+            "D03",
+            "D04",
+            "D08",
+            "D12"
+          ],
+          "metric_en": "SBR(A) Tg range",
+          "metric_zh": "SBR(A) Tg范围",
+          "sample": "-",
+          "unit": "°C",
+          "value": "-80至-50"
+        },
+        {
+          "comparison_en": "Patent specification",
+          "comparison_zh": "专利规格",
+          "evidence_ids": [
+            "D02",
+            "D03",
+            "D04",
+            "D08",
+            "D12"
+          ],
+          "metric_en": "SBR(B) Tg range",
+          "metric_zh": "SBR(B) Tg范围",
+          "sample": "-",
+          "unit": "°C",
+          "value": "-40至-10"
+        },
+        {
+          "comparison_en": "Preferably 20 to 100 or 30 to 80",
+          "comparison_zh": "优选20至100或30至80",
+          "evidence_ids": [
+            "D05",
+            "D09"
+          ],
+          "metric_en": "Resin Tg range",
+          "metric_zh": "树脂Tg范围",
+          "sample": "-",
+          "unit": "°C",
+          "value": "至少30"
+        },
+        {
+          "comparison_en": "MES is -57 to -63, TDAE is -44 to -50, heavy naphthenic is -42 to -48",
+          "comparison_zh": "MES为-57至-63，TDAE为-44至-50，重环烷油为-42至-48",
+          "evidence_ids": [
+            "D06",
+            "D10",
+            "D11"
+          ],
+          "metric_en": "Low PCA oil Tg range",
+          "metric_zh": "低PCA油Tg范围",
+          "sample": "-",
+          "unit": "°C",
+          "value": "-40至-80"
+        }
+      ],
+      "summary_en": "The patent specifies glass transition temperature (Tg) ranges and DSC measurement standards for various components (SBR, resins, oils), and lists reference Tg values for several commercial rubbers and resins.",
+      "summary_zh": "专利通过差示扫描量热法（DSC）规定了多种组分（SBR、树脂、油类）的玻璃化转变温度（Tg）范围及测量标准，并列出了部分商用橡胶与树脂的参考Tg值。"
+    },
+    "mechanical": {
+      "interpretations": [
+        {
+          "evidence_ids": [
+            "M01"
+          ],
+          "text_en": "Tg characteristics combined with Mn and Mw/Mn provide suitable resin compatibility in the rubber composition, with the degree of compatibility directly related to the composition nature; the presence of styrene/alpha-methylstyrene resin with an SBR-containing rubber blend is beneficial due to observed viscoelastic properties at varying temperature, frequency, and strain.",
+          "text_zh": "Tg特性结合Mn与Mw/Mn可提供树脂在橡胶组合物中的合适相容性，该相容性程度直接与组合物性质相关；苯乙烯/α-甲基苯乙烯树脂与含SBR的橡胶共混因在不同温度/频率/应变下表现出有利的粘弹性而具有益处。"
+        }
+      ],
+      "limitations_en": [
+        "No specific test conditions or quantitative numerical results provided",
+        "tan delta is mentioned solely as a viscoelastic proxy without direct tire road test correlation",
+        "Content consists primarily of patent theoretical expectations and claim descriptions lacking independent experimental validation"
+      ],
+      "limitations_zh": [
+        "未提供具体测试条件或定量数值结果",
+        "tanδ仅作为粘弹性代理指标提及，未关联直接轮胎路试数据",
+        "内容主要为专利理论预期与权利要求描述，缺乏独立实验验证"
+      ],
+      "methods": [],
+      "results": [],
+      "summary_en": "The patent states that resin compatibility in the rubber composition correlates with glass transition temperature and molecular weight distribution, and posits that blending styrene/alpha-methylstyrene resin with SBR improves viscoelastic properties including complex modulus, storage modulus, loss modulus, tan delta, and loss compliance.",
+      "summary_zh": "专利指出橡胶组合物中树脂的相容性与其玻璃化转变温度及分子量分布相关，并认为苯乙烯/α-甲基苯乙烯树脂与SBR共混可改善复杂模量、储能模量、损耗模量、tanδ和损耗柔量等粘弹性性能。"
+    }
+  },
+  "received_at": "2026-07-28T09:00:35.822344+00:00",
+  "request_signature": "7201ca1aa9cc4ff0512d3dddf78f9469f531494b3240aca99a898b450550a508",
+  "schema_version": 1
+}

@@ -1,0 +1,22 @@
+﻿{
+  "active": true,
+  "available_document_count": 764,
+  "database_sha256": "5273e6efc4ae07a3c575c42ffff5d8349734b508280b36f7e58291be8c9da749",
+  "domain_counts": {
+    "dsc": 896,
+    "mechanical": 2282,
+    "nmr": 1316,
+    "tem": 854
+  },
+  "generated_at": "2026-07-28T11:17:25.214858+00:00",
+  "generation_id": "20260728T111725214858Z-f0eff699830e",
+  "generation_root": "E:\\����\\SSBR\\knowledge_base\\.staging\\20260723_unified_three_library_v1\\indexes\\derived\\generations\\20260728T111725214858Z-f0eff699830e",
+  "locale_counts": {
+    "en": 2674,
+    "zh": 2674
+  },
+  "package_count": 168,
+  "schema_version": 1,
+  "section_count": 5348,
+  "source_signature": "f0eff699830e883fd7b72b18def3c0bc7ed5c6113cdb6f433c3bea648eb98c12"
+}

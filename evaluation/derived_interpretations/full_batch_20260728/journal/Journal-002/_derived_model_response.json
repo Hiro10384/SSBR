@@ -1,0 +1,122 @@
+{
+  "input_signature": "9f5fa7e551fcc297707e6a4730366811d5621f36f63c36af3f7e9cd1f7d878ce",
+  "model": "qwen3.7-flash-2026-07-15",
+  "payload": {
+    "mechanical": {
+      "interpretations": [
+        {
+          "evidence_ids": [
+            "M08",
+            "M09"
+          ],
+          "text_en": "Time-strain superposition breaks down at short times, but beyond the characteristic separability time, the nonlinear shear relaxation modulus can be factorized into separate strain- and time-dependent functions.",
+          "text_zh": "短时范围内时间-应变叠加原理失效，超出特征可分离时间后非线性剪切松弛模量可分解为独立的应变和时间依赖函数。"
+        },
+        {
+          "evidence_ids": [
+            "M05"
+          ],
+          "text_en": "Synergy between filler network breakdown-reformation and matrix molecular disentanglement enhances the Payne effect and improves mechanical hysteresis at high strains.",
+          "text_zh": "填料网络破坏-重组与基体分子解缠结协同作用增强了Payne效应并改善了高应变下的机械滞后。"
+        },
+        {
+          "evidence_ids": [
+            "M07",
+            "M12"
+          ],
+          "text_en": "A strain amplification factor related to nondeformable SiO₂ particles accounts for the local strain of the rubbery matrix; hard particles hardly modify polymer dynamics, and h(γ) is exclusively related to local chain deformation.",
+          "text_zh": "不可变形SiO₂颗粒相关的应变放大因子可用于解释橡胶基体的局部应变，硬颗粒的存在几乎不改变聚合物动力学，h(γ)仅与聚合物链的局部变形相关。"
+        }
+      ],
+      "limitations_en": [
+        "The study is limited to the nonlinear viscoelastic region (up to 300% strain) and does not cover broader strain ranges or dynamic cyclic loading conditions.",
+        "Breakdown of time-strain separability at short times limits the model's applicability across all time scales.",
+        "The bound rubber parameter κ was obtained through empirical fitting without direct measurement validation of the actual bound rubber volume fraction."
+      ],
+      "limitations_zh": [
+        "研究仅限于非线性粘弹性区域（最高300%应变），未涵盖更宽应变范围或动态循环加载条件。",
+        "短时区域内时间-应变可分离性失效，限制了该模型在全时间尺度上的适用性。",
+        "结合橡胶参数κ通过经验拟合获得，缺乏对结合橡胶实际体积分数的直接测量验证。"
+      ],
+      "methods": [
+        {
+          "condition_en": "Frequency 1 s⁻¹, strain amplitude γ 0.01–100%, temperature 150°C",
+          "condition_zh": "频率 1 s⁻¹，应变振幅 γ 0.01–100%，温度 150°C",
+          "evidence_ids": [
+            "M02"
+          ],
+          "name_en": "Strain sweep test",
+          "name_zh": "应变扫描测试"
+        },
+        {
+          "condition_en": "Strain range γ 1–300%, temperature 150°C, toothed clamps used",
+          "condition_zh": "应变范围 γ 1–300%，温度 150°C，使用齿形夹具",
+          "evidence_ids": [
+            "M02",
+            "M03"
+          ],
+          "name_en": "Stress relaxation experiment",
+          "name_zh": "应力松弛实验"
+        }
+      ],
+      "results": [
+        {
+          "comparison_en": "-",
+          "comparison_zh": "-",
+          "evidence_ids": [
+            "M10"
+          ],
+          "metric_en": "Trend of nonlinear shear relaxation modulus",
+          "metric_zh": "非线性剪切松弛模量变化趋势",
+          "sample": "-",
+          "unit": "-",
+          "value": "随时间 t 和应变 γ 增加而降低"
+        },
+        {
+          "comparison_en": "-",
+          "comparison_zh": "-",
+          "evidence_ids": [
+            "M09",
+            "M12"
+          ],
+          "metric_en": "Relationship between characteristic separability time k_k and filler concentration",
+          "metric_zh": "特征可分离时间 k_k 与填料浓度关系",
+          "sample": "-",
+          "unit": "-",
+          "value": "随填料浓度增加而减小"
+        },
+        {
+          "comparison_en": "-",
+          "comparison_zh": "-",
+          "evidence_ids": [
+            "M04",
+            "M09",
+            "M12"
+          ],
+          "metric_en": "Strain dependence strength of damping function h(γ)",
+          "metric_zh": "阻尼函数 h(γ) 应变依赖性强度",
+          "sample": "-",
+          "unit": "-",
+          "value": "随 SiO₂ 体积分数 φ 增加而增强"
+        },
+        {
+          "comparison_en": "-",
+          "comparison_zh": "-",
+          "evidence_ids": [
+            "M11"
+          ],
+          "metric_en": "Fitted value of effective volume fraction parameter κ for bound rubber",
+          "metric_zh": "结合橡胶有效体积分数参数 κ 拟合值",
+          "sample": "-",
+          "unit": "-",
+          "value": "1.17"
+        }
+      ],
+      "summary_en": "This study investigates stress relaxation of silica-filled solution-polymerized SSBR in the nonlinear viscoelastic region. Results show that the nonlinear shear relaxation modulus decreases with increasing time and strain. Beyond the characteristic separability time, time-strain separability holds, though this time decreases with higher filler loading while the strain dependence of the damping function strengthens. The Payne effect stems from synergy between matrix entanglement networks and filler network breakdown-reformation. Strain amplification from nondeformable particles explains local matrix strain, with hard fillers exerting minimal influence on bulk polymer dynamics.",
+      "summary_zh": "本文研究了二氧化硅填充溶液聚合SBR在非线性粘弹性区域的应力松弛行为。结果表明，非线性剪切松弛模量随时间和应变增加而降低；超出特征可分离时间后满足时间-应变可分离性，但该时间随填料浓度增加而缩短，且阻尼函数的应变依赖性随之增强。Payne效应主要源于基体缠结网络与填料网络破坏-重组的协同作用。不可变形填料引发的应变放大效应解释了基体局部应变，且硬颗粒对聚合物本体动力学影响微弱。"
+    }
+  },
+  "received_at": "2026-07-28T04:52:34.400183+00:00",
+  "request_signature": "8c4e0d447dc597f019ea85ec75a6c8f54ce2fe095cdf470b7f3af92cae3fb560",
+  "schema_version": 1
+}

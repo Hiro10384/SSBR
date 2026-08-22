@@ -1,0 +1,6 @@
+﻿metric,Chinese-V54,English-V54,delta
+Faithfulness,0.962,1.000,+0.038
+Answer Relevancy,0.990,0.978,-0.012
+Context Precision,1.000,1.000,+0.000
+Context Recall,0.975,0.975,+0.000
+Answer Correctness,0.893,0.867,-0.026

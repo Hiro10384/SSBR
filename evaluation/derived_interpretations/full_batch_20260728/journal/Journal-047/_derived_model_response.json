@@ -1,0 +1,402 @@
+{
+  "input_signature": "c5b50eabc25192baf8d7bc9ccdbbf07fcd94e477b83225665bb6c8133506b5e3",
+  "model": "qwen3.7-flash-2026-07-15",
+  "payload": {
+    "dsc": {
+      "interpretations": [
+        {
+          "evidence_ids": [
+            "D04",
+            "D05",
+            "D06",
+            "D07",
+            "D08"
+          ],
+          "text_en": "Initial Tg elevation is attributed to bulky UPy-NCO side chains hindering segmental motion and increased hydrogen-bond physical crosslink sites reducing free volume; subsequent slight Tg decline stems from longer aliphatic linear segments in HMDI linkers, restoring overall chain flexibility and offsetting rigidity effects.",
+          "text_zh": "初始Tg升高归因于UPy-NCO大体积侧链阻碍链段运动及氢键物理交联点增多导致自由体积收缩；后续Tg微降源于HMDI连接臂含较长脂肪族线性链段，整体链柔性回升抵消了部分刚性效应。"
+        }
+      ],
+      "limitations_en": [
+        "Source text truncates the DSC heating rate value (displays only “20”), preventing confirmation of complete thermal program parameters",
+        "Residual solvents and thermal history may cause baseline fluctuations, affecting absolute precision of Tg inflection point determination",
+        "Only a single glass transition peak is observed, making independent resolution of hydrogen-bond network versus polymer matrix microphase distribution impossible via DSC alone"
+      ],
+      "limitations_zh": [
+        "源文本中DSC加热速率数值被截断（仅显示“20”），无法确认完整升温程序参数",
+        "残留溶剂与热历史可能导致基线波动，影响Tg拐点判读的绝对精度",
+        "仅观测到单一玻璃化转变峰，难以通过DSC独立解析氢键网络与聚合物基体的微观相态分布"
+      ],
+      "methods": [
+        {
+          "condition_en": "METTLER DSC1 instrument, heating program set to 20 (unit truncated), testing SBR, HSBR, and SBR-UPy series samples",
+          "condition_zh": "METTLER DSC1仪器，加热程序设定为20（单位截断），测试SBR、HSBR与SBR-UPy系列样品",
+          "evidence_ids": [
+            "D09",
+            "D11"
+          ],
+          "name_en": "Differential scanning calorimetry (DSC)",
+          "name_zh": "差示扫描量热法（DSC）"
+        }
+      ],
+      "results": [
+        {
+          "comparison_en": "Unmodified baseline",
+          "comparison_zh": "未改性基准",
+          "evidence_ids": [
+            "D01"
+          ],
+          "metric_en": "Glass transition temperature (Tg)",
+          "metric_zh": "玻璃化转变温度（Tg）",
+          "sample": "SBR",
+          "unit": "°C",
+          "value": "-41.7"
+        },
+        {
+          "comparison_en": "Initial UPy grafting stage",
+          "comparison_zh": "UPy接枝初期",
+          "evidence_ids": [
+            "D01"
+          ],
+          "metric_en": "Glass transition temperature (Tg)",
+          "metric_zh": "玻璃化转变温度（Tg）",
+          "sample": "SBR-UPy-",
+          "unit": "°C",
+          "value": "-30.2"
+        },
+        {
+          "comparison_en": "Slight decrease with increasing UPy-NCO grafting content",
+          "comparison_zh": "随UPy-NCO接枝含量增加而轻微下降",
+          "evidence_ids": [
+            "D04"
+          ],
+          "metric_en": "Glass transition temperature (Tg) trend",
+          "metric_zh": "玻璃化转变温度（Tg）趋势",
+          "sample": "SBR-UPy系列",
+          "unit": "°C",
+          "value": "-30.2至-32.8"
+        },
+        {
+          "comparison_en": "No phase separation signs",
+          "comparison_zh": "无相分离迹象",
+          "evidence_ids": [
+            "D06"
+          ],
+          "metric_en": "DSC curve characteristics",
+          "metric_zh": "DSC曲线特征",
+          "sample": "SBR",
+          "unit": "-",
+          "value": "单一玻璃化转变峰"
+        }
+      ],
+      "summary_en": "Initial UPy-NCO grafting raises Tg by steric hindrance and physical crosslinking restricting segmental motion, but excessive grafting introduces long HMDI aliphatic spacers that restore chain flexibility, causing a slight Tg reduction.",
+      "summary_zh": "UPy-NCO接枝初期通过空间位阻与物理交联限制链段运动使Tg上升，但过量接枝引入的HMDI长脂肪链段恢复链柔性，导致Tg出现轻微回落。"
+    },
+    "mechanical": {
+      "interpretations": [
+        {
+          "evidence_ids": [
+            "M02",
+            "M06",
+            "M08",
+            "N06"
+          ],
+          "text_en": "UPy groups self-assemble into a non-covalent network via quadruple hydrogen bonds, restricting chain motion and elevating main loss peak Tg and tanδmax; the secondary loss peak originates from side-chain network motion, showing negative correlation between tanδmax/Tg and UPy content, indicating increased flexibility from long HMDI aliphatic spacers at higher loadings.",
+          "text_zh": "UPy基团通过四重氢键自组装形成非共价网络，限制链段运动并提高主损耗峰Tg与tanδmax；次级损耗峰源于侧链网络运动，其tanδmax与Tg随UPy含量增加呈负相关，表明高含量下HMDI长脂肪链段增加了柔性。"
+        },
+        {
+          "evidence_ids": [
+            "M06",
+            "M08",
+            "N07",
+            "N12"
+          ],
+          "text_en": "Storage modulus peaks at 1 mol% UPy, indicating optimal dynamic stiffness via moderate hydrogen bonding; the secondary relaxation peak responds sensitively to low-frequency acoustic waves in the low-temperature region, serving as a proxy indicator for acoustic damping.",
+          "text_zh": "储能模量在1 mol% UPy时达到峰值，说明适度氢键交联可优化动态刚度；次级松弛峰在低温区对低频声波响应敏感，可作为声学阻尼的代理指标。"
+        }
+      ],
+      "limitations_en": [
+        "DMA frequency sweep range is limited; temperature-frequency conversion relies on theoretical models such as the Cohen-Turnbull viscosity equation, lacking direct wide-frequency measurement coverage",
+        "tanδ serves only as a proxy for acoustic attenuation and internal friction, without direct bench testing validation for tire rolling resistance or wet grip",
+        "Hardness remains unchanged due to constant styrene content, limiting synchronous optimization assessment across full mechanical property dimensions"
+      ],
+      "limitations_zh": [
+        "DMA频率扫描范围受限，温度-频率转换依赖Cohen-Turnbull粘度方程等理论模型推导，未覆盖宽频直接测量",
+        "tanδ仅作为声学衰减与内耗的代理参数，缺乏轮胎滚动阻力或湿滑路面抓地力的直接台架测试验证",
+        "硬度因苯乙烯含量恒定而未发生显著变化，限制了全力学性能维度的同步优化评估"
+      ],
+      "methods": [
+        {
+          "condition_en": "GB/T 528–2008 standard, 1 kN force sensor, tensile rate 500 mm/min, testing temperature 23±2 °C, specimen effective length 25 mm, width 6 mm",
+          "condition_zh": "GB/T 528–2008标准，拉力传感器1 kN，拉伸速率500 mm/min，测试温度23±2 °C，试样有效长度25 mm，宽度6 mm",
+          "evidence_ids": [
+            "M04",
+            "M12"
+          ],
+          "name_en": "Universal material testing machine tensile test",
+          "name_zh": "万能材料试验机拉伸测试"
+        },
+        {
+          "condition_en": "Record main and secondary loss peak tanδmax, characteristic temperature ranges, and corresponding Tg for SBR, HSBR, and UPy-functionalized variants",
+          "condition_zh": "记录主损耗峰与次级损耗峰的tanδmax、特征温度范围及对应Tg，涵盖SBR、HSBR与不同UPy含量改性样品",
+          "evidence_ids": [
+            "M02",
+            "M05",
+            "M06"
+          ],
+          "name_en": "Dynamic mechanical analysis (DMA)",
+          "name_zh": "动态力学分析（DMA）"
+        }
+      ],
+      "results": [
+        {
+          "comparison_en": "Baseline control",
+          "comparison_zh": "基准对照",
+          "evidence_ids": [
+            "M02"
+          ],
+          "metric_en": "Main loss peak tanδmax",
+          "metric_zh": "主损耗峰tanδmax",
+          "sample": "SBR",
+          "unit": "-",
+          "value": "0.6287"
+        },
+        {
+          "comparison_en": "Elevated after hydroxyl modification",
+          "comparison_zh": "羟基改性后提升",
+          "evidence_ids": [
+            "M02"
+          ],
+          "metric_en": "Main loss peak tanδmax",
+          "metric_zh": "主损耗峰tanδmax",
+          "sample": "HSBR",
+          "unit": "-",
+          "value": "0.8622"
+        },
+        {
+          "comparison_en": "1 mol% UPy content",
+          "comparison_zh": "1 mol% UPy含量",
+          "evidence_ids": [
+            "M02"
+          ],
+          "metric_en": "Main loss peak tanδmax",
+          "metric_zh": "主损耗峰tanδmax",
+          "sample": "SBR-UPy-1",
+          "unit": "-",
+          "value": "0.7885"
+        },
+        {
+          "comparison_en": "2 mol% UPy content",
+          "comparison_zh": "2 mol% UPy含量",
+          "evidence_ids": [
+            "M02"
+          ],
+          "metric_en": "Main loss peak tanδmax",
+          "metric_zh": "主损耗峰tanδmax",
+          "sample": "SBR-UPy-2",
+          "unit": "-",
+          "value": "0.8073"
+        },
+        {
+          "comparison_en": "3 mol% UPy content",
+          "comparison_zh": "3 mol% UPy含量",
+          "evidence_ids": [
+            "M02"
+          ],
+          "metric_en": "Main loss peak tanδmax",
+          "metric_zh": "主损耗峰tanδmax",
+          "sample": "SBR-UPy-3",
+          "unit": "-",
+          "value": "0.9479"
+        },
+        {
+          "comparison_en": "1 mol% UPy content",
+          "comparison_zh": "1 mol% UPy含量",
+          "evidence_ids": [
+            "M02"
+          ],
+          "metric_en": "Secondary loss peak tanδmax",
+          "metric_zh": "次级损耗峰tanδmax",
+          "sample": "SBR-UPy-1",
+          "unit": "-",
+          "value": "0.1220"
+        },
+        {
+          "comparison_en": "2 mol% UPy content",
+          "comparison_zh": "2 mol% UPy含量",
+          "evidence_ids": [
+            "M02"
+          ],
+          "metric_en": "Secondary loss peak tanδmax",
+          "metric_zh": "次级损耗峰tanδmax",
+          "sample": "SBR-UPy-2",
+          "unit": "-",
+          "value": "0.0931"
+        },
+        {
+          "comparison_en": "3 mol% UPy content",
+          "comparison_zh": "3 mol% UPy含量",
+          "evidence_ids": [
+            "M02"
+          ],
+          "metric_en": "Secondary loss peak tanδmax",
+          "metric_zh": "次级损耗峰tanδmax",
+          "sample": "SBR-UPy-3",
+          "unit": "-",
+          "value": "0.0766"
+        },
+        {
+          "comparison_en": "Baseline control",
+          "comparison_zh": "基准对照",
+          "evidence_ids": [
+            "M02"
+          ],
+          "metric_en": "Main loss peak Tg",
+          "metric_zh": "主损耗峰Tg",
+          "sample": "SBR",
+          "unit": "°C",
+          "value": "-1.68"
+        },
+        {
+          "comparison_en": "After hydroxyl modification",
+          "comparison_zh": "羟基改性后",
+          "evidence_ids": [
+            "M02"
+          ],
+          "metric_en": "Main loss peak Tg",
+          "metric_zh": "主损耗峰Tg",
+          "sample": "HSBR",
+          "unit": "°C",
+          "value": "-1.62"
+        },
+        {
+          "comparison_en": "1 mol% UPy content",
+          "comparison_zh": "1 mol% UPy含量",
+          "evidence_ids": [
+            "M02"
+          ],
+          "metric_en": "Main loss peak Tg",
+          "metric_zh": "主损耗峰Tg",
+          "sample": "SBR-UPy-1",
+          "unit": "°C",
+          "value": "10.2"
+        },
+        {
+          "comparison_en": "2 mol% UPy content",
+          "comparison_zh": "2 mol% UPy含量",
+          "evidence_ids": [
+            "M02"
+          ],
+          "metric_en": "Main loss peak Tg",
+          "metric_zh": "主损耗峰Tg",
+          "sample": "SBR-UPy-2",
+          "unit": "°C",
+          "value": "6.88"
+        }
+      ],
+      "summary_en": "Incorporation of a UPy hydrogen-bonded network significantly enhances tensile strength and elongation at break while inducing a low-temperature secondary loss peak in dynamic mechanical spectra, improving chain-friction energy dissipation and low-frequency acoustic damping potential.",
+      "summary_zh": "引入UPy氢键交联网络显著提升了SBR的拉伸强度与断裂伸长率，并在动态力学谱中诱导出低温次级损耗峰，增强了链段摩擦耗能与低频声能吸收潜力。"
+    },
+    "nmr": {
+      "interpretations": [
+        {
+          "evidence_ids": [
+            "N01",
+            "N02",
+            "N03",
+            "N05"
+          ],
+          "text_en": "The strong downfield signal at δ = 13.01–13.21 is the fingerprint of the UPy quadruple hydrogen-bond core structure, directly proving successful functionalization; relative integration of the vinylic proton region (δ = 4.81–5.64) can infer 1,2- versus 1,4-butadiene sequence distribution, though quantitative values are not provided in this text.",
+          "text_zh": "δ = 13.01–13.21处的强低场信号是UPy四重氢键核心结构的指纹特征，直接证明功能化反应成功；乙烯基质子区域（δ = 4.81–5.64）的相对积分可用于推断1,2-与1,4-丁二烯序列分布，但本文未提供定量计算值。"
+        }
+      ],
+      "limitations_en": [
+        "Only qualitative chemical shift assignments and regional attributions are provided; peak area integration to calculate monomer ratios or stereoregularity is not performed",
+        "GPC-derived molecular weight distributions, number/weight average molecular weights, or polydispersity indices are not reported, nor is NMR relaxation-derived Mc presented in the text",
+        "Overlap between deuterated chloroform solvent peak and aromatic region may interfere with precise stoichiometric ratio determination"
+      ],
+      "limitations_zh": [
+        "仅提供化学位移定性归属与区域指认，未执行峰面积积分以计算单体比例或立构规整度",
+        "未报告分子量分布、数均/重均分子量或多分散指数等GPC衍生参数，NMR弛豫衍生的Mc亦未在文中给出",
+        "氘代氯仿溶剂峰与芳烃区重叠可能干扰精确的化学计量比测定"
+      ],
+      "methods": [
+        {
+          "condition_en": "Bruker AVANCE DRX spectrometer, 1H resonance frequency 300.13 MHz, deuterated chloroform solvent, tetramethylsilane (TMS) chemical shift reference at 0 ppm",
+          "condition_zh": "Bruker AVANCE DRX谱仪，1H共振频率300.13 MHz，氘代氯仿溶剂，四甲基硅烷（TMS）化学位移参考0 ppm",
+          "evidence_ids": [
+            "N04"
+          ],
+          "name_en": "Proton nuclear magnetic resonance (1H NMR) spectroscopy",
+          "name_zh": "核磁共振氢谱（1H NMR）"
+        }
+      ],
+      "results": [
+        {
+          "comparison_en": "Deuterated chloroform residual protons",
+          "comparison_zh": "氘代氯仿残余质子",
+          "evidence_ids": [
+            "N02"
+          ],
+          "metric_en": "Chemical shift assignment",
+          "metric_zh": "化学位移归属",
+          "sample": "溶剂",
+          "unit": "ppm",
+          "value": "δ = 7.24"
+        },
+        {
+          "comparison_en": "Five aromatic ring hydrogen atoms",
+          "comparison_zh": "五个芳香环氢原子",
+          "evidence_ids": [
+            "N02"
+          ],
+          "metric_en": "Chemical shift assignment",
+          "metric_zh": "化学位移归属",
+          "sample": "St单元",
+          "unit": "ppm",
+          "value": "δ = 6.75–7.20"
+        },
+        {
+          "comparison_en": "Single hydrogen from non-terminal 1,2-Bd and two hydrogens on unsaturated carbon in 1,4-Bd",
+          "comparison_zh": "非末端1,2-Bd单氢与1,4-Bd不饱和碳双氢",
+          "evidence_ids": [
+            "N02"
+          ],
+          "metric_en": "Chemical shift assignment",
+          "metric_zh": "化学位移归属",
+          "sample": "1,2-Bd与1,4-Bd单元",
+          "unit": "ppm",
+          "value": "δ = 5.17–5.64"
+        },
+        {
+          "comparison_en": "Two terminal hydrogen atoms",
+          "comparison_zh": "两个末端氢原子",
+          "evidence_ids": [
+            "N01"
+          ],
+          "metric_en": "Chemical shift assignment",
+          "metric_zh": "化学位移归属",
+          "sample": "1,2-Bd端基",
+          "unit": "ppm",
+          "value": "δ = 4.81–5.02"
+        },
+        {
+          "comparison_en": "Single hydrogen at position 1 in (–NH–C(–NH–) = N-) structure",
+          "comparison_zh": "(–NH–C(–NH–) = N-)结构位置1单氢",
+          "evidence_ids": [
+            "N01"
+          ],
+          "metric_en": "UPy group characteristic peak",
+          "metric_zh": "UPy基团特征峰",
+          "sample": "UPy结构",
+          "unit": "ppm",
+          "value": "δ = 13.01–13.21"
+        }
+      ],
+      "summary_en": "1H NMR spectra clearly identify characteristic ureido-pyrimidinone proton signals of the UPy group, combined with standard resonances of styrene and butadiene units, confirming successful UPy-NCO grafting onto solution-polymerized SBR backbone.",
+      "summary_zh": "1H NMR谱图明确识别出UPy基团的特征尿素-嘧啶酮质子信号，结合苯乙烯与丁二烯单元的标准共振峰，证实了UPy-NCO成功接枝至溶液聚合SBR主链。"
+    }
+  },
+  "received_at": "2026-07-28T07:41:53.774808+00:00",
+  "request_signature": "2340eaf5cab1a7e205962034d3e003d975ca94e4602ba78e1f871ff1b463d788",
+  "schema_version": 1
+}

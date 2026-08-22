@@ -1,0 +1,129 @@
+# SSBR Knowledge Base - Git Ignore
+
+# ============================================================
+# 本地构建的缓存（⚠️ 跨设备需重建）
+# ============================================================
+.cache/                 # ChromaDB 向量数据库
+*.cache                 # 其他缓存文件
+
+# OS files
+.DS_Store
+desktop.ini
+Thumbs.db
+*.lnk
+*.tmp
+*.swp
+
+# IDE
+.vscode/
+.idea/
+
+# Backup files
+*.bak
+*~
+
+# Temporary files
+*.log
+*.cache
+.last_ragas_run
+.last_ragas_failed_run
+logs/
+reports/tmp/
+storage/
+.tmp/
+tmp/
+temp/
+dump.rdb
+*.rdb
+test_output.txt
+edge_test_output.txt
+$null
+
+# Canonical ingestion runtime generations (derived, locally rebuildable)
+knowledge_base/.staging/*/indexes/generations/
+knowledge_base/.staging/*/indexes/*.sqlite3-wal
+knowledge_base/.staging/*/indexes/*.sqlite3-shm
+
+# Formal literature corpora and runtime indexes are managed as separate data artifacts.
+# These directories remain untouched locally; Git stores code and human-readable evidence.
+knowledge_base/
+Thesis/
+Extended/
+english_literature_kb/
+english_literature_kb_extended/
+SSBR文献/
+literature/
+literature_SI/
+
+# Derived databases, indexes, model artifacts, and binary evaluation output.
+*.sqlite3
+*.sqlite3-wal
+*.sqlite3-shm
+*.bin
+*.pickle
+*.pkl
+*.npy
+*.npz
+*.pdf
+evaluation/**/*.png
+evaluation/**/*.pdf
+evaluation/**/*.log
+evaluation/**/*.pid
+evaluation/**/backups/
+
+# Excel temporary files
+~$*.xlsx
+~$*.xls
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+.venv/
+venv/
+ENV/
+env/
+
+# Environment
+.env
+.env.*
+!.env.example
+other/env.txt
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa*
+credentials*.json
+secrets*.json
+
+# Local tool state and test/coverage caches.
+.agents/
+.codex/
+.gradio/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+coverage.xml
+htmlcov/
+
+# Jupyter Notebooks
+.ipynb_checkpoints/

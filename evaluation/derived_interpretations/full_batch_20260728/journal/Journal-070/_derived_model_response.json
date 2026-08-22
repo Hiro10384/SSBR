@@ -1,0 +1,326 @@
+{
+  "input_signature": "34e8bb9b6fcf0513824335d7a6aa49ec188c3680219dbd174d6ed61d87579bdd",
+  "model": "qwen3.7-flash-2026-07-15",
+  "payload": {
+    "mechanical": {
+      "interpretations": [
+        {
+          "evidence_ids": [
+            "M01",
+            "M04"
+          ],
+          "text_en": "In the one-step composite, TMPMP tended to cross-link SSBR rather than couple SiR with SSBR, causing stress concentration that decreased tensile strength and elongation at break.",
+          "text_zh": "一步法中TMPMP倾向于交联SSBR而非偶联SiR与SSBR，导致应力集中，使拉伸强度和断裂伸长率下降。"
+        },
+        {
+          "evidence_ids": [
+            "M01",
+            "M04"
+          ],
+          "text_en": "The two-step composite successfully enhanced interfacial interactions between SiR and SSBR, indicated by increased tensile strength and modulus.",
+          "text_zh": "两步法成功增强了SiR与SSBR之间的界面相互作用，表现为拉伸强度和模量的提升。"
+        },
+        {
+          "evidence_ids": [
+            "M01"
+          ],
+          "text_en": "The glass transition peak of SSBR showed no significant differences among composites, suggesting thermodynamic immiscibility of SiR and SSBR was hardly changed by interface coupling.",
+          "text_zh": "SSBR的玻璃化转变峰在各复合材料间无显著差异，表明界面偶联几乎未改变SiR与SSBR的热力学不相容性。"
+        },
+        {
+          "evidence_ids": [
+            "M01"
+          ],
+          "text_en": "The two-step composite showed lower tan δ at 60 °C and higher tan δ at 0 °C compared to the blank, correlating to lower rolling resistance and higher wet-skid resistance respectively (tan δ serves as a proxy for tire performance).",
+          "text_zh": "两步法复合材料在60 °C时tan δ较低且0 °C时tan δ较高，分别对应更低的滚动阻力和更高的抗湿滑性能（tan δ作为轮胎性能的代理指标）。"
+        },
+        {
+          "evidence_ids": [
+            "M09",
+            "M10"
+          ],
+          "text_en": "Reduced hysteresis tan δ in composites was attributed to lower interface friction, indicating potential for this in situ coupling technique to partially replace petrochemical rubber in the tire industry.",
+          "text_zh": "复合材料滞后tan δ的降低归因于界面摩擦减小，该原位界面偶联技术有望在轮胎工业中部分替代石油基橡胶。"
+        }
+      ],
+      "limitations_en": [
+        "The one-step strategy caused stress concentration and reduced mechanical properties due to cross-linking preference; only the two-step strategy achieved effective interface enhancement.",
+        "DMA-derived tan δ serves only as a proxy for rolling resistance and wet-skid performance, lacking direct tire test validation.",
+        "Although interface coupling improved macroscopic mechanical and dynamic properties, it did not fundamentally alter the thermodynamic immiscibility between SiR and SSBR."
+      ],
+      "limitations_zh": [
+        "一步法策略因交联倾向导致应力集中和力学性能下降，仅两步法实现有效界面增强。",
+        "DMA测得的tan δ仅为滚动阻力与抗湿滑性的代理指标，未提供直接轮胎测试数据。",
+        "界面偶联虽改善宏观力学与动态性能，但未根本改变SiR与SSBR的热力学不相容性。"
+      ],
+      "methods": [
+        {
+          "condition_en": "Tensile mode, strain amplitude 0.1%, frequency 10 Hz, temperature range -40 to 80 °C, heating rate 3 °C/min",
+          "condition_zh": "拉伸模式，应变振幅0.1%，频率10 Hz，温度范围-40至80 °C，升温速率3 °C/min",
+          "evidence_ids": [
+            "M02"
+          ],
+          "name_en": "Dynamic Mechanical Analysis (DMA)",
+          "name_zh": "动态机械分析(DMA)"
+        },
+        {
+          "condition_en": "Electronic tensile machine, crosshead speed 500 mm/min, standard ISO 37:2011",
+          "condition_zh": "电子拉力机，十字头速度500 mm/min，标准ISO 37:2011",
+          "evidence_ids": [
+            "M06"
+          ],
+          "name_en": "Static Tensile Properties Testing",
+          "name_zh": "静态拉伸性能测试"
+        },
+        {
+          "condition_en": "Standard ISO 868:2003",
+          "condition_zh": "标准ISO 868:2003",
+          "evidence_ids": [
+            "M06"
+          ],
+          "name_en": "Shore A Hardness Testing",
+          "name_zh": "邵氏A硬度测试"
+        }
+      ],
+      "results": [
+        {
+          "comparison_en": "Baseline",
+          "comparison_zh": "基准",
+          "evidence_ids": [
+            "M03"
+          ],
+          "metric_en": "Tensile Strength (MPa)",
+          "metric_zh": "拉伸强度 (MPa)",
+          "sample": "blank",
+          "unit": "MPa",
+          "value": "14.7"
+        },
+        {
+          "comparison_en": "Decreased vs blank",
+          "comparison_zh": "较空白下降",
+          "evidence_ids": [
+            "M03"
+          ],
+          "metric_en": "Tensile Strength (MPa)",
+          "metric_zh": "拉伸强度 (MPa)",
+          "sample": "one-step",
+          "unit": "MPa",
+          "value": "14.1"
+        },
+        {
+          "comparison_en": "Increased vs blank",
+          "comparison_zh": "较空白上升",
+          "evidence_ids": [
+            "M03"
+          ],
+          "metric_en": "Tensile Strength (MPa)",
+          "metric_zh": "拉伸强度 (MPa)",
+          "sample": "two-step",
+          "unit": "MPa",
+          "value": "15.6"
+        },
+        {
+          "comparison_en": "Baseline",
+          "comparison_zh": "基准",
+          "evidence_ids": [
+            "M03"
+          ],
+          "metric_en": "Elongation at Break (%)",
+          "metric_zh": "断裂伸长率 (%)",
+          "sample": "blank",
+          "unit": "%",
+          "value": "368"
+        },
+        {
+          "comparison_en": "Decreased vs blank",
+          "comparison_zh": "较空白下降",
+          "evidence_ids": [
+            "M03"
+          ],
+          "metric_en": "Elongation at Break (%)",
+          "metric_zh": "断裂伸长率 (%)",
+          "sample": "one-step",
+          "unit": "%",
+          "value": "264"
+        },
+        {
+          "comparison_en": "Decreased vs blank",
+          "comparison_zh": "较空白下降",
+          "evidence_ids": [
+            "M03"
+          ],
+          "metric_en": "Elongation at Break (%)",
+          "metric_zh": "断裂伸长率 (%)",
+          "sample": "two-step",
+          "unit": "%",
+          "value": "290"
+        },
+        {
+          "comparison_en": "Baseline",
+          "comparison_zh": "基准",
+          "evidence_ids": [
+            "M03"
+          ],
+          "metric_en": "Modulus at 100% (MPa)",
+          "metric_zh": "100%定伸模量 (MPa)",
+          "sample": "blank",
+          "unit": "MPa",
+          "value": "1.9"
+        },
+        {
+          "comparison_en": "Increased vs blank",
+          "comparison_zh": "较空白上升",
+          "evidence_ids": [
+            "M03"
+          ],
+          "metric_en": "Modulus at 100% (MPa)",
+          "metric_zh": "100%定伸模量 (MPa)",
+          "sample": "one-step",
+          "unit": "MPa",
+          "value": "2.6"
+        },
+        {
+          "comparison_en": "Increased vs blank",
+          "comparison_zh": "较空白上升",
+          "evidence_ids": [
+            "M03"
+          ],
+          "metric_en": "Modulus at 100% (MPa)",
+          "metric_zh": "100%定伸模量 (MPa)",
+          "sample": "two-step",
+          "unit": "MPa",
+          "value": "2.5"
+        },
+        {
+          "comparison_en": "Baseline",
+          "comparison_zh": "基准",
+          "evidence_ids": [
+            "M03"
+          ],
+          "metric_en": "Modulus at 200% (MPa)",
+          "metric_zh": "200%定伸模量 (MPa)",
+          "sample": "blank",
+          "unit": "MPa",
+          "value": "5.5"
+        },
+        {
+          "comparison_en": "Increased vs blank",
+          "comparison_zh": "较空白上升",
+          "evidence_ids": [
+            "M03"
+          ],
+          "metric_en": "Modulus at 200% (MPa)",
+          "metric_zh": "200%定伸模量 (MPa)",
+          "sample": "one-step",
+          "unit": "MPa",
+          "value": "8.4"
+        },
+        {
+          "comparison_en": "Increased vs blank",
+          "comparison_zh": "较空白上升",
+          "evidence_ids": [
+            "M03"
+          ],
+          "metric_en": "Modulus at 200% (MPa)",
+          "metric_zh": "200%定伸模量 (MPa)",
+          "sample": "two-step",
+          "unit": "MPa",
+          "value": "7.8"
+        }
+      ],
+      "summary_en": "In situ interface coupling via thiol-ene click reaction effectively enhanced interfacial interactions between silicone rubber (SiR) and styrene-butadiene rubber (SSBR) through a two-step strategy, improving tensile strength, modulus, and hardness while reducing high-temperature hysteresis. The one-step strategy caused stress concentration and reduced tensile strength and elongation due to TMPMP preferentially cross-linking SSBR. DMA results showed the two-step composite exhibited lower tan δ at 60 °C (indicating lower rolling resistance) and higher tan δ at 0 °C (indicating higher wet-skid resistance) compared to the blank, though the SSBR glass transition peak remained unchanged, suggesting thermodynamic immiscibility was largely unaffected.",
+      "summary_zh": "基于硫醇-烯点击反应的原位界面偶联技术通过两步法策略有效增强了硅橡胶(SiR)与丁苯橡胶(SSBR)的界面相互作用，提高了复合材料的拉伸强度、模量和硬度，同时降低了高温滞后损失。一步法因TMPMP倾向于交联SSBR而非偶联两相，导致应力集中和力学性能下降。DMA测试表明两步法复合材料在60°C时tan δ降低（预示更低滚动阻力），在0°C时tan δ升高（预示更高抗湿滑性），但SSBR的玻璃化转变峰无明显变化，表明热力学不相容性未根本改变。"
+    },
+    "tem": {
+      "interpretations": [
+        {
+          "evidence_ids": [
+            "T03"
+          ],
+          "text_en": "In situ formed copolymers of SSBR and SiR reduced surface tension, thereby decreasing the domain size.",
+          "text_zh": "原位生成的SSBR与SiR共聚物降低了表面张力，从而减小了相区尺寸。"
+        },
+        {
+          "evidence_ids": [
+            "T03"
+          ],
+          "text_en": "The misty interface suggested that SiR molecules were successfully coupled with SSBR molecules during the in situ interface coupling process.",
+          "text_zh": "雾状界面表明SiR分子与SSBR分子在原位界面偶联过程中成功发生反应。"
+        },
+        {
+          "evidence_ids": [
+            "T02"
+          ],
+          "text_en": "Due to stronger filler-rubber interaction, silica tended to concentrate in one rubber phase, but improved rubber phase dispersion simultaneously enhanced overall silica dispersion.",
+          "text_zh": "由于较强的填料-橡胶相互作用，二氧化硅倾向于集中在某一橡胶相中，但橡胶相分散的改善同步提升了二氧化硅的整体分散效果。"
+        }
+      ],
+      "limitations_en": [
+        "TEM phase domain size changes are described qualitatively through morphology without providing specific quantitative size measurements.",
+        "OsO4 staining relies on vinyl group concentration differences for contrast, which may not fully reflect the true natural morphology in unstained states.",
+        "While silica dispersion improvement is clearly linked to rubber phase morphology, there is a lack of quantitative statistics or particle size distribution data for filler distribution."
+      ],
+      "limitations_zh": [
+        "TEM相区尺寸变化仅通过形态学定性描述，未提供具体的定量尺寸数据。",
+        "OsO4染色依赖乙烯基浓度差异产生衬度，可能无法完全反映未染色状态下的真实自然形貌。",
+        "二氧化硅分散改善与橡胶相形态关联明确，但缺乏填料分布的定量统计或粒径分布数据。"
+      ],
+      "methods": [
+        {
+          "condition_en": "Tecnai G220 instrument, accelerating voltage 200 kV; samples sectioned by ultramicrotome under liquid nitrogen cooling; OsO4 staining used to distinguish rubber phase separation based on vinyl group concentration differences between SiR and SSBR, unstained samples used to observe silica dispersion",
+          "condition_zh": "Tecnai G220仪器，加速电压200 kV；液氮冷却下超微切片机制样；利用SiR与SSBR乙烯基浓度差异采用OsO4染色区分橡胶相分离，未染色样品用于观察二氧化硅分散",
+          "evidence_ids": [
+            "T01",
+            "T05"
+          ],
+          "name_en": "Transmission Electron Microscopy (TEM) Observation",
+          "name_zh": "透射电子显微镜(TEM)观察"
+        }
+      ],
+      "results": [
+        {
+          "comparison_en": "Reduced vs blank",
+          "comparison_zh": "较空白样减小",
+          "evidence_ids": [
+            "T04",
+            "T07"
+          ],
+          "metric_en": "Phase Domain Size Change",
+          "metric_zh": "相区尺寸变化",
+          "sample": "two-step",
+          "unit": "-",
+          "value": "-"
+        },
+        {
+          "comparison_en": "Improved vs blank",
+          "comparison_zh": "较空白样改善",
+          "evidence_ids": [
+            "T02"
+          ],
+          "metric_en": "Silica Dispersion State",
+          "metric_zh": "二氧化硅分散状态",
+          "sample": "two-step",
+          "unit": "-",
+          "value": "-"
+        },
+        {
+          "comparison_en": "Exhibited misty interface",
+          "comparison_zh": "呈现雾状界面",
+          "evidence_ids": [
+            "T03"
+          ],
+          "metric_en": "Interface Morphology Feature",
+          "metric_zh": "界面形貌特征",
+          "sample": "two-step",
+          "unit": "-",
+          "value": "-"
+        }
+      ],
+      "summary_en": "Transmission electron microscopy (TEM) observations using OsO4-stained and unstained samples confirmed that the two-step in situ interface coupling strategy effectively reduced the phase domain size of the silicone rubber/styrene-butadiene rubber blends and improved silica dispersion. Stained images revealed a misty interface, indicating successful coupling between SiR and SSBR molecules to form copolymers that lowered interfacial tension. Unstained images demonstrated superior silica dispersion in the two-step composite compared to the blank, although fillers still tended to concentrate in the rubber phase with stronger filler-rubber interactions.",
+      "summary_zh": "透射电镜(TEM)观察结合OsO4染色与未染色样品，证实两步法原位界面偶联策略有效降低了硅橡胶/丁苯橡胶共混物的相区尺寸并改善了二氧化硅分散性。染色图像显示两相界面呈雾状，表明SiR与SSBR分子成功偶联形成共聚物，降低了界面张力；未染色图像显示两步法复合材料中二氧化硅分散优于空白样，尽管填料仍倾向于聚集于相互作用更强的橡胶相中。"
+    }
+  },
+  "received_at": "2026-07-28T08:01:02.681317+00:00",
+  "request_signature": "792a5e816d6615b2e8697e6375e8951dd62eec1b4d7e68e7702876953cb1dc42",
+  "schema_version": 1
+}

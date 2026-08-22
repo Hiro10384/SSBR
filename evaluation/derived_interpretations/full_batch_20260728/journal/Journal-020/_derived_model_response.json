@@ -1,0 +1,196 @@
+{
+  "input_signature": "1885009a0cb8a41316fc5555a8191c08ad321121d07d2e1339be738ebfc36d33",
+  "model": "qwen3.7-flash-2026-07-15",
+  "payload": {
+    "mechanical": {
+      "interpretations": [
+        {
+          "evidence_ids": [
+            "M05",
+            "M06",
+            "M11"
+          ],
+          "text_en": "The long-chain alkanethiol modification significantly increased physical crosslinking density and filler-rubber interactions, causing reduced elongation at break, while improving dispersion and lowering rolling resistance (empirically proxied by tan δ at 60 °C).",
+          "text_zh": "长链烷硫醇修饰显著提高了物理交联密度和填料-橡胶相互作用，导致断裂伸长率下降，同时改善了分散性并降低了滚动阻力（以 60 °C 下的 tan δ 作为经验代理指标）。"
+        }
+      ],
+      "limitations_en": [
+        "tan δ at 60 °C is an empirical proxy for rolling resistance; no direct tire test data provided",
+        "Specific numerical values in Table S5 are not listed in the main text, only referenced",
+        "MD simulation results are not detailed within the mechanical properties section"
+      ],
+      "limitations_zh": [
+        "tan δ 在 60 °C 的值仅为滚动阻力的经验代理指标，未提供直接轮胎测试数据",
+        "表 S5 中的具体数值未在正文中列出，仅引用参考",
+        "MD 模拟结果未在力学部分详细展开"
+      ],
+      "methods": [
+        {
+          "condition_en": "Strain rate 500 mm min−1, varying filler loadings",
+          "condition_zh": "应变率 500 mm min−1，填料负载量变化",
+          "evidence_ids": [
+            "M01"
+          ],
+          "name_en": "Static tensile testing",
+          "name_zh": "静态拉伸测试"
+        },
+        {
+          "condition_en": "Measurement of loss factor (tan δ) temperature dependence and tan δ at 60 °C",
+          "condition_zh": "测定损耗因子 (tan δ) 随温度变化及 60 °C 下的 tan δ 值",
+          "evidence_ids": [
+            "M04"
+          ],
+          "name_en": "Dynamic mechanical thermal analysis (DMTA)",
+          "name_zh": "动态热机械分析 (DMTA)"
+        }
+      ],
+      "results": [
+        {
+          "comparison_en": "Highest among all composites, improved with increasing filler loading",
+          "comparison_zh": "所有复合材料中最高，随填料负载量增加而提高",
+          "evidence_ids": [
+            "M01"
+          ],
+          "metric_en": "Tensile strength",
+          "metric_zh": "拉伸强度",
+          "sample": "C18GO/SSBR",
+          "unit": "-",
+          "value": "-"
+        },
+        {
+          "comparison_en": "Declined at 3 phr filler loading compared with GO/SSBR system",
+          "comparison_zh": "在 3 phr 填料负载量下较 GO/SSBR 体系下降",
+          "evidence_ids": [
+            "M02",
+            "M06"
+          ],
+          "metric_en": "Elongation at break",
+          "metric_zh": "断裂伸长率",
+          "sample": "C7GO/SSBR, C18GO/SSBR",
+          "unit": "-",
+          "value": "-"
+        },
+        {
+          "comparison_en": "Almost constant",
+          "comparison_zh": "几乎保持恒定",
+          "evidence_ids": [
+            "M03"
+          ],
+          "metric_en": "tan δmax",
+          "metric_zh": "tan δmax",
+          "sample": "-",
+          "unit": "-",
+          "value": "-"
+        },
+        {
+          "comparison_en": "Lower than GO/SSBR composites",
+          "comparison_zh": "低于 GO/SSBR 复合材料",
+          "evidence_ids": [
+            "M05"
+          ],
+          "metric_en": "tan δ at 60 °C",
+          "metric_zh": "tan δ (60 °C)",
+          "sample": "CxGO/SSBR",
+          "unit": "-",
+          "value": "-"
+        }
+      ],
+      "summary_en": "This study investigated static and dynamic mechanical properties of solution-polymerized SSBR composites filled with alkanethiol-modified GO (CxGO). Tensile strength increased with filler loading, peaking for C18GO/SSBR, while elongation at break declined at 3 phr for C7GO/C18GO systems. Dynamic mechanical thermal analysis showed reduced tan δ at 60 °C for CxGO composites, indicating lower rolling resistance, with tan δmax remaining nearly constant. Long-chain alkanethiol grafting enhanced filler-rubber interactions and dispersion, improving overall mechanical and dynamic performance.",
+      "summary_zh": "本文研究了烷硫醇改性氧化石墨烯（CxGO）填充溶液聚合丁苯橡胶（SSBR）复合材料的静态与动态力学性能。结果表明，随着填料负载量增加，拉伸强度提升，C18GO/SSBR复合材料表现出最高的拉伸强度，但断裂伸长率在3 phr时下降。动态热机械分析显示，CxGO的引入降低了60 °C下的tan δ值，表明滚动阻力降低，且tan δmax基本保持不变。长链烷硫醇修饰增强了填料-橡胶相互作用和分散性，提升了整体力学与动态性能。"
+    },
+    "tem": {
+      "interpretations": [
+        {
+          "evidence_ids": [
+            "T01",
+            "T02"
+          ],
+          "text_en": "Long-chain alkanethiol modification effectively improved thermodynamic compatibility and interfacial interactions between GO and SSBR, promoting uniform filler dispersion in the matrix. Filler dispersion status is the primary factor determining the gas permeability of the composites.",
+          "text_zh": "长链烷硫醇修饰有效改善了 GO 与 SSBR 之间的热力学相容性与界面相互作用，促进了填料在基体中的均匀分散。填料分散状态是决定复合材料气体渗透性的主要因素。"
+        }
+      ],
+      "limitations_en": [
+        "TEM images and detailed data are only noted to reside in the Supporting Information (SI); no specific sizes or quantitative statistics are provided in the main text",
+        "Surface energy parameters were obtained via contact angle measurements but exact values are not listed in the main text",
+        "SEM observations provide qualitative morphological analysis without quantitative interface thickness or dispersion statistics"
+      ],
+      "limitations_zh": [
+        "TEM 图像与详细数据仅提及存在于支持信息 (SI) 中，正文未提供具体尺寸或定量统计",
+        "表面能参数通过接触角测量获得，但未在正文列出具体数值",
+        "SEM 观察为定性形貌分析，未进行定量界面厚度或分散度统计"
+      ],
+      "methods": [
+        {
+          "condition_en": "Observation of composite fracture morphology and filler extraction status",
+          "condition_zh": "观察复合材料断面形貌与填料提取情况",
+          "evidence_ids": [
+            "T01"
+          ],
+          "name_en": "Cryofractured surface scanning electron microscopy (SEM) observation",
+          "name_zh": "冷冻断裂面扫描电子显微镜 (SEM) 观察"
+        },
+        {
+          "condition_en": "Observation of GO and CxGO sheet dispersion status in the SSBR matrix",
+          "condition_zh": "观察 GO 与 CxGO 片层在 SSBR 基体中的分散状态",
+          "evidence_ids": [
+            "T01"
+          ],
+          "name_en": "Transmission electron microscopy (TEM) dispersion characterization",
+          "name_zh": "透射电子显微镜 (TEM) 分散性表征"
+        },
+        {
+          "condition_en": "Measurement of surface energy parameters for GO, CxGO, and SSBR",
+          "condition_zh": "测定 GO、CxGO 及 SSBR 的表面能参数",
+          "evidence_ids": [
+            "T01"
+          ],
+          "name_en": "Contact angle measurement",
+          "name_zh": "接触角测量"
+        }
+      ],
+      "results": [
+        {
+          "comparison_en": "Coarse surface with clearly observed extraction of GO sheets",
+          "comparison_zh": "表面粗糙，清晰观察到 GO 片层被拔出",
+          "evidence_ids": [
+            "T01"
+          ],
+          "metric_en": "Fracture surface morphology",
+          "metric_zh": "断面形貌特征",
+          "sample": "GO/SSBR",
+          "unit": "-",
+          "value": "-"
+        },
+        {
+          "comparison_en": "Smooth surface with blurry interface and no filler extraction",
+          "comparison_zh": "表面平滑，界面模糊，无填料提取现象",
+          "evidence_ids": [
+            "T01"
+          ],
+          "metric_en": "Fracture surface morphology",
+          "metric_zh": "断面形貌特征",
+          "sample": "C7GO/SSBR, C18GO/SSBR",
+          "unit": "-",
+          "value": "-"
+        },
+        {
+          "comparison_en": "Ws increased and ΔWa decreased with increasing grafted alkanethiol chain length",
+          "comparison_zh": "Ws 随烷硫醇链长增加而增大，ΔWa 减小",
+          "evidence_ids": [
+            "T01"
+          ],
+          "metric_en": "Adhesive energy (Ws) and change in adhesive energy (ΔWa)",
+          "metric_zh": "粘附功 (Ws) 与粘附能变化 (ΔWa)",
+          "sample": "-",
+          "unit": "-",
+          "value": "-"
+        }
+      ],
+      "summary_en": "Scanning electron microscopy (SEM) and transmission electron microscopy (TEM) were used to evaluate CxGO dispersion and interfacial compatibility in the SSBR matrix. The GO/SSBR fracture surface was coarse with visible GO sheet extraction, indicating poor compatibility. In contrast, C7GO/SSBR and C18GO/SSBR surfaces were smooth with blurry interfaces and no extraction, demonstrating good compatibility. Contact angle-derived surface energy parameters showed that adhesive energy (Ws) increased and the change in adhesive energy (ΔWa) decreased with longer alkanethiol chains, confirming that long-chain grafting improves interfacial interactions and filler dispersion, which primarily governs composite gas permeability.",
+      "summary_zh": "通过扫描电子显微镜（SEM）和透射电子显微镜（TEM）评估了 CxGO 在 SSBR 基体中的分散状态与界面相容性。GO/SSBR 断面粗糙且可见 GO 片层拔出，表明相容性差；而 C7GO/SSBR 和 C18GO/SSBR 断面平滑、界面模糊且无拔出现象，表明相容性良好。接触角测得的表面能参数显示，随烷硫醇链长增加，粘附功增大且粘附能变化减小，证实长链修饰有利于改善界面相互作用与填料分散，进而主导复合材料的透气性。"
+    }
+  },
+  "received_at": "2026-07-28T06:37:44.068439+00:00",
+  "request_signature": "197c38af922bbfe521883d8877e2ba2478ee770e815738f7b1076db465efa82f",
+  "schema_version": 1
+}

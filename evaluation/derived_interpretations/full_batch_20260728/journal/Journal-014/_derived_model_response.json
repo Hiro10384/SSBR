@@ -1,0 +1,220 @@
+{
+  "input_signature": "d403c5ea2e0528ff44ca7779d0906afc241c8447e92df32cce0deff71b996b73",
+  "model": "qwen3.7-flash-2026-07-15",
+  "payload": {
+    "dsc": {
+      "interpretations": [
+        {
+          "evidence_ids": [
+            "D05"
+          ],
+          "text_en": "Unchanged Tg for SBTR-0/GNS indicates weak interaction between SBR and GNS; increased Tg for SBTR-1/GNS indicates strong interaction engendered by covalent bond formation, which lowered rubber chain mobility.",
+          "text_zh": "SBTR-0/GNS的Tg不变表明SBR与石墨烯间相互作用较弱；SBTR-1/GNS的Tg升高表明共价键的形成产生了强界面相互作用，降低了橡胶链的迁移率。"
+        }
+      ],
+      "limitations_en": [
+        "DSC measurements reflect bulk thermal transitions, potentially averaging out localized interfacial effects.",
+        "Fixed heating rate and temperature range may obscure kinetic dependencies of Tg determination."
+      ],
+      "limitations_zh": [
+        "DSC测量反映的是整体热转变，可能平均化了局部界面效应。",
+        "固定升温速率和温度范围可能掩盖动力学依赖的Tg变化。"
+      ],
+      "methods": [
+        {
+          "condition_en": "Q2000 differential scanning calorimeter, nitrogen purging, heating rate 10 °C min⁻¹, temperature range 2100 8C to 100 8C",
+          "condition_zh": "Q2000量热仪，氮气保护，升温速率10 °C min⁻¹，温度范围2100 8C至100 8C",
+          "evidence_ids": [
+            "D03"
+          ],
+          "name_en": "Differential scanning calorimetry",
+          "name_zh": "差示扫描量热法"
+        }
+      ],
+      "results": [
+        {
+          "comparison_en": "Remains unchanged compared to pure SBTR-0",
+          "comparison_zh": "与纯SBTR-0相比保持不变",
+          "evidence_ids": [
+            "D01"
+          ],
+          "metric_en": "Glass transition temperature (Tg)",
+          "metric_zh": "玻璃化转变温度(Tg)",
+          "sample": "SBTR-0/GNS",
+          "unit": "-",
+          "value": "-"
+        },
+        {
+          "comparison_en": "Increased compared to SBTR-0/GNS",
+          "comparison_zh": "较SBTR-0/GNS升高",
+          "evidence_ids": [
+            "D01"
+          ],
+          "metric_en": "Glass transition temperature (Tg)",
+          "metric_zh": "玻璃化转变温度(Tg)",
+          "sample": "SBTR-1/GNS",
+          "unit": "-",
+          "value": "231.6 to 227.7 8C"
+        }
+      ],
+      "summary_en": "Differential scanning calorimetry was used to determine the glass transition temperature (Tg) of SBTR/GNS composites with varying TPES contents. The Tg remained unchanged for unmodified SBTR/GNS, whereas composites containing TPES exhibited elevated Tg values, indicating restricted rubber chain segment motion and strengthened interfacial interactions due to covalent bond formation.",
+      "summary_zh": "采用差示扫描量热法测定了不同TPES含量SBTR/GNS复合材料的玻璃化转变温度（Tg）。结果显示，未改性SBTR/GNS的Tg保持不变，而含TPES的复合材料Tg升高，表明共价键的形成限制了橡胶链段运动并增强了界面相互作用。"
+    },
+    "mechanical": {
+      "interpretations": [
+        {
+          "evidence_ids": [
+            "M10"
+          ],
+          "text_en": "TPES incorporation promoted graphene dispersion and improved interfacial interactions, leading to significant tensile strength enhancement. Strong interfacial adhesion restricted chain mobility, causing materials to break at lower strain levels.",
+          "text_zh": "TPES的引入促进了石墨烯分散并改善了界面相互作用，导致拉伸强度显著提升。强界面粘附限制了链段运动，使材料在较低应变下断裂。"
+        },
+        {
+          "evidence_ids": [
+            "M04"
+          ],
+          "text_en": "Increased storage modulus and decreased tan delta peak values indicate strong interfacial interactions between the SBTR matrix and GNS, limiting macromolecular chain mobility.",
+          "text_zh": "储能模量提升和tan delta峰值下降表明基体与石墨烯之间存在强界面相互作用，限制了大分子链的运动。"
+        }
+      ],
+      "limitations_en": [
+        "Sample label inconsistency in the source (e.g., SNTR-1/GNS likely refers to SBTR-1/GNS) may affect data traceability.",
+        "Only laboratory-scale tensile and dynamic mechanical data are reported; direct tire rolling resistance or wet grip tests are absent."
+      ],
+      "limitations_zh": [
+        "文中样品标签存在不一致（如SNTR-1/GNS应为SBTR-1/GNS），可能影响数据追溯。",
+        "仅报告了实验室尺度的拉伸与动态力学数据，未提供直接轮胎滚动阻力或湿抓地力测试。"
+      ],
+      "methods": [
+        {
+          "condition_en": "CMT 4104 electrical tensile instrument, following ISO 37–2005 and ISO 34/1–1994 protocols",
+          "condition_zh": "CMT 4104电子拉力机，遵循ISO 37–2005和ISO 34/1–1994标准",
+          "evidence_ids": [
+            "M01"
+          ],
+          "name_en": "Tensile and tear property testing",
+          "name_zh": "拉伸与撕裂性能测试"
+        },
+        {
+          "condition_en": "Rubber Process Analyzer 2000 rheometer, 60 °C, 1 Hz, strain range 0.28% to 400%",
+          "condition_zh": "Rubber Process Analyzer 2000流变仪，60 °C，1 Hz，应变范围0.28%至400%",
+          "evidence_ids": [
+            "M01"
+          ],
+          "name_en": "Strain-sweep experiments",
+          "name_zh": "应变扫描实验"
+        },
+        {
+          "condition_en": "VA 3000 dynamic mechanical thermal analyser, tension mode, specimen dimensions 12 mm × 12 mm × 1 mm",
+          "condition_zh": "VA 3000动态热机械分析仪，拉伸模式，试样尺寸12 mm × 12 mm × 1 mm",
+          "evidence_ids": [
+            "M01"
+          ],
+          "name_en": "Dynamic mechanical thermal analysis",
+          "name_zh": "动态热机械分析"
+        }
+      ],
+      "results": [
+        {
+          "comparison_en": "Increased with TPES content",
+          "comparison_zh": "随TPES含量增加而提高",
+          "evidence_ids": [
+            "M02"
+          ],
+          "metric_en": "Tensile strength",
+          "metric_zh": "拉伸强度",
+          "sample": "SBTR-0/GNS, SNTR-1/GNS, SBTR-3/GNS",
+          "unit": "MPa",
+          "value": "2.37, 3.31, 3.92"
+        },
+        {
+          "comparison_en": "Compared with the basic SBTR/GNS vulcanisate",
+          "comparison_zh": "相对于基础SBTR/GNS硫化胶",
+          "evidence_ids": [
+            "M03"
+          ],
+          "metric_en": "Tensile strength increase",
+          "metric_zh": "拉伸强度增幅",
+          "sample": "SBTR-1/GNS, SBTR-3/GNS",
+          "unit": "%",
+          "value": "40.1%, 65.4%"
+        },
+        {
+          "comparison_en": "Compared with those of the SBTR-0/GNS vulcanisate",
+          "comparison_zh": "相对于SBTR-0/GNS硫化胶",
+          "evidence_ids": [
+            "M04"
+          ],
+          "metric_en": "Storage modulus (G') increase at 260 °C",
+          "metric_zh": "260 °C时储能模量(G')增幅",
+          "sample": "SBTR-1/GNS, SBTR-3/GNS",
+          "unit": "%",
+          "value": "35.1%, 54.2%"
+        },
+        {
+          "comparison_en": "Decreased with increasing TPES content",
+          "comparison_zh": "随TPES含量增加而降低",
+          "evidence_ids": [
+            "M07"
+          ],
+          "metric_en": "Payne effect indicator (G'00-G'10)",
+          "metric_zh": "Payne效应指标(G'00-G'10)",
+          "sample": "SBTR-0/GNS, SBTR-1/GNS, SBTR-3/GNS",
+          "unit": "-",
+          "value": "-"
+        }
+      ],
+      "summary_en": "Tensile testing, strain-sweep experiments, and dynamic mechanical thermal analysis were performed to evaluate the effect of TPES content on the mechanical performance and interfacial interactions of SBTR/GNS composites. Results indicate that TPES incorporation significantly improved tensile strength, high-temperature storage modulus, and reduced the Payne effect, attributed to enhanced matrix-graphene interfacial bonding and dispersion via covalent bond formation.",
+      "summary_zh": "通过拉伸测试、应变扫描和动态热机械分析评估了TPES含量对SBTR/GNS复合材料力学性能及界面相互作用的影响。结果表明，TPES的引入显著提高了拉伸强度、高温储能模量并降低了Payne效应，归因于共价键形成增强了基体与石墨烯的界面结合及分散性。"
+    },
+    "nmr": {
+      "interpretations": [
+        {
+          "evidence_ids": [
+            "N03"
+          ],
+          "text_en": "1H NMR spectra confirmed successful copolymerization and quantitatively determined the grafted TPES content (0, 1, and 3 wt %) in the SBTR chains via peak area integration.",
+          "text_zh": "1H NMR谱图确认了TPES的成功共聚，并通过峰面积积分定量了0、1和3 wt % TPES在SBTR链中的接枝含量。"
+        }
+      ],
+      "limitations_en": [
+        "NMR provides bulk compositional averages and cannot directly resolve spatial distribution or interfacial bonding states in solid composites.",
+        "Solution-state testing conditions (CDCl3, 5 wt %) may differ from chain conformations in actual solid composite environments."
+      ],
+      "limitations_zh": [
+        "NMR提供的是本体组成平均值，无法直接解析空间分布或固态复合材料中的界面键合状态。",
+        "溶液态测试条件（CDCl3，5 wt %）可能与实际固态复合材料环境下的链构象存在差异。"
+      ],
+      "methods": [
+        {
+          "condition_en": "ARX400 (400 MHz) spectrometer, CDCl3 solvent, tetramethylsilane internal reference, 5 wt % concentration",
+          "condition_zh": "ARX400 (400 MHz)波谱仪，CDCl3溶剂，四甲基硅烷内标，浓度5 wt %",
+          "evidence_ids": [
+            "N01"
+          ],
+          "name_en": "Proton nuclear magnetic resonance spectroscopy",
+          "name_zh": "质子核磁共振波谱"
+        }
+      ],
+      "results": [
+        {
+          "comparison_en": "Used to estimate molar numbers of nBd1,2, nBd1,4, nSt, nTPES",
+          "comparison_zh": "用于估算nBd1,2, nBd1,4, nSt, nTPES摩尔数",
+          "evidence_ids": [
+            "N02"
+          ],
+          "metric_en": "Characteristic peak area ratios",
+          "metric_zh": "特征峰面积比",
+          "sample": "SBTR-0, SBTR-1, SBTR-3",
+          "unit": "-",
+          "value": "-"
+        }
+      ],
+      "summary_en": "Proton nuclear magnetic resonance spectroscopy was employed to acquire 1H NMR spectra of SBTR copolymers. Characteristic peak area ratios were analyzed to calculate monomer molar numbers, confirming successful grafting of TPES onto the SBTR backbone.",
+      "summary_zh": "利用质子在核磁共振波谱仪上采集了SBTR共聚物的1H NMR谱图，通过分析特征峰面积比计算各单体摩尔数，证实了TPES成功接枝至SBTR主链中。"
+    }
+  },
+  "received_at": "2026-07-28T06:31:54.764499+00:00",
+  "request_signature": "fe121f9eb739c4fa83b5ee7bf8891beb9afde779a43bc270519bf95b6aeb8eb4",
+  "schema_version": 1
+}

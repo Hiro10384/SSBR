@@ -1,0 +1,3409 @@
+﻿{
+  "expected_file_count": 2148,
+  "file_count": 2148,
+  "ok": true,
+  "package_count": 179,
+  "rows": [
+    {
+      "availability": {
+        "dsc": "insufficient_evidence",
+        "mechanical": "available",
+        "nmr": "not_reported",
+        "tem": "available"
+      },
+      "input_signature": "7a3705462edbdd5fb840ed497c31df88f6ef3d47e1b4915be604a68e49610ab4",
+      "library": "journal",
+      "model": "qwen3.7-flash-2026-07-15",
+      "validation": {
+        "available_documents": 6,
+        "file_count": 12,
+        "ok": true,
+        "page_locator_count": 156,
+        "placeholder_documents": 6
+      },
+      "visible_id": "Journal-001"
+    },
+    {
+      "availability": {
+        "dsc": "insufficient_evidence",
+        "mechanical": "available",
+        "nmr": "insufficient_evidence",
+        "tem": "not_reported"
+      },
+      "input_signature": "e50ffd505cd02fe316b41a6aa92bc10345796657d6cc1b51f3ae0d6ea2ccf403",
+      "library": "journal",
+      "model": "qwen3.7-flash-2026-07-15",
+      "validation": {
+        "available_documents": 3,
+        "file_count": 12,
+        "ok": true,
+        "page_locator_count": 159,
+        "placeholder_documents": 9
+      },
+      "visible_id": "Journal-002"
+    },
+    {
+      "availability": {
+        "dsc": "not_reported",
+        "mechanical": "available",
+        "nmr": "available",
+        "tem": "available"
+      },
+      "input_signature": "917d763c8ddd33153daf9a4baab7c1406237e8dc13ecf4d6487f45e7e9ade5e1",
+      "library": "journal",
+      "model": "qwen3.7-flash-2026-07-15",
+      "validation": {
+        "available_documents": 9,
+        "file_count": 12,
+        "ok": true,
+        "page_locator_count": 246,
+        "placeholder_documents": 3
+      },
+      "visible_id": "Journal-003"
+    },
+    {
+      "availability": {
+        "dsc": "not_reported",
+        "mechanical": "available",
+        "nmr": "not_reported",
+        "tem": "available"
+      },
+      "input_signature": "84ab89304e9049ebe45fa8e9ce91955d975dc7307c05704f26d134be0c5f82ec",
+      "library": "journal",
+      "model": "qwen3.7-flash-2026-07-15",
+      "validation": {
+        "available_documents": 6,
+        "file_count": 12,
+        "ok": true,
+        "page_locator_count": 126,
+        "placeholder_documents": 6
+      },
+      "visible_id": "Journal-004"
+    },
+    {
+      "availability": {
+        "dsc": "insufficient_evidence",
+        "mechanical": "available",
+        "nmr": "insufficient_evidence",
+        "tem": "available"
+      },
+      "input_signature": "0eefad52bfd8289b65cf26036ffbef83f1758e7ea35443c77ed3627b1cfd177a",
+      "library": "journal",
+      "model": "qwen3.7-flash-2026-07-15",
+      "validation": {
+        "available_documents": 6,
+        "file_count": 12,
+        "ok": true,
+        "page_locator_count": 153,
+        "placeholder_documents": 6
+      },
+      "visible_id": "Journal-005"
+    },
+    {
+      "availability": {
+        "dsc": "available",
+        "mechanical": "available",
+        "nmr": "not_reported",
+        "tem": "available"
+      },
+      "input_signature": "852313ebd2e858e88ac85075c552d8eb134741ae1e2d0e7c9b77d9105f320e14",
+      "library": "journal",
+      "model": "qwen3.7-flash-2026-07-15",
+      "validation": {
+        "available_documents": 9,
+        "file_count": 12,
+        "ok": true,
+        "page_locator_count": 180,
+        "placeholder_documents": 3
+      },
+      "visible_id": "Journal-006"
+    },
+    {
+      "availability": {
+        "dsc": "not_reported",
+        "mechanical": "available",
+        "nmr": "available",
+        "tem": "available"
+      },
+      "input_signature": "387e45f12426a0aab0369f777a421256fb2fad1081eef11310054f2e7f2caed4",
+      "library": "journal",
+      "model": "qwen3.7-flash-2026-07-15",
+      "validation": {
+        "available_documents": 9,
+        "file_count": 12,
+        "ok": true,
+        "page_locator_count": 150,
+        "placeholder_documents": 3
+      },
+      "visible_id": "Journal-007"
+    },
+    {
+      "availability": {
+        "dsc": "available",
+        "mechanical": "available",
+        "nmr": "available",
+        "tem": "available"
+      },
+      "input_signature": "00184890f0cb033349acb769dbf2f532c4124c5976ac1d3bd0ac714e43a738e8",
+      "library": "journal",
+      "model": "qwen3.7-flash-2026-07-15",
+      "validation": {
+        "available_documents": 12,
+        "file_count": 12,
+        "ok": true,
+        "page_locator_count": 297,
+        "placeholder_documents": 0
+      },
+      "visible_id": "Journal-008"
+    },
+    {
+      "availability": {
+        "dsc": "available",
+        "mechanical": "available",
+        "nmr": "available",
+        "tem": "available"
+      },
+      "input_signature": "16208e434b897dbcbcf75a514b5d5c278b711238ef0da247fd13413a8754913b",
+      "library": "journal",
+      "model": "qwen3.7-flash-2026-07-15",
+      "validation": {
+        "available_documents": 12,
+        "file_count": 12,
+        "ok": true,
+        "page_locator_count": 237,
+        "placeholder_documents": 0
+      },
+      "visible_id": "Journal-009"
+    },
+    {
+      "availability": {
+        "dsc": "available",
+        "mechanical": "available",
+        "nmr": "not_reported",
+        "tem": "available"
+      },
+      "input_signature": "99f0d40a1e0aa18e6daa2942750ed694ef753dfe4a2ae9c1f517a9020c967d79",
+      "library": "journal",
+      "model": "qwen3.7-flash-2026-07-15",
+      "validation": {
+        "available_documents": 9,
+        "file_count": 12,
+        "ok": true,
+        "page_locator_count": 114,
+        "placeholder_documents": 3
+      },
+      "visible_id": "Journal-010"
+    },
+    {
+      "availability": {
+        "dsc": "not_reported",
+        "mechanical": "available",
+        "nmr": "not_reported",
+        "tem": "available"
+      },
+      "input_signature": "d640973396714a5c38544689a1296f3a5541af5c2fe927b07308860c28e17d14",
+      "library": "journal",
+      "model": "qwen3.7-flash-2026-07-15",
+      "validation": {
+        "available_documents": 6,
+        "file_count": 12,
+        "ok": true,
+        "page_locator_count": 99,
+        "placeholder_documents": 6
+      },
+      "visible_id": "Journal-011"
+    },
+    {
+      "availability": {
+        "dsc": "not_reported",
+        "mechanical": "available",
+        "nmr": "available",
+        "tem": "available"
+      },
+      "input_signature": "9d27d8af7b5778b505884825223f743bea50ebbac5a677c99311326dffffcef6",
+      "library": "journal",
+      "model": "qwen3.7-flash-2026-07-15",
+      "validation": {
+        "available_documents": 9,
+        "file_count": 12,
+        "ok": true,
+        "page_locator_count": 177,
+        "placeholder_documents": 3
+      },
+      "visible_id": "Journal-012"
+    },
+    {
+      "availability": {
+        "dsc": "insufficient_evidence",
+        "mechanical": "available",
+        "nmr": "insufficient_evidence",
+        "tem": "not_reported"
+      },
+      "input_signature": "eaa89c819be57d0595e92801ced4cc94bae365792d74dbbba7f1ba08dc781ec6",
+      "library": "journal",
+      "model": "qwen3.7-flash-2026-07-15",
+      "validation": {
+        "available_documents": 3,
+        "file_count": 12,
+        "ok": true,
+        "page_locator_count": 207,
+        "placeholder_documents": 9
+      },
+      "visible_id": "Journal-013"
+    },
+    {
+      "availability": {
+        "dsc": "available",
+        "mechanical": "available",
+        "nmr": "available",
+        "tem": "not_reported"
+      },
+      "input_signature": "abb59ac9b2bed228d43130bfd3d726b17aaa095d1ff95c0d5929397c8c07e4a8",
+      "library": "journal",
+      "model": "qwen3.7-flash-2026-07-15",
+      "validation": {
+        "available_documents": 9,
+        "file_count": 12,
+        "ok": true,
+        "page_locator_count": 138,
+        "placeholder_documents": 3
+      },
+      "visible_id": "Journal-014"
+    },
+    {
+      "availability": {
+        "dsc": "available",
+        "mechanical": "available",
+        "nmr": "available",
+        "tem": "not_reported"
+      },
+      "input_signature": "bd5e8b3d0fe4a4f12c9d1bbe1dfbd1eaaabede62541e17cb4d9646424e039be2",
+      "library": "journal",
+      "model": "qwen3.7-flash-2026-07-15",
+      "validation": {
+        "available_documents": 9,
+        "file_count": 12,
+        "ok": true,
+        "page_locator_count": 186,
+        "placeholder_documents": 3
+      },
+      "visible_id": "Journal-015"
+    },
+    {
+      "availability": {
+        "dsc": "not_reported",
+        "mechanical": "available",
+        "nmr": "available",
+        "tem": "available"
+      },
+      "input_signature": "59a95629d0a27a76d5e0d586f9e4f1813d575755d50a346c57f918b87259cc3f",
+      "library": "journal",
+      "model": "qwen3.7-flash-2026-07-15",
+      "validation": {
+        "available_documents": 9,
+        "file_count": 12,
+        "ok": true,
+        "page_locator_count": 189,
+        "placeholder_documents": 3
+      },
+      "visible_id": "Journal-016"
+    },
+    {
+      "availability": {
+        "dsc": "available",
+        "mechanical": "available",
+        "nmr": "available",
+        "tem": "available"
+      },
+      "input_signature": "2fca187f6a01836b6b5803f84f5ee8112364cc9abb492b568e4bebd16c5ca43c",
+      "library": "journal",
+      "model": "qwen3.7-flash-2026-07-15",
+      "validation": {
+        "available_documents": 12,
+        "file_count": 12,
+        "ok": true,
+        "page_locator_count": 219,
+        "placeholder_documents": 0
+      },
+      "visible_id": "Journal-017"
+    },
+    {
+      "availability": {
+        "dsc": "available",
+        "mechanical": "available",
+        "nmr": "insufficient_evidence",
+        "tem": "insufficient_evidence"
+      },
+      "input_signature": "8de9c308bca2712e9161093d68cb241e34c8b6c0c3afcdde1bcea5a64aea7a18",
+      "library": "journal",
+      "model": "qwen3.7-flash-2026-07-15",
+      "validation": {
+        "available_documents": 6,
+        "file_count": 12,
+        "ok": true,
+        "page_locator_count": 171,
+        "placeholder_documents": 6
+      },
+      "visible_id": "Journal-018"
+    },
+    {
+      "availability": {
+        "dsc": "available",
+        "mechanical": "available",
+        "nmr": "available",
+        "tem": "not_reported"
+      },
+      "input_signature": "d896aa64bcb06e280d146acc2fe9694de65a1184f615c2ca9334eb733367856c",
+      "library": "journal",
+      "model": "qwen3.7-flash-2026-07-15",
+      "validation": {
+        "available_documents": 9,
+        "file_count": 12,
+        "ok": true,
+        "page_locator_count": 147,
+        "placeholder_documents": 3
+      },
+      "visible_id": "Journal-019"
+    },
+    {
+      "availability": {
+        "dsc": "insufficient_evidence",
+        "mechanical": "available",
+        "nmr": "insufficient_evidence",
+        "tem": "available"
+      },
+      "input_signature": "ecebaddce9136fa2e6284db122d3685b1ac2c146c5a5ceecbb6789a38dc8672f",
+      "library": "journal",
+      "model": "qwen3.7-flash-2026-07-15",
+      "validation": {
+        "available_documents": 6,
+        "file_count": 12,
+        "ok": true,
+        "page_locator_count": 102,
+        "placeholder_documents": 6
+      },
+      "visible_id": "Journal-020"
+    },
+    {
+      "availability": {
+        "dsc": "available",
+        "mechanical": "available",
+        "nmr": "available",
+        "tem": "available"
+      },
+      "input_signature": "9fe1e9dd2c35e10db69305ed9ce922a4d3aed1294852e380b7b4ab7c5642bbf2",
+      "library": "journal",
+      "model": "qwen3.7-flash-2026-07-15",
+      "validation": {
+        "available_documents": 12,
+        "file_count": 12,
+        "ok": true,
+        "page_locator_count": 111,
+        "placeholder_documents": 0
+      },
+      "visible_id": "Journal-021"
+    },
+    {
+      "availability": {
+        "dsc": "available",
+        "mechanical": "available",
+        "nmr": "available",
+        "tem": "available"
+      },
+      "input_signature": "4a29ea9ecaecf8ceab90422c390a84841bee029ca7cef18f9e9eeb025960d0d9",
+      "library": "journal",
+      "model": "qwen3.7-flash-2026-07-15",
+      "validation": {
+        "available_documents": 12,
+        "file_count": 12,
+        "ok": true,
+        "page_locator_count": 261,
+        "placeholder_documents": 0
+      },
+      "visible_id": "Journal-022"
+    },
+    {
+      "availability": {
+        "dsc": "insufficient_evidence",
+        "mechanical": "available",
+        "nmr": "not_reported",
+        "tem": "not_reported"
+      },
+      "input_signature": "b147888baf9d57c15727664b3e20918845c5dd5e3ed4c02a89cc18522a869ba4",
+      "library": "journal",
+      "model": "qwen3.7-flash-2026-07-15",
+      "validation": {
+        "available_documents": 3,
+        "file_count": 12,
+        "ok": true,
+        "page_locator_count": 135,
+        "placeholder_documents": 9
+      },
+      "visible_id": "Journal-023"
+    },
+    {
+      "availability": {
+        "dsc": "not_reported",
+        "mechanical": "not_reported",
+        "nmr": "insufficient_evidence",
+        "tem": "not_reported"
+      },
+      "input_signature": "90449fa89206fa66de4184279cc88ce72742640e580044c0f634d7ef13f7e7c3",
+      "library": "journal",
+      "model": "qwen3.7-flash-2026-07-15",
+      "validation": {
+        "available_documents": 0,
+        "file_count": 12,
+        "ok": true,
+        "page_locator_count": 6,
+        "placeholder_documents": 12
+      },
+      "visible_id": "Journal-024"
+    },
+    {
+      "availability": {
+        "dsc": "not_reported",
+        "mechanical": "available",
+        "nmr": "not_reported",
+        "tem": "available"
+      },
+      "input_signature": "676b5c3171b2796d1d68a3dab8ab43861f307f2d3a73c4052fd77c5fdde52758",
+      "library": "journal",
+      "model": "qwen3.7-flash-2026-07-15",
+      "validation": {
+        "available_documents": 6,
+        "file_count": 12,
+        "ok": true,
+        "page_locator_count": 120,
+        "placeholder_documents": 6
+      },
+      "visible_id": "Journal-025"
+    },
+    {
+      "availability": {
+        "dsc": "insufficient_evidence",
+        "mechanical": "available",
+        "nmr": "not_reported",
+        "tem": "available"
+      },
+      "input_signature": "1ad823558c80760a10de5c0a50a462b4c85794fbe897bca3425bbf98d5d6d335",
+      "library": "journal",
+      "model": "qwen3.7-flash-2026-07-15",
+      "validation": {
+        "available_documents": 6,
+        "file_count": 12,
+        "ok": true,
+        "page_locator_count": 171,
+        "placeholder_documents": 6
+      },
+      "visible_id": "Journal-026"
+    },
+    {
+      "availability": {
+        "dsc": "available",
+        "mechanical": "available",
+        "nmr": "not_reported",
+        "tem": "insufficient_evidence"
+      },
+      "input_signature": "dddda7e05403d12329fe84a649bee7e715351346161cf3ea579275382c44788c",
+      "library": "journal",
+      "model": "qwen3.7-flash-2026-07-15",
+      "validation": {
+        "available_documents": 6,
+        "file_count": 12,
+        "ok": true,
+        "page_locator_count": 129,
+        "placeholder_documents": 6
+      },
+      "visible_id": "Journal-027"
+    },
+    {
+      "availability": {
+        "dsc": "available",
+        "mechanical": "available",
+        "nmr": "available",
+        "tem": "not_reported"
+      },
+      "input_signature": "c64e899969e1e6f7053c80e19e3ebf4f29d376b905169b2f2eca74c982a1df56",
+      "library": "journal",
+      "model": "qwen3.7-flash-2026-07-15",
+      "validation": {
+        "available_documents": 9,
+        "file_count": 12,
+        "ok": true,
+        "page_locator_count": 120,
+        "placeholder_documents": 3
+      },
+      "visible_id": "Journal-028"
+    },
+    {
+      "availability": {
+        "dsc": "not_reported",
+        "mechanical": "available",
+        "nmr": "available",
+        "tem": "available"
+      },
+      "input_signature": "ce1f39d0551e99267d47d5e729e651cd6c5c470504367ddbd81ebcc7591d21f2",
+      "library": "journal",
+      "model": "qwen3.7-flash-2026-07-15",
+      "validation": {
+        "available_documents": 9,
+        "file_count": 12,
+        "ok": true,
+        "page_locator_count": 186,
+        "placeholder_documents": 3
+      },
+      "visible_id": "Journal-029"
+    },
+    {
+      "availability": {
+        "dsc": "available",
+        "mechanical": "available",
+        "nmr": "available",
+        "tem": "available"
+      },
+      "input_signature": "c4e34d3d420f09bee4aa0cf0a44b07f0a8c72dedaa91d42d555aa2bd5f255312",
+      "library": "journal",
+      "model": "qwen3.7-flash-2026-07-15",
+      "validation": {
+        "available_documents": 12,
+        "file_count": 12,
+        "ok": true,
+        "page_locator_count": 228,
+        "placeholder_documents": 0
+      },
+      "visible_id": "Journal-030"
+    },
+    {
+      "availability": {
+        "dsc": "not_reported",
+        "mechanical": "available",
+        "nmr": "not_reported",
+        "tem": "not_reported"
+      },
+      "input_signature": "f22a8dc8269f3cb9cca7add666215e7a208e85407537ee0d3f53ca34896fdb69",
+      "library": "journal",
+      "model": "qwen3.7-flash-2026-07-15",
+      "validation": {
+        "available_documents": 3,
+        "file_count": 12,
+        "ok": true,
+        "page_locator_count": 69,
+        "placeholder_documents": 9
+      },
+      "visible_id": "Journal-031"
+    },
+    {
+      "availability": {
+        "dsc": "available",
+        "mechanical": "available",
+        "nmr": "available",
+        "tem": "available"
+      },
+      "input_signature": "4b85f210bf204b6c42f3a24ebe84df84fd90981230b3c5391eaa427f0d381189",
+      "library": "journal",
+      "model": "qwen3.7-flash-2026-07-15",
+      "validation": {
+        "available_documents": 12,
+        "file_count": 12,
+        "ok": true,
+        "page_locator_count": 201,
+        "placeholder_documents": 0
+      },
+      "visible_id": "Journal-032"
+    },
+    {
+      "availability": {
+        "dsc": "not_reported",
+        "mechanical": "available",
+        "nmr": "insufficient_evidence",
+        "tem": "available"
+      },
+      "input_signature": "d1e57be2a00cde36b1d0d600ed96fbd570377359f1961e22badadd28a25266c5",
+      "library": "journal",
+      "model": "qwen3.7-flash-2026-07-15",
+      "validation": {
+        "available_documents": 6,
+        "file_count": 12,
+        "ok": true,
+        "page_locator_count": 135,
+        "placeholder_documents": 6
+      },
+      "visible_id": "Journal-033"
+    },
+    {
+      "availability": {
+        "dsc": "available",
+        "mechanical": "available",
+        "nmr": "available",
+        "tem": "available"
+      },
+      "input_signature": "f1dac89e148edfe5a7c90542fedee3cd03668ebc187ac419d75ced29b5615c74",
+      "library": "journal",
+      "model": "qwen3.7-flash-2026-07-15",
+      "validation": {
+        "available_documents": 12,
+        "file_count": 12,
+        "ok": true,
+        "page_locator_count": 225,
+        "placeholder_documents": 0
+      },
+      "visible_id": "Journal-034"
+    },
+    {
+      "availability": {
+        "dsc": "available",
+        "mechanical": "available",
+        "nmr": "available",
+        "tem": "available"
+      },
+      "input_signature": "a36593ed795d5044eb8eb72c230f49095e9607590fcbaa93a9ab960b08f783f1",
+      "library": "journal",
+      "model": "qwen3.7-flash-2026-07-15",
+      "validation": {
+        "available_documents": 12,
+        "file_count": 12,
+        "ok": true,
+        "page_locator_count": 267,
+        "placeholder_documents": 0
+      },
+      "visible_id": "Journal-035"
+    },
+    {
+      "availability": {
+        "dsc": "not_reported",
+        "mechanical": "available",
+        "nmr": "available",
+        "tem": "not_reported"
+      },
+      "input_signature": "783e5dbbbc05efe7a16978ce5089203eaa57796644507a0c33de1b7314268b9f",
+      "library": "journal",
+      "model": "qwen3.7-flash-2026-07-15",
+      "validation": {
+        "available_documents": 6,
+        "file_count": 12,
+        "ok": true,
+        "page_locator_count": 159,
+        "placeholder_documents": 6
+      },
+      "visible_id": "Journal-036"
+    },
+    {
+      "availability": {
+        "dsc": "insufficient_evidence",
+        "mechanical": "available",
+        "nmr": "not_reported",
+        "tem": "available"
+      },
+      "input_signature": "b4d86abf1ebfd22bf9339ff4f867a0e234e0b7ff4d615f66bc1ca3e7f33fc093",
+      "library": "journal",
+      "model": "qwen3.7-flash-2026-07-15",
+      "validation": {
+        "available_documents": 6,
+        "file_count": 12,
+        "ok": true,
+        "page_locator_count": 126,
+        "placeholder_documents": 6
+      },
+      "visible_id": "Journal-037"
+    },
+    {
+      "availability": {
+        "dsc": "insufficient_evidence",
+        "mechanical": "available",
+        "nmr": "not_reported",
+        "tem": "not_reported"
+      },
+      "input_signature": "5865e7f8e5b97ca7dc4c86650e7efe4535f9092f87d177ff0c722cd7a41f8855",
+      "library": "journal",
+      "model": "qwen3.7-flash-2026-07-15",
+      "validation": {
+        "available_documents": 3,
+        "file_count": 12,
+        "ok": true,
+        "page_locator_count": 99,
+        "placeholder_documents": 9
+      },
+      "visible_id": "Journal-038"
+    },
+    {
+      "availability": {
+        "dsc": "insufficient_evidence",
+        "mechanical": "available",
+        "nmr": "available",
+        "tem": "available"
+      },
+      "input_signature": "05406529176b6674d5127c117003674783e389268a783bcece2c56ac6ae1c303",
+      "library": "journal",
+      "model": "qwen3.7-flash-2026-07-15",
+      "validation": {
+        "available_documents": 9,
+        "file_count": 12,
+        "ok": true,
+        "page_locator_count": 192,
+        "placeholder_documents": 3
+      },
+      "visible_id": "Journal-039"
+    },
+    {
+      "availability": {
+        "dsc": "available",
+        "mechanical": "available",
+        "nmr": "available",
+        "tem": "available"
+      },
+      "input_signature": "18d3a5dd49de136c95544ff45dec5fc31b009d035d0460bc0f4059b6fe32bf4b",
+      "library": "journal",
+      "model": "qwen3.7-flash-2026-07-15",
+      "validation": {
+        "available_documents": 12,
+        "file_count": 12,
+        "ok": true,
+        "page_locator_count": 177,
+        "placeholder_documents": 0
+      },
+      "visible_id": "Journal-040"
+    },
+    {
+      "availability": {
+        "dsc": "not_reported",
+        "mechanical": "available",
+        "nmr": "available",
+        "tem": "available"
+      },
+      "input_signature": "e2dc95cb42c25e324c84e806d4d5754e32e44f1ec9e0c5e5cb4248f300a8e4c1",
+      "library": "journal",
+      "model": "qwen3.7-flash-2026-07-15",
+      "validation": {
+        "available_documents": 9,
+        "file_count": 12,
+        "ok": true,
+        "page_locator_count": 156,
+        "placeholder_documents": 3
+      },
+      "visible_id": "Journal-041"
+    },
+    {
+      "availability": {
+        "dsc": "available",
+        "mechanical": "available",
+        "nmr": "available",
+        "tem": "not_reported"
+      },
+      "input_signature": "86312e22763ef8b2a997ee920c977ba1c60f5442a7e9d0c0a71e7b2ff214469c",
+      "library": "journal",
+      "model": "qwen3.7-flash-2026-07-15",
+      "validation": {
+        "available_documents": 9,
+        "file_count": 12,
+        "ok": true,
+        "page_locator_count": 168,
+        "placeholder_documents": 3
+      },
+      "visible_id": "Journal-042"
+    },
+    {
+      "availability": {
+        "dsc": "insufficient_evidence",
+        "mechanical": "available",
+        "nmr": "available",
+        "tem": "available"
+      },
+      "input_signature": "f61a1d202515ccde5a33a189d281455270aa0946eed1805922ea74e84e6e9f36",
+      "library": "journal",
+      "model": "qwen3.7-flash-2026-07-15",
+      "validation": {
+        "available_documents": 9,
+        "file_count": 12,
+        "ok": true,
+        "page_locator_count": 183,
+        "placeholder_documents": 3
+      },
+      "visible_id": "Journal-043"
+    },
+    {
+      "availability": {
+        "dsc": "insufficient_evidence",
+        "mechanical": "available",
+        "nmr": "available",
+        "tem": "not_reported"
+      },
+      "input_signature": "440a5e94c2782cb81bb18df8722fc8f2c7ecb9be7eb0a274e29ebe6a5515d0a3",
+      "library": "journal",
+      "model": "qwen3.7-flash-2026-07-15",
+      "validation": {
+        "available_documents": 6,
+        "file_count": 12,
+        "ok": true,
+        "page_locator_count": 201,
+        "placeholder_documents": 6
+      },
+      "visible_id": "Journal-044"
+    },
+    {
+      "availability": {
+        "dsc": "available",
+        "mechanical": "available",
+        "nmr": "available",
+        "tem": "not_reported"
+      },
+      "input_signature": "1ba5cd301687a234ea29f104a4eb66ca1d7604ef793c570c0b5c91b14764ee5a",
+      "library": "journal",
+      "model": "qwen3.7-flash-2026-07-15",
+      "validation": {
+        "available_documents": 9,
+        "file_count": 12,
+        "ok": true,
+        "page_locator_count": 174,
+        "placeholder_documents": 3
+      },
+      "visible_id": "Journal-045"
+    },
+    {
+      "availability": {
+        "dsc": "available",
+        "mechanical": "available",
+        "nmr": "available",
+        "tem": "available"
+      },
+      "input_signature": "42abfe41fb930d1215bcabc346ed1c95dd8f8c24455db769496f56ae10b3d0ca",
+      "library": "journal",
+      "model": "qwen3.7-flash-2026-07-15",
+      "validation": {
+        "available_documents": 12,
+        "file_count": 12,
+        "ok": true,
+        "page_locator_count": 162,
+        "placeholder_documents": 0
+      },
+      "visible_id": "Journal-046"
+    },
+    {
+      "availability": {
+        "dsc": "available",
+        "mechanical": "available",
+        "nmr": "available",
+        "tem": "not_reported"
+      },
+      "input_signature": "51f5d849e63304bbecdab060d68c8fbcfa4d8a29e00d145301934f34d47c0326",
+      "library": "journal",
+      "model": "qwen3.7-flash-2026-07-15",
+      "validation": {
+        "available_documents": 9,
+        "file_count": 12,
+        "ok": true,
+        "page_locator_count": 201,
+        "placeholder_documents": 3
+      },
+      "visible_id": "Journal-047"
+    },
+    {
+      "availability": {
+        "dsc": "not_reported",
+        "mechanical": "insufficient_evidence",
+        "nmr": "available",
+        "tem": "not_reported"
+      },
+      "input_signature": "cb533911db5babdb538690ef4c8862cb34017935e38f0ca22cd8499198b0da83",
+      "library": "journal",
+      "model": "qwen3.7-flash-2026-07-15",
+      "validation": {
+        "available_documents": 3,
+        "file_count": 12,
+        "ok": true,
+        "page_locator_count": 60,
+        "placeholder_documents": 9
+      },
+      "visible_id": "Journal-048"
+    },
+    {
+      "availability": {
+        "dsc": "available",
+        "mechanical": "available",
+        "nmr": "available",
+        "tem": "not_reported"
+      },
+      "input_signature": "4f48c6c43d2daccd7e2fc63cbe8e2e8a041bc295bb5860deb9097e07fe3c2149",
+      "library": "journal",
+      "model": "qwen3.7-flash-2026-07-15",
+      "validation": {
+        "available_documents": 9,
+        "file_count": 12,
+        "ok": true,
+        "page_locator_count": 180,
+        "placeholder_documents": 3
+      },
+      "visible_id": "Journal-049"
+    },
+    {
+      "availability": {
+        "dsc": "not_reported",
+        "mechanical": "available",
+        "nmr": "available",
+        "tem": "available"
+      },
+      "input_signature": "c64d40c0e271fe7639820b6f76d0c09e843a4dc5c9b3a5eadea21b636519d037",
+      "library": "journal",
+      "model": "qwen3.7-flash-2026-07-15",
+      "validation": {
+        "available_documents": 9,
+        "file_count": 12,
+        "ok": true,
+        "page_locator_count": 129,
+        "placeholder_documents": 3
+      },
+      "visible_id": "Journal-050"
+    },
+    {
+      "availability": {
+        "dsc": "insufficient_evidence",
+        "mechanical": "available",
+        "nmr": "not_reported",
+        "tem": "not_reported"
+      },
+      "input_signature": "1ff96d926759b384d922cb0660897a3ffb66e09549342459cb5262265c12a074",
+      "library": "journal",
+      "model": "qwen3.7-flash-2026-07-15",
+      "validation": {
+        "available_documents": 3,
+        "file_count": 12,
+        "ok": true,
+        "page_locator_count": 156,
+        "placeholder_documents": 9
+      },
+      "visible_id": "Journal-051"
+    },
+    {
+      "availability": {
+        "dsc": "available",
+        "mechanical": "insufficient_evidence",
+        "nmr": "insufficient_evidence",
+        "tem": "not_reported"
+      },
+      "input_signature": "847af0263258f912edd87ab8ba9c95548b93abfde91415f86cd8f8278b8ca4cf",
+      "library": "journal",
+      "model": "qwen3.7-flash-2026-07-15",
+      "validation": {
+        "available_documents": 3,
+        "file_count": 12,
+        "ok": true,
+        "page_locator_count": 111,
+        "placeholder_documents": 9
+      },
+      "visible_id": "Journal-052"
+    },
+    {
+      "availability": {
+        "dsc": "insufficient_evidence",
+        "mechanical": "available",
+        "nmr": "insufficient_evidence",
+        "tem": "available"
+      },
+      "input_signature": "a107b486dcdf058a0ed83757cc1617a68c389beb1885cfc5cac040f85f837df5",
+      "library": "journal",
+      "model": "qwen3.7-flash-2026-07-15",
+      "validation": {
+        "available_documents": 6,
+        "file_count": 12,
+        "ok": true,
+        "page_locator_count": 159,
+        "placeholder_documents": 6
+      },
+      "visible_id": "Journal-053"
+    },
+    {
+      "availability": {
+        "dsc": "insufficient_evidence",
+        "mechanical": "available",
+        "nmr": "insufficient_evidence",
+        "tem": "available"
+      },
+      "input_signature": "17c80b3b859aff4f6f742cb39cbd01d6b9b8657fa4f49b2446b26b6e6f3fe0ce",
+      "library": "journal",
+      "model": "qwen3.7-flash-2026-07-15",
+      "validation": {
+        "available_documents": 6,
+        "file_count": 12,
+        "ok": true,
+        "page_locator_count": 201,
+        "placeholder_documents": 6
+      },
+      "visible_id": "Journal-054"
+    },
+    {
+      "availability": {
+        "dsc": "available",
+        "mechanical": "available",
+        "nmr": "available",
+        "tem": "not_reported"
+      },
+      "input_signature": "6687c187b63ad13d0fd4a9df906f0f654599fd1809e373d8ff36b96914070032",
+      "library": "journal",
+      "model": "qwen3.7-flash-2026-07-15",
+      "validation": {
+        "available_documents": 9,
+        "file_count": 12,
+        "ok": true,
+        "page_locator_count": 162,
+        "placeholder_documents": 3
+      },
+      "visible_id": "Journal-055"
+    },
+    {
+      "availability": {
+        "dsc": "not_reported",
+        "mechanical": "available",
+        "nmr": "not_reported",
+        "tem": "not_reported"
+      },
+      "input_signature": "504d4ac33697888975153e4b775fae4fed9543708fe1d86555120c7a98868102",
+      "library": "journal",
+      "model": "qwen3.7-flash-2026-07-15",
+      "validation": {
+        "available_documents": 3,
+        "file_count": 12,
+        "ok": true,
+        "page_locator_count": 99,
+        "placeholder_documents": 9
+      },
+      "visible_id": "Journal-056"
+    },
+    {
+      "availability": {
+        "dsc": "available",
+        "mechanical": "available",
+        "nmr": "not_reported",
+        "tem": "available"
+      },
+      "input_signature": "ce937cc3c6ab54e12b50bbefe83c4e0883771fd3526580980d921c682f235dc2",
+      "library": "journal",
+      "model": "qwen3.7-flash-2026-07-15",
+      "validation": {
+        "available_documents": 9,
+        "file_count": 12,
+        "ok": true,
+        "page_locator_count": 177,
+        "placeholder_documents": 3
+      },
+      "visible_id": "Journal-057"
+    },
+    {
+      "availability": {
+        "dsc": "insufficient_evidence",
+        "mechanical": "available",
+        "nmr": "not_reported",
+        "tem": "available"
+      },
+      "input_signature": "ed07ecd87a975ac46c8a603b2900dc796bb23234dd36a9a9c4305162be4f2642",
+      "library": "journal",
+      "model": "qwen3.7-flash-2026-07-15",
+      "validation": {
+        "available_documents": 6,
+        "file_count": 12,
+        "ok": true,
+        "page_locator_count": 111,
+        "placeholder_documents": 6
+      },
+      "visible_id": "Journal-058"
+    },
+    {
+      "availability": {
+        "dsc": "available",
+        "mechanical": "available",
+        "nmr": "available",
+        "tem": "not_reported"
+      },
+      "input_signature": "39f1b5bfc42ebe398a807d284d9e8999134ce66bc4096aaa0ed860eeab5373ef",
+      "library": "journal",
+      "model": "qwen3.7-flash-2026-07-15",
+      "validation": {
+        "available_documents": 9,
+        "file_count": 12,
+        "ok": true,
+        "page_locator_count": 174,
+        "placeholder_documents": 3
+      },
+      "visible_id": "Journal-059"
+    },
+    {
+      "availability": {
+        "dsc": "available",
+        "mechanical": "available",
+        "nmr": "available",
+        "tem": "not_reported"
+      },
+      "input_signature": "9f15a1c0f620ed6e9d20f3bc189aabff710c770e0e6a63b4f9b783a2f513ee24",
+      "library": "journal",
+      "model": "qwen3.7-flash-2026-07-15",
+      "validation": {
+        "available_documents": 9,
+        "file_count": 12,
+        "ok": true,
+        "page_locator_count": 153,
+        "placeholder_documents": 3
+      },
+      "visible_id": "Journal-060"
+    },
+    {
+      "availability": {
+        "dsc": "not_reported",
+        "mechanical": "available",
+        "nmr": "not_reported",
+        "tem": "not_reported"
+      },
+      "input_signature": "0e2a13c0be0fc3eed87c1ae1999b4debd2abf0471d3f6072a29a90f77fbfdca4",
+      "library": "journal",
+      "model": "qwen3.7-flash-2026-07-15",
+      "validation": {
+        "available_documents": 3,
+        "file_count": 12,
+        "ok": true,
+        "page_locator_count": 69,
+        "placeholder_documents": 9
+      },
+      "visible_id": "Journal-061"
+    },
+    {
+      "availability": {
+        "dsc": "insufficient_evidence",
+        "mechanical": "available",
+        "nmr": "not_reported",
+        "tem": "not_reported"
+      },
+      "input_signature": "9ab3e305c234a2d325f8585f535d2c158b135ff747755662fa14cf1300a85a87",
+      "library": "journal",
+      "model": "qwen3.7-flash-2026-07-15",
+      "validation": {
+        "available_documents": 3,
+        "file_count": 12,
+        "ok": true,
+        "page_locator_count": 138,
+        "placeholder_documents": 9
+      },
+      "visible_id": "Journal-062"
+    },
+    {
+      "availability": {
+        "dsc": "available",
+        "mechanical": "available",
+        "nmr": "not_reported",
+        "tem": "insufficient_evidence"
+      },
+      "input_signature": "09b6cb3b5b2b30e4fa2e2d11b30e7fcd18e6ca1c5e3e6f3087aa7f90d158dcb7",
+      "library": "journal",
+      "model": "qwen3.7-flash-2026-07-15",
+      "validation": {
+        "available_documents": 6,
+        "file_count": 12,
+        "ok": true,
+        "page_locator_count": 105,
+        "placeholder_documents": 6
+      },
+      "visible_id": "Journal-063"
+    },
+    {
+      "availability": {
+        "dsc": "not_reported",
+        "mechanical": "available",
+        "nmr": "available",
+        "tem": "not_reported"
+      },
+      "input_signature": "41b461d6d8e630c546cae4ed4b34f6ae9900d4aaf6ff88ac430f9a6ea05a0dc5",
+      "library": "journal",
+      "model": "qwen3.7-flash-2026-07-15",
+      "validation": {
+        "available_documents": 6,
+        "file_count": 12,
+        "ok": true,
+        "page_locator_count": 96,
+        "placeholder_documents": 6
+      },
+      "visible_id": "Journal-064"
+    },
+    {
+      "availability": {
+        "dsc": "available",
+        "mechanical": "available",
+        "nmr": "available",
+        "tem": "available"
+      },
+      "input_signature": "ed48db7c4568f05c9d33e729f15887fc4a90304115a5c1fe35a85850b7b8cff9",
+      "library": "journal",
+      "model": "qwen3.7-flash-2026-07-15",
+      "validation": {
+        "available_documents": 12,
+        "file_count": 12,
+        "ok": true,
+        "page_locator_count": 171,
+        "placeholder_documents": 0
+      },
+      "visible_id": "Journal-065"
+    },
+    {
+      "availability": {
+        "dsc": "insufficient_evidence",
+        "mechanical": "available",
+        "nmr": "not_reported",
+        "tem": "not_reported"
+      },
+      "input_signature": "d6c17eb2229d7afc1d48769c86435b5ced962fca44e1be7c42897b381a3f151d",
+      "library": "journal",
+      "model": "qwen3.7-flash-2026-07-15",
+      "validation": {
+        "available_documents": 3,
+        "file_count": 12,
+        "ok": true,
+        "page_locator_count": 75,
+        "placeholder_documents": 9
+      },
+      "visible_id": "Journal-066"
+    },
+    {
+      "availability": {
+        "dsc": "not_reported",
+        "mechanical": "available",
+        "nmr": "not_reported",
+        "tem": "insufficient_evidence"
+      },
+      "input_signature": "2387af58239d957c948bcab0af4ddc664f7f1833479bbef99037f0ec8e82b9dc",
+      "library": "journal",
+      "model": "qwen3.7-flash-2026-07-15",
+      "validation": {
+        "available_documents": 3,
+        "file_count": 12,
+        "ok": true,
+        "page_locator_count": 123,
+        "placeholder_documents": 9
+      },
+      "visible_id": "Journal-067"
+    },
+    {
+      "availability": {
+        "dsc": "not_reported",
+        "mechanical": "available",
+        "nmr": "available",
+        "tem": "not_reported"
+      },
+      "input_signature": "71279f809d2703142e340c1fcb88849d7b18550201e1838d4a88839f95c3ba96",
+      "library": "journal",
+      "model": "qwen3.7-flash-2026-07-15",
+      "validation": {
+        "available_documents": 6,
+        "file_count": 12,
+        "ok": true,
+        "page_locator_count": 165,
+        "placeholder_documents": 6
+      },
+      "visible_id": "Journal-068"
+    },
+    {
+      "availability": {
+        "dsc": "insufficient_evidence",
+        "mechanical": "available",
+        "nmr": "not_reported",
+        "tem": "not_reported"
+      },
+      "input_signature": "0c9928074dc59f25dbf082bd2dbb964f803b43fd9675d5c6b0d79f57602e5ab2",
+      "library": "journal",
+      "model": "qwen3.7-flash-2026-07-15",
+      "validation": {
+        "available_documents": 3,
+        "file_count": 12,
+        "ok": true,
+        "page_locator_count": 90,
+        "placeholder_documents": 9
+      },
+      "visible_id": "Journal-069"
+    },
+    {
+      "availability": {
+        "dsc": "insufficient_evidence",
+        "mechanical": "available",
+        "nmr": "not_reported",
+        "tem": "available"
+      },
+      "input_signature": "a170407c2b1b3b3450de97718535ed0d87dd8e883ea2ca8e02034f60ba79b239",
+      "library": "journal",
+      "model": "qwen3.7-flash-2026-07-15",
+      "validation": {
+        "available_documents": 6,
+        "file_count": 12,
+        "ok": true,
+        "page_locator_count": 156,
+        "placeholder_documents": 6
+      },
+      "visible_id": "Journal-070"
+    },
+    {
+      "availability": {
+        "dsc": "insufficient_evidence",
+        "mechanical": "available",
+        "nmr": "available",
+        "tem": "insufficient_evidence"
+      },
+      "input_signature": "beca6a21bb7132fa027dc013e349261352bfa02f5fa78afa6a0735455c2d0a42",
+      "library": "journal",
+      "model": "qwen3.7-flash-2026-07-15",
+      "validation": {
+        "available_documents": 6,
+        "file_count": 12,
+        "ok": true,
+        "page_locator_count": 117,
+        "placeholder_documents": 6
+      },
+      "visible_id": "Journal-071"
+    },
+    {
+      "availability": {
+        "dsc": "available",
+        "mechanical": "available",
+        "nmr": "available",
+        "tem": "available"
+      },
+      "input_signature": "79e288cb0abd530a8e36bca98c02d0f8c22b058172f679364ea19b0b44ceeb01",
+      "library": "journal",
+      "model": "qwen3.7-flash-2026-07-15",
+      "validation": {
+        "available_documents": 12,
+        "file_count": 12,
+        "ok": true,
+        "page_locator_count": 213,
+        "placeholder_documents": 0
+      },
+      "visible_id": "Journal-072"
+    },
+    {
+      "availability": {
+        "dsc": "available",
+        "mechanical": "available",
+        "nmr": "available",
+        "tem": "not_reported"
+      },
+      "input_signature": "2de9a14d25138d1f5e825af3a6b28c68ccbb843ac0ab22810bf1d607dc4dca4b",
+      "library": "journal",
+      "model": "qwen3.7-flash-2026-07-15",
+      "validation": {
+        "available_documents": 9,
+        "file_count": 12,
+        "ok": true,
+        "page_locator_count": 222,
+        "placeholder_documents": 3
+      },
+      "visible_id": "Journal-073"
+    },
+    {
+      "availability": {
+        "dsc": "available",
+        "mechanical": "available",
+        "nmr": "available",
+        "tem": "available"
+      },
+      "input_signature": "93625a9dd54830719c1369fe5ef8d43f61bf37d1d8132b86820ee6b6b7c963f8",
+      "library": "journal",
+      "model": "qwen3.7-flash-2026-07-15",
+      "validation": {
+        "available_documents": 12,
+        "file_count": 12,
+        "ok": true,
+        "page_locator_count": 222,
+        "placeholder_documents": 0
+      },
+      "visible_id": "Journal-074"
+    },
+    {
+      "availability": {
+        "dsc": "insufficient_evidence",
+        "mechanical": "available",
+        "nmr": "available",
+        "tem": "available"
+      },
+      "input_signature": "d297dce29029115d5d8b36c79989bc8b298b72530a14f78b867d0279548e47d1",
+      "library": "journal",
+      "model": "qwen3.7-flash-2026-07-15",
+      "validation": {
+        "available_documents": 9,
+        "file_count": 12,
+        "ok": true,
+        "page_locator_count": 201,
+        "placeholder_documents": 3
+      },
+      "visible_id": "Journal-075"
+    },
+    {
+      "availability": {
+        "dsc": "insufficient_evidence",
+        "mechanical": "available",
+        "nmr": "not_reported",
+        "tem": "not_reported"
+      },
+      "input_signature": "4cb783b98aae6f173330661bf8d19052dbfec6097d246b0b608a3870b01000aa",
+      "library": "journal",
+      "model": "qwen3.7-flash-2026-07-15",
+      "validation": {
+        "available_documents": 3,
+        "file_count": 12,
+        "ok": true,
+        "page_locator_count": 114,
+        "placeholder_documents": 9
+      },
+      "visible_id": "Journal-076"
+    },
+    {
+      "availability": {
+        "dsc": "insufficient_evidence",
+        "mechanical": "available",
+        "nmr": "insufficient_evidence",
+        "tem": "not_reported"
+      },
+      "input_signature": "22f45a0df22639e8a523e38799735b739bbee0fb548c10b294ba31226ef184d3",
+      "library": "thesis",
+      "model": "qwen3.7-flash-2026-07-15",
+      "validation": {
+        "available_documents": 3,
+        "file_count": 12,
+        "ok": true,
+        "page_locator_count": 108,
+        "placeholder_documents": 9
+      },
+      "visible_id": "Thesis-001"
+    },
+    {
+      "availability": {
+        "dsc": "insufficient_evidence",
+        "mechanical": "insufficient_evidence",
+        "nmr": "available",
+        "tem": "insufficient_evidence"
+      },
+      "input_signature": "26a4b52f30910057d64162b0338c3dcc8fa8e2102f1ff3b6fe389dacdc48d282",
+      "library": "thesis",
+      "model": "qwen3.7-flash-2026-07-15",
+      "validation": {
+        "available_documents": 3,
+        "file_count": 12,
+        "ok": true,
+        "page_locator_count": 165,
+        "placeholder_documents": 9
+      },
+      "visible_id": "Thesis-002"
+    },
+    {
+      "availability": {
+        "dsc": "insufficient_evidence",
+        "mechanical": "available",
+        "nmr": "insufficient_evidence",
+        "tem": "not_reported"
+      },
+      "input_signature": "94a8ff39574609b6430bb1a5e1a04628e87e12cab8128cedf5d2e3955b9d9671",
+      "library": "thesis",
+      "model": "qwen3.7-flash-2026-07-15",
+      "validation": {
+        "available_documents": 3,
+        "file_count": 12,
+        "ok": true,
+        "page_locator_count": 165,
+        "placeholder_documents": 9
+      },
+      "visible_id": "Thesis-003"
+    },
+    {
+      "availability": {
+        "dsc": "insufficient_evidence",
+        "mechanical": "available",
+        "nmr": "insufficient_evidence",
+        "tem": "insufficient_evidence"
+      },
+      "input_signature": "cce7a4bb52a2e4f6fdd21ef5d3286ffeef87492b41a0ea1e7310e2f28b098394",
+      "library": "thesis",
+      "model": "qwen3.7-flash-2026-07-15",
+      "validation": {
+        "available_documents": 3,
+        "file_count": 12,
+        "ok": true,
+        "page_locator_count": 162,
+        "placeholder_documents": 9
+      },
+      "visible_id": "Thesis-004"
+    },
+    {
+      "availability": {
+        "dsc": "insufficient_evidence",
+        "mechanical": "insufficient_evidence",
+        "nmr": "not_reported",
+        "tem": "not_reported"
+      },
+      "input_signature": "cfea818795e5661937c18534ff88c0685ec65f3b3b561e433e513339ad50f41c",
+      "library": "thesis",
+      "model": "qwen3.7-flash-2026-07-15",
+      "validation": {
+        "available_documents": 0,
+        "file_count": 12,
+        "ok": true,
+        "page_locator_count": 132,
+        "placeholder_documents": 12
+      },
+      "visible_id": "Thesis-005"
+    },
+    {
+      "availability": {
+        "dsc": "insufficient_evidence",
+        "mechanical": "available",
+        "nmr": "available",
+        "tem": "not_reported"
+      },
+      "input_signature": "22b86deb51a91f7276ded5c301f1b3254ad993bdc763573195e6a2e2cd021d8e",
+      "library": "thesis",
+      "model": "qwen3.7-flash-2026-07-15",
+      "validation": {
+        "available_documents": 6,
+        "file_count": 12,
+        "ok": true,
+        "page_locator_count": 264,
+        "placeholder_documents": 6
+      },
+      "visible_id": "Thesis-006"
+    },
+    {
+      "availability": {
+        "dsc": "insufficient_evidence",
+        "mechanical": "available",
+        "nmr": "available",
+        "tem": "not_reported"
+      },
+      "input_signature": "f3c42e7c2ef0045f10b0de29a5d154c86f84f8ab3a97bdb4b97b5178f882de18",
+      "library": "thesis",
+      "model": "qwen3.7-flash-2026-07-15",
+      "validation": {
+        "available_documents": 6,
+        "file_count": 12,
+        "ok": true,
+        "page_locator_count": 174,
+        "placeholder_documents": 6
+      },
+      "visible_id": "Thesis-007"
+    },
+    {
+      "availability": {
+        "dsc": "available",
+        "mechanical": "available",
+        "nmr": "available",
+        "tem": "available"
+      },
+      "input_signature": "dbcde35caf86692a61aabbc960c6f07ca4656dc6ce6cd6e7d33e596dd0c13d4f",
+      "library": "thesis",
+      "model": "qwen3.7-flash-2026-07-15",
+      "validation": {
+        "available_documents": 12,
+        "file_count": 12,
+        "ok": true,
+        "page_locator_count": 174,
+        "placeholder_documents": 0
+      },
+      "visible_id": "Thesis-008"
+    },
+    {
+      "availability": {
+        "dsc": "insufficient_evidence",
+        "mechanical": "insufficient_evidence",
+        "nmr": "available",
+        "tem": "not_reported"
+      },
+      "input_signature": "b414812ec8c459f4fb8f9fb9d1f9da741fc0c7123789fb54ad2203693132f472",
+      "library": "thesis",
+      "model": "qwen3.7-flash-2026-07-15",
+      "validation": {
+        "available_documents": 3,
+        "file_count": 12,
+        "ok": true,
+        "page_locator_count": 123,
+        "placeholder_documents": 9
+      },
+      "visible_id": "Thesis-009"
+    },
+    {
+      "availability": {
+        "dsc": "insufficient_evidence",
+        "mechanical": "available",
+        "nmr": "available",
+        "tem": "available"
+      },
+      "input_signature": "46308b3dad6461ff59b8c0784337da08441c3d4a3f36520b2b1a0e29040bd32c",
+      "library": "thesis",
+      "model": "qwen3.7-flash-2026-07-15",
+      "validation": {
+        "available_documents": 9,
+        "file_count": 12,
+        "ok": true,
+        "page_locator_count": 261,
+        "placeholder_documents": 3
+      },
+      "visible_id": "Thesis-010"
+    },
+    {
+      "availability": {
+        "dsc": "not_reported",
+        "mechanical": "available",
+        "nmr": "available",
+        "tem": "not_reported"
+      },
+      "input_signature": "71b952cb23678078db4e89fa8ed6b0cf48ba0e373f2f5c36e2f7ca0bd1b802b5",
+      "library": "thesis",
+      "model": "qwen3.7-flash-2026-07-15",
+      "validation": {
+        "available_documents": 6,
+        "file_count": 12,
+        "ok": true,
+        "page_locator_count": 102,
+        "placeholder_documents": 6
+      },
+      "visible_id": "Thesis-011"
+    },
+    {
+      "availability": {
+        "dsc": "insufficient_evidence",
+        "mechanical": "insufficient_evidence",
+        "nmr": "insufficient_evidence",
+        "tem": "insufficient_evidence"
+      },
+      "input_signature": "094688955ceeb6c506a160ae8d485c758bc0066b648630842dff6c2575c2719a",
+      "library": "thesis",
+      "model": "qwen3.7-flash-2026-07-15",
+      "validation": {
+        "available_documents": 0,
+        "file_count": 12,
+        "ok": true,
+        "page_locator_count": 132,
+        "placeholder_documents": 12
+      },
+      "visible_id": "Thesis-012"
+    },
+    {
+      "availability": {
+        "dsc": "available",
+        "mechanical": "available",
+        "nmr": "available",
+        "tem": "not_reported"
+      },
+      "input_signature": "85f326d33f8e340e3bfb4cd1801b4bb6a662ada8ecd42b5d3eb72a56a355d711",
+      "library": "thesis",
+      "model": "qwen3.7-flash-2026-07-15",
+      "validation": {
+        "available_documents": 9,
+        "file_count": 12,
+        "ok": true,
+        "page_locator_count": 201,
+        "placeholder_documents": 3
+      },
+      "visible_id": "Thesis-013"
+    },
+    {
+      "availability": {
+        "dsc": "insufficient_evidence",
+        "mechanical": "available",
+        "nmr": "available",
+        "tem": "not_reported"
+      },
+      "input_signature": "437e81a662382ed5d153b808c03770d374defa07fcffb2e4e4ad7d01c77af893",
+      "library": "thesis",
+      "model": "qwen3.7-flash-2026-07-15",
+      "validation": {
+        "available_documents": 6,
+        "file_count": 12,
+        "ok": true,
+        "page_locator_count": 153,
+        "placeholder_documents": 6
+      },
+      "visible_id": "Thesis-014"
+    },
+    {
+      "availability": {
+        "dsc": "insufficient_evidence",
+        "mechanical": "available",
+        "nmr": "available",
+        "tem": "not_reported"
+      },
+      "input_signature": "cf5a8e264459e69b1a031344fe54b029e6d875a6aa57d4c190e1419d17bd767a",
+      "library": "thesis",
+      "model": "qwen3.7-flash-2026-07-15",
+      "validation": {
+        "available_documents": 6,
+        "file_count": 12,
+        "ok": true,
+        "page_locator_count": 201,
+        "placeholder_documents": 6
+      },
+      "visible_id": "Thesis-015"
+    },
+    {
+      "availability": {
+        "dsc": "available",
+        "mechanical": "available",
+        "nmr": "available",
+        "tem": "insufficient_evidence"
+      },
+      "input_signature": "0806f75aac66d0f4a001494295a73997fb450fdc5ab32bdd12d8f5ccf970a700",
+      "library": "thesis",
+      "model": "qwen3.7-flash-2026-07-15",
+      "validation": {
+        "available_documents": 9,
+        "file_count": 12,
+        "ok": true,
+        "page_locator_count": 276,
+        "placeholder_documents": 3
+      },
+      "visible_id": "Thesis-016"
+    },
+    {
+      "availability": {
+        "dsc": "insufficient_evidence",
+        "mechanical": "available",
+        "nmr": "not_reported",
+        "tem": "insufficient_evidence"
+      },
+      "input_signature": "12292be5f5712547401ba9612cc9c4ff0e28c2a99e6dbdf1660589f84d2aadd3",
+      "library": "thesis",
+      "model": "qwen3.7-flash-2026-07-15",
+      "validation": {
+        "available_documents": 3,
+        "file_count": 12,
+        "ok": true,
+        "page_locator_count": 147,
+        "placeholder_documents": 9
+      },
+      "visible_id": "Thesis-017"
+    },
+    {
+      "availability": {
+        "dsc": "available",
+        "mechanical": "available",
+        "nmr": "available",
+        "tem": "not_reported"
+      },
+      "input_signature": "4174cea6fe7ebf314a14aadde91a232fda161c1aa5775e5fbe43dcc6c5be249b",
+      "library": "thesis",
+      "model": "qwen3.7-flash-2026-07-15",
+      "validation": {
+        "available_documents": 9,
+        "file_count": 12,
+        "ok": true,
+        "page_locator_count": 243,
+        "placeholder_documents": 3
+      },
+      "visible_id": "Thesis-018"
+    },
+    {
+      "availability": {
+        "dsc": "available",
+        "mechanical": "available",
+        "nmr": "available",
+        "tem": "available"
+      },
+      "input_signature": "453eae6e08430b3a6a1b9e6207d7ee046fbd46e5733cceea040c7216ee95be40",
+      "library": "thesis",
+      "model": "qwen3.7-flash-2026-07-15",
+      "validation": {
+        "available_documents": 12,
+        "file_count": 12,
+        "ok": true,
+        "page_locator_count": 303,
+        "placeholder_documents": 0
+      },
+      "visible_id": "Thesis-019"
+    },
+    {
+      "availability": {
+        "dsc": "available",
+        "mechanical": "available",
+        "nmr": "available",
+        "tem": "not_reported"
+      },
+      "input_signature": "e3e2110e3e3585ec62a926837f0e61d40ea6f6b64e217ff834d02c40e69c44ce",
+      "library": "thesis",
+      "model": "qwen3.7-flash-2026-07-15",
+      "validation": {
+        "available_documents": 9,
+        "file_count": 12,
+        "ok": true,
+        "page_locator_count": 237,
+        "placeholder_documents": 3
+      },
+      "visible_id": "Thesis-020"
+    },
+    {
+      "availability": {
+        "dsc": "insufficient_evidence",
+        "mechanical": "available",
+        "nmr": "not_reported",
+        "tem": "not_reported"
+      },
+      "input_signature": "f806fe28605c525f9276aed483a1752e9cb85a82174fef31f67ed85610d40e20",
+      "library": "thesis",
+      "model": "qwen3.7-flash-2026-07-15",
+      "validation": {
+        "available_documents": 3,
+        "file_count": 12,
+        "ok": true,
+        "page_locator_count": 81,
+        "placeholder_documents": 9
+      },
+      "visible_id": "Thesis-021"
+    },
+    {
+      "availability": {
+        "dsc": "insufficient_evidence",
+        "mechanical": "available",
+        "nmr": "available",
+        "tem": "not_reported"
+      },
+      "input_signature": "31ecfb15d34ea22c206e06db7b0a54f3166c0e18511be36fb47a11cc453688b7",
+      "library": "thesis",
+      "model": "qwen3.7-flash-2026-07-15",
+      "validation": {
+        "available_documents": 6,
+        "file_count": 12,
+        "ok": true,
+        "page_locator_count": 138,
+        "placeholder_documents": 6
+      },
+      "visible_id": "Thesis-022"
+    },
+    {
+      "availability": {
+        "dsc": "available",
+        "mechanical": "available",
+        "nmr": "insufficient_evidence",
+        "tem": "not_reported"
+      },
+      "input_signature": "33c8a4990ce6b4d82812680600d67c96ce15f0b520538a18cca1b58e3f27509a",
+      "library": "thesis",
+      "model": "qwen3.7-flash-2026-07-15",
+      "validation": {
+        "available_documents": 6,
+        "file_count": 12,
+        "ok": true,
+        "page_locator_count": 216,
+        "placeholder_documents": 6
+      },
+      "visible_id": "Thesis-023"
+    },
+    {
+      "availability": {
+        "dsc": "insufficient_evidence",
+        "mechanical": "available",
+        "nmr": "available",
+        "tem": "insufficient_evidence"
+      },
+      "input_signature": "612bfe0b340cf0a2bcf64366591ee9a48c1111e982556dda99e5864148898d73",
+      "library": "thesis",
+      "model": "qwen3.7-flash-2026-07-15",
+      "validation": {
+        "available_documents": 6,
+        "file_count": 12,
+        "ok": true,
+        "page_locator_count": 192,
+        "placeholder_documents": 6
+      },
+      "visible_id": "Thesis-024"
+    },
+    {
+      "availability": {
+        "dsc": "available",
+        "mechanical": "available",
+        "nmr": "available",
+        "tem": "not_reported"
+      },
+      "input_signature": "2a2177b59fbc2dacbfbe279ba7eb5f3684885b125ed73fc116bc6f3515adb47a",
+      "library": "thesis",
+      "model": "qwen3.7-flash-2026-07-15",
+      "validation": {
+        "available_documents": 9,
+        "file_count": 12,
+        "ok": true,
+        "page_locator_count": 204,
+        "placeholder_documents": 3
+      },
+      "visible_id": "Thesis-025"
+    },
+    {
+      "availability": {
+        "dsc": "insufficient_evidence",
+        "mechanical": "available",
+        "nmr": "insufficient_evidence",
+        "tem": "not_reported"
+      },
+      "input_signature": "778b171aae49bd5e170568b7f3e8a7c172f9b537a20dd78d6dc7f5c3f19531cf",
+      "library": "thesis",
+      "model": "qwen3.7-flash-2026-07-15",
+      "validation": {
+        "available_documents": 3,
+        "file_count": 12,
+        "ok": true,
+        "page_locator_count": 132,
+        "placeholder_documents": 9
+      },
+      "visible_id": "Thesis-026"
+    },
+    {
+      "availability": {
+        "dsc": "insufficient_evidence",
+        "mechanical": "available",
+        "nmr": "insufficient_evidence",
+        "tem": "not_reported"
+      },
+      "input_signature": "2f3cddec7a61fb7c4c42839e2ea90743f18de9c90d6aa845ade2117c9c510303",
+      "library": "thesis",
+      "model": "qwen3.7-flash-2026-07-15",
+      "validation": {
+        "available_documents": 3,
+        "file_count": 12,
+        "ok": true,
+        "page_locator_count": 150,
+        "placeholder_documents": 9
+      },
+      "visible_id": "Thesis-027"
+    },
+    {
+      "availability": {
+        "dsc": "available",
+        "mechanical": "available",
+        "nmr": "available",
+        "tem": "not_reported"
+      },
+      "input_signature": "9f623c35c55cbaa2dbb1297e1a334ef40f86326fe502d7e13c5c6af27f1f6870",
+      "library": "thesis",
+      "model": "qwen3.7-flash-2026-07-15",
+      "validation": {
+        "available_documents": 9,
+        "file_count": 12,
+        "ok": true,
+        "page_locator_count": 270,
+        "placeholder_documents": 3
+      },
+      "visible_id": "Thesis-028"
+    },
+    {
+      "availability": {
+        "dsc": "insufficient_evidence",
+        "mechanical": "available",
+        "nmr": "insufficient_evidence",
+        "tem": "not_reported"
+      },
+      "input_signature": "e5d5ea18c6d3639a92720a51a6fc32c567e8266f5a840db712c97f29f1d39e88",
+      "library": "thesis",
+      "model": "qwen3.7-flash-2026-07-15",
+      "validation": {
+        "available_documents": 3,
+        "file_count": 12,
+        "ok": true,
+        "page_locator_count": 147,
+        "placeholder_documents": 9
+      },
+      "visible_id": "Thesis-029"
+    },
+    {
+      "availability": {
+        "dsc": "insufficient_evidence",
+        "mechanical": "available",
+        "nmr": "insufficient_evidence",
+        "tem": "not_reported"
+      },
+      "input_signature": "8700389c0b3287221723faa1a09cfbd70ab6b16c4b221ad1f6fe5f376380ebc0",
+      "library": "thesis",
+      "model": "qwen3.7-flash-2026-07-15",
+      "validation": {
+        "available_documents": 3,
+        "file_count": 12,
+        "ok": true,
+        "page_locator_count": 153,
+        "placeholder_documents": 9
+      },
+      "visible_id": "Thesis-030"
+    },
+    {
+      "availability": {
+        "dsc": "available",
+        "mechanical": "available",
+        "nmr": "available",
+        "tem": "insufficient_evidence"
+      },
+      "input_signature": "e2d34321e4683cdcb924387ae9e777d2bbbaa709a8b48d35634fbc1a601dbf7e",
+      "library": "thesis",
+      "model": "qwen3.7-flash-2026-07-15",
+      "validation": {
+        "available_documents": 9,
+        "file_count": 12,
+        "ok": true,
+        "page_locator_count": 267,
+        "placeholder_documents": 3
+      },
+      "visible_id": "Thesis-031"
+    },
+    {
+      "availability": {
+        "dsc": "insufficient_evidence",
+        "mechanical": "available",
+        "nmr": "insufficient_evidence",
+        "tem": "not_reported"
+      },
+      "input_signature": "5134e10e9e524b8e61d0aa1fc6ce127cf4039da354c5e8a5a35af123bd631013",
+      "library": "thesis",
+      "model": "qwen3.7-flash-2026-07-15",
+      "validation": {
+        "available_documents": 3,
+        "file_count": 12,
+        "ok": true,
+        "page_locator_count": 180,
+        "placeholder_documents": 9
+      },
+      "visible_id": "Thesis-032"
+    },
+    {
+      "availability": {
+        "dsc": "insufficient_evidence",
+        "mechanical": "available",
+        "nmr": "available",
+        "tem": "available"
+      },
+      "input_signature": "b8d095d148f0fd302d81945b5ce5547a5b64ef629d535db167da9d0af6ea2095",
+      "library": "thesis",
+      "model": "qwen3.7-flash-2026-07-15",
+      "validation": {
+        "available_documents": 9,
+        "file_count": 12,
+        "ok": true,
+        "page_locator_count": 381,
+        "placeholder_documents": 3
+      },
+      "visible_id": "Thesis-033"
+    },
+    {
+      "availability": {
+        "dsc": "available",
+        "mechanical": "available",
+        "nmr": "available",
+        "tem": "available"
+      },
+      "input_signature": "c9f0eb0b9c707a303efb6b6bc96ffbcbca2d215dbaa25da05b8b79c4906ec3d3",
+      "library": "thesis",
+      "model": "qwen3.7-flash-2026-07-15",
+      "validation": {
+        "available_documents": 12,
+        "file_count": 12,
+        "ok": true,
+        "page_locator_count": 339,
+        "placeholder_documents": 0
+      },
+      "visible_id": "Thesis-034"
+    },
+    {
+      "availability": {
+        "dsc": "available",
+        "mechanical": "available",
+        "nmr": "available",
+        "tem": "available"
+      },
+      "input_signature": "874967938ab0e758e5ae780abebf1ed41b5a8969bded0f82c546d6c5d89c4b81",
+      "library": "thesis",
+      "model": "qwen3.7-flash-2026-07-15",
+      "validation": {
+        "available_documents": 12,
+        "file_count": 12,
+        "ok": true,
+        "page_locator_count": 315,
+        "placeholder_documents": 0
+      },
+      "visible_id": "Thesis-035"
+    },
+    {
+      "availability": {
+        "dsc": "available",
+        "mechanical": "available",
+        "nmr": "available",
+        "tem": "available"
+      },
+      "input_signature": "94ae55c0dc21bcee4070641a131c4221cec7097b5f99e604c61536859e8a5d48",
+      "library": "thesis",
+      "model": "qwen3.7-flash-2026-07-15",
+      "validation": {
+        "available_documents": 12,
+        "file_count": 12,
+        "ok": true,
+        "page_locator_count": 285,
+        "placeholder_documents": 0
+      },
+      "visible_id": "Thesis-036"
+    },
+    {
+      "availability": {
+        "dsc": "available",
+        "mechanical": "available",
+        "nmr": "available",
+        "tem": "available"
+      },
+      "input_signature": "31689869ac865056d70d634bfda76f0a86c418a14c2f9c30497fef816c787eed",
+      "library": "thesis",
+      "model": "qwen3.7-flash-2026-07-15",
+      "validation": {
+        "available_documents": 12,
+        "file_count": 12,
+        "ok": true,
+        "page_locator_count": 339,
+        "placeholder_documents": 0
+      },
+      "visible_id": "Thesis-037"
+    },
+    {
+      "availability": {
+        "dsc": "insufficient_evidence",
+        "mechanical": "available",
+        "nmr": "available",
+        "tem": "insufficient_evidence"
+      },
+      "input_signature": "9d6e9e01decabade6543fddd1be47fc8af607d550e1f8097cd98f8ec83a65e27",
+      "library": "thesis",
+      "model": "qwen3.7-flash-2026-07-15",
+      "validation": {
+        "available_documents": 6,
+        "file_count": 12,
+        "ok": true,
+        "page_locator_count": 177,
+        "placeholder_documents": 6
+      },
+      "visible_id": "Thesis-038"
+    },
+    {
+      "availability": {
+        "dsc": "available",
+        "mechanical": "available",
+        "nmr": "available",
+        "tem": "available"
+      },
+      "input_signature": "e5be6fdb236f5d768183cb3e6a05ec196cde14110b99866f3bc831c10b08eddc",
+      "library": "thesis",
+      "model": "qwen3.7-flash-2026-07-15",
+      "validation": {
+        "available_documents": 12,
+        "file_count": 12,
+        "ok": true,
+        "page_locator_count": 330,
+        "placeholder_documents": 0
+      },
+      "visible_id": "Thesis-039"
+    },
+    {
+      "availability": {
+        "dsc": "insufficient_evidence",
+        "mechanical": "available",
+        "nmr": "insufficient_evidence",
+        "tem": "available"
+      },
+      "input_signature": "a57607599b7188eaf884e90e8b957d40f7e42644a1831ecb3c32f645e166df8a",
+      "library": "thesis",
+      "model": "qwen3.7-flash-2026-07-15",
+      "validation": {
+        "available_documents": 6,
+        "file_count": 12,
+        "ok": true,
+        "page_locator_count": 252,
+        "placeholder_documents": 6
+      },
+      "visible_id": "Thesis-040"
+    },
+    {
+      "availability": {
+        "dsc": "available",
+        "mechanical": "available",
+        "nmr": "available",
+        "tem": "available"
+      },
+      "input_signature": "e3610424344362bc63ac6b070a9bb1394079aaaad15e93dd71b18abbc0fefc0b",
+      "library": "thesis",
+      "model": "qwen3.7-flash-2026-07-15",
+      "validation": {
+        "available_documents": 12,
+        "file_count": 12,
+        "ok": true,
+        "page_locator_count": 276,
+        "placeholder_documents": 0
+      },
+      "visible_id": "Thesis-041"
+    },
+    {
+      "availability": {
+        "dsc": "not_reported",
+        "mechanical": "available",
+        "nmr": "available",
+        "tem": "available"
+      },
+      "input_signature": "949134be9b09edb52fabadf661a86ff6fd8755a8549148e3c1a85d6280c2f80f",
+      "library": "thesis",
+      "model": "qwen3.7-flash-2026-07-15",
+      "validation": {
+        "available_documents": 9,
+        "file_count": 12,
+        "ok": true,
+        "page_locator_count": 174,
+        "placeholder_documents": 3
+      },
+      "visible_id": "Thesis-042"
+    },
+    {
+      "availability": {
+        "dsc": "available",
+        "mechanical": "available",
+        "nmr": "insufficient_evidence",
+        "tem": "insufficient_evidence"
+      },
+      "input_signature": "d0a92c15c24ccb019e4ffe4c23737dc9695f0061c7ceb22a4e076312d7d5886b",
+      "library": "thesis",
+      "model": "qwen3.7-flash-2026-07-15",
+      "validation": {
+        "available_documents": 6,
+        "file_count": 12,
+        "ok": true,
+        "page_locator_count": 120,
+        "placeholder_documents": 6
+      },
+      "visible_id": "Thesis-043"
+    },
+    {
+      "availability": {
+        "dsc": "available",
+        "mechanical": "available",
+        "nmr": "not_reported",
+        "tem": "insufficient_evidence"
+      },
+      "input_signature": "28f342a898ffd748c502a68ca1f20912f42da31dac4c024802fe91494c6ff1c3",
+      "library": "thesis",
+      "model": "qwen3.7-flash-2026-07-15",
+      "validation": {
+        "available_documents": 6,
+        "file_count": 12,
+        "ok": true,
+        "page_locator_count": 258,
+        "placeholder_documents": 6
+      },
+      "visible_id": "Thesis-044"
+    },
+    {
+      "availability": {
+        "dsc": "available",
+        "mechanical": "available",
+        "nmr": "available",
+        "tem": "not_reported"
+      },
+      "input_signature": "f7020604c4b9ddd1a344c0e553bcdc7557eb56f5b50821c0db760138e820c43c",
+      "library": "thesis",
+      "model": "qwen3.7-flash-2026-07-15",
+      "validation": {
+        "available_documents": 9,
+        "file_count": 12,
+        "ok": true,
+        "page_locator_count": 198,
+        "placeholder_documents": 3
+      },
+      "visible_id": "Thesis-045"
+    },
+    {
+      "availability": {
+        "dsc": "insufficient_evidence",
+        "mechanical": "insufficient_evidence",
+        "nmr": "insufficient_evidence",
+        "tem": "not_reported"
+      },
+      "input_signature": "70c82363313d6e271d425586f760ac11a1c1c3a08348719950ab4f07f10e2009",
+      "library": "thesis",
+      "model": "qwen3.7-flash-2026-07-15",
+      "validation": {
+        "available_documents": 0,
+        "file_count": 12,
+        "ok": true,
+        "page_locator_count": 180,
+        "placeholder_documents": 12
+      },
+      "visible_id": "Thesis-046"
+    },
+    {
+      "availability": {
+        "dsc": "insufficient_evidence",
+        "mechanical": "available",
+        "nmr": "insufficient_evidence",
+        "tem": "not_reported"
+      },
+      "input_signature": "208e8f4832d5760c64a66afdc3c8ee95a3fb4447b7a5baac1bea99adae64f412",
+      "library": "thesis",
+      "model": "qwen3.7-flash-2026-07-15",
+      "validation": {
+        "available_documents": 3,
+        "file_count": 12,
+        "ok": true,
+        "page_locator_count": 285,
+        "placeholder_documents": 9
+      },
+      "visible_id": "Thesis-047"
+    },
+    {
+      "availability": {
+        "dsc": "available",
+        "mechanical": "available",
+        "nmr": "available",
+        "tem": "not_reported"
+      },
+      "input_signature": "04c3d738961b805181e344f04b0f4ff2ea6cf4128552d81ee792676162fbe96d",
+      "library": "thesis",
+      "model": "qwen3.7-flash-2026-07-15",
+      "validation": {
+        "available_documents": 9,
+        "file_count": 12,
+        "ok": true,
+        "page_locator_count": 225,
+        "placeholder_documents": 3
+      },
+      "visible_id": "Thesis-048"
+    },
+    {
+      "availability": {
+        "dsc": "not_reported",
+        "mechanical": "available",
+        "nmr": "not_reported",
+        "tem": "not_reported"
+      },
+      "input_signature": "48902fa22a3740805149879d026c735b1aa78cd6fcc85daf4d90e9c6d9770105",
+      "library": "thesis",
+      "model": "qwen3.7-flash-2026-07-15",
+      "validation": {
+        "available_documents": 3,
+        "file_count": 12,
+        "ok": true,
+        "page_locator_count": 96,
+        "placeholder_documents": 9
+      },
+      "visible_id": "Thesis-049"
+    },
+    {
+      "availability": {
+        "dsc": "available",
+        "mechanical": "available",
+        "nmr": "not_reported",
+        "tem": "not_reported"
+      },
+      "input_signature": "6d670c6d34de23411d13201d4669892e190ed045cd8b7c2bba7ffa37145e2a5e",
+      "library": "thesis",
+      "model": "qwen3.7-flash-2026-07-15",
+      "validation": {
+        "available_documents": 6,
+        "file_count": 12,
+        "ok": true,
+        "page_locator_count": 147,
+        "placeholder_documents": 6
+      },
+      "visible_id": "Thesis-050"
+    },
+    {
+      "availability": {
+        "dsc": "insufficient_evidence",
+        "mechanical": "available",
+        "nmr": "available",
+        "tem": "not_reported"
+      },
+      "input_signature": "c46b94f1c58f2156746471b233359b02729e41a112a00da5933b95e6a630f2ea",
+      "library": "thesis",
+      "model": "qwen3.7-flash-2026-07-15",
+      "validation": {
+        "available_documents": 6,
+        "file_count": 12,
+        "ok": true,
+        "page_locator_count": 207,
+        "placeholder_documents": 6
+      },
+      "visible_id": "Thesis-051"
+    },
+    {
+      "availability": {
+        "dsc": "insufficient_evidence",
+        "mechanical": "available",
+        "nmr": "available",
+        "tem": "not_reported"
+      },
+      "input_signature": "855b078aa542773a6a46b251c80bb2ee941d4a9c7a86bbfc7484bdce2026884a",
+      "library": "thesis",
+      "model": "qwen3.7-flash-2026-07-15",
+      "validation": {
+        "available_documents": 6,
+        "file_count": 12,
+        "ok": true,
+        "page_locator_count": 246,
+        "placeholder_documents": 6
+      },
+      "visible_id": "Thesis-052"
+    },
+    {
+      "availability": {
+        "dsc": "insufficient_evidence",
+        "mechanical": "available",
+        "nmr": "insufficient_evidence",
+        "tem": "available"
+      },
+      "input_signature": "21c2aabc4cc34c53e3dc7f52acb35fb6bbec71bd04fc064c3f6b0320686705d8",
+      "library": "thesis",
+      "model": "qwen3.7-flash-2026-07-15",
+      "validation": {
+        "available_documents": 6,
+        "file_count": 12,
+        "ok": true,
+        "page_locator_count": 216,
+        "placeholder_documents": 6
+      },
+      "visible_id": "Thesis-053"
+    },
+    {
+      "availability": {
+        "dsc": "insufficient_evidence",
+        "mechanical": "available",
+        "nmr": "insufficient_evidence",
+        "tem": "not_reported"
+      },
+      "input_signature": "49297afc800b92f63a34c520d4ea7b757682c97e7f5c00dafaa19494ae38d344",
+      "library": "thesis",
+      "model": "qwen3.7-flash-2026-07-15",
+      "validation": {
+        "available_documents": 3,
+        "file_count": 12,
+        "ok": true,
+        "page_locator_count": 219,
+        "placeholder_documents": 9
+      },
+      "visible_id": "Thesis-054"
+    },
+    {
+      "availability": {
+        "dsc": "insufficient_evidence",
+        "mechanical": "available",
+        "nmr": "available",
+        "tem": "available"
+      },
+      "input_signature": "561b227750db498c53e4578508566bcb56ff6184521ff539a09de2222c273611",
+      "library": "thesis",
+      "model": "qwen3.7-flash-2026-07-15",
+      "validation": {
+        "available_documents": 9,
+        "file_count": 12,
+        "ok": true,
+        "page_locator_count": 228,
+        "placeholder_documents": 3
+      },
+      "visible_id": "Thesis-055"
+    },
+    {
+      "availability": {
+        "dsc": "insufficient_evidence",
+        "mechanical": "available",
+        "nmr": "available",
+        "tem": "available"
+      },
+      "input_signature": "e23eb9a391e5458bdc4d086ba18d00b207cdc0a283b504123b141ce7640c17ea",
+      "library": "thesis",
+      "model": "qwen3.7-flash-2026-07-15",
+      "validation": {
+        "available_documents": 9,
+        "file_count": 12,
+        "ok": true,
+        "page_locator_count": 267,
+        "placeholder_documents": 3
+      },
+      "visible_id": "Thesis-056"
+    },
+    {
+      "availability": {
+        "dsc": "not_reported",
+        "mechanical": "available",
+        "nmr": "insufficient_evidence",
+        "tem": "not_reported"
+      },
+      "input_signature": "c3a241b54fd786ac46df1f9eab888db82a68d07d905d3623a2f7d5462652765d",
+      "library": "thesis",
+      "model": "qwen3.7-flash-2026-07-15",
+      "validation": {
+        "available_documents": 3,
+        "file_count": 12,
+        "ok": true,
+        "page_locator_count": 156,
+        "placeholder_documents": 9
+      },
+      "visible_id": "Thesis-057"
+    },
+    {
+      "availability": {
+        "dsc": "insufficient_evidence",
+        "mechanical": "available",
+        "nmr": "insufficient_evidence",
+        "tem": "insufficient_evidence"
+      },
+      "input_signature": "c63d086d23140123440500324f6c724d99041f269e9e9d809fbb58a59e17b18e",
+      "library": "thesis",
+      "model": "qwen3.7-flash-2026-07-15",
+      "validation": {
+        "available_documents": 3,
+        "file_count": 12,
+        "ok": true,
+        "page_locator_count": 132,
+        "placeholder_documents": 9
+      },
+      "visible_id": "Thesis-058"
+    },
+    {
+      "availability": {
+        "dsc": "not_reported",
+        "mechanical": "available",
+        "nmr": "available",
+        "tem": "insufficient_evidence"
+      },
+      "input_signature": "eb1d2e4acec9dbdbb340942c20aae790fd33d5ef8fd8a093f6a6f1be4332a6fd",
+      "library": "thesis",
+      "model": "qwen3.7-flash-2026-07-15",
+      "validation": {
+        "available_documents": 6,
+        "file_count": 12,
+        "ok": true,
+        "page_locator_count": 135,
+        "placeholder_documents": 6
+      },
+      "visible_id": "Thesis-059"
+    },
+    {
+      "availability": {
+        "dsc": "insufficient_evidence",
+        "mechanical": "available",
+        "nmr": "available",
+        "tem": "not_reported"
+      },
+      "input_signature": "fdd0f33885ebd6518b910969bb430096f705a43e1a78bbcc7ecc915073cefc6b",
+      "library": "thesis",
+      "model": "qwen3.7-flash-2026-07-15",
+      "validation": {
+        "available_documents": 6,
+        "file_count": 12,
+        "ok": true,
+        "page_locator_count": 138,
+        "placeholder_documents": 6
+      },
+      "visible_id": "Thesis-060"
+    },
+    {
+      "availability": {
+        "dsc": "available",
+        "mechanical": "available",
+        "nmr": "insufficient_evidence",
+        "tem": "available"
+      },
+      "input_signature": "129ce2e8c5b6404219282f96afaf99173532b5e3ddc37ce70894b846a5c85af2",
+      "library": "thesis",
+      "model": "qwen3.7-flash-2026-07-15",
+      "validation": {
+        "available_documents": 9,
+        "file_count": 12,
+        "ok": true,
+        "page_locator_count": 279,
+        "placeholder_documents": 3
+      },
+      "visible_id": "Thesis-061"
+    },
+    {
+      "availability": {
+        "dsc": "insufficient_evidence",
+        "mechanical": "available",
+        "nmr": "available",
+        "tem": "not_reported"
+      },
+      "input_signature": "c9fea21467aa011585b2566e3e791fc508a75a651fea8934b20e68656cc11c36",
+      "library": "thesis",
+      "model": "qwen3.7-flash-2026-07-15",
+      "validation": {
+        "available_documents": 6,
+        "file_count": 12,
+        "ok": true,
+        "page_locator_count": 192,
+        "placeholder_documents": 6
+      },
+      "visible_id": "Thesis-062"
+    },
+    {
+      "availability": {
+        "dsc": "insufficient_evidence",
+        "mechanical": "available",
+        "nmr": "available",
+        "tem": "not_reported"
+      },
+      "input_signature": "522d56dd526c3aa3b589ccc7337a8718714db5ad2ea336389fb3d3cc0a05470c",
+      "library": "thesis",
+      "model": "qwen3.7-flash-2026-07-15",
+      "validation": {
+        "available_documents": 6,
+        "file_count": 12,
+        "ok": true,
+        "page_locator_count": 213,
+        "placeholder_documents": 6
+      },
+      "visible_id": "Thesis-063"
+    },
+    {
+      "availability": {
+        "dsc": "available",
+        "mechanical": "available",
+        "nmr": "available",
+        "tem": "not_reported"
+      },
+      "input_signature": "9180a70f1fb5dfbdcc302597aa08b75cb86c63978360773afda1a97a5e5e2988",
+      "library": "thesis",
+      "model": "qwen3.7-flash-2026-07-15",
+      "validation": {
+        "available_documents": 9,
+        "file_count": 12,
+        "ok": true,
+        "page_locator_count": 258,
+        "placeholder_documents": 3
+      },
+      "visible_id": "Thesis-064"
+    },
+    {
+      "availability": {
+        "dsc": "available",
+        "mechanical": "available",
+        "nmr": "insufficient_evidence",
+        "tem": "not_reported"
+      },
+      "input_signature": "8b419c109a37876ad75972390bcae5e29c277341f7ccc6c685d178f991a2c82c",
+      "library": "thesis",
+      "model": "qwen3.7-flash-2026-07-15",
+      "validation": {
+        "available_documents": 6,
+        "file_count": 12,
+        "ok": true,
+        "page_locator_count": 168,
+        "placeholder_documents": 6
+      },
+      "visible_id": "Thesis-065"
+    },
+    {
+      "availability": {
+        "dsc": "insufficient_evidence",
+        "mechanical": "available",
+        "nmr": "available",
+        "tem": "insufficient_evidence"
+      },
+      "input_signature": "44ab97b237d03bbc37e44f105b6f67c44f659cd1a7ad8834ccca15ea0f5928fd",
+      "library": "thesis",
+      "model": "qwen3.7-flash-2026-07-15",
+      "validation": {
+        "available_documents": 6,
+        "file_count": 12,
+        "ok": true,
+        "page_locator_count": 204,
+        "placeholder_documents": 6
+      },
+      "visible_id": "Thesis-066"
+    },
+    {
+      "availability": {
+        "dsc": "available",
+        "mechanical": "available",
+        "nmr": "available",
+        "tem": "insufficient_evidence"
+      },
+      "input_signature": "36f11841272ca1016d6a637c027440147294818cde02cfda4f6df9d4a9ffe8b3",
+      "library": "thesis",
+      "model": "qwen3.7-flash-2026-07-15",
+      "validation": {
+        "available_documents": 9,
+        "file_count": 12,
+        "ok": true,
+        "page_locator_count": 192,
+        "placeholder_documents": 3
+      },
+      "visible_id": "Thesis-067"
+    },
+    {
+      "availability": {
+        "dsc": "available",
+        "mechanical": "available",
+        "nmr": "available",
+        "tem": "available"
+      },
+      "input_signature": "d525ae498580f1f9cef7598718cae5f6206ba731db4fb9b7009958177006e13b",
+      "library": "thesis",
+      "model": "qwen3.7-flash-2026-07-15",
+      "validation": {
+        "available_documents": 12,
+        "file_count": 12,
+        "ok": true,
+        "page_locator_count": 228,
+        "placeholder_documents": 0
+      },
+      "visible_id": "Thesis-068"
+    },
+    {
+      "availability": {
+        "dsc": "insufficient_evidence",
+        "mechanical": "available",
+        "nmr": "insufficient_evidence",
+        "tem": "insufficient_evidence"
+      },
+      "input_signature": "e95199e56d3ac9797f95a2460336ed09990e7df2faf6cc92f4b13ea2777b3ee6",
+      "library": "thesis",
+      "model": "qwen3.7-flash-2026-07-15",
+      "validation": {
+        "available_documents": 3,
+        "file_count": 12,
+        "ok": true,
+        "page_locator_count": 201,
+        "placeholder_documents": 9
+      },
+      "visible_id": "Thesis-069"
+    },
+    {
+      "availability": {
+        "dsc": "insufficient_evidence",
+        "mechanical": "available",
+        "nmr": "available",
+        "tem": "available"
+      },
+      "input_signature": "69eaf1f7ab6420f6dda9c76bc01f1da7758449ed147f2fffc4f492a101b44817",
+      "library": "thesis",
+      "model": "qwen3.7-flash-2026-07-15",
+      "validation": {
+        "available_documents": 9,
+        "file_count": 12,
+        "ok": true,
+        "page_locator_count": 216,
+        "placeholder_documents": 3
+      },
+      "visible_id": "Thesis-070"
+    },
+    {
+      "availability": {
+        "dsc": "not_reported",
+        "mechanical": "not_reported",
+        "nmr": "not_reported",
+        "tem": "not_reported"
+      },
+      "input_signature": "c3607be7fd6cc00a3f400f21394d9079549f7312adba2c8bf5a8c4bdcdbee8fa",
+      "library": "thesis",
+      "model": "qwen3.7-flash-2026-07-15",
+      "validation": {
+        "available_documents": 0,
+        "file_count": 12,
+        "ok": true,
+        "page_locator_count": 0,
+        "placeholder_documents": 12
+      },
+      "visible_id": "Thesis-071"
+    },
+    {
+      "availability": {
+        "dsc": "insufficient_evidence",
+        "mechanical": "available",
+        "nmr": "not_reported",
+        "tem": "not_reported"
+      },
+      "input_signature": "f73783dfba87cf98575ae6dcdffc14fc788fe59028252109e99f6de4bbb79569",
+      "library": "thesis",
+      "model": "qwen3.7-flash-2026-07-15",
+      "validation": {
+        "available_documents": 3,
+        "file_count": 12,
+        "ok": true,
+        "page_locator_count": 180,
+        "placeholder_documents": 9
+      },
+      "visible_id": "Thesis-072"
+    },
+    {
+      "availability": {
+        "dsc": "insufficient_evidence",
+        "mechanical": "available",
+        "nmr": "insufficient_evidence",
+        "tem": "not_reported"
+      },
+      "input_signature": "1aa0eda3b17eed8410092f80de4b9f27336b49e1c1abb83f02bfbf9319d483d0",
+      "library": "thesis",
+      "model": "qwen3.7-flash-2026-07-15",
+      "validation": {
+        "available_documents": 3,
+        "file_count": 12,
+        "ok": true,
+        "page_locator_count": 165,
+        "placeholder_documents": 9
+      },
+      "visible_id": "Thesis-073"
+    },
+    {
+      "availability": {
+        "dsc": "not_reported",
+        "mechanical": "available",
+        "nmr": "available",
+        "tem": "available"
+      },
+      "input_signature": "a8b4acef6cd24fbd86005ac2c1d404b399b392420e47b29dbf6d682830f28d6f",
+      "library": "thesis",
+      "model": "qwen3.7-flash-2026-07-15",
+      "validation": {
+        "available_documents": 9,
+        "file_count": 12,
+        "ok": true,
+        "page_locator_count": 180,
+        "placeholder_documents": 3
+      },
+      "visible_id": "Thesis-074"
+    },
+    {
+      "availability": {
+        "dsc": "available",
+        "mechanical": "available",
+        "nmr": "available",
+        "tem": "available"
+      },
+      "input_signature": "d47c87ebc6f6835d292b1973f9ac39368c8119da628d7e94ebaacfd11da7aefb",
+      "library": "thesis",
+      "model": "qwen3.7-flash-2026-07-15",
+      "validation": {
+        "available_documents": 12,
+        "file_count": 12,
+        "ok": true,
+        "page_locator_count": 186,
+        "placeholder_documents": 0
+      },
+      "visible_id": "Thesis-075"
+    },
+    {
+      "availability": {
+        "dsc": "insufficient_evidence",
+        "mechanical": "available",
+        "nmr": "available",
+        "tem": "available"
+      },
+      "input_signature": "becefa2ff8d4c62a8b465bb81ab4ae0849be585cccb23610f73df42eeb6556bf",
+      "library": "thesis",
+      "model": "qwen3.7-flash-2026-07-15",
+      "validation": {
+        "available_documents": 9,
+        "file_count": 12,
+        "ok": true,
+        "page_locator_count": 264,
+        "placeholder_documents": 3
+      },
+      "visible_id": "Thesis-076"
+    },
+    {
+      "availability": {
+        "dsc": "insufficient_evidence",
+        "mechanical": "available",
+        "nmr": "insufficient_evidence",
+        "tem": "not_reported"
+      },
+      "input_signature": "9e6fd683a858de9131f307998642eab39de08ffc4d5e7f175283f587cc2e51da",
+      "library": "thesis",
+      "model": "qwen3.7-flash-2026-07-15",
+      "validation": {
+        "available_documents": 3,
+        "file_count": 12,
+        "ok": true,
+        "page_locator_count": 156,
+        "placeholder_documents": 9
+      },
+      "visible_id": "Thesis-077"
+    },
+    {
+      "availability": {
+        "dsc": "not_reported",
+        "mechanical": "not_reported",
+        "nmr": "not_reported",
+        "tem": "not_reported"
+      },
+      "input_signature": "2b98f8f4faf817d0ccf2e473bc6819db2837ff5f73dd20648f692a13ba7ebf31",
+      "library": "patent",
+      "model": "qwen3.7-flash-2026-07-15",
+      "validation": {
+        "available_documents": 0,
+        "file_count": 12,
+        "ok": true,
+        "page_locator_count": 0,
+        "placeholder_documents": 12
+      },
+      "visible_id": "Patent-001"
+    },
+    {
+      "availability": {
+        "dsc": "not_reported",
+        "mechanical": "not_reported",
+        "nmr": "not_reported",
+        "tem": "not_reported"
+      },
+      "input_signature": "3c13cedbd50b341b406b0c8924c5a6e8d072d95114ce6e1d11bc32d7f96f8253",
+      "library": "patent",
+      "model": "qwen3.7-flash-2026-07-15",
+      "validation": {
+        "available_documents": 0,
+        "file_count": 12,
+        "ok": true,
+        "page_locator_count": 0,
+        "placeholder_documents": 12
+      },
+      "visible_id": "Patent-002"
+    },
+    {
+      "availability": {
+        "dsc": "not_reported",
+        "mechanical": "available",
+        "nmr": "not_reported",
+        "tem": "not_reported"
+      },
+      "input_signature": "f91691c10f007794a1a8a13f29a84e0d34e78264aacb2e36f900916059266002",
+      "library": "patent",
+      "model": "qwen3.7-flash-2026-07-15",
+      "validation": {
+        "available_documents": 3,
+        "file_count": 12,
+        "ok": true,
+        "page_locator_count": 30,
+        "placeholder_documents": 9
+      },
+      "visible_id": "Patent-003"
+    },
+    {
+      "availability": {
+        "dsc": "not_reported",
+        "mechanical": "available",
+        "nmr": "available",
+        "tem": "not_reported"
+      },
+      "input_signature": "6aaa84fb7ba56be357b4440dc68660fe15dd56d7119bbef1620c61e27f0c1a37",
+      "library": "patent",
+      "model": "qwen3.7-flash-2026-07-15",
+      "validation": {
+        "available_documents": 6,
+        "file_count": 12,
+        "ok": true,
+        "page_locator_count": 57,
+        "placeholder_documents": 6
+      },
+      "visible_id": "Patent-004"
+    },
+    {
+      "availability": {
+        "dsc": "not_reported",
+        "mechanical": "available",
+        "nmr": "available",
+        "tem": "not_reported"
+      },
+      "input_signature": "4e4c9775e53dd921fe5fa4ff9f4a0524a386b8ea1b285ee9ebe9f114ccad2f19",
+      "library": "patent",
+      "model": "qwen3.7-flash-2026-07-15",
+      "validation": {
+        "available_documents": 6,
+        "file_count": 12,
+        "ok": true,
+        "page_locator_count": 48,
+        "placeholder_documents": 6
+      },
+      "visible_id": "Patent-005"
+    },
+    {
+      "availability": {
+        "dsc": "not_reported",
+        "mechanical": "available",
+        "nmr": "not_reported",
+        "tem": "not_reported"
+      },
+      "input_signature": "156d14d44d8314d0c0e60efbef6e652327c64a57e03b64d9d601c4e848b15f88",
+      "library": "patent",
+      "model": "qwen3.7-flash-2026-07-15",
+      "validation": {
+        "available_documents": 3,
+        "file_count": 12,
+        "ok": true,
+        "page_locator_count": 9,
+        "placeholder_documents": 9
+      },
+      "visible_id": "Patent-006"
+    },
+    {
+      "availability": {
+        "dsc": "not_reported",
+        "mechanical": "available",
+        "nmr": "not_reported",
+        "tem": "not_reported"
+      },
+      "input_signature": "4b53528f7e397974720a08754bddf350ab50a0518113a18d146ce35f62f4439c",
+      "library": "patent",
+      "model": "qwen3.7-flash-2026-07-15",
+      "validation": {
+        "available_documents": 3,
+        "file_count": 12,
+        "ok": true,
+        "page_locator_count": 42,
+        "placeholder_documents": 9
+      },
+      "visible_id": "Patent-007"
+    },
+    {
+      "availability": {
+        "dsc": "not_reported",
+        "mechanical": "available",
+        "nmr": "available",
+        "tem": "not_reported"
+      },
+      "input_signature": "4e4d132fa0c1737d71c050b72a0d9193756ce7722537fe400e7308b0c2564423",
+      "library": "patent",
+      "model": "qwen3.7-flash-2026-07-15",
+      "validation": {
+        "available_documents": 6,
+        "file_count": 12,
+        "ok": true,
+        "page_locator_count": 90,
+        "placeholder_documents": 6
+      },
+      "visible_id": "Patent-008"
+    },
+    {
+      "availability": {
+        "dsc": "insufficient_evidence",
+        "mechanical": "available",
+        "nmr": "not_reported",
+        "tem": "not_reported"
+      },
+      "input_signature": "2d421512aa80836da97099abcb0a972347fc5987e22e9a74c3ffe65ea1b6a03b",
+      "library": "patent",
+      "model": "qwen3.7-flash-2026-07-15",
+      "validation": {
+        "available_documents": 3,
+        "file_count": 12,
+        "ok": true,
+        "page_locator_count": 63,
+        "placeholder_documents": 9
+      },
+      "visible_id": "Patent-009"
+    },
+    {
+      "availability": {
+        "dsc": "available",
+        "mechanical": "available",
+        "nmr": "not_reported",
+        "tem": "not_reported"
+      },
+      "input_signature": "1769b1ce56503e5ec3f85480bcb335ad3c4e66d9275d992f4ea3d1ff3b9f2185",
+      "library": "patent",
+      "model": "qwen3.7-flash-2026-07-15",
+      "validation": {
+        "available_documents": 6,
+        "file_count": 12,
+        "ok": true,
+        "page_locator_count": 111,
+        "placeholder_documents": 6
+      },
+      "visible_id": "Patent-010"
+    },
+    {
+      "availability": {
+        "dsc": "available",
+        "mechanical": "available",
+        "nmr": "available",
+        "tem": "not_reported"
+      },
+      "input_signature": "e873e6005f59c3b9f7a8ce4b99ee28cc74aad35b29ec37be2c455d85f8849190",
+      "library": "patent",
+      "model": "qwen3.7-flash-2026-07-15",
+      "validation": {
+        "available_documents": 9,
+        "file_count": 12,
+        "ok": true,
+        "page_locator_count": 96,
+        "placeholder_documents": 3
+      },
+      "visible_id": "Patent-011"
+    },
+    {
+      "availability": {
+        "dsc": "available",
+        "mechanical": "available",
+        "nmr": "not_reported",
+        "tem": "not_reported"
+      },
+      "input_signature": "14a76336c65b82e6c640b4252ec9bad3dfdd4fc02e537313c39dfde135ab3fe6",
+      "library": "patent",
+      "model": "qwen3.7-flash-2026-07-15",
+      "validation": {
+        "available_documents": 6,
+        "file_count": 12,
+        "ok": true,
+        "page_locator_count": 222,
+        "placeholder_documents": 6
+      },
+      "visible_id": "Patent-012"
+    },
+    {
+      "availability": {
+        "dsc": "available",
+        "mechanical": "available",
+        "nmr": "not_reported",
+        "tem": "not_reported"
+      },
+      "input_signature": "38e6b534c34b61329b5f229ecde569e82188e296b67f7180cf0ae56f5585c4fa",
+      "library": "patent",
+      "model": "qwen3.7-flash-2026-07-15",
+      "validation": {
+        "available_documents": 6,
+        "file_count": 12,
+        "ok": true,
+        "page_locator_count": 186,
+        "placeholder_documents": 6
+      },
+      "visible_id": "Patent-013"
+    },
+    {
+      "availability": {
+        "dsc": "insufficient_evidence",
+        "mechanical": "available",
+        "nmr": "not_reported",
+        "tem": "not_reported"
+      },
+      "input_signature": "44a98c1be64db678157d6904ccf174766b58db853ed49beb5bc2facf17e6268c",
+      "library": "patent",
+      "model": "qwen3.7-flash-2026-07-15",
+      "validation": {
+        "available_documents": 3,
+        "file_count": 12,
+        "ok": true,
+        "page_locator_count": 39,
+        "placeholder_documents": 9
+      },
+      "visible_id": "Patent-014"
+    },
+    {
+      "availability": {
+        "dsc": "insufficient_evidence",
+        "mechanical": "available",
+        "nmr": "insufficient_evidence",
+        "tem": "not_reported"
+      },
+      "input_signature": "95ae38d2c96bf9bf728ea09310d36b663d40e52e96beb15f6249d499315a17b8",
+      "library": "patent",
+      "model": "qwen3.7-flash-2026-07-15",
+      "validation": {
+        "available_documents": 3,
+        "file_count": 12,
+        "ok": true,
+        "page_locator_count": 99,
+        "placeholder_documents": 9
+      },
+      "visible_id": "Patent-015"
+    },
+    {
+      "availability": {
+        "dsc": "insufficient_evidence",
+        "mechanical": "available",
+        "nmr": "not_reported",
+        "tem": "not_reported"
+      },
+      "input_signature": "7c5f215df49e5916990f0bd9fd58916ddf148b5ac52b8c904bb0cb534e166b65",
+      "library": "patent",
+      "model": "qwen3.7-flash-2026-07-15",
+      "validation": {
+        "available_documents": 3,
+        "file_count": 12,
+        "ok": true,
+        "page_locator_count": 108,
+        "placeholder_documents": 9
+      },
+      "visible_id": "Patent-016"
+    },
+    {
+      "availability": {
+        "dsc": "insufficient_evidence",
+        "mechanical": "available",
+        "nmr": "not_reported",
+        "tem": "not_reported"
+      },
+      "input_signature": "a44064517ea642d087ac422689cafa199a7314d5edbeec622923fcabe3d9a356",
+      "library": "patent",
+      "model": "qwen3.7-flash-2026-07-15",
+      "validation": {
+        "available_documents": 3,
+        "file_count": 12,
+        "ok": true,
+        "page_locator_count": 48,
+        "placeholder_documents": 9
+      },
+      "visible_id": "Patent-017"
+    },
+    {
+      "availability": {
+        "dsc": "insufficient_evidence",
+        "mechanical": "not_reported",
+        "nmr": "available",
+        "tem": "not_reported"
+      },
+      "input_signature": "dac410b05cd7b9c35e8d3840b53a3ad1653cf4fb0c71cb4bba4b6800921ea626",
+      "library": "patent",
+      "model": "qwen3.7-flash-2026-07-15",
+      "validation": {
+        "available_documents": 3,
+        "file_count": 12,
+        "ok": true,
+        "page_locator_count": 102,
+        "placeholder_documents": 9
+      },
+      "visible_id": "Patent-018"
+    },
+    {
+      "availability": {
+        "dsc": "not_reported",
+        "mechanical": "available",
+        "nmr": "available",
+        "tem": "not_reported"
+      },
+      "input_signature": "4e93c6b99046548fa9eec720f4948461cd0a525b37e77d28af146a6485507089",
+      "library": "patent",
+      "model": "qwen3.7-flash-2026-07-15",
+      "validation": {
+        "available_documents": 6,
+        "file_count": 12,
+        "ok": true,
+        "page_locator_count": 21,
+        "placeholder_documents": 6
+      },
+      "visible_id": "Patent-019"
+    },
+    {
+      "availability": {
+        "dsc": "insufficient_evidence",
+        "mechanical": "available",
+        "nmr": "not_reported",
+        "tem": "not_reported"
+      },
+      "input_signature": "60b625a8d52110e51847ec09df32cf9b86523b2a1898c3cf59422b8c5ae5dedb",
+      "library": "patent",
+      "model": "qwen3.7-flash-2026-07-15",
+      "validation": {
+        "available_documents": 3,
+        "file_count": 12,
+        "ok": true,
+        "page_locator_count": 108,
+        "placeholder_documents": 9
+      },
+      "visible_id": "Patent-020"
+    },
+    {
+      "availability": {
+        "dsc": "insufficient_evidence",
+        "mechanical": "available",
+        "nmr": "not_reported",
+        "tem": "not_reported"
+      },
+      "input_signature": "7544e67ce94d9d110a25964c0187f015873cb863fe19a15f5a9095d12c0149cd",
+      "library": "patent",
+      "model": "qwen3.7-flash-2026-07-15",
+      "validation": {
+        "available_documents": 3,
+        "file_count": 12,
+        "ok": true,
+        "page_locator_count": 69,
+        "placeholder_documents": 9
+      },
+      "visible_id": "Patent-021"
+    },
+    {
+      "availability": {
+        "dsc": "insufficient_evidence",
+        "mechanical": "available",
+        "nmr": "not_reported",
+        "tem": "not_reported"
+      },
+      "input_signature": "bf905e286d2084d762ca9e4e4c51a6272b8c89f828f501bc9a158bfe7f86b60e",
+      "library": "patent",
+      "model": "qwen3.7-flash-2026-07-15",
+      "validation": {
+        "available_documents": 3,
+        "file_count": 12,
+        "ok": true,
+        "page_locator_count": 171,
+        "placeholder_documents": 9
+      },
+      "visible_id": "Patent-022"
+    },
+    {
+      "availability": {
+        "dsc": "not_reported",
+        "mechanical": "not_reported",
+        "nmr": "not_reported",
+        "tem": "not_reported"
+      },
+      "input_signature": "69d4d7753187e37f95179c29615abd060f56f9dc0faf66876b89a730c6242984",
+      "library": "patent",
+      "model": "qwen3.7-flash-2026-07-15",
+      "validation": {
+        "available_documents": 0,
+        "file_count": 12,
+        "ok": true,
+        "page_locator_count": 0,
+        "placeholder_documents": 12
+      },
+      "visible_id": "Patent-023"
+    },
+    {
+      "availability": {
+        "dsc": "not_reported",
+        "mechanical": "not_reported",
+        "nmr": "not_reported",
+        "tem": "not_reported"
+      },
+      "input_signature": "399edf6451f911dc2aeb33f94216323debe795f0a46628b910bc1725abab9d80",
+      "library": "patent",
+      "model": "qwen3.7-flash-2026-07-15",
+      "validation": {
+        "available_documents": 0,
+        "file_count": 12,
+        "ok": true,
+        "page_locator_count": 0,
+        "placeholder_documents": 12
+      },
+      "visible_id": "Patent-024"
+    },
+    {
+      "availability": {
+        "dsc": "not_reported",
+        "mechanical": "not_reported",
+        "nmr": "not_reported",
+        "tem": "not_reported"
+      },
+      "input_signature": "e5050b24e9287a39b98e12c6d28f7c03e264f9b81546fe402e288f78f65e7abf",
+      "library": "patent",
+      "model": "qwen3.7-flash-2026-07-15",
+      "validation": {
+        "available_documents": 0,
+        "file_count": 12,
+        "ok": true,
+        "page_locator_count": 0,
+        "placeholder_documents": 12
+      },
+      "visible_id": "Patent-025"
+    },
+    {
+      "availability": {
+        "dsc": "not_reported",
+        "mechanical": "not_reported",
+        "nmr": "not_reported",
+        "tem": "not_reported"
+      },
+      "input_signature": "aa24c97358caaa98065c961f486b724051a3fa47226f9af2693cd96df001015b",
+      "library": "patent",
+      "model": "qwen3.7-flash-2026-07-15",
+      "validation": {
+        "available_documents": 0,
+        "file_count": 12,
+        "ok": true,
+        "page_locator_count": 0,
+        "placeholder_documents": 12
+      },
+      "visible_id": "Patent-026"
+    }
+  ]
+}

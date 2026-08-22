@@ -1,0 +1,330 @@
+{
+  "input_signature": "e89b2f3434709726f66ea13b243600ac4998e5ab2cb003db524b3a3d8c7d183e",
+  "model": "qwen3.7-flash-2026-07-15",
+  "payload": {
+    "dsc": {
+      "interpretations": [
+        {
+          "evidence_ids": [
+            "D03",
+            "D05",
+            "D06"
+          ],
+          "text_en": "Relatively higher MR content (10 phr) largely suppresses filler networking, decreasing the content of trapped “dead rubber” caused by filler networks, leading to a shifted glass transition to a lowered temperature range.",
+          "text_zh": "较高MR含量（10 phr）大幅抑制填料网络，减少因填料网络导致的受限“死橡胶”含量，从而降低观测到的玻璃化转变温度范围。"
+        }
+      ],
+      "limitations_en": [
+        "Indirectly reflects interfacial effects via free rubber fraction without directly quantifying interfacial bound rubber distribution characteristics.",
+        "Freezing point depression method relies on cyclohexane swelling assumptions with limited sensitivity to strong interfacial interaction regions."
+      ],
+      "limitations_zh": [
+        "通过自由橡胶分数间接反映界面效应，未直接量化界面束缚橡胶的分布特征。",
+        "冷冻点降低法依赖环己烷溶胀假设，对强界面相互作用区域的灵敏度有限。"
+      ],
+      "methods": [
+        {
+          "condition_en": "NETZSCH Instruments DSC 204 F1, sample isothermal at -70°C for 5 min, heated to 20°C at 10°C/min to determine ΔCp",
+          "condition_zh": "NETZSCH DSC 204 F1仪器，样品在-70°C等温5 min后以10 °C/min升至20°C，测定ΔCp",
+          "evidence_ids": [
+            "D01",
+            "M03"
+          ],
+          "name_en": "Glass transition temperature determination",
+          "name_zh": "玻璃化转变温度测定"
+        },
+        {
+          "condition_en": "TA Q200 DSC, cooled to -35°C at 5°C/min, crystallization temperature taken as freezing temperature",
+          "condition_zh": "TA Q200 DSC仪器，以5 °C/min冷却至-35°C，取结晶温度作为冷冻温度",
+          "evidence_ids": [
+            "D02",
+            "D04"
+          ],
+          "name_en": "Cyclohexane freezing point depression determination",
+          "name_zh": "环己烷冷冻点降低测定"
+        }
+      ],
+      "results": [
+        {
+          "comparison_en": "Shifts to lower temperature compared to low-content or MR-free systems",
+          "comparison_zh": "相较于低含量或无MR体系向低温方向移动",
+          "evidence_ids": [
+            "D03"
+          ],
+          "metric_en": "Glass transition temperature shift",
+          "metric_zh": "玻璃化转变温度偏移",
+          "sample": "10 phr MR",
+          "unit": "°C",
+          "value": "-2"
+        }
+      ],
+      "summary_en": "Differential scanning calorimetry measurements of glass transition temperature and cyclohexane freezing point depression indicate that higher MR content (10 phr) effectively suppresses filler networking, reduces the restricted “dead rubber” fraction, and shifts the free rubber chain Tg to a lower temperature range by approximately 2°C.",
+      "summary_zh": "差示扫描量热法测定玻璃化转变温度及环己烷冷冻点降低，表明较高MR含量（10 phr）有效抑制填料网络，减少受限“死橡胶”比例，使自由橡胶链的玻璃化转变向低温区移动约2°C。"
+    },
+    "mechanical": {
+      "interpretations": [
+        {
+          "evidence_ids": [
+            "M02",
+            "M11"
+          ],
+          "text_en": "MR incorporation significantly improves composite mechanical properties, outperforming some previously reported styrene-isoprene copolymer or phosphonium ionic liquid modified systems.",
+          "text_zh": "MR的引入显著改善复合材料力学性能，其效果优于部分文献报道的苯乙烯-异戊二烯共聚物或季鏻离子液体改性体系。"
+        },
+        {
+          "evidence_ids": [
+            "M07"
+          ],
+          "text_en": "Hydrogen bonding between MR and silica weakens particle-particle interactions, suppressing filler networking and alleviating the Payne effect.",
+          "text_zh": "MR与二氧化硅之间的氢键作用削弱了颗粒间相互作用，从而抑制填料网络形成并缓解Payne效应。"
+        },
+        {
+          "evidence_ids": [
+            "M10"
+          ],
+          "text_en": "The graft exhibits catalytic effect toward silanization, improving interfacial interaction with bis[3-(triethoxysilyl)propyl]tetrasulfide.",
+          "text_zh": "接枝物对硅烷化具有催化作用，可改善与双[3-(三乙氧基甲硅烷基)丙基]四硫化物的界面相互作用。"
+        }
+      ],
+      "limitations_en": [
+        "Covalent modification may yield even better results than MR modification.",
+        "Only relative percentage increases are reported for specific loadings without absolute baseline modulus values.",
+        "Long-term aging or service-condition performance evolution is not evaluated."
+      ],
+      "limitations_zh": [
+        "共价改性可能产生比MR改性更优的结果。",
+        "仅报告了特定添加量下的相对提升百分比，缺乏绝对模量基准值对比。",
+        "未评估材料在长期使用或老化条件下的性能演变。"
+      ],
+      "methods": [
+        {
+          "condition_en": "Gotech-AI7000S Testing Machine following ISO 37-2005",
+          "condition_zh": "Gotech-AI7000S仪器，遵循ISO 37-2005标准",
+          "evidence_ids": [
+            "M01",
+            "M08"
+          ],
+          "name_en": "Tensile test",
+          "name_zh": "拉伸测试"
+        },
+        {
+          "condition_en": "TA DMA Q800 instrument in tension mode, frequency 3 Hz, heating rate 3 °C/min",
+          "condition_zh": "TA DMA Q800仪器，拉伸模式，频率3 Hz，升温速率3 °C/min",
+          "evidence_ids": [
+            "M01",
+            "M03",
+            "M08"
+          ],
+          "name_en": "Dynamic mechanical analysis (DMA)",
+          "name_zh": "动态机械分析"
+        },
+        {
+          "condition_en": "Equilibrium swelling experiment based on the Flory–Rehner equation",
+          "condition_zh": "基于Flory-Rehner方程的平衡溶胀实验",
+          "evidence_ids": [
+            "M03"
+          ],
+          "name_en": "Crosslink density determination",
+          "name_zh": "交联密度测定"
+        }
+      ],
+      "results": [
+        {
+          "comparison_en": "Gradually increased compared with control sample",
+          "comparison_zh": "与对照样品相比逐渐增加",
+          "evidence_ids": [
+            "M06"
+          ],
+          "metric_en": "Modulus change (MR-10 vs MR-0)",
+          "metric_zh": "模量变化（MR-10 vs MR-0）",
+          "sample": "MR-10 / MR-0",
+          "unit": "%",
+          "value": "+214%"
+        },
+        {
+          "comparison_en": "Increased by 18% with 2 phr MR, increased by 64% when content increases to 10 phr",
+          "comparison_zh": "仅添加2 phr MR时增加18%，增至10 phr时增加64%",
+          "evidence_ids": [
+            "M09",
+            "M12"
+          ],
+          "metric_en": "Modulus change (TESPT-modified system)",
+          "metric_zh": "模量变化（TESPT改性体系）",
+          "sample": "2 phr MR / 10 phr MR vs MR-0-T",
+          "unit": "%",
+          "value": "+18% / +64%"
+        },
+        {
+          "comparison_en": "Gradually decreases with increasing loading of MR",
+          "comparison_zh": "随MR负载量增加逐渐降低",
+          "evidence_ids": [
+            "M07"
+          ],
+          "metric_en": "Payne effect (elastic modulus G0)",
+          "metric_zh": "Payne效应（弹性模量G0）",
+          "sample": "-",
+          "unit": "-",
+          "value": "-"
+        },
+        {
+          "comparison_en": "Decreased compared with ungrafted system",
+          "comparison_zh": "与未接枝体系相比降低",
+          "evidence_ids": [
+            "M10"
+          ],
+          "metric_en": "Abrasion loss",
+          "metric_zh": "磨耗损失",
+          "sample": "2 phr graft",
+          "unit": "%",
+          "value": "-31%"
+        }
+      ],
+      "summary_en": "The incorporation of onium-grafted polymer (MR) significantly enhances the mechanical properties of silica-filled SSBR composites by suppressing filler networking via hydrogen bonding and strengthening interfacial interactions.",
+      "summary_zh": "鎓盐接枝聚合物（MR）的引入显著提升了二氧化硅填充SSBR复合材料的力学性能，通过氢键作用抑制填料网络并增强界面相互作用。"
+    },
+    "nmr": {
+      "interpretations": [
+        {
+          "evidence_ids": [
+            "N03"
+          ],
+          "text_en": "FTIR and NMR data collectively verify the successful grafting of MMP onto the SSBR backbone.",
+          "text_zh": "FTIR与NMR数据共同证实MMP成功接枝到SSBR主链上。"
+        }
+      ],
+      "limitations_en": [
+        "Provides only overall average grafting density without resolving spatial distribution or sequence structure of grafting sites.",
+        "Calculations depend on the assumed SSBR styrene content (27 wt %), where actual batch variations may affect precision."
+      ],
+      "limitations_zh": [
+        "仅提供整体平均接枝密度，无法解析接枝位点的空间分布或序列结构。",
+        "计算过程依赖于预设的SSBR苯乙烯含量（27 wt %），实际批次波动可能影响精度。"
+      ],
+      "methods": [
+        {
+          "condition_en": "Acquisition of imidazole methyne protons (7.09/7.49 ppm) and benzene protons (7.11/7.16 ppm) signals for integral comparison",
+          "condition_zh": "采集咪唑次甲基质子（7.09/7.49 ppm）与苯基质子（7.11/7.16 ppm）信号进行积分比对",
+          "evidence_ids": [
+            "N01",
+            "N02"
+          ],
+          "name_en": "1H NMR spectroscopy",
+          "name_zh": "1H NMR波谱分析"
+        }
+      ],
+      "results": [
+        {
+          "comparison_en": "Calculated based on 27 wt % styrene content in SSBR",
+          "comparison_zh": "基于SSBR中27 wt %苯乙烯含量计算得出",
+          "evidence_ids": [
+            "N02"
+          ],
+          "metric_en": "Benzene molar fraction",
+          "metric_zh": "苯基摩尔分数",
+          "sample": "SSBR backbone",
+          "unit": "mol %",
+          "value": "16.1"
+        },
+        {
+          "comparison_en": "Relative to pendant vinyl groups of SSBR",
+          "comparison_zh": "相对于SSBR侧基乙烯基的计算值",
+          "evidence_ids": [
+            "N03"
+          ],
+          "metric_en": "Grafting molar percentage (GP)",
+          "metric_zh": "接枝摩尔百分比",
+          "sample": "MR grafted on SSBR",
+          "unit": "mol %",
+          "value": "14.8"
+        }
+      ],
+      "summary_en": "Characteristic peak integration in 1H NMR spectra confirms successful grafting of MMP onto SSBR, yielding a grafting molar percentage of 14.8 mol % relative to pendant vinyl groups of SSBR.",
+      "summary_zh": "通过1H NMR谱图特征峰积分计算证实MMP成功接枝至SSBR，相对于SSBR侧基乙烯基的接枝摩尔百分比为14.8 mol %。"
+    },
+    "tem": {
+      "interpretations": [
+        {
+          "evidence_ids": [
+            "T09"
+          ],
+          "text_en": "Grafted imidazolium cations on MR interact with surface silanols of silica via hydrogen bonding, enhancing interfacial interaction and depressing silica aggregation.",
+          "text_zh": "MR上的接枝咪唑鎓阳离子通过氢键与二氧化硅表面硅醇基相互作用，增强界面结合力并抑制二氧化硅团聚。"
+        },
+        {
+          "evidence_ids": [
+            "T10"
+          ],
+          "text_en": "Improved dispersion implicates better interfacial interaction between filler and matrix.",
+          "text_zh": "分散状态的改善直接印证了填料与基体间界面相互作用的提升。"
+        }
+      ],
+      "limitations_en": [
+        "Primarily qualitative visual assessment lacking quantitative particle size distribution or aggregate area fraction data.",
+        "Limited field of view; image representativeness is influenced by ultramicrotoming preparation position and local stress relief."
+      ],
+      "limitations_zh": [
+        "主要为定性视觉评估，缺乏定量粒径分布或团聚体面积分数数据。",
+        "观察视野有限，图像代表性受超薄切片制备位置及局部应力释放影响。"
+      ],
+      "methods": [
+        {
+          "condition_en": "JEM-2100F instrument performed on ultramicrotomed samples",
+          "condition_zh": "JEM-2100F仪器，对超薄切片样品进行表征",
+          "evidence_ids": [
+            "T03",
+            "T05",
+            "T08"
+          ],
+          "name_en": "Transmission electron microscopy (TEM)",
+          "name_zh": "透射电子显微镜观察"
+        }
+      ],
+      "results": [
+        {
+          "comparison_en": "Obvious silica aggregations evident",
+          "comparison_zh": "可见明显的二氧化硅团聚体",
+          "evidence_ids": [
+            "T06",
+            "T07"
+          ],
+          "metric_en": "Dispersion state of MR-0",
+          "metric_zh": "MR-0分散状态",
+          "sample": "MR-0",
+          "unit": "-",
+          "value": "-"
+        },
+        {
+          "comparison_en": "Dispersion gradually improved with increasing MR content",
+          "comparison_zh": "随MR含量增加分散性逐步改善",
+          "evidence_ids": [
+            "T07",
+            "T11"
+          ],
+          "metric_en": "Dispersion state of MR-2/MR-7",
+          "metric_zh": "MR-2/MR-7分散状态",
+          "sample": "MR-2 / MR-7",
+          "unit": "-",
+          "value": "-"
+        },
+        {
+          "comparison_en": "Maintains relatively uniform dispersion throughout matrix with fewer aggregates",
+          "comparison_zh": "在整个基体中保持相对均匀分散，团聚体较少",
+          "evidence_ids": [
+            "T04",
+            "T10"
+          ],
+          "metric_en": "Dispersion state of MR-7-T",
+          "metric_zh": "MR-7-T分散状态",
+          "sample": "MR-7-T",
+          "unit": "-",
+          "value": "-"
+        }
+      ],
+      "summary_en": "Transmission electron microscopy observations show that silica dispersion state continuously improves with increasing MR content; TESPT-modified composites containing MR exhibit significantly fewer large aggregates, presenting an excellent dispersion state with relative uniformity.",
+      "summary_zh": "透射电子显微镜观察显示，随着MR含量增加，二氧化硅分散状态持续改善；含MR的TESPT改性复合材料中大团聚体显著减少，呈现均匀分散且团聚较少的优异状态。"
+    }
+  },
+  "received_at": "2026-07-28T08:02:16.678766+00:00",
+  "request_signature": "99c5eaf59d97a033b634f57f1995cfb97f74a363848e789cf2453305816906ae",
+  "schema_version": 1
+}

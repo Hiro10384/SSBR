@@ -1,0 +1,238 @@
+{
+  "input_signature": "a20124bba55017bb722612da9c983041786f6f15bb9e82d0e7f74cb5dd2671d6",
+  "model": "qwen3.7-flash-2026-07-15",
+  "payload": {
+    "dsc": {
+      "interpretations": [
+        {
+          "evidence_ids": [
+            "D04"
+          ],
+          "text_en": "Elevated Tgs are ascribed to hydrogen bonding between the pendant -OH, which suppresses chain motion.",
+          "text_zh": "Tg升高归因于侧基羟基间的氢键作用抑制了链段运动。"
+        },
+        {
+          "evidence_ids": [
+            "D04"
+          ],
+          "text_en": "All measured Tgs are much lower than room temperature, indicating good cold tolerance.",
+          "text_zh": "所有测得的Tg远低于室温，表明材料具有良好的耐寒性。"
+        }
+      ],
+      "limitations_en": [],
+      "limitations_zh": [],
+      "methods": [
+        {
+          "condition_en": "TA Q20 instrument, heated to 80 °C to eliminate thermal histories, cooled to °80 °C, reheated at 10 °C/min to measure Tg on second heating run",
+          "condition_zh": "TA Q20仪器, 加热至80 °C消除热历史, 冷却至 °80 °C, 以10 °C/min复测第二升温曲线测定Tg",
+          "evidence_ids": [
+            "D01",
+            "D03",
+            "D05",
+            "D06"
+          ],
+          "name_en": "Differential scanning calorimetry",
+          "name_zh": "差示扫描量热法"
+        }
+      ],
+      "results": [
+        {
+          "comparison_en": "Increases continuously with increment of Rg",
+          "comparison_zh": "随Rg增加连续升高",
+          "evidence_ids": [
+            "D04"
+          ],
+          "metric_en": "Glass transition temperature",
+          "metric_zh": "玻璃化转变温度",
+          "sample": "OSx",
+          "unit": "°C",
+          "value": "°26.1 至 °17.7"
+        },
+        {
+          "comparison_en": "Only a single glass transition is observed",
+          "comparison_zh": "仅观察到单一玻璃化转变峰",
+          "evidence_ids": [
+            "D04"
+          ],
+          "metric_en": "Phase morphology",
+          "metric_zh": "相态特征",
+          "sample": "OSx",
+          "unit": "-",
+          "value": "-"
+        }
+      ],
+      "summary_en": "DSC reveals that modified SSBR remains amorphous. Tg increases continuously from °26.1 to °17.7 °C with rising grafting ratio (Rg), attributed to hydrogen bonding between pendant -OH groups restricting segmental motion. All Tgs remain well below room temperature, indicating excellent cold tolerance.",
+      "summary_zh": "DSC测试表明改性SSBR保持无定形态，随着接枝率Rg增加，Tg从°26.1 °C升至°17.7 °C，归因于侧基羟基形成的氢键限制了链段运动，且所有Tg均远低于室温，表现出良好的耐寒性。"
+    },
+    "mechanical": {
+      "interpretations": [
+        {
+          "evidence_ids": [
+            "M05"
+          ],
+          "text_en": "Enhanced modulus and strength are attributed to improved cohesive energy density arising from higher hydroxyl content.",
+          "text_zh": "模量和强度的提升归因于高羟基含量带来的内聚能密度改善。"
+        },
+        {
+          "evidence_ids": [
+            "M08",
+            "M10"
+          ],
+          "text_en": "Reducing weak crosslinks (namely 2C2) is beneficial to suppressing the softening region and improving tensile modulus.",
+          "text_zh": "减少弱交联点（2C2）有助于抑制软化区并提高拉伸模量。"
+        },
+        {
+          "evidence_ids": [
+            "M11",
+            "M10"
+          ],
+          "text_en": "Crosslinkers with higher functionality impart a higher degree of strain hardening and decrease the onset strain of upturning, which benefits rubber chain orientation and contributes to high tensile strength and modulus.",
+          "text_zh": "高官能度交联剂赋予材料更高的应变硬化程度，降低上翘起始应变，有利于橡胶链取向，从而获得高拉伸强度和模量。"
+        }
+      ],
+      "limitations_en": [],
+      "limitations_zh": [],
+      "methods": [
+        {
+          "condition_en": "Room temperature, ASTM D 412, dumbbell sample 115 mm × 6 mm × 0.6 mm, extension rate 500 mm/min, instrument UCAN UT-2060",
+          "condition_zh": "室温, ASTM D 412, 哑铃型样品 115 mm × 6 mm × 0.6 mm, 拉伸速率 500 mm/min, 仪器 UCAN UT-2060",
+          "evidence_ids": [
+            "M03",
+            "M04"
+          ],
+          "name_en": "Tensile testing",
+          "name_zh": "拉伸测试"
+        },
+        {
+          "condition_en": "Tensile mode, TA Q800, temperature range °80 to 100 °C, frequency 1 Hz, heating rate 3 °C/min",
+          "condition_zh": "拉伸模式, TA Q800, 温度范围 °80 至 100 °C, 频率 1 Hz, 升温速率 3 °C/min",
+          "evidence_ids": [
+            "M04",
+            "M07"
+          ],
+          "name_en": "Dynamic mechanical analysis",
+          "name_zh": "动态力学分析"
+        }
+      ],
+      "results": [
+        {
+          "comparison_en": "OS7.8A42.6 shows a 90% increase compared to OS7.8A23.2",
+          "comparison_zh": "OS7.8A42.6 较 OS7.8A23.2 提升",
+          "evidence_ids": [
+            "M01"
+          ],
+          "metric_en": "Tensile modulus at 200% strain",
+          "metric_zh": "200%应变下的拉伸模量",
+          "sample": "OS7.8A42.6 vs OS7.8A23.2",
+          "unit": "%",
+          "value": "增加 90%"
+        },
+        {
+          "comparison_en": "OS7.8A42.6 shows a 51% increase compared to OS7.8A23.2",
+          "comparison_zh": "OS7.8A42.6 较 OS7.8A23.2 提升",
+          "evidence_ids": [
+            "M01"
+          ],
+          "metric_en": "Tensile strength",
+          "metric_zh": "拉伸强度",
+          "sample": "OS7.8A42.6 vs OS7.8A23.2",
+          "unit": "%",
+          "value": "增加 51%"
+        },
+        {
+          "comparison_en": "Higher than comparative samples",
+          "comparison_zh": "高于对比样品",
+          "evidence_ids": [
+            "M02"
+          ],
+          "metric_en": "Modulus at 200% strain",
+          "metric_zh": "200%应变下的模量",
+          "sample": "OS7.8A35",
+          "unit": "MPa",
+          "value": "4.8"
+        },
+        {
+          "comparison_en": "Essentially independent of hydroxyl content",
+          "comparison_zh": "基本不受羟基含量影响",
+          "evidence_ids": [
+            "M05"
+          ],
+          "metric_en": "Elongation at break",
+          "metric_zh": "断裂伸长率",
+          "sample": "OSx系列",
+          "unit": "-",
+          "value": "-"
+        },
+        {
+          "comparison_en": "Decreases consistently with increasing hydroxyl content",
+          "comparison_zh": "随羟基含量增加而持续下降",
+          "evidence_ids": [
+            "M12"
+          ],
+          "metric_en": "Peak value of tan δ",
+          "metric_zh": "tan δ峰值",
+          "sample": "OSx",
+          "unit": "-",
+          "value": "-"
+        }
+      ],
+      "summary_en": "Mechanical properties of SSBR are regulated by network structure manipulation, where increasing hydroxyl content and acrylate functionality enhance tensile strength and modulus without compromising elongation at break.",
+      "summary_zh": "通过调控网络结构（如羟基含量和丙烯酸酯官能度）可显著调节SSBR的力学性能，提高模量和拉伸强度而不牺牲断裂伸长率。"
+    },
+    "nmr": {
+      "interpretations": [
+        {
+          "evidence_ids": [
+            "N02"
+          ],
+          "text_en": "Evidences are consistent with previous reports and convincingly demonstrate the successful graft of ME onto SSBR.",
+          "text_zh": "信号变化一致证明ME已成功接枝到SSBR上。"
+        }
+      ],
+      "limitations_en": [],
+      "limitations_zh": [],
+      "methods": [
+        {
+          "condition_en": "Bruker AVANCE III 400 MHz spectrometer, solvent CDCl3, internal standard TMS",
+          "condition_zh": "Bruker AVANCE III 400 MHz, 溶剂 CDCl3, 内标 TMS",
+          "evidence_ids": [
+            "N03"
+          ],
+          "name_en": "Proton nuclear magnetic resonance",
+          "name_zh": "质子核磁共振波谱"
+        }
+      ],
+      "results": [
+        {
+          "comparison_en": "Decrease of signals at 4.9 ppm and 5.3 ppm in OS10.1",
+          "comparison_zh": "OS10.1中4.9 ppm和5.3 ppm处信号下降",
+          "evidence_ids": [
+            "N01"
+          ],
+          "metric_en": "Integral area of vinyl proton signals",
+          "metric_zh": "乙烯基质子信号积分面积",
+          "sample": "OS10.1 vs neat SSBR",
+          "unit": "-",
+          "value": "减小"
+        },
+        {
+          "comparison_en": "Similar but weaker signal changes than OS10.1",
+          "comparison_zh": "变化相似但弱于OS10.1",
+          "evidence_ids": [
+            "N02"
+          ],
+          "metric_en": "Magnitude of vinyl signal change",
+          "metric_zh": "乙烯基质子信号变化幅度",
+          "sample": "OS2.9 and OS7.8",
+          "unit": "-",
+          "value": "-"
+        }
+      ],
+      "summary_en": "1H NMR confirms successful grafting of ME onto SSBR via thiol-ene addition, evidenced by decreased signals at 4.9 ppm and 5.3 ppm corresponding to vinyl protons. OS2.9 and OS7.8 exhibit similar but weaker signal changes.",
+      "summary_zh": "1H NMR证实了SSBR上成功接枝ME，表现为乙烯基质子信号（4.9 ppm和5.3 ppm）的减弱，且OS2.9与OS7.8的信号变化趋势一致但较弱。"
+    }
+  },
+  "received_at": "2026-07-28T06:38:11.202492+00:00",
+  "request_signature": "deb295540607cff00c53ef8bfb0fd2edacdd7cbe9a6b90a9bb6c2e1ee96a38a7",
+  "schema_version": 1
+}

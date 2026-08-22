@@ -1,0 +1,368 @@
+{
+  "input_signature": "77361ad7af288622128a9adef7507b8bbb506e218793eddac941d0a867dc673e",
+  "model": "qwen3.7-flash-2026-07-15",
+  "payload": {
+    "dsc": {
+      "interpretations": [
+        {
+          "evidence_ids": [
+            "D01",
+            "D05",
+            "D06"
+          ],
+          "text_en": "TGDY does not induce heating effects during curing but facilitates S fission at lower temperatures near the typical optimum vulcanization temperature (160 °C) via weak interactions, thereby accelerating the curing rate.",
+          "text_zh": "TGDY在固化过程中不诱导放热效应，但通过弱相互作用促进硫在典型最佳硫化温度(160 °C)附近较低温度下断裂，从而加速硫化速率。"
+        },
+        {
+          "evidence_ids": [
+            "D05",
+            "D09"
+          ],
+          "text_en": "DSC verifies the formation of the S-TGDY mixture, confirming significant interactions between them, which further explains the mechanism behind increased cross-linking density.",
+          "text_zh": "DSC验证了S-TGDY混合物的形成，证实两者存在明显相互作用，进一步解释了交联密度的提升机制。"
+        }
+      ],
+      "limitations_en": [
+        "DSC only measures thermal events of raw components (S, TGDY, and mixtures) rather than directly characterizing the full rubber composite vulcanization kinetics.",
+        "The fixed heating rate (20 °C/min) may differ from actual processing or service conditions, affecting accurate activation energy estimation.",
+        "Provided enthalpy values apply only to specific mixture ratios and cannot be directly converted to absolute cross-linking density in the final rubber matrix."
+      ],
+      "limitations_zh": [
+        "DSC仅测量原料组分(S、TGDY及混合物)的热事件，未直接表征完整橡胶复合体系的硫化动力学曲线。",
+        "固定升温速率(20 °C/min)可能与实际加工或服役条件不同，影响反应活化能的准确推算。",
+        "提供的焓值仅针对特定配比的混合物，无法直接换算为最终橡胶基体中的绝对交联密度。"
+      ],
+      "methods": [
+        {
+          "condition_en": "DSC204F1 (NETZSCH, Germany), nitrogen atmosphere, 20 to 250 °C, heating rate 20 °C/min",
+          "condition_zh": "DSC204F1 (NETZSCH, Germany)，氮气氛围，20至250 °C，升温速率20 °C/min",
+          "evidence_ids": [
+            "D02"
+          ],
+          "name_en": "DSC analysis",
+          "name_zh": "差示扫描量热法(DSC)分析"
+        }
+      ],
+      "results": [
+        {
+          "comparison_en": "Corresponds to formation of liquid S",
+          "comparison_zh": "对应液态硫形成",
+          "evidence_ids": [
+            "D01",
+            "D03"
+          ],
+          "metric_en": "Pure sulfur (S) melting peak temperature range",
+          "metric_zh": "纯硫(S)熔融峰温度范围",
+          "sample": "S",
+          "unit": "°C",
+          "value": "108–120"
+        },
+        {
+          "comparison_en": "Corresponds to thiyl radical generation and transformation to insoluble S",
+          "comparison_zh": "对应硫自由基生成及向不溶硫转化",
+          "evidence_ids": [
+            "D01",
+            "D03"
+          ],
+          "metric_en": "Pure sulfur (S) homolytic fission/transformation peak temperature range",
+          "metric_zh": "纯硫(S)均裂/转化峰温度范围",
+          "sample": "S",
+          "unit": "°C",
+          "value": "160–179"
+        },
+        {
+          "comparison_en": "Sum of endothermic enthalpies at these two temperatures is 4.118 J/g",
+          "comparison_zh": "两温度点吸热焓总和为4.118 J/g",
+          "evidence_ids": [
+            "D01"
+          ],
+          "metric_en": "S-TGDY mixture endothermic enthalpy peak temperatures and sum",
+          "metric_zh": "S-TGDY混合物吸热焓峰值温度及总和",
+          "sample": "S-TGDY",
+          "unit": "°C",
+          "value": "153.8, 170.6"
+        }
+      ],
+      "summary_en": "Differential scanning calorimetry (DSC) was used to investigate the curing thermal behavior of sulfur (S), triazine-based graphdiyne (TGDY), and their mixture (S-TGDY). S exhibits an endothermic melting peak at 108–120 °C and homolytic fission to thiyl radicals transforming into insoluble S at 160–179 °C. The S-TGDY mixture shows two distinct endothermic enthalpies at 153.8 °C and 170.6 °C, summing to 4.118 J/g. Results indicate TGDY induces no additional exothermic effects but facilitates S fission at lower temperatures via weak interactions, thereby accelerating SSBR vulcanization rate and increasing cross-linking density.",
+      "summary_zh": "利用差示扫描量热法(DSC)研究了硫磺(S)、三嗪基石墨炔(TGDY)及其混合物(S-TGDY)的固化热行为。S在108–120 °C出现熔融吸热峰，在160–179 °C发生均裂生成硫自由基并转化为不溶硫。S-TGDY混合物在153.8 °C和170.6 °C呈现两个明显吸热焓，总和为4.118 J/g。结果表明TGDY不引发额外放热，但通过弱相互作用促进硫在较低温度下断裂，从而加速SSBR硫化速率并提高交联密度。"
+    },
+    "mechanical": {
+      "interpretations": [
+        {
+          "evidence_ids": [
+            "M03"
+          ],
+          "text_en": "Reduced tan δ at 60 °C indicates lower rolling resistance, serving as a proxy for actual tire rolling resistance.",
+          "text_zh": "60 °C下tan δ降低表明滚动阻力更低，该指标为轮胎实际滚动阻力的代理参数。"
+        },
+        {
+          "evidence_ids": [
+            "M12"
+          ],
+          "text_en": "The smallest loss factor for SSBR-40CB-1TGDY under any deformation indicates optimal filler dispersion, reducing hysteresis loss arising from filler network destruction and rebuilding.",
+          "text_zh": "SSBR-40CB-1TGDY在任意形变下损耗因子最小，表明填料分散最佳，减少了因填料网络破坏与重建产生的滞后损失。"
+        },
+        {
+          "evidence_ids": [
+            "M03"
+          ],
+          "text_en": "Enhanced cross-linking density and improved CB dispersion combined to exert significant impacts on the mechanical properties of CB-filled SSBR/TGDY nanocomposites.",
+          "text_zh": "交联密度增强与炭黑分散改善共同对CB填充SSBR/TGDY纳米复合材料的力学性能产生显著影响。"
+        }
+      ],
+      "limitations_en": [
+        "DMA-derived tan δ is only a proxy for rolling resistance; no direct tire test data is provided.",
+        "Several key mechanical values (e.g., 300% modulus, elongation at break, hardness, abrasion volume) reference figures/tables (Fig. 6b, Table S3, Fig. S8) but exact numbers are not stated in the text.",
+        "Data for unfilled SSBR and single-component modified samples only mention trends without detailed quantitative results."
+      ],
+      "limitations_zh": [
+        "DMA测得的tan δ仅为滚动阻力的代理指标，未提供直接轮胎测试数据。",
+        "多项关键力学数值（如300%定伸应力、断裂伸长率、硬度、磨耗体积）仅引用图表(Fig. 6b, Table S3, Fig. S8)，文本中未列出具体数字。",
+        "未填充SSBR及单组分改性样品的对比数据仅提及趋势，缺乏详细量化结果。"
+      ],
+      "methods": [
+        {
+          "condition_en": "-90 to 120 °C, heating rate 2 K/min, frequency 10 Hz, tension mode",
+          "condition_zh": "-90至120 °C，升温速率2 K/min，频率10 Hz，拉伸模式",
+          "evidence_ids": [
+            "M05"
+          ],
+          "name_en": "DMA temperature sweep",
+          "name_zh": "动态机械分析(DMA)温度扫描"
+        },
+        {
+          "condition_en": "Tension mode, recording storage modulus (E′) and loss factor variation with deformation",
+          "condition_zh": "拉伸模式，记录储能模量(E′)与损耗因子随形变的变化",
+          "evidence_ids": [
+            "M05"
+          ],
+          "name_en": "DMA strain sweep",
+          "name_zh": "动态机械分析(DMA)应变扫描"
+        },
+        {
+          "condition_en": "Determination of 300% modulus, elongation at break, tear strength, rebound resilience, hardness, and abrasion resistance",
+          "condition_zh": "测定300%定伸应力、断裂伸长率、撕裂强度、回弹弹性、硬度与磨耗阻力",
+          "evidence_ids": [
+            "M04",
+            "M06",
+            "M08",
+            "M11"
+          ],
+          "name_en": "Static mechanical properties testing",
+          "name_zh": "静态力学性能测试"
+        }
+      ],
+      "results": [
+        {
+          "comparison_en": "Decreased by 8.3% compared to SSBR-40CB, and by 16.5% compared to SSBR-40CB-1GO",
+          "comparison_zh": "较SSBR-40CB降低8.3%，较SSBR-40CB-1GO降低16.5%",
+          "evidence_ids": [
+            "M01",
+            "M03"
+          ],
+          "metric_en": "Relative change in tan δ at 60 °C",
+          "metric_zh": "60 °C下tan δ相对变化",
+          "sample": "SSBR-40CB-1TGDY",
+          "unit": "%",
+          "value": "decreased by 8.3%"
+        },
+        {
+          "comparison_en": "SSBR-40CB-1GO exhibited the highest E′ and most obvious Payne effect; SSBR-40CB-1TGDY showed significantly reduced E′ and weakened Payne effect",
+          "comparison_zh": "SSBR-40CB-1GO的E′最高且Payne效应最明显；SSBR-40CB-1TGDY的E′显著降低且Payne效应减弱",
+          "evidence_ids": [
+            "M02",
+            "M07",
+            "M10",
+            "M12"
+          ],
+          "metric_en": "Storage modulus (E′) and Payne effect (ΔE′) at low deformation (~1%)",
+          "metric_zh": "低形变(约1%)下储能模量(E′)与Payne效应(ΔE′)",
+          "sample": "SSBR-40CB-1GO / SSBR-40CB-1TGDY",
+          "unit": "-",
+          "value": "-"
+        },
+        {
+          "comparison_en": "Highest for SSBR-40CB-1TGDY, lowest for SSBR-40CB-1GO",
+          "comparison_zh": "SSBR-40CB-1TGDY最高，SSBR-40CB-1GO最低",
+          "evidence_ids": [
+            "M04",
+            "M08",
+            "M11"
+          ],
+          "metric_en": "300% modulus",
+          "metric_zh": "300%定伸应力",
+          "sample": "SSBR-40CB-1TGDY / SSBR-40CB-1GO",
+          "unit": "-",
+          "value": "-"
+        },
+        {
+          "comparison_en": "Highest for SSBR-40CB-1GO; significantly reduced after TGDY addition",
+          "comparison_zh": "SSBR-40CB-1GO最高；添加TGDY后断裂伸长率显著降低",
+          "evidence_ids": [
+            "M04",
+            "M08",
+            "M11"
+          ],
+          "metric_en": "Elongation at break",
+          "metric_zh": "断裂伸长率",
+          "sample": "SSBR-40CB-1GO / SSBR-40CB-1TGDY",
+          "unit": "-",
+          "value": "-"
+        },
+        {
+          "comparison_en": "Improved by 14% compared to systems without TGDY",
+          "comparison_zh": "相比未加TGDY体系提升14%",
+          "evidence_ids": [
+            "M06",
+            "M09"
+          ],
+          "metric_en": "Abrasion resistance improvement",
+          "metric_zh": "磨耗阻力改善幅度",
+          "sample": "SSBR-40CB-1TGDY",
+          "unit": "%",
+          "value": "14"
+        }
+      ],
+      "summary_en": "Mechanical properties of SSBR/CB/TGDY composites were evaluated via DMA temperature/strain sweeps, tensile testing, and abrasion testing. TGDY addition significantly reduced tan δ at ~60 °C (decreased by 8.3% vs SSBR-40CB and 16.5% vs SSBR-40CB-1GO), weakened the Payne effect, and increased 300% modulus and abrasion resistance (improved by 14%). These changes are attributed to enhanced cross-linking density and improved CB dispersion, which reduce hysteresis loss and optimize overall mechanical performance.",
+      "summary_zh": "通过DMA温度扫描与应变扫描、拉伸测试及磨耗测试评估了SSBR/CB/TGDY复合材料的力学性能。TGDY的加入显著降低了60°C下的tan δ（较SSBR-40CB和SSBR-40CB-1GO分别降低8.3%和16.5%），削弱了Payne效应，并提高了300%定伸应力与耐磨性（提升14%）。这些变化归因于TGDY促进交联密度增加及改善炭黑分散，从而降低滞后损失并优化综合力学表现。"
+    },
+    "nmr": {
+      "interpretations": [
+        {
+          "evidence_ids": [
+            "N05",
+            "N07"
+          ],
+          "text_en": "LFSNMR T2 relaxation results confirm that TGDY significantly increases the cross-linking density of SSBR composites through promoted cross-linking reactions, aligning with scorch and cure times measured by rheometry.",
+          "text_zh": "LFSNMR T2弛豫结果证实TGDY通过促进交联反应显著提高了SSBR复合材料的交联密度，其趋势与硫化仪测得的正硫化时间一致。"
+        },
+        {
+          "evidence_ids": [
+            "N02",
+            "N08"
+          ],
+          "text_en": "Mc calculation based on relaxation parameters avoids limitations of traditional solvent extraction methods, more directly reflecting the elastic constraint state of network chain segments.",
+          "text_zh": "基于弛豫参数的Mc计算避免了传统溶剂萃取法的局限，更直接反映网络链段的弹性约束状态。"
+        }
+      ],
+      "limitations_en": [
+        "NMR only provides relative trends for cross-linking density/Mc; specific numerical values or molecular weight distribution parameters are not listed in the text.",
+        "Measurements were conducted at a single elevated temperature (80 °C), which may not fully represent network relaxation behavior at room temperature or under dynamic service conditions.",
+        "The phantom model assumes ideal network structures; real systems containing entanglements, free chain ends, or filler-polymer interfacial effects may cause theoretical calculated values to deviate from true cross-linking states."
+      ],
+      "limitations_zh": [
+        "NMR仅提供交联密度/Mc的相对趋势，文本未给出具体数值或分子量分布参数。",
+        "测试仅在单一高温(80 °C)下进行，可能无法完全代表室温或动态服役条件下的网络松弛行为。",
+        "幻影模型假设理想网络结构，实际体系中存在的缠结、自由端链或填料-聚合物界面作用可能导致理论计算值偏离真实交联状态。"
+      ],
+      "methods": [
+        {
+          "condition_en": "XLDS-15 spectrometer, measurement temperature 80 ± 0.1 °C, acquiring magnetization attenuation curves",
+          "condition_zh": "XLDS-15谱仪，测试温度80 ± 0.1 °C，采集磁化衰减曲线",
+          "evidence_ids": [
+            "N02",
+            "N03",
+            "N04"
+          ],
+          "name_en": "LFSNMR transverse relaxation (T2) measurement",
+          "name_zh": "低场固态核磁共振(LFSNMR)横向弛豫(T2)测试"
+        },
+        {
+          "condition_en": "Combined with NMR data, Eq.(2) used to fit T2 and residual dipole magnetic moment (qMrl) to calculate relative molecular weight Mc between cross-linking points",
+          "condition_zh": "结合NMR数据，依据Eq.(2)拟合T2与残余偶极磁矩(qMrl)，计算交联点间相对分子量Mc",
+          "evidence_ids": [
+            "N03",
+            "N04",
+            "N08",
+            "N09",
+            "N10"
+          ],
+          "name_en": "Equilibrium swelling experiment and phantom model fitting",
+          "name_zh": "平衡溶胀实验与幻影模型拟合"
+        }
+      ],
+      "results": [
+        {
+          "comparison_en": "TGDY-filled system has the highest cross-linking density, GO-filled system the lowest; SSBR-1TGDY exceeds SSBR-1GO and unfilled SSBR",
+          "comparison_zh": "TGDY填充体系交联密度最高，GO填充体系最低；SSBR-1TGDY高于SSBR-1GO与未填充SSBR",
+          "evidence_ids": [
+            "N05",
+            "N07"
+          ],
+          "metric_en": "Relative ranking of cross-linking density (inverse of Mc)",
+          "metric_zh": "交联密度相对排序(Mc反向指标)",
+          "sample": "TGDY filled / GO filled / Unfilled SSBR",
+          "unit": "-",
+          "value": "-"
+        }
+      ],
+      "summary_en": "Low field solid state NMR (LFSNMR) transverse magnetization relaxation (T2) combined with equilibrium swelling experiments was used to determine the cross-linking density of SSBR composites. Measurements were conducted at 80 ± 0.1 °C, using a phantom model to fit magnetization attenuation curves for T2 and residual dipole moment determination, subsequently calculating the relative molecular weight Mc between cross-linking points. Results show the TGDY-filled system has the highest cross-linking density, while the GO-filled system has the lowest, confirming that TGDY effectively increases SSBR cross-linking density, consistent with rheometer cure curve results.",
+      "summary_zh": "采用低场固态核磁共振(LFSNMR)横向磁化弛豫(T2)技术结合平衡溶胀实验测定SSBR复合材料的交联密度。测试在80 ± 0.1 °C下进行，基于幻影模型拟合磁化衰减曲线以获取T2与残余偶极矩，进而计算交联点间相对分子量Mc。结果显示TGDY填充体系的交联密度最高，GO填充体系最低，证实TGDY能有效提升SSBR交联密度，与硫化仪曲线结果一致。"
+    },
+    "tem": {
+      "interpretations": [
+        {
+          "evidence_ids": [
+            "T02",
+            "T03",
+            "T05"
+          ],
+          "text_en": "Direct visual evidence from TEM supports that TGDY significantly enhances CB dispersion within the SSBR matrix, reducing filler network defects, which aligns with the mechanisms of weakened Payne effect and reduced hysteresis loss observed in DMA.",
+          "text_zh": "TEM直接视觉证据支持TGDY能显著提升SSBR基体中炭黑的分散效果，减少填料网络缺陷，这与DMA中观测到的Payne效应减弱及滞后损失降低机制一致。"
+        },
+        {
+          "evidence_ids": [
+            "T06",
+            "T07"
+          ],
+          "text_en": "The planar layered morphology of TGDY facilitates its intercalation and interfacial interaction within the rubber matrix, thereby exerting synergistic dispersion and cross-linking promotion effects.",
+          "text_zh": "TGDY的平面层状形貌有利于其在橡胶基体中的插层与界面相互作用，从而发挥协同分散与交联促进作用。"
+        }
+      ],
+      "limitations_en": [
+        "TEM provides qualitative or semi-quantitative morphological observations without precise particle size distribution statistics or quantitative metrics like agglomerate area fraction.",
+        "Sample preparation requires cryo-ultramicrotomy, which may introduce artifacts such as micro-cracks or compression deformation.",
+        "Observed sizes are two-dimensional projections within ultrathin sections, differing from nominal filler particle sizes or three-dimensional bulk dispersion states."
+      ],
+      "limitations_zh": [
+        "TEM提供的是定性或半定量形貌观察，未给出精确的粒径分布统计或团聚体面积分数等量化指标。",
+        "样品需经液氮冷冻超薄切片，制样过程可能引入微裂纹或压缩变形等假象。",
+        "所观察尺寸为超薄切片内的二维投影尺寸，不同于名义填料粒径或三维本体分散状态。"
+      ],
+      "methods": [
+        {
+          "condition_en": "JEM 2100 (JEOL, Japan), acceleration voltage 200 kV, ultrathin sections prepared by ultra-microtome (LEICA EM FC7) at liquid nitrogen temperature",
+          "condition_zh": "JEM 2100 (JEOL, Japan)，加速电压200 kV，液氮温度下超微切片机(LEICA EM FC7)制备超薄切片",
+          "evidence_ids": [
+            "T01"
+          ],
+          "name_en": "TEM morphological observation",
+          "name_zh": "透射电子显微镜(TEM)形貌观察"
+        }
+      ],
+      "results": [
+        {
+          "comparison_en": "SSBR-40CB-1TGDY shows more uniform CB dispersion and fewer agglomerates; SSBR-40CB-1GO exhibits poorer dispersion; TGDY powder displays a planar structure",
+          "comparison_zh": "SSBR-40CB-1TGDY显示更均匀的炭黑分散与更少的团聚体；SSBR-40CB-1GO分散较差；TGDY粉末呈平面结构",
+          "evidence_ids": [
+            "T02",
+            "T03",
+            "T05",
+            "T06",
+            "T07"
+          ],
+          "metric_en": "Qualitative observation of CB dispersion morphology",
+          "metric_zh": "炭黑分散形态定性观察",
+          "sample": "SSBR-40CB / SSBR-40CB-1GO / SSBR-40CB-1TGDY",
+          "unit": "-",
+          "value": "-"
+        }
+      ],
+      "summary_en": "Transmission electron microscopy (TEM) was used to observe the dispersion morphology of carbon black in the cross-sections of SSBR-40CB, SSBR-40CB-1GO, and SSBR-40CB-1TGDY composites. Samples were prepared via cryo-ultramicrotomy and imaged at 200 kV acceleration voltage. TEM images visually demonstrate that TGDY introduction improves the uniform dispersion of carbon black within the SSBR matrix, reducing filler agglomeration, which corroborates the weakened Payne effect observed in DMA strain sweeps. TEM was also employed to verify the planar layered structure of TGDY powder.",
+      "summary_zh": "利用透射电子显微镜(TEM)观察了SSBR-40CB、SSBR-40CB-1GO与SSBR-40CB-1TGDY复合材料截面中炭黑的分散形态。样品经液氮冷冻超薄切片制备，在200 kV加速电压下成像。TEM图像直观显示TGDY的引入改善了炭黑在SSBR基体中的分散均匀性，减少了填料团聚，与DMA应变扫描中Payne效应的减弱相互印证。同时TEM也用于验证TGDY粉末的平面层状结构。"
+    }
+  },
+  "received_at": "2026-07-28T07:27:12.828088+00:00",
+  "request_signature": "4a668a8318a91ba6f5e4adfa5d322cc98e2b1d241ed99d0f73e337974acc7a70",
+  "schema_version": 1
+}

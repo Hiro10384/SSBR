@@ -1,0 +1,230 @@
+{
+  "input_signature": "446a1566da2c3e35befbc7f2f3c898d4502fa7ce8a828b709dc0e53eaff2bd3a",
+  "model": "qwen3.7-flash-2026-07-15",
+  "payload": {
+    "mechanical": {
+      "interpretations": [
+        {
+          "evidence_ids": [
+            "M02",
+            "M05"
+          ],
+          "text_en": "The Payne effect originates from the breakage and recovery of weak physical bonds within the filler network; a stronger filler network leads to a more pronounced Payne effect.",
+          "text_zh": "Paynes效应源于填料网络中弱物理键的断裂与恢复，填料网络强度越高，Paynes效应越显著。"
+        },
+        {
+          "evidence_ids": [
+            "M09",
+            "M11"
+          ],
+          "text_en": "tan δ serves as a proxy for energy loss and compression heat buildup; lower values indicate reduced internal friction.",
+          "text_zh": "tan δ作为能量损耗和压缩生热的代理指标，其值降低表明内摩擦减少。"
+        },
+        {
+          "evidence_ids": [
+            "M11"
+          ],
+          "text_en": "The N-series nanocomposites exhibit a weaker filler network and fewer intact bonds compared to the C-series, thereby reducing energy loss and compression heat buildup.",
+          "text_zh": "N系列纳米复合材料相比C系列具有更弱的填料网络和更少的完整键，从而降低了能量损耗和压缩生热。"
+        }
+      ],
+      "limitations_en": [],
+      "limitations_zh": [],
+      "methods": [
+        {
+          "condition_en": "60°C, 1 Hz, strain range 0.28–100%",
+          "condition_zh": "60°C, 1 Hz, 应变范围0.28–100%",
+          "evidence_ids": [
+            "M04"
+          ],
+          "name_en": "Strain-sweep experiment",
+          "name_zh": "应变扫描实验"
+        },
+        {
+          "condition_en": "toluene extraction for 3 days, acetone extraction for 1 day, dried at room temperature to constant mass",
+          "condition_zh": "甲苯萃取3天，丙酮萃取1天，室温干燥至恒重",
+          "evidence_ids": [
+            "M06"
+          ],
+          "name_en": "Bound rubber content determination",
+          "name_zh": "结合胶含量测定"
+        }
+      ],
+      "results": [
+        {
+          "comparison_en": "Decreases with increasing strain",
+          "comparison_zh": "随应变增加而降低",
+          "evidence_ids": [
+            "M05"
+          ],
+          "metric_en": "Storage modulus (G') variation with strain",
+          "metric_zh": "储能模量(G')随应变变化",
+          "sample": "-",
+          "unit": "-",
+          "value": "-"
+        },
+        {
+          "comparison_en": "Increases with increasing strain",
+          "comparison_zh": "随应变增加而升高",
+          "evidence_ids": [
+            "M01"
+          ],
+          "metric_en": "tan δ change at low strain (<10%)",
+          "metric_zh": "tan δ在低应变(<10%)下的变化",
+          "sample": "-",
+          "unit": "-",
+          "value": "-"
+        },
+        {
+          "comparison_en": "Increases with increasing CB content",
+          "comparison_zh": "随CB含量增加而升高",
+          "evidence_ids": [
+            "M08"
+          ],
+          "metric_en": "tan δ variation with carbon black (CB) content (strain <20%)",
+          "metric_zh": "tan δ随炭黑(CB)含量变化(应变<20%)",
+          "sample": "-",
+          "unit": "-",
+          "value": "-"
+        },
+        {
+          "comparison_en": "Tends to remain constant",
+          "comparison_zh": "趋于恒定",
+          "evidence_ids": [
+            "M12"
+          ],
+          "metric_en": "tan δ behavior of silica-only vulcanizates at high strain (>30%)",
+          "metric_zh": "纯二氧化硅硫化胶tan δ在高应变(>30%)下的行为",
+          "sample": "-",
+          "unit": "-",
+          "value": "-"
+        },
+        {
+          "comparison_en": "Varies among different samples",
+          "comparison_zh": "不同样品间存在差异",
+          "evidence_ids": [
+            "M03"
+          ],
+          "metric_en": "Bound rubber content",
+          "metric_zh": "结合胶含量",
+          "sample": "-",
+          "unit": "%",
+          "value": "29.83–38.58"
+        }
+      ],
+      "summary_en": "Dynamic mechanical properties of SSBR and its cocoagulated composites were evaluated via RPA strain sweeps and bound rubber extraction. Results indicate that storage modulus decreases with increasing strain (Payne effect), while tan δ rises with strain and carbon black content at low strains and stabilizes for silica-only systems at high strains. Higher bound rubber content correlates with stronger filler-polymer interactions, and the cocoagulation process effectively weakens the filler network, reducing internal friction and energy dissipation.",
+      "summary_zh": "通过RPA应变扫描和结合胶萃取法评估了SSBR及其共凝聚复合材料的动态力学性能。结果表明，储能模量随应变增加而下降（Paynes效应），tan δ在低应变区随应变和炭黑含量增加而上升，在高应变区对纯二氧化硅填充体系趋于恒定。较高的结合胶含量与较强的填料-聚合物相互作用相关，共凝聚工艺有效削弱了填料网络并降低了内摩擦与能量损耗。"
+    },
+    "nmr": {
+      "interpretations": [
+        {
+          "evidence_ids": [
+            "N01",
+            "N03"
+          ],
+          "text_en": "The 1H-NMR spectrum confirms the random copolymer structure of SSBR, allowing calculation of styrene and vinyl contents via characteristic peaks.",
+          "text_zh": "1H-NMR谱图证实了SSBR为无规共聚结构，可通过特征峰计算苯乙烯和乙烯基含量。"
+        }
+      ],
+      "limitations_en": [],
+      "limitations_zh": [],
+      "methods": [
+        {
+          "condition_en": "Bruker AV600, 600 MHz, room temperature (25°C), CDCl3 solvent, TMS internal standard",
+          "condition_zh": "Bruker AV600, 600 MHz, 室温(25°C), CDCl3溶剂, TMS内标",
+          "evidence_ids": [
+            "N02",
+            "N08"
+          ],
+          "name_en": "1H-NMR measurement",
+          "name_zh": "1H-NMR测试"
+        }
+      ],
+      "results": [
+        {
+          "comparison_en": "No signal peak in the chemical shift of 6.20–6.85 ppm",
+          "comparison_zh": "无6.20–6.85 ppm信号峰",
+          "evidence_ids": [
+            "N01"
+          ],
+          "metric_en": "Styrene unit distribution characteristic",
+          "metric_zh": "苯乙烯单元分布特征",
+          "sample": "-",
+          "unit": "-",
+          "value": "-"
+        },
+        {
+          "comparison_en": "Styrene units are randomly distributed rather than block copolymerized",
+          "comparison_zh": "苯乙烯单元随机分布而非嵌段共聚",
+          "evidence_ids": [
+            "N01"
+          ],
+          "metric_en": "Copolymer sequence type",
+          "metric_zh": "共聚序列类型",
+          "sample": "-",
+          "unit": "-",
+          "value": "-"
+        }
+      ],
+      "summary_en": "Star-shaped solution-polymerized SSBR was structurally characterized using 1H-NMR. Spectral analysis confirmed that styrene units are randomly distributed rather than forming block structures, with no signal peaks observed in the specified chemical shift region, indicating a random copolymer sequence.",
+      "summary_zh": "采用1H-NMR对星形溶液聚合SSBR进行结构表征。谱图分析证实苯乙烯单元呈无规分布而非嵌段结构，未观察到特定化学位移区的信号峰，表明共聚序列符合无规特征。"
+    },
+    "tem": {
+      "interpretations": [
+        {
+          "evidence_ids": [
+            "T02",
+            "T03"
+          ],
+          "text_en": "TEM images show that the cocoagulation method effectively improved silica dispersion in the rubber matrix, reducing filler aggregation.",
+          "text_zh": "TEM图像显示共凝聚法有效改善了二氧化硅在橡胶基体中的分散性，减少了填料团聚。"
+        }
+      ],
+      "limitations_en": [],
+      "limitations_zh": [],
+      "methods": [
+        {
+          "condition_en": "Hitachi H-800, acceleration voltage 200 kV, magnification 5×10^4, ultrathin sections 70–90 nm thick prepared under liquid nitrogen cooling, placed on carbon-coated copper grid",
+          "condition_zh": "Hitachi H-800, 加速电压200 kV, 放大倍数5×10^4, 液氮冷却下超薄切片厚度70–90 nm, 碳膜铜网承载",
+          "evidence_ids": [
+            "T01"
+          ],
+          "name_en": "Transmission electron microscopy observation",
+          "name_zh": "透射电子显微镜观察"
+        }
+      ],
+      "results": [
+        {
+          "comparison_en": "Uniformly dispersed with no obvious aggregation",
+          "comparison_zh": "均匀分散，无明显团聚",
+          "evidence_ids": [
+            "T02"
+          ],
+          "metric_en": "Silica particle dispersion state and observed size",
+          "metric_zh": "二氧化硅颗粒分散状态及观测尺寸",
+          "sample": "N-SSBR/SiO2/CB",
+          "unit": "nm",
+          "value": "30–100"
+        },
+        {
+          "comparison_en": "N-series has fewer filler network structures, consistent with good dispersion observed in TEM images",
+          "comparison_zh": "N系列填料网络结构较少，与TEM观察到的良好分散一致",
+          "evidence_ids": [
+            "T04",
+            "T05"
+          ],
+          "metric_en": "Filler network structure and dispersion correlation",
+          "metric_zh": "填料网络结构与分散性关联",
+          "sample": "N系列 vs C系列",
+          "unit": "-",
+          "value": "-"
+        }
+      ],
+      "summary_en": "Transmission electron microscopy was used to observe the microstructure of cocoagulated SSBR and silica/carbon black-filled composites. Results show uniformly dispersed silica particles in the matrix with an observed size range of 30–100 nm and no obvious aggregation, confirming that the cocoagulation technique effectively improves filler dispersion.",
+      "summary_zh": "利用透射电镜观察了共凝聚SSBR及二氧化硅/炭黑填充复合材料的微观形貌。结果显示二氧化硅颗粒在基体中均匀分散，观测粒径范围为30–100 nm，无明显团聚现象，证实共凝聚技术有效改善了填料分散性。"
+    }
+  },
+  "received_at": "2026-07-28T05:55:17.268095+00:00",
+  "request_signature": "b8a965dd3934e6ab56dc0014dc5ed700863c99900628883d36b5ed599363db6c",
+  "schema_version": 1
+}

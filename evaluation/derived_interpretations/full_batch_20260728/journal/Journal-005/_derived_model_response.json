@@ -1,0 +1,266 @@
+{
+  "input_signature": "a27087539661d7727a450acc92357a2c26c25bd2c9efe7ca6065703f37935ec7",
+  "model": "qwen3.7-flash-2026-07-15",
+  "payload": {
+    "mechanical": {
+      "interpretations": [
+        {
+          "evidence_ids": [
+            "M05",
+            "M10"
+          ],
+          "text_en": "Based on the entanglement-bound rubber model (EBRM), silica affects rubber properties through a transition zone controlled by entangled bulk rubber with bound rubber; a strong transition zone increases Gc due to strong filler–rubber interaction.",
+          "text_zh": "基于缠结-结合橡胶模型(EBRM)，二氧化硅通过受缠结主体橡胶与结合橡胶控制的过渡区影响橡胶性能；强过渡区因强填料-橡胶相互作用导致Gc增加。"
+        },
+        {
+          "evidence_ids": [
+            "M11"
+          ],
+          "text_en": "Less bound rubber in M-Silica-filled SSBR induces a more entangled structure in bulk rubber; although interface interaction may be weaker than in pristine silica compounds, more bulk entanglements compensate for reduced bound rubber.",
+          "text_zh": "M-Silica中结合橡胶含量较少，诱导主体橡胶形成更缠结的结构；虽然界面相互作用可能弱于原始二氧化硅，但更多的主体橡胶缠结补偿了结合橡胶的减少。"
+        },
+        {
+          "evidence_ids": [
+            "M12"
+          ],
+          "text_en": "SCA molecules grafted on silica surface enhanced mobility of adsorbed rubber chains, decreased crosslink reaction barrier, improved dispersity and mechanical properties, and lowered internal friction in certain temperature ranges.",
+          "text_zh": "表面接枝的SCA分子提高了吸附在填料表面的橡胶链的迁移率，降低了交联反应势垒，从而改善了分散性、力学性能并降低了特定温区的内摩擦。"
+        },
+        {
+          "evidence_ids": [
+            "M07",
+            "M08"
+          ],
+          "text_en": "At low temperatures, segmental motion is frozen and filler–filler interaction mainly contributes to storage modulus; at ambient and higher temperatures, Payne effect weakens and rubber–filler interaction/network dominate.",
+          "text_zh": "低温下链段运动冻结，填料-填料相互作用主导储能模量；升至室温及以上时Payne效应减弱，填料-橡胶相互作用和橡胶网络成为主导。"
+        }
+      ],
+      "limitations_en": [
+        "Strain in DMA with temperature is less than 10%, placing dynamic behavior in the linear regime and failing to fully characterize nonlinear viscoelasticity under high strain.",
+        "Payne effect was measured only at room temperature, lacking nonlinear rheological data across different temperatures.",
+        "Bound rubber content is described qualitatively without explicit quantitative values in the evidence.",
+        "The amplitude unit 'lm' appears to be a typographical error, affecting precise strain/amplitude reporting."
+      ],
+      "limitations_zh": [
+        "DMA温度扫描应变小于10%，动态行为属于线性范围，未能充分表征高应变下的非线性粘弹性。",
+        "Payne效应仅在室温下测量，缺乏不同温度下的非线性流变数据。",
+        "结合橡胶含量仅定性描述，证据中未提供具体定量数值。",
+        "动态振幅单位“lm”疑似笔误，影响应变/振幅精确报告。"
+      ],
+      "methods": [
+        {
+          "condition_en": "Room temperature, tensile rate 500 mm min-1, GB/T1040-92 standard, initial length 25 mm, thickness 2 mm",
+          "condition_zh": "室温，拉伸速率 500 mm min-1，GB/T1040-92标准，初始长度 25 mm，厚度 2 mm",
+          "evidence_ids": [
+            "M01"
+          ],
+          "name_en": "Tensile testing",
+          "name_zh": "拉伸测试"
+        },
+        {
+          "condition_en": "Tension clamp, -100 to 100 C, heating rate 3 K/min, frequency 2 Hz",
+          "condition_zh": "张力夹具，-100 至 100 C，升温速率 3 K/min，频率 2 Hz",
+          "evidence_ids": [
+            "M03"
+          ],
+          "name_en": "Dynamic mechanical analysis (temperature sweep)",
+          "name_zh": "动态力学分析（温度扫描）"
+        },
+        {
+          "condition_en": "Room temperature, dynamic amplitude range 0–5000 lm",
+          "condition_zh": "室温，动态振幅范围 0–5000 lm",
+          "evidence_ids": [
+            "M03"
+          ],
+          "name_en": "Payne effect measurement",
+          "name_zh": "Payne效应测量"
+        }
+      ],
+      "results": [
+        {
+          "comparison_en": "Baseline",
+          "comparison_zh": "基准值",
+          "evidence_ids": [
+            "M02",
+            "M04"
+          ],
+          "metric_en": "Stress at break (pristine SSBR)",
+          "metric_zh": "断裂应力 (原始SSBR)",
+          "sample": "pristine SSBR",
+          "unit": "MPa",
+          "value": "1.13"
+        },
+        {
+          "comparison_en": "Increased by 13.4 times from pristine SSBR",
+          "comparison_zh": "较原始SSBR增加13.4倍",
+          "evidence_ids": [
+            "M02",
+            "M04"
+          ],
+          "metric_en": "Stress at break (SSBR/Silica 50 wt %)",
+          "metric_zh": "断裂应力 (SSBR/50 wt% Silica)",
+          "sample": "SSBR/Silica",
+          "unit": "MPa",
+          "value": "16.3"
+        },
+        {
+          "comparison_en": "Further improvement over SSBR/Silica",
+          "comparison_zh": "较SSBR/Silica进一步提升",
+          "evidence_ids": [
+            "M02",
+            "M04"
+          ],
+          "metric_en": "Stress at break (SSBR/M-Silica)",
+          "metric_zh": "断裂应力 (SSBR/M-Silica)",
+          "sample": "SSBR/M-Silica",
+          "unit": "MPa",
+          "value": "21.3"
+        },
+        {
+          "comparison_en": "Larger, indicating more powerful filler–filler interactions and poor filler–rubber interactions",
+          "comparison_zh": "较大，表明填料-填料相互作用强且填料-橡胶相互作用较差",
+          "evidence_ids": [
+            "M06"
+          ],
+          "metric_en": "Magnitude of Payne effect",
+          "metric_zh": "Payne效应幅度",
+          "sample": "SSBR/unmodified silica",
+          "unit": "-",
+          "value": "-"
+        },
+        {
+          "comparison_en": "Decreased, as SCA graft minimized silica–silica interaction",
+          "comparison_zh": "降低，SCA接枝最小化了二氧化硅-二氧化硅相互作用",
+          "evidence_ids": [
+            "M06"
+          ],
+          "metric_en": "Magnitude of Payne effect (M-Silica)",
+          "metric_zh": "Payne效应幅度 (改性后)",
+          "sample": "SSBR/M-Silica",
+          "unit": "-",
+          "value": "-"
+        },
+        {
+          "comparison_en": "Largest but drops fastest compared with others",
+          "comparison_zh": "最大，但下降最快",
+          "evidence_ids": [
+            "M09"
+          ],
+          "metric_en": "Storage modulus (below Tg)",
+          "metric_zh": "储能模量 (低温区)",
+          "sample": "SSBR/unmodified silica",
+          "unit": "-",
+          "value": "-"
+        },
+        {
+          "comparison_en": "Higher than SSBR/silica and SSBR/silica/SCA",
+          "comparison_zh": "高于SSBR/silica和SSBR/silica/SCA",
+          "evidence_ids": [
+            "M08"
+          ],
+          "metric_en": "Storage modulus (ambient and above)",
+          "metric_zh": "储能模量 (高温区)",
+          "sample": "SSBR/M-Silica",
+          "unit": "-",
+          "value": "-"
+        },
+        {
+          "comparison_en": "Lower in a certain temperature range compared to pristine silica-filled SSBR",
+          "comparison_zh": "在特定温度范围内低于未改性二氧化硅填充体系",
+          "evidence_ids": [
+            "M12"
+          ],
+          "metric_en": "Internal friction",
+          "metric_zh": "内摩擦",
+          "sample": "SSBR/M-Silica",
+          "unit": "-",
+          "value": "-"
+        }
+      ],
+      "summary_en": "Tensile testing and dynamic mechanical analysis evaluated the mechanical and viscoelastic behaviors of SSBR filled with unmodified silica, directly added SCA, and chemically grafted M-Silica. The M-Silica system exhibited higher tensile strength (21.3 MPa), reduced Payne effect magnitude at room temperature, and lower internal friction in certain temperature ranges. Based on the entanglement-bound rubber model (EBRM), free rotation of interfacial covalent bonds and additional bulk entanglements compensated for reduced bound rubber content, while SCA grafting enhanced adsorbed chain mobility and lowered crosslinking barriers. Filler networks dominated modulus at low temperatures, whereas rubber-filler interactions prevailed at ambient and higher temperatures.",
+      "summary_zh": "通过拉伸测试与动态力学分析评估了未改性二氧化硅、直接添加SCA及化学接枝M-Silica填充SSBR的力学与粘弹性行为。M-Silica体系在室温下表现出更高的断裂应力（21.3 MPa）、更低的Payne效应幅度及特定温区内的更低内摩擦。基于缠结-结合橡胶模型(EBRM)，界面共价键的自由旋转与主体橡胶的额外缠结补偿了结合橡胶含量的降低，而SCA接枝提升了吸附链迁移率并降低了交联势垒。低温下填料网络主导模量，高温下橡胶-填料相互作用占优。"
+    },
+    "tem": {
+      "interpretations": [
+        {
+          "evidence_ids": [
+            "T02"
+          ],
+          "text_en": "Large silica particles embedding in the unmodified silica-filled SSBR results in poor filler–rubber interactions.",
+          "text_zh": "未改性二氧化硅中大颗粒的嵌入导致填料-橡胶相互作用较差。"
+        },
+        {
+          "evidence_ids": [
+            "T02"
+          ],
+          "text_en": "Adding directly SCA in the filled SSBR improves the dispersion of the filler to some extent.",
+          "text_zh": "直接添加SCA可在一定程度上改善填料的分散性。"
+        }
+      ],
+      "limitations_en": [
+        "Only qualitative morphological observations are provided; no quantitative particle size distribution or filler spacing metrics are extracted from the TEM images.",
+        "Samples were cryogenically sectioned at -100 C, which may introduce artifacts affecting the representation of the true room-temperature dispersion state.",
+        "Limited to visual inspection of Figure 2; no statistical image analysis or scale bar measurements are reported in the evidence."
+      ],
+      "limitations_zh": [
+        "仅提供定性形貌观察，未从TEM图像中提取定量粒径分布或填料间距数据。",
+        "样品在-100 C下冷冻切片，可能引入低温伪影，影响真实室温分散状态的反映。",
+        "仅限对图2的视觉检查，证据中未报告统计图像分析或标尺测量结果。"
+      ],
+      "methods": [
+        {
+          "condition_en": "Ultrathin sections prepared at -100 C using Leica Ultracut-R ultramicrotome, placed on copper grids, observed with JEOL JEM 2010 TEM at 200 kV accelerating voltage",
+          "condition_zh": "使用Leica Ultracut-R超微切片机在-100 C制备超薄切片，置于铜网，JEOL JEM 2010 TEM，加速电压 200 kV",
+          "evidence_ids": [
+            "T01"
+          ],
+          "name_en": "Transmission electron microscopy observation",
+          "name_zh": "透射电子显微镜观察"
+        }
+      ],
+      "results": [
+        {
+          "comparison_en": "Large silica particles embed in the SSBR matrix",
+          "comparison_zh": "大颗粒二氧化硅嵌入基体中",
+          "evidence_ids": [
+            "T02"
+          ],
+          "metric_en": "Dispersion state of unmodified silica",
+          "metric_zh": "未改性二氧化硅分散状态",
+          "sample": "SSBR/unmodified silica",
+          "unit": "-",
+          "value": "-"
+        },
+        {
+          "comparison_en": "Dispersion of the filler is improved to some extent",
+          "comparison_zh": "填料分散性有所改善",
+          "evidence_ids": [
+            "T02"
+          ],
+          "metric_en": "Dispersion state after direct SCA addition",
+          "metric_zh": "直接添加SCA后的分散状态",
+          "sample": "SSBR/silica/SCA",
+          "unit": "-",
+          "value": "-"
+        },
+        {
+          "comparison_en": "Figure 2 demonstrates TEM photos of (a) SSBR/silica and (b) SSBR/silica/TESPT",
+          "comparison_zh": "图2展示了(a) SSBR/silica和(b) SSBR/silica/TESPT的TEM照片",
+          "evidence_ids": [
+            "T03"
+          ],
+          "metric_en": "Nanocomposite morphology figure caption",
+          "metric_zh": "纳米复合材料形貌图注",
+          "sample": "SSBR/silica, SSBR/silica/TESPT",
+          "unit": "-",
+          "value": "-"
+        }
+      ],
+      "summary_en": "Transmission electron microscopy observations revealed the dispersion morphologies of unmodified silica, directly added SCA, and TESPT-modified silica within the SSBR matrix. Large particle embedding was visible in the unmodified system, resulting in poor filler–rubber interactions; direct addition of SCA improved dispersion to some extent. Figure captions clarified the comparative structures across systems.",
+      "summary_zh": "透射电子显微镜观察揭示了未改性二氧化硅、直接添加SCA及TESPT改性二氧化硅在SSBR基体中的分散形貌。未改性体系中可见大颗粒嵌入，导致填料-橡胶相互作用较差；直接添加SCA可在一定程度上改善分散状态。图像标注明确了各体系的对比结构。"
+    }
+  },
+  "received_at": "2026-07-28T05:04:28.619274+00:00",
+  "request_signature": "29cb0eed9fab5079f75d86a769e0de82b027857f4538a09c5c0a192c3058d24d",
+  "schema_version": 1
+}

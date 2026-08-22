@@ -1,0 +1,167 @@
+{
+  "input_signature": "ab29e496a68e64ab222f14e57558758066781ae926404a3fbe058a0c0aefabd1",
+  "model": "qwen3.7-flash-2026-07-15",
+  "payload": {
+    "mechanical": {
+      "interpretations": [
+        {
+          "evidence_ids": [
+            "M02"
+          ],
+          "text_en": "The patent states that SSBR with siloxane branched chains contains groups reactive with silica and has high functional group content, enhancing filler-rubber interaction and thereby improving dynamic mechanical properties.",
+          "text_zh": "专利指出含硅氧烷支化链的SSBR因含有与白炭黑反应的基团且官能团含量高，增强了填料-橡胶相互作用，从而改善动态力学性能。"
+        }
+      ],
+      "limitations_en": [
+        "Evidence contains only qualitative descriptions and test principle explanations without specific numerical results; does not distinguish data differences between examples and comparative examples."
+      ],
+      "limitations_zh": [
+        "证据仅包含定性描述与测试原理说明，未提供具体数值结果；未区分实施例与对比例的具体数据差异。"
+      ],
+      "methods": [
+        {
+          "condition_en": "Measured using indoor abrasion tester LAT100",
+          "condition_zh": "室内磨耗试验机LAT100测定",
+          "evidence_ids": [
+            "M01"
+          ],
+          "name_en": "Akron abrasion test",
+          "name_zh": "阿克隆磨耗测试"
+        },
+        {
+          "condition_en": "Measured at 0°C and 60°C to characterize wet grip and rolling resistance respectively",
+          "condition_zh": "0℃及60℃下测定，分别表征抗湿滑性与滚动阻力",
+          "evidence_ids": [
+            "M01"
+          ],
+          "name_en": "Dynamic mechanical property testing (tanδ)",
+          "name_zh": "动态力学性能测试（tanδ）"
+        }
+      ],
+      "results": [
+        {
+          "comparison_en": "Lower value indicates better abrasion resistance",
+          "comparison_zh": "值越小耐磨性越好",
+          "evidence_ids": [
+            "M01"
+          ],
+          "metric_en": "Akron abrasion amount",
+          "metric_zh": "阿克隆磨耗量",
+          "sample": "-",
+          "unit": "-",
+          "value": "-"
+        },
+        {
+          "comparison_en": "Higher value indicates better wet grip performance",
+          "comparison_zh": "值越大抗湿滑性越好",
+          "evidence_ids": [
+            "M01"
+          ],
+          "metric_en": "tanδ(0°C)",
+          "metric_zh": "tanδ(0℃)",
+          "sample": "-",
+          "unit": "-",
+          "value": "-"
+        },
+        {
+          "comparison_en": "Lower value indicates lower rolling resistance",
+          "comparison_zh": "值越小滚动阻力越小",
+          "evidence_ids": [
+            "M01"
+          ],
+          "metric_en": "tanδ(60°C)",
+          "metric_zh": "tanδ(60℃)",
+          "sample": "-",
+          "unit": "-",
+          "value": "-"
+        },
+        {
+          "comparison_en": "Significantly reduced",
+          "comparison_zh": "明显降低",
+          "evidence_ids": [
+            "M02"
+          ],
+          "metric_en": "Payne effect",
+          "metric_zh": "Payne效应",
+          "sample": "硅氧烷支化SSBR复合材料",
+          "unit": "-",
+          "value": "-"
+        },
+        {
+          "comparison_en": "Significantly improved",
+          "comparison_zh": "明显提高",
+          "evidence_ids": [
+            "M02"
+          ],
+          "metric_en": "Strength and abrasion resistance",
+          "metric_zh": "强度与耐磨性",
+          "sample": "硅氧烷支化SSBR复合材料",
+          "unit": "-",
+          "value": "-"
+        }
+      ],
+      "summary_en": "The patent describes the formulation and dynamic mechanical testing of functionalized solution-polymerized styrene-butadiene rubber/silica composites. Akron abrasion testing evaluates wear resistance, while tanδ at 0°C and 60°C characterizes wet grip and rolling resistance respectively. Results indicate that siloxane-branched SSBR, with high functional group content and strong reactivity with silica, significantly reduces the Payne effect, enhances strength and abrasion resistance, improves wet grip, and lowers rolling resistance.",
+      "summary_zh": "专利描述了官能化溶聚丁苯橡胶/白炭黑复合材料的配方与动态力学测试方法。通过阿克隆磨耗仪评估耐磨性，利用tanδ在0℃和60℃的数值分别表征抗湿滑性与滚动阻力。结果表明，含硅氧烷支化链的SSBR因官能团含量高且与白炭黑反应性强，显著降低Payne效应，提升强度、耐磨性及抗湿滑性能，同时降低滚动阻力。"
+    },
+    "nmr": {
+      "interpretations": [
+        {
+          "evidence_ids": [
+            "N01",
+            "N02"
+          ],
+          "text_en": "The patent confirms the presence of siloxane functional groups via the NMR absorption peak at 3.5 ppm, using it as the basis for quantitative analysis.",
+          "text_zh": "专利通过3.5 ppm处的核磁吸收峰确认硅氧烷官能团的存在，并以此作为定量分析的基础。"
+        }
+      ],
+      "limitations_en": [
+        "Evidence does not provide specific NMR spectral parameters, integration areas, or quantitative calculation procedures; only references a table number without listing actual content values."
+      ],
+      "limitations_zh": [
+        "证据未提供具体的NMR谱图参数、积分面积或定量计算过程；仅引用表格编号而未列出实际含量数值。"
+      ],
+      "methods": [
+        {
+          "condition_en": "Used to determine siloxane functional group content",
+          "condition_zh": "用于测定硅氧烷官能团含量",
+          "evidence_ids": [
+            "N01"
+          ],
+          "name_en": "Nuclear magnetic resonance spectroscopy",
+          "name_zh": "核磁共振波谱法"
+        }
+      ],
+      "results": [
+        {
+          "comparison_en": "Corresponds to siloxane characteristic absorption",
+          "comparison_zh": "对应硅氧烷特征吸收",
+          "evidence_ids": [
+            "N02"
+          ],
+          "metric_en": "Siloxane absorption peak position",
+          "metric_zh": "硅氧烷吸收峰位置",
+          "sample": "实施例1",
+          "unit": "ppm",
+          "value": "3.5"
+        },
+        {
+          "comparison_en": "Listed in Table 1",
+          "comparison_zh": "列于表1中",
+          "evidence_ids": [
+            "N01"
+          ],
+          "metric_en": "Siloxane functional group content",
+          "metric_zh": "硅氧烷官能团含量",
+          "sample": "实施例及对比例",
+          "unit": "-",
+          "value": "-"
+        }
+      ],
+      "summary_en": "The patent employs nuclear magnetic resonance spectroscopy to determine the content of siloxane functional groups in the rubber. Using Example 1 as a reference, the NMR spectrum shows a characteristic siloxane absorption peak at 3.5 ppm. Quantitative results for all examples and comparative examples are referenced from Table 1.",
+      "summary_zh": "专利采用核磁共振波谱法测定橡胶中硅氧烷官能团的含量。以实施例1为例，核磁谱图在3.5 ppm处显示硅氧烷特征吸收峰。各实施例及对比例的定量结果引用自表1。"
+    }
+  },
+  "received_at": "2026-07-28T08:58:39.028255+00:00",
+  "request_signature": "16895a50c7ca0dab86c23639cb53888b79660020a69c6a0afe696e69f3c0c0bb",
+  "schema_version": 1
+}

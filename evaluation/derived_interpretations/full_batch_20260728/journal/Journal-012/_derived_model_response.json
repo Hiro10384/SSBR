@@ -1,0 +1,321 @@
+{
+  "input_signature": "a20e71a3af2b7c7112d5494828e36eeb8067fe8272cbae6a71b640d280666e32",
+  "model": "qwen3.7-flash-2026-07-15",
+  "payload": {
+    "mechanical": {
+      "interpretations": [
+        {
+          "evidence_ids": [
+            "M01"
+          ],
+          "text_en": "Maximum bound rubber at 150°C strengthens filler-rubber interaction, hindering chain stretching during deformation, which increases modulus and reduces elongation.",
+          "text_zh": "150°C下结合胶含量最高，强填料-橡胶相互作用阻碍分子链拉伸，导致模量升高和伸长率降低。"
+        },
+        {
+          "evidence_ids": [
+            "M06"
+          ],
+          "text_en": "Slight pre-cross-linking above 130°C increases bound rubber content, optimizing tanδ values at 0°C and 60°C.",
+          "text_zh": "130°C以上发生轻微预交联，提高结合胶含量，从而优化0°C和60°C的tanδ值。"
+        },
+        {
+          "evidence_ids": [
+            "M04"
+          ],
+          "text_en": "tanδ serves as a proxy for tire tread performance rather than direct tire testing.",
+          "text_zh": "tanδ为轮胎性能的代理指标，非直接轮胎测试。"
+        },
+        {
+          "evidence_ids": [
+            "M11"
+          ],
+          "text_en": "In situ modification at 150°C achieves a combination of low rolling resistance and high wet grip.",
+          "text_zh": "150°C原位改性实现低滚动阻力与高湿抓地力的平衡。"
+        }
+      ],
+      "limitations_en": [
+        "tanδ is used as a dynamic mechanical proxy without direct tire validation",
+        "Mechanical trends correlate with bound rubber content, but quantitative analysis of specific interfacial chemical bonds is limited"
+      ],
+      "limitations_zh": [
+        "tanδ仅作为动态力学代理指标，未进行实胎验证",
+        "力学趋势与结合胶含量一致，但具体界面化学键合定量分析不足"
+      ],
+      "methods": [
+        {
+          "condition_en": "SANS Test Machine, cross-head speed 500 mm/min, standards ISO 37:2011 and ISO 34-1:2010",
+          "condition_zh": "SANS试验机，十字头速度500 mm/min，标准ISO 37:2011和ISO 34-1:2010",
+          "evidence_ids": [
+            "M07"
+          ],
+          "name_en": "Tensile and tear testing",
+          "name_zh": "拉伸与撕裂性能测试"
+        },
+        {
+          "condition_en": "Standard ISO 868:2003",
+          "condition_zh": "标准ISO 868:2003",
+          "evidence_ids": [
+            "M07"
+          ],
+          "name_en": "Shore A hardness testing",
+          "name_zh": "邵氏A硬度测试"
+        },
+        {
+          "condition_en": "VA 3000 analyzer, 0.1% tensile strain, 10 Hz, -60°C to 100°C, heating rate 3°C/min",
+          "condition_zh": "VA 3000分析仪，0.1%拉伸应变，10 Hz，-60°C至100°C，升温速率3°C/min",
+          "evidence_ids": [
+            "M08"
+          ],
+          "name_en": "Dynamic mechanical thermal analysis",
+          "name_zh": "动态热机械分析"
+        }
+      ],
+      "results": [
+        {
+          "comparison_en": "Increases then decreases with temperature, peaks at 150°C",
+          "comparison_zh": "随温度先升后降，150°C最高",
+          "evidence_ids": [
+            "M02",
+            "M05"
+          ],
+          "metric_en": "Modulus at 100%",
+          "metric_zh": "100%定伸应力",
+          "sample": "-",
+          "unit": "MPa",
+          "value": "1.3–1.6"
+        },
+        {
+          "comparison_en": "Increases then decreases with temperature, peaks at 150°C",
+          "comparison_zh": "随温度先升后降，150°C最高",
+          "evidence_ids": [
+            "M02",
+            "M05"
+          ],
+          "metric_en": "Modulus at 300%",
+          "metric_zh": "300%定伸应力",
+          "sample": "-",
+          "unit": "MPa",
+          "value": "8.3–12.5"
+        },
+        {
+          "comparison_en": "Increases then decreases with temperature, peaks at 150°C",
+          "comparison_zh": "随温度先升后降，150°C最高",
+          "evidence_ids": [
+            "M02",
+            "M05"
+          ],
+          "metric_en": "Ratio of modulus at 300% to modulus at 100%",
+          "metric_zh": "300%/100%模量比",
+          "sample": "-",
+          "unit": "-",
+          "value": "6.38–7.81"
+        },
+        {
+          "comparison_en": "Fluctuates with temperature, higher near 150°C",
+          "comparison_zh": "随温度波动，150°C附近较高",
+          "evidence_ids": [
+            "M02",
+            "M05"
+          ],
+          "metric_en": "Tensile strength",
+          "metric_zh": "拉伸强度",
+          "sample": "-",
+          "unit": "MPa",
+          "value": "12.7–14.8"
+        },
+        {
+          "comparison_en": "Decreases then increases with temperature, minimum at 150°C",
+          "comparison_zh": "随温度先降后升，150°C最低",
+          "evidence_ids": [
+            "M02",
+            "M05"
+          ],
+          "metric_en": "Elongation at break",
+          "metric_zh": "断裂伸长率",
+          "sample": "-",
+          "unit": "%",
+          "value": "324–439"
+        },
+        {
+          "comparison_en": "Fluctuates with temperature",
+          "comparison_zh": "随温度波动",
+          "evidence_ids": [
+            "M02",
+            "M05"
+          ],
+          "metric_en": "Tear strength",
+          "metric_zh": "撕裂强度",
+          "sample": "-",
+          "unit": "kN-m-1",
+          "value": "21.1–24.3"
+        },
+        {
+          "comparison_en": "Fluctuates with temperature",
+          "comparison_zh": "随温度波动",
+          "evidence_ids": [
+            "M02",
+            "M05"
+          ],
+          "metric_en": "Permanent set",
+          "metric_zh": "永久变形",
+          "sample": "-",
+          "unit": "%",
+          "value": "16–24"
+        },
+        {
+          "comparison_en": "Highest at 150°C",
+          "comparison_zh": "150°C时最高",
+          "evidence_ids": [
+            "M02",
+            "M05"
+          ],
+          "metric_en": "Shore A hardness",
+          "metric_zh": "邵氏A硬度",
+          "sample": "-",
+          "unit": "Shore A",
+          "value": "49–52"
+        },
+        {
+          "comparison_en": "Highest at 150°C, indicates wet grip",
+          "comparison_zh": "150°C时最高，指示湿抓地力",
+          "evidence_ids": [
+            "M04",
+            "M09"
+          ],
+          "metric_en": "tanδ at 0°C",
+          "metric_zh": "0°C tanδ",
+          "sample": "-",
+          "unit": "-",
+          "value": "-"
+        },
+        {
+          "comparison_en": "Lowest at 150°C, indicates rolling resistance",
+          "comparison_zh": "150°C时最低，指示滚动阻力",
+          "evidence_ids": [
+            "M04",
+            "M09"
+          ],
+          "metric_en": "tanδ at 60°C",
+          "metric_zh": "60°C tanδ",
+          "sample": "-",
+          "unit": "-",
+          "value": "-"
+        }
+      ],
+      "summary_en": "Investigated the effect of Si747 in situ modification temperature on mechanical and viscoelastic properties of SSBR/silica composites. Results show maximum bound rubber at 150°C correlates with highest modulus and lowest elongation; tanδ at 0°C and 60°C optimizes wet grip and rolling resistance balance.",
+      "summary_zh": "研究了Si747原位改性温度对SSBR/二氧化硅复合材料力学性能及粘弹性的影响。结果表明，150°C预处理时结合胶含量最高，对应模量最大、断裂伸长率最低；tanδ在0°C和60°C分别达到最优湿抓地力和低滚动阻力平衡。"
+    },
+    "nmr": {
+      "interpretations": [
+        {
+          "evidence_ids": [
+            "N01",
+            "N03"
+          ],
+          "text_en": "Shifts at 14.5 ppm (-CH3), 29.9 ppm (-CH2-), and 70.8 ppm (C-O) confirm chemical reaction between Si747 and SSBR.",
+          "text_zh": "14.5 ppm归属为-CH3，29.9 ppm归属为-CH2-，70.8 ppm归属为C-O，证实Si747与SSBR发生化学反应。"
+        },
+        {
+          "evidence_ids": [
+            "N05"
+          ],
+          "text_en": "NMR structural changes indicate Si747 grafting degree increases with temperature.",
+          "text_zh": "NMR结构变化表明Si747接枝度随温度升高而增加。"
+        }
+      ],
+      "limitations_en": [
+        "Solid-state NMR provides structural confirmation but does not directly measure crosslink density or Mc",
+        "GPC-derived molecular weight distributions are not reported"
+      ],
+      "limitations_zh": [
+        "固态NMR提供结构确证，但未直接测定交联密度或Mc",
+        "未报告GPC衍生的分子量分布数据"
+      ],
+      "methods": [
+        {
+          "condition_en": "AV300 spectrometer, magic-angle spinning frequency 5.0 kHz, acquisition time 12 h",
+          "condition_zh": "AV300谱仪，魔角旋转频率5.0 kHz，采集时间12 h",
+          "evidence_ids": [
+            "N02"
+          ],
+          "name_en": "Solid-state 13C NMR",
+          "name_zh": "固态13C核磁共振"
+        }
+      ],
+      "results": [
+        {
+          "comparison_en": "Absent in pure SSBR spectrum",
+          "comparison_zh": "纯SSBR谱图中未出现",
+          "evidence_ids": [
+            "N01",
+            "N03"
+          ],
+          "metric_en": "New chemical shifts",
+          "metric_zh": "新出现化学位移",
+          "sample": "SSBR/Si747",
+          "unit": "ppm",
+          "value": "14.5, 29.9, 70.8"
+        }
+      ],
+      "summary_en": "Tracked reactions between Si747 and SSBR via solid-state 13C NMR, confirming characteristic chemical shifts indicating Si747 reacts with the SSBR matrix at 150°C, with reaction degree increasing with temperature.",
+      "summary_zh": "通过固态13C NMR追踪Si747与SSBR的反应，确认了特征化学位移的出现，表明Si747在150°C下与SSBR基体发生反应，且反应程度随温度升高而增加。"
+    },
+    "tem": {
+      "interpretations": [
+        {
+          "evidence_ids": [
+            "T02"
+          ],
+          "text_en": "Homogeneous dispersion directly improves final composite properties.",
+          "text_zh": "均匀分散有助于提升复合材料最终性能。"
+        },
+        {
+          "evidence_ids": [
+            "T03"
+          ],
+          "text_en": "Despite increasing surface modification degree with temperature, high filler content masks subtle differences in dispersion levels.",
+          "text_zh": "尽管表面改性度随温度升高，但高填料含量掩盖了分散水平的细微差异。"
+        }
+      ],
+      "limitations_en": [
+        "High filler content limits TEM resolution of dispersion level differences",
+        "TEM reveals morphology but cannot quantify interfacial bond strength"
+      ],
+      "limitations_zh": [
+        "填料含量过高导致TEM难以分辨分散水平差异",
+        "TEM仅显示形貌，无法量化界面结合强度"
+      ],
+      "methods": [
+        {
+          "condition_en": "Tecnai G220, accelerating voltage 200 kV, thin sections cut by ultra-microtome under liquid nitrogen cooling at -100°C, collected on copper grids",
+          "condition_zh": "Tecnai G220，加速电压200 kV，液氮冷却(-100°C)超薄切片，铜网收集",
+          "evidence_ids": [
+            "T01"
+          ],
+          "name_en": "Transmission electron microscopy (TEM)",
+          "name_zh": "透射电子显微镜"
+        }
+      ],
+      "results": [
+        {
+          "comparison_en": "All show homogeneous dispersion with weak flocculation",
+          "comparison_zh": "均呈现均匀分散，团聚弱",
+          "evidence_ids": [
+            "T02",
+            "T03"
+          ],
+          "metric_en": "Silica dispersion state",
+          "metric_zh": "二氧化硅分散状态",
+          "sample": "130°C, 140°C, 150°C, 160°C",
+          "unit": "-",
+          "value": "-"
+        }
+      ],
+      "summary_en": "Observed dispersion morphology of SSBR/silica composites at different modification temperatures via TEM. Results show homogeneous filler dispersion with weak agglomeration, though high filler loading limits resolution of dispersion differences.",
+      "summary_zh": "利用透射电镜观察不同改性温度下SSBR/二氧化硅复合材料的分散形貌，结果显示填料分散均匀，团聚较弱，但高填充量限制了分散差异的分辨。"
+    }
+  },
+  "received_at": "2026-07-28T07:18:34.295357+00:00",
+  "request_signature": "68aaa902435ed6ac4e9eab9cc2e9e073ab408df6b7fb3f9eba61136a1e9e5a6a",
+  "schema_version": 1
+}

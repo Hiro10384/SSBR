@@ -1,0 +1,1166 @@
+{
+  "top_ks": [
+    5,
+    10
+  ],
+  "test_case_count": 10,
+  "summary": {
+    "5": {
+      "hit_rate": 1.0,
+      "avg_precision": 0.27999999999999997,
+      "mrr": 0.8333333333333333,
+      "expected_sample_recall": 1.0,
+      "map": 0.8366666666666666,
+      "ndcg": 0.8817476923621108,
+      "source_coverage": 1.0
+    },
+    "10": {
+      "hit_rate": 1.0,
+      "avg_precision": 0.13999999999999999,
+      "mrr": 0.8333333333333333,
+      "expected_sample_recall": 1.0,
+      "map": 0.8366666666666666,
+      "ndcg": 0.8817476923621108,
+      "source_coverage": 1.0
+    }
+  },
+  "latency": {
+    "avg_ms": 528.11,
+    "p50_ms": 253.1,
+    "p95_ms": 3090.88
+  },
+  "cold_start_ms": 3090.88,
+  "warm_latency_excluding_first": {
+    "avg_ms": 243.36,
+    "p50_ms": 251.82,
+    "p95_ms": 322.71
+  },
+  "by_category": {
+    "thesis_pure": {
+      "count": 4,
+      "metrics": {
+        "5": {
+          "hit_rate": 1.0,
+          "avg_precision": 0.25,
+          "mrr": 1.0,
+          "expected_sample_recall": 1.0,
+          "map": 1.0,
+          "ndcg": 1.0,
+          "source_coverage": 1.0
+        },
+        "10": {
+          "hit_rate": 1.0,
+          "avg_precision": 0.125,
+          "mrr": 1.0,
+          "expected_sample_recall": 1.0,
+          "map": 1.0,
+          "ndcg": 1.0,
+          "source_coverage": 1.0
+        }
+      }
+    },
+    "journal_pure": {
+      "count": 3,
+      "metrics": {
+        "5": {
+          "hit_rate": 1.0,
+          "avg_precision": 0.20000000000000004,
+          "mrr": 0.7777777777777778,
+          "expected_sample_recall": 1.0,
+          "map": 0.7777777777777778,
+          "ndcg": 0.8333333333333334,
+          "source_coverage": 1.0
+        },
+        "10": {
+          "hit_rate": 1.0,
+          "avg_precision": 0.10000000000000002,
+          "mrr": 0.7777777777777778,
+          "expected_sample_recall": 1.0,
+          "map": 0.7777777777777778,
+          "ndcg": 0.8333333333333334,
+          "source_coverage": 1.0
+        }
+      }
+    },
+    "cross_kb": {
+      "count": 3,
+      "metrics": {
+        "5": {
+          "hit_rate": 1.0,
+          "avg_precision": 0.4000000000000001,
+          "mrr": 0.6666666666666666,
+          "expected_sample_recall": 1.0,
+          "map": 0.6777777777777777,
+          "ndcg": 0.7724923078737028,
+          "source_coverage": 1.0
+        },
+        "10": {
+          "hit_rate": 1.0,
+          "avg_precision": 0.20000000000000004,
+          "mrr": 0.6666666666666666,
+          "expected_sample_recall": 1.0,
+          "map": 0.6777777777777777,
+          "ndcg": 0.7724923078737028,
+          "source_coverage": 1.0
+        }
+      }
+    }
+  },
+  "rows": [
+    {
+      "category": "thesis_pure",
+      "difficulty": "medium",
+      "question": "POSS 双端基官能化 SSBR 的推荐封端条件和封端效率是多少？",
+      "elapsed_ms": 3090.88,
+      "top_results": [
+        "thesis::THESIS-0C33BC6C19C3",
+        "thesis::THESIS-D9E9C6264743",
+        "thesis::THESIS-FD8D6F1D8835",
+        "thesis::THESIS-83B6E96163C9",
+        "thesis::THESIS-332B0386834B",
+        "thesis::THESIS-AD552FC5FAF6",
+        "thesis::THESIS-95985AFAAFDF",
+        "thesis::THESIS-6C0681A8EFD3",
+        "thesis::THESIS-14DB06735D51",
+        "journal::SSBR-052"
+      ],
+      "target_ranks": {
+        "thesis::THESIS-0C33BC6C19C3": 1,
+        "thesis::THESIS-D9E9C6264743": 2
+      },
+      "trace": {
+        "stages": {
+          "query_preprocess": 0.89,
+          "query_embedding": 68.06,
+          "journal.cache_ready": 1608.21,
+          "journal.dense_search": 126.57,
+          "journal.lexical_ready": 41.61,
+          "journal.lexical_search": 72.11,
+          "thesis.cache_ready": 1017.37,
+          "thesis.dense_search": 72.99,
+          "thesis.lexical_ready": 12.14,
+          "thesis.lexical_search": 61.28,
+          "total_search": 3090.46
+        },
+        "events": [
+          {
+            "stage": "query_preprocess",
+            "elapsed_ms": 0.89
+          },
+          {
+            "stage": "query_embedding",
+            "elapsed_ms": 68.06
+          },
+          {
+            "stage": "journal.cache_ready",
+            "elapsed_ms": 1608.21
+          },
+          {
+            "stage": "journal.dense_search",
+            "elapsed_ms": 126.57
+          },
+          {
+            "stage": "journal.lexical_ready",
+            "elapsed_ms": 41.61
+          },
+          {
+            "stage": "journal.lexical_search",
+            "elapsed_ms": 72.11
+          },
+          {
+            "stage": "thesis.cache_ready",
+            "elapsed_ms": 1017.37
+          },
+          {
+            "stage": "thesis.dense_search",
+            "elapsed_ms": 72.99
+          },
+          {
+            "stage": "thesis.lexical_ready",
+            "elapsed_ms": 12.14
+          },
+          {
+            "stage": "thesis.lexical_search",
+            "elapsed_ms": 61.28
+          },
+          {
+            "stage": "total_search",
+            "elapsed_ms": 3090.46
+          }
+        ],
+        "total_ms": 6171.69,
+        "intent": "thesis_pure",
+        "expanded_query": "POSS 双端基官能化 SSBR 的推荐封端条件和封端效率是多少？ 两端 α,ω alpha omega bifunctional 双官能团 多面体低聚倍半硅氧烷 polyhedral oligomeric silsesquioxane"
+      },
+      "metrics": {
+        "5": {
+          "hit_rate": 1.0,
+          "precision": 0.4,
+          "mrr": 1.0,
+          "expected_sample_recall": 1.0,
+          "map": 1.0,
+          "ndcg": 1.0,
+          "source_coverage": 1.0
+        },
+        "10": {
+          "hit_rate": 1.0,
+          "precision": 0.2,
+          "mrr": 1.0,
+          "expected_sample_recall": 1.0,
+          "map": 1.0,
+          "ndcg": 1.0,
+          "source_coverage": 1.0
+        }
+      }
+    },
+    {
+      "category": "thesis_pure",
+      "difficulty": "hard",
+      "question": "硅氧烷官能化聚合物如何改善白炭黑补强 SSBR 的性能？",
+      "elapsed_ms": 254.39,
+      "top_results": [
+        "thesis::THESIS-FD8D6F1D8835",
+        "thesis::THESIS-95985AFAAFDF",
+        "journal::SSBR-071",
+        "journal::SSBR-001",
+        "journal::SSBR-046",
+        "journal::SSBR-049",
+        "journal::SSBR-047",
+        "thesis::THESIS-62368F060ECB",
+        "journal::SSBR-005",
+        "journal::SSBR-116"
+      ],
+      "target_ranks": {
+        "thesis::THESIS-FD8D6F1D8835": 1
+      },
+      "trace": {
+        "stages": {
+          "query_preprocess": 0.28,
+          "query_embedding": 0.05,
+          "journal.cache_ready": 0.0,
+          "journal.dense_search": 48.51,
+          "journal.lexical_ready": 0.0,
+          "journal.lexical_search": 43.18,
+          "thesis.cache_ready": 0.01,
+          "thesis.dense_search": 102.76,
+          "thesis.lexical_ready": 0.0,
+          "thesis.lexical_search": 25.27,
+          "total_search": 253.69
+        },
+        "events": [
+          {
+            "stage": "query_preprocess",
+            "elapsed_ms": 0.28
+          },
+          {
+            "stage": "query_embedding",
+            "elapsed_ms": 0.05
+          },
+          {
+            "stage": "journal.cache_ready",
+            "elapsed_ms": 0.0
+          },
+          {
+            "stage": "journal.dense_search",
+            "elapsed_ms": 48.51
+          },
+          {
+            "stage": "journal.lexical_ready",
+            "elapsed_ms": 0.0
+          },
+          {
+            "stage": "journal.lexical_search",
+            "elapsed_ms": 43.18
+          },
+          {
+            "stage": "thesis.cache_ready",
+            "elapsed_ms": 0.01
+          },
+          {
+            "stage": "thesis.dense_search",
+            "elapsed_ms": 102.76
+          },
+          {
+            "stage": "thesis.lexical_ready",
+            "elapsed_ms": 0.0
+          },
+          {
+            "stage": "thesis.lexical_search",
+            "elapsed_ms": 25.27
+          },
+          {
+            "stage": "total_search",
+            "elapsed_ms": 253.69
+          }
+        ],
+        "total_ms": 473.76,
+        "intent": "general",
+        "expanded_query": "硅氧烷官能化聚合物如何改善白炭黑补强 SSBR 的性能？ 二氧化硅 silica SiO2 SiO₂ 硅氧烷化 甲氧基 硅烷氧基 siloxane TMPB VTPH VTFS"
+      },
+      "metrics": {
+        "5": {
+          "hit_rate": 1.0,
+          "precision": 0.2,
+          "mrr": 1.0,
+          "expected_sample_recall": 1.0,
+          "map": 1.0,
+          "ndcg": 1.0,
+          "source_coverage": 1.0
+        },
+        "10": {
+          "hit_rate": 1.0,
+          "precision": 0.1,
+          "mrr": 1.0,
+          "expected_sample_recall": 1.0,
+          "map": 1.0,
+          "ndcg": 1.0,
+          "source_coverage": 1.0
+        }
+      }
+    },
+    {
+      "category": "thesis_pure",
+      "difficulty": "medium",
+      "question": "环氧化 SSBR 能否替代传统硅烷偶联剂并降低 VOC 排放？",
+      "elapsed_ms": 314.52,
+      "top_results": [
+        "thesis::THESIS-71BBF4C6A6BB",
+        "journal::SSBR-116",
+        "journal::SSBR-088",
+        "journal::SSBR-036",
+        "thesis::THESIS-DE5203D77DE9",
+        "journal::SSBR-040",
+        "journal::SSBR-115",
+        "journal::SSBR-106",
+        "thesis::THESIS-C9D79F8E8CA2",
+        "journal::SSBR-058"
+      ],
+      "target_ranks": {
+        "thesis::THESIS-71BBF4C6A6BB": 1
+      },
+      "trace": {
+        "stages": {
+          "query_preprocess": 39.63,
+          "query_embedding": 0.05,
+          "journal.cache_ready": 0.01,
+          "journal.dense_search": 112.96,
+          "journal.lexical_ready": 0.01,
+          "journal.lexical_search": 30.58,
+          "thesis.cache_ready": 0.01,
+          "thesis.dense_search": 59.85,
+          "thesis.lexical_ready": 0.0,
+          "thesis.lexical_search": 27.93,
+          "total_search": 313.86
+        },
+        "events": [
+          {
+            "stage": "query_preprocess",
+            "elapsed_ms": 39.63
+          },
+          {
+            "stage": "query_embedding",
+            "elapsed_ms": 0.05
+          },
+          {
+            "stage": "journal.cache_ready",
+            "elapsed_ms": 0.01
+          },
+          {
+            "stage": "journal.dense_search",
+            "elapsed_ms": 112.96
+          },
+          {
+            "stage": "journal.lexical_ready",
+            "elapsed_ms": 0.01
+          },
+          {
+            "stage": "journal.lexical_search",
+            "elapsed_ms": 30.58
+          },
+          {
+            "stage": "thesis.cache_ready",
+            "elapsed_ms": 0.01
+          },
+          {
+            "stage": "thesis.dense_search",
+            "elapsed_ms": 59.85
+          },
+          {
+            "stage": "thesis.lexical_ready",
+            "elapsed_ms": 0.0
+          },
+          {
+            "stage": "thesis.lexical_search",
+            "elapsed_ms": 27.93
+          },
+          {
+            "stage": "total_search",
+            "elapsed_ms": 313.86
+          }
+        ],
+        "total_ms": 584.87,
+        "intent": "general",
+        "expanded_query": "环氧化 SSBR 能否替代传统硅烷偶联剂并降低 VOC 排放？ 环氧化溶聚丁苯橡胶 ESSBR epoxidized SSBR"
+      },
+      "metrics": {
+        "5": {
+          "hit_rate": 1.0,
+          "precision": 0.2,
+          "mrr": 1.0,
+          "expected_sample_recall": 1.0,
+          "map": 1.0,
+          "ndcg": 1.0,
+          "source_coverage": 1.0
+        },
+        "10": {
+          "hit_rate": 1.0,
+          "precision": 0.1,
+          "mrr": 1.0,
+          "expected_sample_recall": 1.0,
+          "map": 1.0,
+          "ndcg": 1.0,
+          "source_coverage": 1.0
+        }
+      }
+    },
+    {
+      "category": "thesis_pure",
+      "difficulty": "hard",
+      "question": "DPHL 引发的星形 SSBR 如何兼顾抗湿滑性和低滚动阻力？",
+      "elapsed_ms": 236.47,
+      "top_results": [
+        "thesis::THESIS-65508BF7C110",
+        "thesis::THESIS-43A3804CCE02",
+        "thesis::THESIS-E7F1FAED21AB",
+        "thesis::THESIS-F9E9A5AD8D33",
+        "thesis::THESIS-4E2F187BD02E",
+        "thesis::THESIS-5F7A1A2707D6",
+        "thesis::THESIS-C107A0CD13D8",
+        "thesis::THESIS-D66C43DE71E5",
+        "thesis::THESIS-AC1CA30331F0",
+        "journal::SSBR-043"
+      ],
+      "target_ranks": {
+        "thesis::THESIS-65508BF7C110": 1
+      },
+      "trace": {
+        "stages": {
+          "query_preprocess": 0.32,
+          "query_embedding": 0.06,
+          "journal.cache_ready": 0.01,
+          "journal.dense_search": 63.62,
+          "journal.lexical_ready": 0.0,
+          "journal.lexical_search": 49.42,
+          "thesis.cache_ready": 0.01,
+          "thesis.dense_search": 71.09,
+          "thesis.lexical_ready": 0.01,
+          "thesis.lexical_search": 42.55,
+          "total_search": 236.83
+        },
+        "events": [
+          {
+            "stage": "query_preprocess",
+            "elapsed_ms": 0.32
+          },
+          {
+            "stage": "query_embedding",
+            "elapsed_ms": 0.06
+          },
+          {
+            "stage": "journal.cache_ready",
+            "elapsed_ms": 0.01
+          },
+          {
+            "stage": "journal.dense_search",
+            "elapsed_ms": 63.62
+          },
+          {
+            "stage": "journal.lexical_ready",
+            "elapsed_ms": 0.0
+          },
+          {
+            "stage": "journal.lexical_search",
+            "elapsed_ms": 49.42
+          },
+          {
+            "stage": "thesis.cache_ready",
+            "elapsed_ms": 0.01
+          },
+          {
+            "stage": "thesis.dense_search",
+            "elapsed_ms": 71.09
+          },
+          {
+            "stage": "thesis.lexical_ready",
+            "elapsed_ms": 0.01
+          },
+          {
+            "stage": "thesis.lexical_search",
+            "elapsed_ms": 42.55
+          },
+          {
+            "stage": "total_search",
+            "elapsed_ms": 236.83
+          }
+        ],
+        "total_ms": 463.92,
+        "intent": "thesis_pure",
+        "expanded_query": "DPHL 引发的星形 SSBR 如何兼顾抗湿滑性和低滚动阻力？ 1,1-二苯基己基锂 1，1-二苯基己基锂 1,1-二苯基已基锂 二苯基己基锂 低滚阻 滚动阻力低 60℃ tanδ 低 tanδ@60°C 低 tan delta 60 高湿抓 湿抓 湿地抓地力 0℃ tanδ 高 tanδ@0°C 高 tan delta 0 star-shaped 星形溶聚丁苯橡胶 星型"
+      },
+      "metrics": {
+        "5": {
+          "hit_rate": 1.0,
+          "precision": 0.2,
+          "mrr": 1.0,
+          "expected_sample_recall": 1.0,
+          "map": 1.0,
+          "ndcg": 1.0,
+          "source_coverage": 1.0
+        },
+        "10": {
+          "hit_rate": 1.0,
+          "precision": 0.1,
+          "mrr": 1.0,
+          "expected_sample_recall": 1.0,
+          "map": 1.0,
+          "ndcg": 1.0,
+          "source_coverage": 1.0
+        }
+      }
+    },
+    {
+      "category": "journal_pure",
+      "difficulty": "easy",
+      "question": "α,ω-双端氨基官能化 SSBR 的力学和动态性能如何？",
+      "elapsed_ms": 212.73,
+      "top_results": [
+        "journal::SSBR-021",
+        "journal::SSBR-025",
+        "journal::SSBR-052",
+        "journal::SSBR-048",
+        "journal::SSBR-018",
+        "journal::SSBR-051",
+        "journal::SSBR-022",
+        "journal::SSBR-040",
+        "journal::SSBR-104",
+        "thesis::THESIS-0C33BC6C19C3"
+      ],
+      "target_ranks": {
+        "journal::SSBR-021": 1
+      },
+      "trace": {
+        "stages": {
+          "query_preprocess": 0.31,
+          "query_embedding": 0.06,
+          "journal.cache_ready": 0.01,
+          "journal.dense_search": 46.56,
+          "journal.lexical_ready": 0.0,
+          "journal.lexical_search": 34.48,
+          "thesis.cache_ready": 0.01,
+          "thesis.dense_search": 61.19,
+          "thesis.lexical_ready": 0.01,
+          "thesis.lexical_search": 60.04,
+          "total_search": 212.15
+        },
+        "events": [
+          {
+            "stage": "query_preprocess",
+            "elapsed_ms": 0.31
+          },
+          {
+            "stage": "query_embedding",
+            "elapsed_ms": 0.06
+          },
+          {
+            "stage": "journal.cache_ready",
+            "elapsed_ms": 0.01
+          },
+          {
+            "stage": "journal.dense_search",
+            "elapsed_ms": 46.56
+          },
+          {
+            "stage": "journal.lexical_ready",
+            "elapsed_ms": 0.0
+          },
+          {
+            "stage": "journal.lexical_search",
+            "elapsed_ms": 34.48
+          },
+          {
+            "stage": "thesis.cache_ready",
+            "elapsed_ms": 0.01
+          },
+          {
+            "stage": "thesis.dense_search",
+            "elapsed_ms": 61.19
+          },
+          {
+            "stage": "thesis.lexical_ready",
+            "elapsed_ms": 0.01
+          },
+          {
+            "stage": "thesis.lexical_search",
+            "elapsed_ms": 60.04
+          },
+          {
+            "stage": "total_search",
+            "elapsed_ms": 212.15
+          }
+        ],
+        "total_ms": 414.8,
+        "intent": "journal_pure",
+        "expanded_query": "α,ω-双端氨基官能化 SSBR 的力学和动态性能如何？ 两端 alpha omega bifunctional 双官能团 胺基 amino DPE-NMe2 DPE-NMe₂ 二甲氨基"
+      },
+      "metrics": {
+        "5": {
+          "hit_rate": 1.0,
+          "precision": 0.2,
+          "mrr": 1.0,
+          "expected_sample_recall": 1.0,
+          "map": 1.0,
+          "ndcg": 1.0,
+          "source_coverage": 1.0
+        },
+        "10": {
+          "hit_rate": 1.0,
+          "precision": 0.1,
+          "mrr": 1.0,
+          "expected_sample_recall": 1.0,
+          "map": 1.0,
+          "ndcg": 1.0,
+          "source_coverage": 1.0
+        }
+      }
+    },
+    {
+      "category": "journal_pure",
+      "difficulty": "easy",
+      "question": "BEP 无 VOC 偶联剂相对 Si-69 的动态性能优势是什么？",
+      "elapsed_ms": 171.84,
+      "top_results": [
+        "journal::SSBR-036",
+        "journal::SSBR-040",
+        "journal::SSBR-058",
+        "journal::SSBR-100",
+        "journal::SSBR-046",
+        "journal::SSBR-005",
+        "journal::SSBR-047",
+        "journal::SSBR-049",
+        "journal::SSBR-116",
+        "thesis::THESIS-DE5203D77DE9"
+      ],
+      "target_ranks": {
+        "journal::SSBR-036": 1
+      },
+      "trace": {
+        "stages": {
+          "query_preprocess": 0.3,
+          "query_embedding": 0.05,
+          "journal.cache_ready": 0.01,
+          "journal.dense_search": 86.57,
+          "journal.lexical_ready": 0.01,
+          "journal.lexical_search": 3.21,
+          "thesis.cache_ready": 0.01,
+          "thesis.dense_search": 69.51,
+          "thesis.lexical_ready": 0.01,
+          "thesis.lexical_search": 3.27,
+          "total_search": 172.07
+        },
+        "events": [
+          {
+            "stage": "query_preprocess",
+            "elapsed_ms": 0.3
+          },
+          {
+            "stage": "query_embedding",
+            "elapsed_ms": 0.05
+          },
+          {
+            "stage": "journal.cache_ready",
+            "elapsed_ms": 0.01
+          },
+          {
+            "stage": "journal.dense_search",
+            "elapsed_ms": 86.57
+          },
+          {
+            "stage": "journal.lexical_ready",
+            "elapsed_ms": 0.01
+          },
+          {
+            "stage": "journal.lexical_search",
+            "elapsed_ms": 3.21
+          },
+          {
+            "stage": "thesis.cache_ready",
+            "elapsed_ms": 0.01
+          },
+          {
+            "stage": "thesis.dense_search",
+            "elapsed_ms": 69.51
+          },
+          {
+            "stage": "thesis.lexical_ready",
+            "elapsed_ms": 0.01
+          },
+          {
+            "stage": "thesis.lexical_search",
+            "elapsed_ms": 3.27
+          },
+          {
+            "stage": "total_search",
+            "elapsed_ms": 172.07
+          }
+        ],
+        "total_ms": 334.99,
+        "intent": "journal_pure",
+        "expanded_query": "BEP 无 VOC 偶联剂相对 Si-69 的动态性能优势是什么？ 双环氧丙基多硫化物 bis(epoxypropyl) polysulfide"
+      },
+      "metrics": {
+        "5": {
+          "hit_rate": 1.0,
+          "precision": 0.2,
+          "mrr": 1.0,
+          "expected_sample_recall": 1.0,
+          "map": 1.0,
+          "ndcg": 1.0,
+          "source_coverage": 1.0
+        },
+        "10": {
+          "hit_rate": 1.0,
+          "precision": 0.1,
+          "mrr": 1.0,
+          "expected_sample_recall": 1.0,
+          "map": 1.0,
+          "ndcg": 1.0,
+          "source_coverage": 1.0
+        }
+      }
+    },
+    {
+      "category": "journal_pure",
+      "difficulty": "medium",
+      "question": "高乙烯基星形 SSBR 共凝聚纳米复合材料的主要性能是什么？",
+      "elapsed_ms": 322.71,
+      "top_results": [
+        "journal::SSBR-044",
+        "journal::SSBR-042",
+        "journal::SSBR-043",
+        "journal::SSBR-048",
+        "journal::SSBR-052",
+        "journal::SSBR-040",
+        "journal::SSBR-051",
+        "journal::SSBR-038",
+        "journal::SSBR-104",
+        "thesis::THESIS-4E2F187BD02E"
+      ],
+      "target_ranks": {
+        "journal::SSBR-043": 3
+      },
+      "trace": {
+        "stages": {
+          "query_preprocess": 0.32,
+          "query_embedding": 0.05,
+          "journal.cache_ready": 0.01,
+          "journal.dense_search": 95.19,
+          "journal.lexical_ready": 0.0,
+          "journal.lexical_search": 114.51,
+          "thesis.cache_ready": 0.01,
+          "thesis.dense_search": 69.89,
+          "thesis.lexical_ready": 0.0,
+          "thesis.lexical_search": 32.74,
+          "total_search": 322.79
+        },
+        "events": [
+          {
+            "stage": "query_preprocess",
+            "elapsed_ms": 0.32
+          },
+          {
+            "stage": "query_embedding",
+            "elapsed_ms": 0.05
+          },
+          {
+            "stage": "journal.cache_ready",
+            "elapsed_ms": 0.01
+          },
+          {
+            "stage": "journal.dense_search",
+            "elapsed_ms": 95.19
+          },
+          {
+            "stage": "journal.lexical_ready",
+            "elapsed_ms": 0.0
+          },
+          {
+            "stage": "journal.lexical_search",
+            "elapsed_ms": 114.51
+          },
+          {
+            "stage": "thesis.cache_ready",
+            "elapsed_ms": 0.01
+          },
+          {
+            "stage": "thesis.dense_search",
+            "elapsed_ms": 69.89
+          },
+          {
+            "stage": "thesis.lexical_ready",
+            "elapsed_ms": 0.0
+          },
+          {
+            "stage": "thesis.lexical_search",
+            "elapsed_ms": 32.74
+          },
+          {
+            "stage": "total_search",
+            "elapsed_ms": 322.79
+          }
+        ],
+        "total_ms": 635.5,
+        "intent": "journal_pure",
+        "expanded_query": "高乙烯基星形 SSBR 共凝聚纳米复合材料的主要性能是什么？ star-shaped 星形溶聚丁苯橡胶 星型"
+      },
+      "metrics": {
+        "5": {
+          "hit_rate": 1.0,
+          "precision": 0.2,
+          "mrr": 0.3333333333333333,
+          "expected_sample_recall": 1.0,
+          "map": 0.3333333333333333,
+          "ndcg": 0.5,
+          "source_coverage": 1.0
+        },
+        "10": {
+          "hit_rate": 1.0,
+          "precision": 0.1,
+          "mrr": 0.3333333333333333,
+          "expected_sample_recall": 1.0,
+          "map": 0.3333333333333333,
+          "ndcg": 0.5,
+          "source_coverage": 1.0
+        }
+      }
+    },
+    {
+      "category": "cross_kb",
+      "difficulty": "hard",
+      "question": "比较 BEP 与环氧化 SSBR 两种无 VOC 白炭黑界面改性路线。",
+      "elapsed_ms": 258.85,
+      "top_results": [
+        "journal::SSBR-116",
+        "thesis::THESIS-71BBF4C6A6BB",
+        "journal::SSBR-036",
+        "journal::SSBR-088",
+        "thesis::THESIS-C9D79F8E8CA2",
+        "journal::SSBR-109",
+        "thesis::THESIS-95985AFAAFDF",
+        "journal::SSBR-115",
+        "journal::SSBR-076",
+        "thesis::THESIS-DE5203D77DE9"
+      ],
+      "target_ranks": {
+        "journal::SSBR-036": 3,
+        "thesis::THESIS-71BBF4C6A6BB": 2
+      },
+      "trace": {
+        "stages": {
+          "query_preprocess": 0.31,
+          "query_embedding": 0.05,
+          "journal.cache_ready": 0.01,
+          "journal.dense_search": 90.57,
+          "journal.lexical_ready": 0.0,
+          "journal.lexical_search": 55.99,
+          "thesis.cache_ready": 0.01,
+          "thesis.dense_search": 47.05,
+          "thesis.lexical_ready": 0.0,
+          "thesis.lexical_search": 53.96,
+          "total_search": 259.14
+        },
+        "events": [
+          {
+            "stage": "query_preprocess",
+            "elapsed_ms": 0.31
+          },
+          {
+            "stage": "query_embedding",
+            "elapsed_ms": 0.05
+          },
+          {
+            "stage": "journal.cache_ready",
+            "elapsed_ms": 0.01
+          },
+          {
+            "stage": "journal.dense_search",
+            "elapsed_ms": 90.57
+          },
+          {
+            "stage": "journal.lexical_ready",
+            "elapsed_ms": 0.0
+          },
+          {
+            "stage": "journal.lexical_search",
+            "elapsed_ms": 55.99
+          },
+          {
+            "stage": "thesis.cache_ready",
+            "elapsed_ms": 0.01
+          },
+          {
+            "stage": "thesis.dense_search",
+            "elapsed_ms": 47.05
+          },
+          {
+            "stage": "thesis.lexical_ready",
+            "elapsed_ms": 0.0
+          },
+          {
+            "stage": "thesis.lexical_search",
+            "elapsed_ms": 53.96
+          },
+          {
+            "stage": "total_search",
+            "elapsed_ms": 259.14
+          }
+        ],
+        "total_ms": 507.09,
+        "intent": "cross_kb",
+        "expanded_query": "比较 BEP 与环氧化 SSBR 两种无 VOC 白炭黑界面改性路线。 二氧化硅 silica SiO2 SiO₂ 环氧化溶聚丁苯橡胶 ESSBR epoxidized SSBR 双环氧丙基多硫化物 bis(epoxypropyl) polysulfide"
+      },
+      "metrics": {
+        "5": {
+          "hit_rate": 1.0,
+          "precision": 0.4,
+          "mrr": 0.5,
+          "expected_sample_recall": 1.0,
+          "map": 0.5833333333333333,
+          "ndcg": 0.6934264036172708,
+          "source_coverage": 1.0
+        },
+        "10": {
+          "hit_rate": 1.0,
+          "precision": 0.2,
+          "mrr": 0.5,
+          "expected_sample_recall": 1.0,
+          "map": 0.5833333333333333,
+          "ndcg": 0.6934264036172708,
+          "source_coverage": 1.0
+        }
+      }
+    },
+    {
+      "category": "cross_kb",
+      "difficulty": "hard",
+      "question": "综合期刊和学位论文，哪些硅氧烷或氨基路线可以改善白炭黑分散？",
+      "elapsed_ms": 166.91,
+      "top_results": [
+        "journal::SSBR-021",
+        "thesis::THESIS-FD8D6F1D8835",
+        "journal::SSBR-086",
+        "thesis::THESIS-95985AFAAFDF",
+        "journal::SSBR-025",
+        "journal::SSBR-018",
+        "journal::SSBR-046",
+        "thesis::THESIS-71BBF4C6A6BB",
+        "journal::SSBR-071",
+        "journal::SSBR-047"
+      ],
+      "target_ranks": {
+        "thesis::THESIS-FD8D6F1D8835": 2,
+        "journal::SSBR-021": 1
+      },
+      "trace": {
+        "stages": {
+          "query_preprocess": 0.32,
+          "query_embedding": 0.05,
+          "journal.cache_ready": 0.01,
+          "journal.dense_search": 54.84,
+          "journal.lexical_ready": 0.01,
+          "journal.lexical_search": 28.95,
+          "thesis.cache_ready": 0.01,
+          "thesis.dense_search": 58.68,
+          "thesis.lexical_ready": 0.01,
+          "thesis.lexical_search": 14.19,
+          "total_search": 166.77
+        },
+        "events": [
+          {
+            "stage": "query_preprocess",
+            "elapsed_ms": 0.32
+          },
+          {
+            "stage": "query_embedding",
+            "elapsed_ms": 0.05
+          },
+          {
+            "stage": "journal.cache_ready",
+            "elapsed_ms": 0.01
+          },
+          {
+            "stage": "journal.dense_search",
+            "elapsed_ms": 54.84
+          },
+          {
+            "stage": "journal.lexical_ready",
+            "elapsed_ms": 0.01
+          },
+          {
+            "stage": "journal.lexical_search",
+            "elapsed_ms": 28.95
+          },
+          {
+            "stage": "thesis.cache_ready",
+            "elapsed_ms": 0.01
+          },
+          {
+            "stage": "thesis.dense_search",
+            "elapsed_ms": 58.68
+          },
+          {
+            "stage": "thesis.lexical_ready",
+            "elapsed_ms": 0.01
+          },
+          {
+            "stage": "thesis.lexical_search",
+            "elapsed_ms": 14.19
+          },
+          {
+            "stage": "total_search",
+            "elapsed_ms": 166.77
+          }
+        ],
+        "total_ms": 323.82,
+        "intent": "cross_kb",
+        "expanded_query": "综合期刊和学位论文，哪些硅氧烷或氨基路线可以改善白炭黑分散？ 二氧化硅 silica SiO2 SiO₂ 胺基 amino DPE-NMe2 DPE-NMe₂ 二甲氨基 硅氧烷化 甲氧基 硅烷氧基 siloxane TMPB VTPH VTFS"
+      },
+      "metrics": {
+        "5": {
+          "hit_rate": 1.0,
+          "precision": 0.4,
+          "mrr": 1.0,
+          "expected_sample_recall": 1.0,
+          "map": 1.0,
+          "ndcg": 1.0,
+          "source_coverage": 1.0
+        },
+        "10": {
+          "hit_rate": 1.0,
+          "precision": 0.2,
+          "mrr": 1.0,
+          "expected_sample_recall": 1.0,
+          "map": 1.0,
+          "ndcg": 1.0,
+          "source_coverage": 1.0
+        }
+      }
+    },
+    {
+      "category": "cross_kb",
+      "difficulty": "hard",
+      "question": "综合两类文献，星形或双端改性 SSBR 如何实现低滚阻和高湿抓平衡？",
+      "elapsed_ms": 251.82,
+      "top_results": [
+        "journal::SSBR-018",
+        "journal::SSBR-021",
+        "journal::SSBR-043",
+        "thesis::THESIS-43A3804CCE02",
+        "thesis::THESIS-65508BF7C110",
+        "thesis::THESIS-4E2F187BD02E",
+        "thesis::THESIS-6C0681A8EFD3",
+        "thesis::THESIS-C107A0CD13D8",
+        "thesis::THESIS-D66C43DE71E5",
+        "journal::SSBR-040"
+      ],
+      "target_ranks": {
+        "thesis::THESIS-65508BF7C110": 5,
+        "journal::SSBR-021": 2
+      },
+      "trace": {
+        "stages": {
+          "query_preprocess": 0.3,
+          "query_embedding": 0.06,
+          "journal.cache_ready": 0.01,
+          "journal.dense_search": 68.28,
+          "journal.lexical_ready": 0.01,
+          "journal.lexical_search": 42.88,
+          "thesis.cache_ready": 0.01,
+          "thesis.dense_search": 70.29,
+          "thesis.lexical_ready": 0.0,
+          "thesis.lexical_search": 59.5,
+          "total_search": 251.18
+        },
+        "events": [
+          {
+            "stage": "query_preprocess",
+            "elapsed_ms": 0.3
+          },
+          {
+            "stage": "query_embedding",
+            "elapsed_ms": 0.06
+          },
+          {
+            "stage": "journal.cache_ready",
+            "elapsed_ms": 0.01
+          },
+          {
+            "stage": "journal.dense_search",
+            "elapsed_ms": 68.28
+          },
+          {
+            "stage": "journal.lexical_ready",
+            "elapsed_ms": 0.01
+          },
+          {
+            "stage": "journal.lexical_search",
+            "elapsed_ms": 42.88
+          },
+          {
+            "stage": "thesis.cache_ready",
+            "elapsed_ms": 0.01
+          },
+          {
+            "stage": "thesis.dense_search",
+            "elapsed_ms": 70.29
+          },
+          {
+            "stage": "thesis.lexical_ready",
+            "elapsed_ms": 0.0
+          },
+          {
+            "stage": "thesis.lexical_search",
+            "elapsed_ms": 59.5
+          },
+          {
+            "stage": "total_search",
+            "elapsed_ms": 251.18
+          }
+        ],
+        "total_ms": 492.51,
+        "intent": "cross_kb",
+        "expanded_query": "综合两类文献，星形或双端改性 SSBR 如何实现低滚阻和高湿抓平衡？ 低滚动阻力 滚动阻力低 60℃ tanδ 低 tanδ@60°C 低 tan delta 60 抗湿滑 湿地抓地力 0℃ tanδ 高 tanδ@0°C 高 tan delta 0 两端 α,ω alpha omega bifunctional 双官能团 star-shaped 星形溶聚丁苯橡胶 星型"
+      },
+      "metrics": {
+        "5": {
+          "hit_rate": 1.0,
+          "precision": 0.4,
+          "mrr": 0.5,
+          "expected_sample_recall": 1.0,
+          "map": 0.45,
+          "ndcg": 0.6240505200038379,
+          "source_coverage": 1.0
+        },
+        "10": {
+          "hit_rate": 1.0,
+          "precision": 0.2,
+          "mrr": 0.5,
+          "expected_sample_recall": 1.0,
+          "map": 0.45,
+          "ndcg": 0.6240505200038379,
+          "source_coverage": 1.0
+        }
+      }
+    }
+  ],
+  "generated_at": "2026-06-28T16:56:27"
+}

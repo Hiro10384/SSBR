@@ -1,0 +1,121 @@
+{
+  "input_signature": "75e3db8e23f127f95ed30ecb06e1148ba3ad17ca20b699c8d71bec394aa91e40",
+  "model": "qwen3.7-flash-2026-07-15",
+  "payload": {
+    "mechanical": {
+      "interpretations": [
+        {
+          "evidence_ids": [
+            "M01",
+            "M03",
+            "M04"
+          ],
+          "text_en": "The multi-functional group structure enhances compatibility with carbon black/silica, optimizes filler dispersion during reinforcement, and thereby improves tensile strength and wet grip while maintaining low rolling resistance. The comprehensive dynamic mechanical performance surpasses that of unmodified or single-functional modified comparative products.",
+          "text_zh": "多官能团结构提升了橡胶与炭黑/白炭黑的相容性，优化了补强过程中的填料分散，从而在保持低滚动阻力的同时提高了抗湿滑性与拉伸强度，综合动态力学性能优于未改性或单官能团改性的对比产品。"
+        }
+      ],
+      "limitations_en": [
+        "The provided evidence snippets contain only qualitative comparative descriptions, lacking specific numerical data and units from Table 1.",
+        "Wet grip and rolling resistance are evaluated using tanδ as proxy indicators, without direct tire test validation.",
+        "The number-average molecular weight range (150000-400000) is a broad definition from patent claims, with no measured values provided for specific examples.",
+        "Compatibility effects with carbon black and silica are described collectively, without independent quantified results for different filler systems."
+      ],
+      "limitations_zh": [
+        "提供的证据片段仅包含定性比较描述，缺乏表1中具体的数值数据与单位。",
+        "抗湿滑性与滚动阻力均以tanδ作为代理指标，未提供直接轮胎测试验证。",
+        "数均分子量范围（150000-400000）为专利权利要求中的宽泛定义，未给出具体实施例的实测值。",
+        "炭黑与白炭黑的相容性效果合并描述，未区分不同填料体系的独立量化结果。"
+      ],
+      "methods": [
+        {
+          "condition_en": "Oxygen-free, water-free, inert atmosphere",
+          "condition_zh": "无氧、无水、惰性气氛",
+          "evidence_ids": [
+            "M01",
+            "M03",
+            "M04",
+            "M05"
+          ],
+          "name_en": "First polymerization reaction",
+          "name_zh": "第一聚合反应"
+        },
+        {
+          "condition_en": "Measurement of tanδ values at 0℃ and 60℃",
+          "condition_zh": "测量0℃与60℃下的tanδ值",
+          "evidence_ids": [
+            "M01"
+          ],
+          "name_en": "Dynamic mechanical property testing",
+          "name_zh": "动态力学性能测试"
+        }
+      ],
+      "results": [
+        {
+          "comparison_en": "Larger values indicate better wet grip for tire braking; the invention product shows larger values",
+          "comparison_zh": "越大表征橡胶轮胎制动性能的抗湿滑性越好，本发明产品值更大",
+          "evidence_ids": [
+            "M01"
+          ],
+          "metric_en": "tanδ/0℃ (proxy for wet grip)",
+          "metric_zh": "tanδ/0℃（抗湿滑性代理指标）",
+          "sample": "-",
+          "unit": "-",
+          "value": "-"
+        },
+        {
+          "comparison_en": "Smaller values indicate lower rolling resistance for tire fuel consumption; the invention product shows smaller values",
+          "comparison_zh": "越小表征橡胶轮胎油耗的滚动阻力越小，本发明产品值更小",
+          "evidence_ids": [
+            "M01"
+          ],
+          "metric_en": "tanδ/60℃ (proxy for rolling resistance)",
+          "metric_zh": "tanδ/60℃（滚动阻力代理指标）",
+          "sample": "-",
+          "unit": "-",
+          "value": "-"
+        },
+        {
+          "comparison_en": "Higher due to improved filler dispersion from functional groups",
+          "comparison_zh": "因官能团改善填料分散而更高",
+          "evidence_ids": [
+            "M01"
+          ],
+          "metric_en": "Tensile strength",
+          "metric_zh": "拉伸强度",
+          "sample": "-",
+          "unit": "-",
+          "value": "-"
+        },
+        {
+          "comparison_en": "Greatly reduced",
+          "comparison_zh": "大大降低",
+          "evidence_ids": [
+            "M03"
+          ],
+          "metric_en": "Payne effect",
+          "metric_zh": "Payne效应",
+          "sample": "-",
+          "unit": "-",
+          "value": "-"
+        },
+        {
+          "comparison_en": "Molecular weight range for the invention's SBR",
+          "comparison_zh": "本发明SBR的分子量范围",
+          "evidence_ids": [
+            "M02"
+          ],
+          "metric_en": "Number-average molecular weight (Mn)",
+          "metric_zh": "数均分子量",
+          "sample": "-",
+          "unit": "-",
+          "value": "150000-400000"
+        }
+      ],
+      "summary_en": "This patent reports a multi-functional group solution-polymerized styrene-butadiene rubber prepared via anionic polymerization under oxygen-free, water-free, and inert conditions. The introduced multi-functional groups significantly improve compatibility and filler dispersion with carbon black/silica, greatly reducing the Payne effect. Consequently, physical/mechanical and dynamic mechanical properties including tensile strength, wet grip (tanδ/0℃), and rolling resistance (tanδ/60℃) are markedly superior to comparative examples and single-functional modified products.",
+      "summary_zh": "该专利报道了一种含多官能团的溶聚丁苯橡胶，通过无氧、无水、惰性气氛下的阴离子聚合制备。引入的多官能团显著改善了与炭黑/白炭黑的相容性及填料分散性，大幅降低Payne效应，使拉伸强度、抗湿滑性（tanδ/0℃）和滚动阻力（tanδ/60℃）等物理机械与动态力学性能均明显优于对比例及单官能团改性产品。"
+    }
+  },
+  "received_at": "2026-07-28T08:59:23.905628+00:00",
+  "request_signature": "5b15fdef2f5c143c0a82ced1c473c509ce76af7db1985af9e961c50b6a105088",
+  "schema_version": 1
+}

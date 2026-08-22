@@ -1,0 +1,419 @@
+{
+  "input_signature": "1d057a56a983059db2811071bd0bfb96a3541580689e72f127747463d17a2b70",
+  "model": "qwen3.7-flash-2026-07-15",
+  "payload": {
+    "mechanical": {
+      "interpretations": [
+        {
+          "evidence_ids": [
+            "M01"
+          ],
+          "text_en": "tan δ at 0 °C serves as a proxy for tire tread wet skid resistance; the value for S-ESSBR/EBR12 is enhanced by 210% compared to S-SSBR/BR-Si75.",
+          "text_zh": "tan δ在0 °C的值被用作轮胎胎面湿地抓地力的代理指标；S-ESSBR/EBR12的该值较S-SSBR/BR-Si75提高210%。"
+        },
+        {
+          "evidence_ids": [
+            "M05",
+            "M10"
+          ],
+          "text_en": "tan δ at 7% strain reflects rolling resistance; values for S-ESSBR/EBR composites decrease and then increase with rising EBR epoxidation degree.",
+          "text_zh": "tan δ在7%应变下的值反映滚动阻力；S-ESSBR/EBR复合材料的该值随EBR环氧度增加先降后升。"
+        },
+        {
+          "evidence_ids": [
+            "M03",
+            "M08"
+          ],
+          "text_en": "Tg shifts are governed by a counterbalancing effect between improved phase compatibility (lowering Tg) and stronger silica-polymer interfacial interactions (raising Tg).",
+          "text_zh": "Tg变化受相相容性改善（降低Tg）与二氧化硅-聚合物界面相互作用增强（升高Tg）的平衡控制。"
+        },
+        {
+          "evidence_ids": [
+            "M06"
+          ],
+          "text_en": "In S-SSBR/BR-Si75, rubber chains occluded in filler aggregates yield low tan δ at low strain, while poor dispersion and weak interaction cause rapid tan δ rise at high strain.",
+          "text_zh": "S-SSBR/BR-Si75中橡胶链被包裹于填料聚集体内导致低应变tan δ较低，而高应变下因分散差和界面弱导致tan δ快速上升。"
+        },
+        {
+          "evidence_ids": [
+            "M04",
+            "M07"
+          ],
+          "text_en": "S-ESSBR/EBR composites exhibit lower moduli at low strain and higher moduli at high strain than S-SSBR/BR-Si75, with S-ESSBR/EBR12 showing the highest tensile strength.",
+          "text_zh": "S-ESSBR/EBR复合材料在低应变下模量较低、高应变下模量较高，且EBR12样品表现出最高拉伸强度。"
+        }
+      ],
+      "limitations_en": [
+        "tan δ serves only as a proxy for wet skid resistance and rolling resistance; no direct tire road test data are provided.",
+        "Tg is defined via DMTA peak temperature rather than DSC; DSC results are not reported.",
+        "Variations in crosslinking density may confound direct attribution of certain mechanical trends."
+      ],
+      "limitations_zh": [
+        "tan δ仅作为湿地抓地力与滚动阻力的代理指标，未提供直接轮胎路试数据。",
+        "DMTA测得的Tg定义与DSC不同，且未报告DSC结果。",
+        "交联密度差异可能干扰部分力学趋势的直接归因。"
+      ],
+      "methods": [
+        {
+          "condition_en": "Temperature sweep defining Tg as temperature at maximum tan δ; recording tan δ at 0 °C",
+          "condition_zh": "温度扫描测定tan δ峰值温度定义为Tg；记录0 °C tan δ",
+          "evidence_ids": [
+            "M03",
+            "M08"
+          ],
+          "name_en": "Dynamic mechanical thermal analysis (DMTA)",
+          "name_zh": "动态机械热分析 (DMTA)"
+        },
+        {
+          "condition_en": "Measuring tan δ variation from low to high strain",
+          "condition_zh": "低应变至高应变范围测量tan δ变化",
+          "evidence_ids": [
+            "M02",
+            "M05",
+            "M06",
+            "M10"
+          ],
+          "name_en": "Strain-dependent tan δ measurement",
+          "name_zh": "应变依赖性tan δ测试"
+        },
+        {
+          "condition_en": "Determining tensile strength and elongation at break",
+          "condition_zh": "测定拉伸强度与断裂伸长率",
+          "evidence_ids": [
+            "M04",
+            "M07"
+          ],
+          "name_en": "Stress-strain testing",
+          "name_zh": "应力-应变测试"
+        },
+        {
+          "condition_en": "Characterizing Payne effect (decrease in storage modulus G' with extending strain)",
+          "condition_zh": "表征Payne效应（储能模量G'随应变下降）",
+          "evidence_ids": [
+            "M11"
+          ],
+          "name_en": "Rubber processing analyzer (RPA)",
+          "name_zh": "橡胶加工分析仪 (RPA)"
+        }
+      ],
+      "results": [
+        {
+          "comparison_en": "-",
+          "comparison_zh": "-",
+          "evidence_ids": [
+            "M03"
+          ],
+          "metric_en": "Tg (°C)",
+          "metric_zh": "Tg (°C)",
+          "sample": "S-ESSBR/BR",
+          "unit": "°C",
+          "value": "3.2"
+        },
+        {
+          "comparison_en": "-",
+          "comparison_zh": "-",
+          "evidence_ids": [
+            "M03"
+          ],
+          "metric_en": "Tg (°C)",
+          "metric_zh": "Tg (°C)",
+          "sample": "S-ESSBR/EBR4",
+          "unit": "°C",
+          "value": "-0.7"
+        },
+        {
+          "comparison_en": "-",
+          "comparison_zh": "-",
+          "evidence_ids": [
+            "M03"
+          ],
+          "metric_en": "Tg (°C)",
+          "metric_zh": "Tg (°C)",
+          "sample": "S-ESSBR/EBR8",
+          "unit": "°C",
+          "value": "-9.0"
+        },
+        {
+          "comparison_en": "-",
+          "comparison_zh": "-",
+          "evidence_ids": [
+            "M03"
+          ],
+          "metric_en": "Tg (°C)",
+          "metric_zh": "Tg (°C)",
+          "sample": "S-ESSBR/EBR12",
+          "unit": "°C",
+          "value": "-7.0"
+        },
+        {
+          "comparison_en": "-",
+          "comparison_zh": "-",
+          "evidence_ids": [
+            "M03"
+          ],
+          "metric_en": "Tg (°C)",
+          "metric_zh": "Tg (°C)",
+          "sample": "S-ESSBR/EBR16",
+          "unit": "°C",
+          "value": "-5.4"
+        },
+        {
+          "comparison_en": "-",
+          "comparison_zh": "-",
+          "evidence_ids": [
+            "M03"
+          ],
+          "metric_en": "Tg (°C)",
+          "metric_zh": "Tg (°C)",
+          "sample": "S-SSBR/BR-Si75",
+          "unit": "°C",
+          "value": "-19.8"
+        },
+        {
+          "comparison_en": "-",
+          "comparison_zh": "-",
+          "evidence_ids": [
+            "M03"
+          ],
+          "metric_en": "tan δ at 0 °C",
+          "metric_zh": "tan δ at 0 °C",
+          "sample": "S-ESSBR/BR",
+          "unit": "-",
+          "value": "0.745"
+        },
+        {
+          "comparison_en": "-",
+          "comparison_zh": "-",
+          "evidence_ids": [
+            "M03"
+          ],
+          "metric_en": "tan δ at 0 °C",
+          "metric_zh": "tan δ at 0 °C",
+          "sample": "S-ESSBR/EBR4",
+          "unit": "-",
+          "value": "0.669"
+        },
+        {
+          "comparison_en": "-",
+          "comparison_zh": "-",
+          "evidence_ids": [
+            "M03"
+          ],
+          "metric_en": "tan δ at 0 °C",
+          "metric_zh": "tan δ at 0 °C",
+          "sample": "S-ESSBR/EBR8",
+          "unit": "-",
+          "value": "0.617"
+        },
+        {
+          "comparison_en": "-",
+          "comparison_zh": "-",
+          "evidence_ids": [
+            "M03"
+          ],
+          "metric_en": "tan δ at 0 °C",
+          "metric_zh": "tan δ at 0 °C",
+          "sample": "S-ESSBR/EBR12",
+          "unit": "-",
+          "value": "0.762"
+        },
+        {
+          "comparison_en": "-",
+          "comparison_zh": "-",
+          "evidence_ids": [
+            "M03"
+          ],
+          "metric_en": "tan δ at 0 °C",
+          "metric_zh": "tan δ at 0 °C",
+          "sample": "S-ESSBR/EBR16",
+          "unit": "-",
+          "value": "0.742"
+        },
+        {
+          "comparison_en": "-",
+          "comparison_zh": "-",
+          "evidence_ids": [
+            "M03"
+          ],
+          "metric_en": "tan δ at 0 °C",
+          "metric_zh": "tan δ at 0 °C",
+          "sample": "S-SSBR/BR-Si75",
+          "unit": "-",
+          "value": "0.246"
+        }
+      ],
+      "summary_en": "Dynamic mechanical thermal analysis (DMTA), stress-strain testing, and RPA were used to evaluate S-ESSBR/EBR and S-SSBR/BR-Si75 nanocomposites. Table 2 reports distinct Tg and tan δ at 0 °C values across samples. tan δ at 0 °C and 7 % strain serve as proxies for wet skid resistance and rolling resistance, respectively. Epoxidation modulates phase compatibility versus interfacial interactions, shifting Tg and altering strain-dependent friction, while increasing high-strain modulus and tensile strength up to EBR12.",
+      "summary_zh": "基于DMTA、应力-应变及RPA测试，评估了S-ESSBR/EBR与S-SSBR/BR-Si75纳米复合材料的动态力学性能。表2数据显示不同样品的Tg和0 °C tan δ值存在显著差异。tan δ在0 °C和7%应变下分别作为湿地抓地力和滚动阻力的代理指标。环氧改性通过调节相相容性与界面相互作用影响Tg及应变依赖性摩擦行为，并提升高应变模量与拉伸强度（至EBR12）。"
+    },
+    "nmr": {
+      "interpretations": [
+        {
+          "evidence_ids": [
+            "N01"
+          ],
+          "text_en": "The CPC-PW4O16 catalytic system is less prone to inducing ring-opening side reactions of epoxy groups compared to formic acid, yielding a cleaner epoxidized structure.",
+          "text_zh": "CPC-PW4O16催化体系比甲酸更不易引发环氧基团开环副反应，从而获得更纯净的环氧结构。"
+        }
+      ],
+      "limitations_en": [
+        "Only qualitative spectra and peak assignments are provided; quantitative integration or relative content is not reported.",
+        "NMR relaxation methods for determining molecular weight distribution or Mc are not applied."
+      ],
+      "limitations_zh": [
+        "仅提供定性谱图与峰位归属，未报告定量积分或相对含量。",
+        "未涉及NMR弛豫法测定分子量分布或Mc。"
+      ],
+      "methods": [
+        {
+          "condition_en": "Comparing spectra of products synthesized with formic acid versus CPC-PW4O16 catalyst",
+          "condition_zh": "对比甲酸与CPC-PW4O16催化剂合成产物的谱图",
+          "evidence_ids": [
+            "N01",
+            "N04"
+          ],
+          "name_en": "1H NMR spectroscopy",
+          "name_zh": "1H NMR波谱"
+        }
+      ],
+      "results": [
+        {
+          "comparison_en": "Corresponds to CH protons",
+          "comparison_zh": "对应CH质子",
+          "evidence_ids": [
+            "N02"
+          ],
+          "metric_en": "Characteristic peak shift (ppm)",
+          "metric_zh": "特征峰位移 (ppm)",
+          "sample": "EBR (1,4-butadiene unit)",
+          "unit": "ppm",
+          "value": "5.38"
+        },
+        {
+          "comparison_en": "Corresponds to CH2 protons",
+          "comparison_zh": "对应CH2质子",
+          "evidence_ids": [
+            "N02"
+          ],
+          "metric_en": "Characteristic peak shift (ppm)",
+          "metric_zh": "特征峰位移 (ppm)",
+          "sample": "EBR (1,4-butadiene unit)",
+          "unit": "ppm",
+          "value": "2.08"
+        },
+        {
+          "comparison_en": "Corresponds to CH2",
+          "comparison_zh": "对应CH2",
+          "evidence_ids": [
+            "N02"
+          ],
+          "metric_en": "Characteristic peak shift (ppm)",
+          "metric_zh": "特征峰位移 (ppm)",
+          "sample": "EBR",
+          "unit": "ppm",
+          "value": "1.25"
+        },
+        {
+          "comparison_en": "Protons of hydroxyl groups from ring-open reaction",
+          "comparison_zh": "环开反应生成的羟基质子",
+          "evidence_ids": [
+            "N01"
+          ],
+          "metric_en": "Side-reaction peak shift (ppm)",
+          "metric_zh": "副反应峰位移 (ppm)",
+          "sample": "ESSBR/HCOOH & EBR/HCOOH",
+          "unit": "ppm",
+          "value": "3.70"
+        },
+        {
+          "comparison_en": "Not detected",
+          "comparison_zh": "未检出",
+          "evidence_ids": [
+            "N01"
+          ],
+          "metric_en": "Side-reaction peak shift (ppm)",
+          "metric_zh": "副反应峰位移 (ppm)",
+          "sample": "ESSBR/CPC-PW4O16 & EBR/CPC-PW4O16",
+          "unit": "ppm",
+          "value": "-"
+        }
+      ],
+      "summary_en": "1H NMR spectroscopy was employed to characterize the molecular structure of ESSBR and EBR. Results indicate that synthesis using the CPC-PW4O16 phase transfer catalyst avoids the 3.70 ppm hydroxyl side-reaction peak observed with formic acid catalysis. Characteristic peaks are assigned to CH (5.38 ppm) and CH2 (2.08 ppm) of the 1,4-butadiene unit, along with another CH2 signal at 1.25 ppm.",
+      "summary_zh": "采用1H NMR波谱对ESSBR和EBR的分子结构进行表征。结果显示使用CPC-PW4O16相转移催化剂合成的橡胶避免了甲酸催化时出现的3.70 ppm羟基侧反应峰。特征峰归属包括1,4-丁二烯单元的CH (5.38 ppm)、CH2 (2.08 ppm)及另一CH2信号 (1.25 ppm)。"
+    },
+    "tem": {
+      "interpretations": [
+        {
+          "evidence_ids": [
+            "T01",
+            "T02"
+          ],
+          "text_en": "Incorporating epoxidized EBR improves the homogeneity of silica dispersion within the rubber phase, reducing macroscopic agglomeration and voids.",
+          "text_zh": "引入环氧化的EBR有助于改善二氧化硅在橡胶相中的分散均匀性，减少宏观团聚与空隙。"
+        }
+      ],
+      "limitations_en": [
+        "Qualitative morphological observation only; no quantitative silica particle size measurement or comparison to nominal filler size is provided.",
+        "Image resolution and sampling representativeness are not specified."
+      ],
+      "limitations_zh": [
+        "仅为定性形貌观察，未提供二氧化硅粒径的定量测量或名义填料尺寸对比。",
+        "图像分辨率与取样代表性未明确说明。"
+      ],
+      "methods": [
+        {
+          "condition_en": "Observing microstructure of S-ESSBR/BR, S-ESSBR/EBR series, and S-SSBR/BR-Si75 nanocomposites",
+          "condition_zh": "观察S-ESSBR/BR、S-ESSBR/EBR系列及S-SSBR/BR-Si75纳米复合材料的微观形貌",
+          "evidence_ids": [
+            "T01",
+            "T04"
+          ],
+          "name_en": "Transmission electron microscopy (TEM)",
+          "name_zh": "透射电子显微镜 (TEM)"
+        }
+      ],
+      "results": [
+        {
+          "comparison_en": "Exhibits voids and silica aggregations",
+          "comparison_zh": "存在空隙与二氧化硅团聚",
+          "evidence_ids": [
+            "T01"
+          ],
+          "metric_en": "Silica dispersion morphology",
+          "metric_zh": "二氧化硅分散形态",
+          "sample": "S-ESSBR/BR",
+          "unit": "-",
+          "value": "-"
+        },
+        {
+          "comparison_en": "More homogeneous dispersion",
+          "comparison_zh": "分散更均匀",
+          "evidence_ids": [
+            "T02"
+          ],
+          "metric_en": "Silica dispersion morphology",
+          "metric_zh": "二氧化硅分散形态",
+          "sample": "S-ESSBR/EBR",
+          "unit": "-",
+          "value": "-"
+        },
+        {
+          "comparison_en": "Contains larger silica aggregates",
+          "comparison_zh": "存在较大二氧化硅聚集体",
+          "evidence_ids": [
+            "T02"
+          ],
+          "metric_en": "Silica dispersion morphology",
+          "metric_zh": "二氧化硅分散形态",
+          "sample": "S-SSBR/BR-Si75",
+          "unit": "-",
+          "value": "-"
+        }
+      ],
+      "summary_en": "Transmission electron microscopy (TEM) was used to visualize silica dispersion within the rubber matrix. Images identify dark regions as silica particles and bright regions as the rubber matrix. S-ESSBR/BR composites exhibit voids and silica aggregations indicating poor dispersion; in contrast, S-ESSBR/EBR composites show more homogeneous silica distribution, whereas S-SSBR/BR-Si75 composites contain larger silica aggregates.",
+      "summary_zh": "通过透射电子显微镜(TEM)观察二氧化硅在橡胶基体中的分散状态。图像显示暗区为二氧化硅颗粒，亮区为橡胶基体。S-ESSBR/BR复合材料中存在空隙和二氧化硅团聚，表明分散较差；相比之下，S-ESSBR/EBR复合材料中二氧化硅分散更为均匀，而S-SSBR/BR-Si75复合材料中存在较大的二氧化硅聚集体。"
+    }
+  },
+  "received_at": "2026-07-28T07:38:27.491451+00:00",
+  "request_signature": "5a97893a6271e9ce51b0e5f1a8c3d48f119d95dc71aa65ff45554668690bdecc",
+  "schema_version": 1
+}

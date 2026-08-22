@@ -1,0 +1,217 @@
+{
+  "input_signature": "78caf18e49bbb94fbc0a0816fb973e15adebd3f3bb6c0d2545e1a80bc3c7794e",
+  "model": "qwen3.7-flash-2026-07-15",
+  "payload": {
+    "mechanical": {
+      "interpretations": [
+        {
+          "evidence_ids": [
+            "M01",
+            "M03",
+            "M04"
+          ],
+          "text_en": "This patent example achieves a high cured modulus (5.2 MPa) and tensile strength (18.3 MPa) via silica reinforcement and functionalized SBR/polybutadiene synergy, while tan delta (0.114 @ 40°C) and low-temperature rebound (15 @ 0°C) fall within expected ranges, aligning with tread design targets for balancing wet traction and rolling resistance.",
+          "text_zh": "该专利实施例通过白炭黑补强与官能化SBR/顺丁橡胶协同，实现了较高的硫化模量(5.2 MPa)与拉伸强度(18.3 MPa)，同时tan delta(0.114 @ 40°C)与低温回弹(15 @ 0°C)处于预期范围，符合胎面胶对湿地抓地力与滚动阻力的平衡设计目标。"
+        }
+      ],
+      "limitations_en": [
+        "Curing conditions are truncated in the text, preventing verification of specific cure curves or optimum cure time.",
+        "Abrasion test unit is not explicitly stated in the evidence, only the value 108 is recorded.",
+        "Rebound and tan delta values are labeled in the source as predictive proxies rather than direct full-scale tire road test data.",
+        "Only a single experimental dataset is provided without statistical variance or comparative baseline formulations."
+      ],
+      "limitations_zh": [
+        "专利文本中硫化条件描述不完整（仅显示截断句），无法确认具体硫化曲线或正硫化时间。",
+        "磨耗测试单位未在证据中明确标注，仅记录数值108。",
+        "回弹值与tan delta被原文标记为预测性代理指标，非直接整车轮胎路试数据。",
+        "仅提供单一实验组数据，缺乏统计偏差或对照配方对比。"
+      ],
+      "methods": [
+        {
+          "condition_en": "NP-2 ~5 min to ~160°C; NP-3 ~4 min to ~150°C; PR stage with sulfur/accelerators ~3 min to ~110°C; cooled below 50°C between stages",
+          "condition_zh": "NP-2约5分钟至约160°C；NP-3约4分钟至约150°C；PR阶段加入硫黄与促进剂约3分钟至约110°C；各阶段间冷却至50°C以下",
+          "evidence_ids": [
+            "M02",
+            "M03"
+          ],
+          "name_en": "Two-stage non-productive mixing and productive final mixing",
+          "name_zh": "双阶非生产性混炼与生产性终混"
+        },
+        {
+          "condition_en": "Uncured G': 0.83 Hz, 100°C, 15% strain; Cured G': 11 Hz, 40°C, 1% strain; tan delta: 11 Hz, 40°C, 1% strain",
+          "condition_zh": "未硫化G'：0.83 Hz, 100°C, 15%应变；硫化G'：11 Hz, 40°C, 1%应变；tan delta：11 Hz, 40°C, 1%应变",
+          "evidence_ids": [
+            "M01",
+            "M05"
+          ],
+          "name_en": "Dynamic rheometry (RPA)",
+          "name_zh": "动态流变测试（RPA）"
+        },
+        {
+          "condition_en": "Instron system for tensile/modulus; Zwick instrument for rebound at 0°C, 23°C, 100°C; ASTM/DIN abrasion tester for relative volume loss",
+          "condition_zh": "Instron自动测试系统测定拉伸与模量；Zwick仪器测定0°C、23°C、100°C回弹值；ASTM/DIN磨耗仪测定相对体积损失",
+          "evidence_ids": [
+            "M02",
+            "M03",
+            "M05"
+          ],
+          "name_en": "Static mechanics and rebound testing",
+          "name_zh": "静态力学与回弹测试"
+        }
+      ],
+      "results": [
+        {
+          "comparison_en": "-",
+          "comparison_zh": "-",
+          "evidence_ids": [
+            "M01"
+          ],
+          "metric_en": "Uncured storage modulus (G')",
+          "metric_zh": "未硫化储能模量 (G')",
+          "sample": "Experimental",
+          "unit": "MPa",
+          "value": "0.34"
+        },
+        {
+          "comparison_en": "-",
+          "comparison_zh": "-",
+          "evidence_ids": [
+            "M01"
+          ],
+          "metric_en": "Cured storage modulus (G')",
+          "metric_zh": "硫化储能模量 (G')",
+          "sample": "Experimental",
+          "unit": "MPa",
+          "value": "5.2"
+        },
+        {
+          "comparison_en": "Used as a proxy for wet traction",
+          "comparison_zh": "作为湿地抓地力的代理指标",
+          "evidence_ids": [
+            "M01"
+          ],
+          "metric_en": "Loss factor (tan delta)",
+          "metric_zh": "损耗因子 (tan delta)",
+          "sample": "Experimental",
+          "unit": "-",
+          "value": "0.114"
+        },
+        {
+          "comparison_en": "-",
+          "comparison_zh": "-",
+          "evidence_ids": [
+            "M01"
+          ],
+          "metric_en": "Tensile strength",
+          "metric_zh": "拉伸强度",
+          "sample": "Experimental",
+          "unit": "MPa",
+          "value": "18.3"
+        },
+        {
+          "comparison_en": "-",
+          "comparison_zh": "-",
+          "evidence_ids": [
+            "M01"
+          ],
+          "metric_en": "Elongation at break",
+          "metric_zh": "断裂伸长率",
+          "sample": "Experimental",
+          "unit": "%",
+          "value": "335"
+        },
+        {
+          "comparison_en": "-",
+          "comparison_zh": "-",
+          "evidence_ids": [
+            "M01"
+          ],
+          "metric_en": "300% modulus",
+          "metric_zh": "300%定伸应力",
+          "sample": "Experimental",
+          "unit": "MPa",
+          "value": "15.8"
+        },
+        {
+          "comparison_en": "Lower is better for predictive beneficial wet traction",
+          "comparison_zh": "越低越有利于预测的湿地抓地力",
+          "evidence_ids": [
+            "M03"
+          ],
+          "metric_en": "Rebound value (0°C)",
+          "metric_zh": "回弹值 (0°C)",
+          "sample": "Experimental",
+          "unit": "-",
+          "value": "15"
+        },
+        {
+          "comparison_en": "-",
+          "comparison_zh": "-",
+          "evidence_ids": [
+            "M03"
+          ],
+          "metric_en": "Rebound value (23°C)",
+          "metric_zh": "回弹值 (23°C)",
+          "sample": "Experimental",
+          "unit": "-",
+          "value": "40.1"
+        },
+        {
+          "comparison_en": "Higher is better for predictive lower tire rolling resistance",
+          "comparison_zh": "越高越有利于预测的低滚动阻力",
+          "evidence_ids": [
+            "M03",
+            "M04"
+          ],
+          "metric_en": "Rebound value (100°C)",
+          "metric_zh": "回弹值 (100°C)",
+          "sample": "Experimental",
+          "unit": "-",
+          "value": "70.3"
+        },
+        {
+          "comparison_en": "-",
+          "comparison_zh": "-",
+          "evidence_ids": [
+            "M03"
+          ],
+          "metric_en": "Shore A hardness (23°C)",
+          "metric_zh": "邵氏A硬度 (23°C)",
+          "sample": "Experimental",
+          "unit": "Shore A",
+          "value": "64"
+        },
+        {
+          "comparison_en": "-",
+          "comparison_zh": "-",
+          "evidence_ids": [
+            "M03",
+            "M04"
+          ],
+          "metric_en": "Shore A hardness (100°C)",
+          "metric_zh": "邵氏A硬度 (100°C)",
+          "sample": "Experimental",
+          "unit": "Shore A",
+          "value": "63"
+        },
+        {
+          "comparison_en": "-",
+          "comparison_zh": "-",
+          "evidence_ids": [
+            "M03"
+          ],
+          "metric_en": "DIN abrasion relative volume loss",
+          "metric_zh": "DIN磨耗相对体积损失",
+          "sample": "Experimental",
+          "unit": "-",
+          "value": "108"
+        }
+      ],
+      "summary_en": "This patent example reports a tire tread compound containing precipitated silica and a functionalized SBR/polybutadiene blend. Experimental measurements cover uncured and cured dynamic properties, tensile strength, modulus, rebound, hardness, and abrasion loss, indicating a balance of high stiffness/strength with expected low rolling resistance and wet traction characteristics.",
+      "summary_zh": "该专利实施例报道了含沉淀法白炭黑与官能化SBR/顺丁橡胶共混物的轮胎胎面胶配方及性能。实验测定了未硫化与硫化态的动态力学性能、拉伸强度、定伸应力、回弹值、硬度及磨耗体积损失，数据表明该体系在保持高模量与强度的同时具备预期的低滚动阻力与湿抓地力平衡特征。"
+    }
+  },
+  "received_at": "2026-07-28T09:19:43.264250+00:00",
+  "request_signature": "0ffa0cd931f3a4ef5b75e0c46e847819f522176b2eef86128172987f34d8794f",
+  "schema_version": 1
+}

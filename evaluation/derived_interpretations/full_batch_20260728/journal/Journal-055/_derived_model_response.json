@@ -1,0 +1,391 @@
+{
+  "input_signature": "b4c467b8a78f4f6ad2b9b863782457db3a41d839b06be6aa2a1a7853b0f92c28",
+  "model": "qwen3.7-flash-2026-07-15",
+  "payload": {
+    "dsc": {
+      "interpretations": [
+        {
+          "evidence_ids": [
+            "D03",
+            "D05"
+          ],
+          "text_en": "Processing aids with lower Tg (LqBRs) reduce the overall compound Tg, enhancing abrasion resistance. Although F-LqBRs exhibit higher Tg than N-LqBR, their superior abrasion resistance stems from enhanced filler-rubber covalent interactions rather than Tg alone.",
+          "text_zh": "具有较低Tg的加工助剂（LqBRs）可降低整体胶料Tg，从而增强耐磨性。尽管F-LqBRs的Tg高于N-LqBR，但其卓越的耐磨性主要归因于增强的填料-橡胶共价相互作用，而非仅由Tg决定。"
+        }
+      ],
+      "limitations_en": [
+        "DSC was performed exclusively on raw LqBR processing aids rather than directly on the final vulcanized compounds",
+        "The specific criterion used to define Tg (e.g., onset or midpoint) is not explicitly stated in the provided text"
+      ],
+      "limitations_zh": [
+        "DSC仅针对原始LqBR加工助剂进行测试，未直接测量最终硫化胶的Tg",
+        "文中未明确说明DSC测定Tg的具体判定标准（如拐点或中点）"
+      ],
+      "methods": [
+        {
+          "condition_en": "Performed on raw LqBR samples",
+          "condition_zh": "针对LqBR原始样品进行测试",
+          "evidence_ids": [
+            "D07"
+          ],
+          "name_en": "Differential Scanning Calorimetry (DSC)",
+          "name_zh": "差示扫描量热法（DSC）"
+        }
+      ],
+      "results": [
+        {
+          "comparison_en": "Increases with end-group functionality",
+          "comparison_zh": "随端基官能度增加而升高",
+          "evidence_ids": [
+            "D01",
+            "D02"
+          ],
+          "metric_en": "Glass Transition Temperature (DSC)",
+          "metric_zh": "玻璃化转变温度（DSC）",
+          "sample": "N-LqBR, 2-Azo-LqBR, 4-Azo-LqBR",
+          "unit": "°C",
+          "value": "-95, -86, -78"
+        },
+        {
+          "comparison_en": "Higher than all LqBR samples",
+          "comparison_zh": "高于所有LqBR样品",
+          "evidence_ids": [
+            "D03"
+          ],
+          "metric_en": "TDAE oil Tg range",
+          "metric_zh": "TDAE油Tg范围",
+          "sample": "TDAE Oil",
+          "unit": "°C",
+          "value": "-50 to -44"
+        }
+      ],
+      "summary_en": "DSC characterizes the glass transition temperatures (Tg) of liquid polybutadiene rubber processing aids and analyzes their impact on compound performance.",
+      "summary_zh": "DSC用于表征液体聚丁二烯橡胶加工助剂的玻璃化转变温度（Tg），并分析其对胶料综合性能的影响。"
+    },
+    "mechanical": {
+      "interpretations": [
+        {
+          "evidence_ids": [
+            "M01",
+            "M05",
+            "M06",
+            "M09",
+            "D03",
+            "D05"
+          ],
+          "text_en": "Crosslink density strongly correlates with modulus and tan δ trends. Sulfur consumption by N-LqBR reduces crosslink density, resulting in higher tan δ and hysteresis at 60°C. Covalent bonding of F-LqBR end-groups to silanol groups increases crosslink density, improves silica dispersion, reduces the Payne effect, and lowers tan δ at 60°C (proxy for rolling resistance). 2-Azo-LqBR optimizes these effects. Lower compound Tg combined with stronger filler-rubber interactions enhances abrasion resistance.",
+          "text_zh": "交联密度与模量和tan δ趋势密切相关。N-LqBR因消耗硫化剂导致交联密度降低，从而在60°C下表现出更高的tan δ和滞后损失。F-LqBR的端基与硅醇基团发生共价键合，提高了交联密度，改善了二氧化硅分散性，降低了Payne效应和60°C下的tan δ（滚动阻力代理指标）。2-Azo-LqBR在这些方面表现最优。较低的胶料Tg和更强的填料-橡胶相互作用共同提升了耐磨性。"
+        }
+      ],
+      "limitations_en": [
+        "tan δ at 60°C serves only as a proxy for rolling resistance without direct tire testing",
+        "Crosslink density trends are qualitative without absolute numerical values",
+        "Specific ΔG' values for the Payne effect are referenced but not numerically provided in the text"
+      ],
+      "limitations_zh": [
+        "60°C下的tan δ仅为滚动阻力的代理指标，未进行直接轮胎测试",
+        "交联密度趋势为定性描述，缺乏绝对数值",
+        "Payne效应的ΔG'具体数值在文本中未列出"
+      ],
+      "methods": [
+        {
+          "condition_en": "0.2% strain, -80 to 80°C",
+          "condition_zh": "0.2%应变，-80至80°C",
+          "evidence_ids": [
+            "M02",
+            "M12"
+          ],
+          "name_en": "Dynamic Mechanical Analysis (DMA) Temperature Sweep",
+          "name_zh": "动态热机械分析（DMA）温度扫描"
+        },
+        {
+          "condition_en": "0.5% to 10% strain, 60°C, 10 Hz",
+          "condition_zh": "0.5%至10%应变，60°C，10 Hz",
+          "evidence_ids": [
+            "M06",
+            "M12"
+          ],
+          "name_en": "Dynamic Mechanical Thermal Analysis (DMTS) Strain Sweep",
+          "name_zh": "动态机械热分析（DMTS）应变扫描"
+        },
+        {
+          "condition_en": "0.28% to 40.04% strain, 60°C, unvulcanized compound",
+          "condition_zh": "0.28%至40.04%应变，60°C，未硫化胶料",
+          "evidence_ids": [
+            "M11"
+          ],
+          "name_en": "Rubber Processing Analyzer (RPA) Strain Sweep",
+          "name_zh": "橡胶加工分析仪（RPA）应变扫描"
+        },
+        {
+          "condition_en": "Standard vulcanizate testing",
+          "condition_zh": "标准硫化胶料测试",
+          "evidence_ids": [
+            "D03"
+          ],
+          "name_en": "Tensile Testing and DIN Abrasion Testing",
+          "name_zh": "拉伸测试与DIN磨耗测试"
+        },
+        {
+          "condition_en": "Measure weight loss percentage",
+          "condition_zh": "测量重量损失百分比",
+          "evidence_ids": [
+            "M10"
+          ],
+          "name_en": "Solvent Extraction Test",
+          "name_zh": "溶剂萃取测试"
+        }
+      ],
+      "results": [
+        {
+          "comparison_en": "Variation observed across samples",
+          "comparison_zh": "各样品间存在差异",
+          "evidence_ids": [
+            "M07"
+          ],
+          "metric_en": "Glass Transition Temperature (DMA)",
+          "metric_zh": "玻璃化转变温度（DMA）",
+          "sample": "TDAE Oil, N-LqBR, 2-Azo-LqBR, 4-Azo-LqBR",
+          "unit": "°C",
+          "value": "-43.1, -45.9, -44.6, -44.8"
+        },
+        {
+          "comparison_en": "LqBR compounds lower than TDAE oil",
+          "comparison_zh": "LqBR化合物低于TDAE油",
+          "evidence_ids": [
+            "M07"
+          ],
+          "metric_en": "Storage Modulus (E′) at −30°C",
+          "metric_zh": "-30°C下的储能模量（E′）",
+          "sample": "TDAE Oil, N-LqBR, 2-Azo-LqBR, 4-Azo-LqBR",
+          "unit": "MPa",
+          "value": "164, 163, 137, 152"
+        },
+        {
+          "comparison_en": "2-Azo-LqBR lowest",
+          "comparison_zh": "2-Azo-LqBR最低",
+          "evidence_ids": [
+            "M07"
+          ],
+          "metric_en": "Tan δ at 60°C (0.2% strain, temperature sweep)",
+          "metric_zh": "60°C下的tan δ（0.2%应变，温度扫描）",
+          "sample": "TDAE Oil, N-LqBR, 2-Azo-LqBR, 4-Azo-LqBR",
+          "unit": "-",
+          "value": "0.177, 0.188, 0.165, 0.170"
+        },
+        {
+          "comparison_en": "2-Azo-LqBR lowest",
+          "comparison_zh": "2-Azo-LqBR最低",
+          "evidence_ids": [
+            "M07"
+          ],
+          "metric_en": "Tan δ at 60°C (5% strain, strain sweep)",
+          "metric_zh": "60°C下的tan δ（5%应变，应变扫描）",
+          "sample": "TDAE Oil, N-LqBR, 2-Azo-LqBR, 4-Azo-LqBR",
+          "unit": "-",
+          "value": "0.196, 0.207, 0.176, 0.190"
+        },
+        {
+          "comparison_en": "F-LqBR higher than TDAE oil, N-LqBR lower",
+          "comparison_zh": "F-LqBR高于TDAE油，N-LqBR较低",
+          "evidence_ids": [
+            "D03"
+          ],
+          "metric_en": "Modulus at 100% Elongation (M100)",
+          "metric_zh": "100%伸长率模量（M100）",
+          "sample": "TDAE Oil, N-LqBR, 2-Azo-LqBR, 4-Azo-LqBR",
+          "unit": "kgf/cm2",
+          "value": "46, 43, 55, 50"
+        },
+        {
+          "comparison_en": "F-LqBR higher than TDAE oil, N-LqBR lower",
+          "comparison_zh": "F-LqBR高于TDAE油，N-LqBR较低",
+          "evidence_ids": [
+            "D03"
+          ],
+          "metric_en": "Modulus at 300% Elongation (M300)",
+          "metric_zh": "300%伸长率模量（M300）",
+          "sample": "TDAE Oil, N-LqBR, 2-Azo-LqBR, 4-Azo-LqBR",
+          "unit": "kgf/cm2",
+          "value": "142, 135, 168, 163"
+        },
+        {
+          "comparison_en": "Slight decrease with increasing functionality",
+          "comparison_zh": "随官能团增加略有下降",
+          "evidence_ids": [
+            "D03"
+          ],
+          "metric_en": "Elongation at break",
+          "metric_zh": "断裂伸长率",
+          "sample": "TDAE Oil, N-LqBR, 2-Azo-LqBR, 4-Azo-LqBR",
+          "unit": "%",
+          "value": "335, 334, 315, 305"
+        },
+        {
+          "comparison_en": "2-Azo-LqBR highest",
+          "comparison_zh": "2-Azo-LqBR最高",
+          "evidence_ids": [
+            "D03"
+          ],
+          "metric_en": "Tensile strength",
+          "metric_zh": "拉伸强度",
+          "sample": "TDAE Oil, N-LqBR, 2-Azo-LqBR, 4-Azo-LqBR",
+          "unit": "kgf/cm2",
+          "value": "161, 151, 178, 167"
+        },
+        {
+          "comparison_en": "2-Azo-LqBR lowest (best abrasion resistance)",
+          "comparison_zh": "2-Azo-LqBR最低（最佳耐磨性）",
+          "evidence_ids": [
+            "D03"
+          ],
+          "metric_en": "DIN abrasion loss",
+          "metric_zh": "DIN磨耗损失",
+          "sample": "TDAE Oil, N-LqBR, 2-Azo-LqBR, 4-Azo-LqBR",
+          "unit": "mg",
+          "value": "109, 96, 91, 93"
+        },
+        {
+          "comparison_en": "F-LqBR significantly inhibits migration",
+          "comparison_zh": "F-LqBR显著抑制迁移",
+          "evidence_ids": [
+            "M10"
+          ],
+          "metric_en": "Weight loss after solvent extraction",
+          "metric_zh": "溶剂萃取后重量损失",
+          "sample": "Oil, N-LqBR, 2-Azo-LqBR, 4-Azo-LqBR",
+          "unit": "wt%",
+          "value": "10.23, 79.5, 2.2, 4.8"
+        },
+        {
+          "comparison_en": "N-LqBR < TDAE oil; F-LqBR > TDAE oil; 4-Azo-LqBR < 2-Azo-LqBR",
+          "comparison_zh": "N-LqBR < TDAE油；F-LqBR > TDAE油；4-Azo-LqBR < 2-Azo-LqBR",
+          "evidence_ids": [
+            "M05"
+          ],
+          "metric_en": "Crosslink density trend",
+          "metric_zh": "交联密度趋势",
+          "sample": "N-LqBR, F-LqBR vs TDAE Oil, 4-Azo-LqBR vs 2-Azo-LqBR",
+          "unit": "-",
+          "value": "-"
+        },
+        {
+          "comparison_en": "LqBR < TDAE oil; F-LqBR significantly lower than N-LqBR",
+          "comparison_zh": "LqBR < TDAE油；F-LqBR显著低于N-LqBR",
+          "evidence_ids": [
+            "M03"
+          ],
+          "metric_en": "Payne effect trend",
+          "metric_zh": "Payne效应趋势",
+          "sample": "LqBR vs TDAE Oil, F-LqBR vs N-LqBR",
+          "unit": "-",
+          "value": "-"
+        }
+      ],
+      "summary_en": "This study evaluates the mechanical properties, crosslink density, Payne effect, and dynamic viscoelasticity of silica-filled compounds containing non-functionalized (N-LqBR) and functionalized silane-terminated liquid polybutadiene rubbers (2-Azo-LqBR, 4-Azo-LqBR) versus TDAE oil. Functionalization improves filler-rubber interactions and dispersion via covalent bonding, reducing hysteresis, whereas N-LqBR exhibits lower crosslink density due to sulfur consumption.",
+      "summary_zh": "本文评估了含非功能化（N-LqBR）与功能化硅烷封端液体聚丁二烯橡胶（2-Azo-LqBR、4-Azo-LqBR）及TDAE油的二氧化硅填充胶料的力学性能、交联密度、Payne效应及动态粘弹性。功能化改性通过共价键合改善填料-橡胶相互作用与分散性，降低滞后损失，但N-LqBR因消耗硫化剂导致交联密度下降。"
+    },
+    "nmr": {
+      "interpretations": [
+        {
+          "evidence_ids": [
+            "N06",
+            "N07",
+            "N08"
+          ],
+          "text_en": "Characteristic ethoxy and vinyl proton signals confirm successful radical polymerization and functionalization. Integration ratios enable precise quantification of vinyl microstructure and terminal silane functionality, which govern subsequent silica surface hydrophobization and covalent filler-rubber bonding.",
+          "text_zh": "特征乙氧基质子和乙烯基质子信号证实了自由基聚合与功能化的成功。积分比使乙烯基微观结构和末端硅烷官能度的精确量化成为可能，这决定了后续的二氧化硅表面疏水化和共价填料-橡胶键合能力。"
+        }
+      ],
+      "limitations_en": [
+        "NMR analysis is restricted to structural confirmation and end-group quantification",
+        "Relaxation-based NMR data for determining molecular weight between crosslinks (Mc) is not reported",
+        "GPC-derived molecular weights and polydispersity indexes are excluded per protocol constraints"
+      ],
+      "limitations_zh": [
+        "NMR分析仅限于结构确认和端基定量",
+        "未报告基于弛豫的NMR数据以测定交联点间分子量（Mc）",
+        "GPC衍生的分子量和多分散指数已按协议排除"
+      ],
+      "methods": [
+        {
+          "condition_en": "Varian Unity Plus 300 spectrometer, CDCl3 solvent, TMS internal standard",
+          "condition_zh": "Varian Unity Plus 300光谱仪，CDCl3溶剂，TMS内标",
+          "evidence_ids": [
+            "N09",
+            "N01"
+          ],
+          "name_en": "Proton Nuclear Magnetic Resonance Spectroscopy (1H NMR)",
+          "name_zh": "质子核磁共振波谱（1H NMR）"
+        }
+      ],
+      "results": [
+        {
+          "comparison_en": "Confirms initiator structure",
+          "comparison_zh": "证实引发剂结构",
+          "evidence_ids": [
+            "N08"
+          ],
+          "metric_en": "Di-functional initiator characteristic peak shifts",
+          "metric_zh": "双官能度引发剂特征峰位移",
+          "sample": "Di-functional initiator",
+          "unit": "ppm",
+          "value": "0.64 ppm (Si-CH2-), 1.23 ppm (SiO-CH2-CH3), 1.64 ppm (Si-CH2-CH2), 1.70 ppm (C-CH3), 2.20–2.52 ppm (CO-CH2-CH2/CO-CH2), 3.25 ppm (NH-CH2), 3.84 ppm (SiO-CH2-), 6.09 ppm (CO-NH)"
+        },
+        {
+          "comparison_en": "Used to calculate vinyl content",
+          "comparison_zh": "用于计算乙烯基含量",
+          "evidence_ids": [
+            "N07"
+          ],
+          "metric_en": "Vinyl structure assignment regions",
+          "metric_zh": "乙烯基结构归属区域",
+          "sample": "Polybutadiene backbone",
+          "unit": "ppm",
+          "value": "1,4-addition (cis, trans): 5.3–5.5 ppm; 1,2-addition (vinyl): 5.5–5.6 ppm and 4.8–5.0 ppm"
+        },
+        {
+          "comparison_en": "Functionalized samples show higher vinyl content",
+          "comparison_zh": "功能化样品乙烯基含量较高",
+          "evidence_ids": [
+            "D02"
+          ],
+          "metric_en": "Vinyl content (% in BD)",
+          "metric_zh": "乙烯基含量（BD中%）",
+          "sample": "N-LqBR, 2-Azo-LqBR, 4-Azo-LqBR",
+          "unit": "%",
+          "value": "15, 19, 19"
+        },
+        {
+          "comparison_en": "Matches designed initiator functionality",
+          "comparison_zh": "与引发剂设计官能度一致",
+          "evidence_ids": [
+            "D02"
+          ],
+          "metric_en": "End functionality (Si per chain)",
+          "metric_zh": "端基官能度（每链Si原子数）",
+          "sample": "N-LqBR, 2-Azo-LqBR, 4-Azo-LqBR",
+          "unit": "-",
+          "value": "0, 2.3, 4.3"
+        },
+        {
+          "comparison_en": "Determines triethoxysilyl group proportion",
+          "comparison_zh": "确定三乙氧基甲硅烷基比例",
+          "evidence_ids": [
+            "N06"
+          ],
+          "metric_en": "Functionality calculation basis",
+          "metric_zh": "官能度计算方法依据",
+          "sample": "F-LqBRs",
+          "unit": "-",
+          "value": "Ratio of 1,2-vinyl-H integrals to SiO-CH2- peak integrals (quartet at 3.7–3.8 ppm)"
+        }
+      ],
+      "summary_en": "1H NMR spectroscopy confirms the molecular structure, microstructure (vinyl content), and end-group functionality of synthesized silane-terminated liquid polybutadiene rubbers and their initiators.",
+      "summary_zh": "采用1H NMR波谱法确认硅烷封端液体聚丁二烯橡胶及其引发剂的分子结构、微观结构（乙烯基含量）和端基官能度。"
+    }
+  },
+  "received_at": "2026-07-28T07:48:31.983618+00:00",
+  "request_signature": "9f2294eb26fd42f4d14bfc4202abab75fbb85d0a84c995ccd55bd84fc24be383",
+  "schema_version": 1
+}

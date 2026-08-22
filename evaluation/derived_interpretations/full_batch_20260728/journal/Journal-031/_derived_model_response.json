@@ -1,0 +1,159 @@
+{
+  "input_signature": "21e6bf81aae004ec16bd56ab8042f310d70b618ddf15ae5d4e10e947eb1b81d7",
+  "model": "qwen3.7-flash-2026-07-15",
+  "payload": {
+    "mechanical": {
+      "interpretations": [
+        {
+          "evidence_ids": [
+            "M01"
+          ],
+          "text_en": "Silanization temperature is more effective than time for bound rubber formation; higher polymer-filler coupling established during mixing may result in pre-scorch.",
+          "text_zh": "硅烷化温度对结合胶形成的有效性高于时间；混合过程中较高的聚合物-填料偶联度可能引发早期焦烧。"
+        },
+        {
+          "evidence_ids": [
+            "M03"
+          ],
+          "text_en": "Once chemically bound rubber exceeds approximately 35%, further increases do not reduce filler-filler interaction, causing the Payne effect to plateau.",
+          "text_zh": "化学结合胶含量超过约35%后，进一步增加无法继续降低填料-填料相互作用(Payne效应趋于稳定)。"
+        },
+        {
+          "evidence_ids": [
+            "M09",
+            "M10"
+          ],
+          "text_en": "Chemically bound rubber strongly dictates silica flocculation behavior and FFR reduction, whereas physically bound rubber shows no correlation.",
+          "text_zh": "化学结合胶强烈主导二氧化硅团聚行为并决定FFR降低程度，而物理结合胶与之无相关性。"
+        },
+        {
+          "evidence_ids": [
+            "M08"
+          ],
+          "text_en": "Higher bound rubber reduces free silane concentration, which may enhance filler-polymer coupling during vulcanization, slowing the coupling rate and resulting in a reduction of the marching modulus phenomenon.",
+          "text_zh": "结合胶含量升高会消耗游离硅烷，这可能在硫化阶段促进填料-聚合物反应，导致交联速率变慢，从而减轻Marching Modulus现象。"
+        }
+      ],
+      "limitations_en": [
+        "Bound rubber testing has a ±5% measurement tolerance, limiting data precision",
+        "Payne effect reduction plateaus once chemically bound rubber reaches approximately 35%, preventing further filler network improvement by simply increasing bound rubber",
+        "No direct tire road tests were conducted; MMI serves only as a rheological proxy for rolling resistance tendency"
+      ],
+      "limitations_zh": [
+        "结合胶测试存在±5%的测量容差，限制了数据精度",
+        "Payne效应的降低在化学结合胶达到~35%后出现平台期，无法通过单纯增加结合胶进一步改善填料网络",
+        "未进行直接轮胎路试验证，MMI仅作为流变学代理指标评估滚动阻力倾向"
+      ],
+      "methods": [
+        {
+          "condition_en": "RPA Elite instrument, 100°C, 0.5 Hz frequency, strain range 0.56%-200%, calculated as difference between G'(0.56%) and G'(100%)",
+          "condition_zh": "RPA Elite仪器，100°C，0.5 Hz频率，应变范围0.56%-200%，通过G'(0.56%)与G'(100%)之差计算",
+          "evidence_ids": [
+            "M04",
+            "M12"
+          ],
+          "name_en": "Payne Effect Measurement",
+          "name_zh": "Payne效应测试"
+        },
+        {
+          "condition_en": "Extracted in toluene, dried at 105°C for 24 h, weighed; chemically bound rubber calculated per Equation (5); physically bound rubber by subtraction from total",
+          "condition_zh": "甲苯萃取后于105°C干燥24小时称重，化学结合胶按公式(5)计算，物理结合胶为总量减去化学结合胶",
+          "evidence_ids": [
+            "M06"
+          ],
+          "name_en": "Bound Rubber Determination",
+          "name_zh": "结合胶含量测定"
+        },
+        {
+          "condition_en": "Vulcanization rheograms monitored using a rubber process analyzer (RPA) at small (~7%) and large (~42%) strain",
+          "condition_zh": "使用橡胶加工分析仪(RPA)记录硫化流变曲线，在小应变(~7%)和大应变(~42%)下监测",
+          "evidence_ids": [
+            "M07"
+          ],
+          "name_en": "MMI Monitoring",
+          "name_zh": "MMI监测"
+        }
+      ],
+      "results": [
+        {
+          "comparison_en": "Mixing Procedure A vs Mixing Procedure B",
+          "comparison_zh": "混合工艺A vs 工艺B",
+          "evidence_ids": [
+            "M02"
+          ],
+          "metric_en": "Reference Condition Bound Rubber Content",
+          "metric_zh": "参考条件结合胶含量",
+          "sample": "参考条件 (150°C, 150 s)",
+          "unit": "%",
+          "value": "化学结合胶: 27% / 29%; 物理结合胶: 8% / 11%; 总结合胶: 35% / 40%"
+        },
+        {
+          "comparison_en": "Highest temperature 170°C (Procedure A) vs longest time 200 s (Procedure B)",
+          "comparison_zh": "最高温度170°C (工艺A) vs 最长时效200 s (工艺B)",
+          "evidence_ids": [
+            "M01"
+          ],
+          "metric_en": "Maximum Chemically Bound Rubber Content",
+          "metric_zh": "最大化学结合胶含量",
+          "sample": "硅烷化参数变化",
+          "unit": "%",
+          "value": "~40% / ~35%"
+        },
+        {
+          "comparison_en": "Corresponds to ≥160°C (Procedure A) or ≥200 s (Procedure B), beyond which filler-filler interaction no longer reduces",
+          "comparison_zh": "对应≥160°C (工艺A) 或 ≥200 s (工艺B)，此后填料-填料相互作用不再进一步降低",
+          "evidence_ids": [
+            "M03"
+          ],
+          "metric_en": "Payne Effect Plateau Threshold",
+          "metric_zh": "Payne效应平台阈值",
+          "sample": "硅烷化参数变化",
+          "unit": "%",
+          "value": "~35%"
+        },
+        {
+          "comparison_en": "FFR begins to decrease when total and chemically bound rubber contents exceed these values respectively",
+          "comparison_zh": "总结合胶与化学结合胶分别超过此值时FFR开始下降",
+          "evidence_ids": [
+            "M09",
+            "M10"
+          ],
+          "metric_en": "FFR Reduction Threshold",
+          "metric_zh": "FFR下降阈值",
+          "sample": "结合胶含量变化",
+          "unit": "%",
+          "value": ">~20% / >~15%"
+        },
+        {
+          "comparison_en": "Very low temperature or time yields high Payne effect, causing MMI 3° values to deviate from the good correlation trend",
+          "comparison_zh": "极低温度或时间导致高Payne效应，MMI 3°值偏离良好相关性趋势",
+          "evidence_ids": [
+            "M05"
+          ],
+          "metric_en": "MMI 3° Correlation Exception",
+          "metric_zh": "MMI 3°相关性异常点",
+          "sample": "低硅烷化条件",
+          "unit": "°C / s",
+          "value": "120°C / 0 s"
+        },
+        {
+          "comparison_en": "Inherent accuracy limitation of bound rubber evaluation",
+          "comparison_zh": "结合胶评估的固有精度限制",
+          "evidence_ids": [
+            "M01"
+          ],
+          "metric_en": "Bound Rubber Testing Accuracy Tolerance",
+          "metric_zh": "结合胶测试精度容差",
+          "sample": "-",
+          "unit": "%",
+          "value": "±5%"
+        }
+      ],
+      "summary_en": "This study evaluates the effects of silanization temperature and time on bound rubber content, Payne effect, filler flocculation rate (FFR), and marching modulus intensity (MMI) in silica-filled SSBR tread compounds. Higher silanization temperature proves more effective than longer time for increasing chemically bound rubber; once chemically bound rubber exceeds approximately 35%, the Payne effect plateaus. Chemically bound rubber is the primary driver for FFR reduction, and its increase lowers free silane concentration, slowing filler-polymer coupling during vulcanization and reducing the marching modulus phenomenon.",
+      "summary_zh": "本研究评估了硅烷化温度和时间对二氧化硅填充SSBR胎面胶结合胶含量、Payne效应、填料团聚率(FFR)及滚动阻力(MMI)的影响。结果表明，提高硅烷化温度比延长时间更能有效增加化学结合胶；当化学结合胶超过约35%时，Payne效应不再显著下降。化学结合胶是降低FFR的关键因素，其增加会减少游离硅烷浓度，从而在硫化过程中减缓填料-聚合物交联速率，最终降低Marching Modulus现象。"
+    }
+  },
+  "received_at": "2026-07-28T07:23:02.015329+00:00",
+  "request_signature": "b8d615f41cd52c246bb31ce5bb11c362020535094ef858a3355baff78df10f40",
+  "schema_version": 1
+}

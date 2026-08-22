@@ -1,0 +1,17 @@
+﻿question,mode,category,difficulty,sample_count,response_time_ms,faithfulness,answer_relevancy,context_precision,context_recall,answer_correctness,citation_accuracy,recommendation_completeness,expected_sample_recall,source_coverage,retrieved_sources,retrieved_samples,answer_preview
+POSS 双端基官能化 SSBR 的推荐封端条件和封端效率是多少？,single,thesis_pure,medium,3,107916,0.720,0.829,0.000,0.667,0.742,1.000,0.000,1.000,1.000,thesis,thesis::THESIS-0C33BC6C19C3|thesis::THESIS-83B6E96163C9|thesis::THESIS-D9E9C6264743,"POSS 双端基官能化 SSBR 推荐使用 POSS-Cl 为封端剂及双锂引发剂，封端前需加入 DPE 或 PS 预处理以提升效率。最佳策略是在反应前打入 1,1-二苯基乙烯（DPE）或聚苯乙烯（PS"
+硅氧烷官能化聚合物如何改善白炭黑补强 SSBR 的性能？,single,thesis_pure,hard,3,162153,0.524,0.766,0.500,0.750,0.331,1.000,0.250,1.000,1.000,thesis,thesis::THESIS-D07936FD17BA|thesis::THESIS-FD8D6F1D8835|thesis::THESIS-0F07BDCA094A,硅氧烷官能化聚合物主要通过增强界面相互作用和改善白炭黑分散性来提升 SSBR 性能。硅氧烷基团（如甲氧基）能与白炭黑表面硅羟基反应，减少粒子聚集，形成化学交联网络。例如，采用硅氧烷化聚丁二烯（TMPB
+环氧化 SSBR 能否替代传统硅烷偶联剂并降低 VOC 排放？,single,thesis_pure,medium,3,106142,0.818,0.861,1.000,1.000,0.766,1.000,0.250,1.000,1.000,thesis|journal,thesis::THESIS-71BBF4C6A6BB|thesis::THESIS-DE5203D77DE9|journal::SSBR-052,环氧化 SSBR 能够替代传统硅烷偶联剂并显著降低甚至完全消除 VOC 排放。研究表明，将环氧化溶聚丁苯橡胶（ESSBR）作为大分子偶联剂使用时，可完全消除挥发性有机化合物排放，且改性效果不亚于传统硅
+DPHL 引发的星形 SSBR 如何兼顾抗湿滑性和低滚动阻力？,single,thesis_pure,hard,3,112974,0.450,0.884,0.000,0.000,0.407,1.000,0.250,0.000,1.000,thesis,thesis::THESIS-43A3804CCE02|thesis::THESIS-0F07BDCA094A|thesis::THESIS-290B22945CA3,"DPHL 引发的星形 SSBR 通过链端苯环结构增强填料亲和力及两步偶联工艺，实现抗湿滑性与低滚动阻力的平衡。1,1-二苯基己基锂（DPHL）作为改性引发剂，使大分子链自由末端带有两个苯环，有效钝化末"
+"α,ω-双端氨基官能化 SSBR 的力学和动态性能如何？",single,journal_pure,easy,3,66320,1.000,0.795,1.000,1.000,0.502,1.000,0.000,1.000,1.000,journal,journal::SSBR-021|journal::SSBR-018|journal::SSBR-048,"α,ω-双端氨基官能化 SSBR 展现出优异的力学强度与动态性能平衡，是制备高性能绿色轮胎胎面胶的理想选择。
+
+在力学性能方面，双端氨基官能化（如 DPE-NMe₂ 修饰）显著提升了复合材料强度。数据"
+BEP 无 VOC 偶联剂相对 Si-69 的动态性能优势是什么？,single,journal_pure,easy,3,112423,1.000,0.803,1.000,1.000,0.560,1.000,0.250,1.000,1.000,journal|thesis,journal::SSBR-036|thesis::THESIS-DE5203D77DE9|thesis::THESIS-EFE1CD53EC50,BEP 无 VOC 偶联剂相比 Si-69 在动态性能上具有显著优势，主要表现为滚动阻力大幅降低且抗湿滑性能同步提升。具体数据表明，BEP 体系的 60°C tan δ 值为 0.08，较 Si-69
+高乙烯基星形 SSBR 共凝聚纳米复合材料的主要性能是什么？,single,journal_pure,medium,3,138903,0.857,0.829,0.500,1.000,0.227,1.000,0.250,1.000,1.000,journal,journal::SSBR-042|journal::SSBR-043|journal::SSBR-044,高乙烯基星形 SSBR 共凝聚纳米复合材料具有该系列最优的综合力学性能和最佳的湿地抓地力。该材料基体为 4 支链星形结构，数均分子量 33.6×10⁴ g/mol，乙烯基含量高达 46.0 mol%，
+比较 BEP 与环氧化 SSBR 两种无 VOC 白炭黑界面改性路线。,single,cross_kb,hard,3,148720,0.857,0.795,1.000,0.750,0.683,1.000,0.250,0.500,0.500,journal,journal::SSBR-036|journal::SSBR-109|journal::SSBR-116,"两种路线均利用环氧基实现无 VOC 界面改性，BEP 作为添加剂在降低滚动阻力方面数据更明确，而环氧化 SSBR 在分散性上表现优异。
+
+BEP 路线（双环氧丙基多硫化物）：添加量 3 phr，环氧基"
+综合期刊和学位论文，哪些硅氧烷或氨基路线可以改善白炭黑分散？,single,cross_kb,hard,3,102118,0.867,0.721,0.000,0.000,0.341,1.000,0.500,0.500,1.000,thesis|journal,thesis::THESIS-FD8D6F1D8835|thesis::THESIS-14DB06735D51|journal::SSBR-095,"基于检索到的期刊和学位论文，硅氧烷官能化路线被证实能显著改善白炭黑在 SSBR 中的分散性，而本次检索样本中暂无氨基路线的具体数据支持。
+
+在硅氧烷改性方面，主要有两种有效策略。首先是添加硅氧烷官能化"
+综合两类文献，星形或双端改性 SSBR 如何实现低滚阻和高湿抓平衡？,single,cross_kb,hard,3,109480,0.885,0.838,0.333,0.000,0.389,1.000,0.500,0.500,0.500,thesis,thesis::THESIS-C107A0CD13D8|thesis::THESIS-4E2F187BD02E|thesis::THESIS-65508BF7C110,"星形或双端改性 SSBR 通过链端引入极性官能团增强填料相互作用，实现低滚阻与高湿抓平衡。双端改性方面，采用含胺有机锂引发剂（如 4,4'-对二甲氨基二苯基甲烷锂）结合硅氧烷封端剂，可有效改善白炭黑分"

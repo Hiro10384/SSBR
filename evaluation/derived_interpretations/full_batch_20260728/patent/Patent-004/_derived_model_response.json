@@ -1,0 +1,173 @@
+{
+  "input_signature": "9e3aadd5c59dc14e133a86210306edc930aefe6a42d8754b0e8df06b6a949704",
+  "model": "qwen3.7-flash-2026-07-15",
+  "payload": {
+    "mechanical": {
+      "interpretations": [
+        {
+          "evidence_ids": [
+            "M02"
+          ],
+          "text_en": "The siloxane branching structure provides reactive sites for silica, enhancing interfacial interaction, thereby balancing high tanδ(0℃) and low tanδ(60℃) to optimize wet grip and rolling resistance.",
+          "text_zh": "硅氧烷支化结构提供与白炭黑的反应性位点，增强界面相互作用，从而在保持高tanδ(0℃)的同时降低tanδ(60℃)，实现抗湿滑性与滚动阻力的平衡。"
+        },
+        {
+          "evidence_ids": [
+            "M01",
+            "M02"
+          ],
+          "text_en": "The tanδ data in the text serves only as a proxy for tire wet grip and rolling resistance, without direct tire road test validation.",
+          "text_zh": "文中tanδ数据仅作为轮胎抗湿滑性与滚动阻力的代理指标，未提供直接轮胎路试验证。"
+        }
+      ],
+      "limitations_en": [
+        "Provided evidence excerpts lack specific numerical results, referencing only a 'table above' for qualitative trends",
+        "tanδ is used as a proxy for wet grip and rolling resistance rather than direct tire testing",
+        "Formulation and curing conditions are only provided in one example, limiting generalizability"
+      ],
+      "limitations_zh": [
+        "提供的证据片段未包含具体数值结果，仅引用“上表”定性描述趋势",
+        "tanδ被用作抗湿滑性和滚动阻力的代理指标，而非直接轮胎测试",
+        "配方与硫化条件仅在一个实施例中给出，可能不具备普适性"
+      ],
+      "methods": [
+        {
+          "condition_en": "SSBR/silica 100 phr, ZnO 3 phr, stearic acid 1 phr, accelerator 1 phr, sulfur 1.75 phr, Si69 4.8 phr; Akron abrasion tested on LAT100",
+          "condition_zh": "SSBR/白炭黑100份，氧化锌3份，硬脂酸1份，促进剂1份，硫黄1.75份，硅69 4.8份；阿克隆磨耗机LAT100测定",
+          "evidence_ids": [
+            "M01"
+          ],
+          "name_en": "Vulcanization compounding and test conditions",
+          "name_zh": "硫化混炼与测试条件"
+        },
+        {
+          "condition_en": "Measure tanδ(0℃) for wet grip, tanδ(60℃) for rolling resistance",
+          "condition_zh": "测定tanδ(0℃)表征抗湿滑性，tanδ(60℃)表征滚动阻力",
+          "evidence_ids": [
+            "M01"
+          ],
+          "name_en": "Dynamic mechanical property testing",
+          "name_zh": "动态力学性能测试"
+        }
+      ],
+      "results": [
+        {
+          "comparison_en": "Significantly reduced",
+          "comparison_zh": "明显降低",
+          "evidence_ids": [
+            "M02"
+          ],
+          "metric_en": "Payne effect",
+          "metric_zh": "Payne效应",
+          "sample": "-",
+          "unit": "-",
+          "value": "-"
+        },
+        {
+          "comparison_en": "Clearly improved",
+          "comparison_zh": "明显提高",
+          "evidence_ids": [
+            "M02"
+          ],
+          "metric_en": "Tensile strength / Wear resistance",
+          "metric_zh": "拉伸强度/耐磨性",
+          "sample": "-",
+          "unit": "-",
+          "value": "-"
+        },
+        {
+          "comparison_en": "Higher value indicates better performance (proxy indicator)",
+          "comparison_zh": "值越大越好（代理指标）",
+          "evidence_ids": [
+            "M01",
+            "M02"
+          ],
+          "metric_en": "Wet grip (tanδ 0℃)",
+          "metric_zh": "抗湿滑性(tanδ 0℃)",
+          "sample": "-",
+          "unit": "-",
+          "value": "-"
+        },
+        {
+          "comparison_en": "Lower value indicates better performance (proxy indicator)",
+          "comparison_zh": "值越小越好（代理指标）",
+          "evidence_ids": [
+            "M01",
+            "M02"
+          ],
+          "metric_en": "Rolling resistance (tanδ 60℃)",
+          "metric_zh": "滚动阻力(tanδ 60℃)",
+          "sample": "-",
+          "unit": "-",
+          "value": "-"
+        }
+      ],
+      "summary_en": "Patent examples indicate that SSBR containing siloxane branching possesses reactive groups for silica and exhibits higher functional group content, enhancing filler-rubber interaction, significantly reducing the Payne effect, improving strength and wear resistance, and optimizing dynamic mechanical properties (using tanδ as a proxy for wet grip and rolling resistance).",
+      "summary_zh": "专利实施例表明，含硅氧烷支化结构的溶聚丁苯橡胶因具备与白炭黑反应的活性基团且官能团含量较高，可增强填料-橡胶相互作用，显著降低Payne效应，提升强度与耐磨性，并优化动态力学性能（以tanδ作为抗湿滑性与滚动阻力的代理指标）。"
+    },
+    "nmr": {
+      "interpretations": [
+        {
+          "evidence_ids": [
+            "N02"
+          ],
+          "text_en": "The NMR absorption peak at 3.5 ppm directly confirms the successful grafting or introduction of siloxane structures onto the branched functionalized SSBR molecular chain.",
+          "text_zh": "3.5 ppm处的核磁吸收峰直接证实了支化型官能化SSBR分子链上成功接枝或引入了硅氧烷结构。"
+        }
+      ],
+      "limitations_en": [
+        "Only qualitative spectral assignment is provided, lacking specific quantitative functional group values",
+        "Relaxation NMR data is not reported to calculate crosslink density or Mc",
+        "The specific chemical structure type of the siloxane is not clarified in the text"
+      ],
+      "limitations_zh": [
+        "仅提供了定性谱图指认，缺乏具体的官能团定量数值",
+        "未报告弛豫NMR数据以计算交联密度或Mc",
+        "硅氧烷的具体化学结构类型未在文本中明确"
+      ],
+      "methods": [
+        {
+          "condition_en": "Determine siloxane functional group content, acquire spectrum for Example 1",
+          "condition_zh": "测定硅氧烷官能团含量，采集实施例1谱图",
+          "evidence_ids": [
+            "N01",
+            "N02"
+          ],
+          "name_en": "NMR spectroscopic analysis",
+          "name_zh": "核磁共振波谱分析"
+        }
+      ],
+      "results": [
+        {
+          "comparison_en": "Corresponds to siloxane signal",
+          "comparison_zh": "对应硅氧烷信号",
+          "evidence_ids": [
+            "N02"
+          ],
+          "metric_en": "Siloxane characteristic absorption peak position",
+          "metric_zh": "硅氧烷特征吸收峰位置",
+          "sample": "实施例1",
+          "unit": "ppm",
+          "value": "3.5"
+        },
+        {
+          "comparison_en": "-",
+          "comparison_zh": "-",
+          "evidence_ids": [
+            "N01"
+          ],
+          "metric_en": "Siloxane functional group content",
+          "metric_zh": "硅氧烷官能团含量",
+          "sample": "-",
+          "unit": "-",
+          "value": "-"
+        }
+      ],
+      "summary_en": "Nuclear magnetic resonance spectroscopy was used to characterize Example 1, observing a characteristic absorption peak at 3.5 ppm, confirming the introduction of siloxane functional groups. Quantitative functional group content data is not listed in the main text.",
+      "summary_zh": "采用核磁共振波谱法对实施例1进行表征，在3.5 ppm处观察到特征吸收峰，确证了硅氧烷官能团的引入。定量官能团含量数据未在正文中列出。"
+    }
+  },
+  "received_at": "2026-07-28T08:58:34.401863+00:00",
+  "request_signature": "88226ea51864b02e2a2138823e64b810fd9f805253dd901c5d4309c62b07e9bb",
+  "schema_version": 1
+}

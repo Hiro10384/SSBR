@@ -1,0 +1,263 @@
+{
+  "input_signature": "18f99be6db46dfbaeeaaf1f942e18a1bf808702e787bd3f77fca9a7d98b056e3",
+  "model": "qwen3.7-flash-2026-07-15",
+  "payload": {
+    "mechanical": {
+      "interpretations": [
+        {
+          "evidence_ids": [
+            "M01"
+          ],
+          "text_en": "Tensile strength is primarily governed by elongation at break rather than modulus; although STY samples have higher crosslink densities, their superior elongation at break compared to VIN samples is attributed to the higher molecular weight of SSBR1.",
+          "text_zh": "拉伸强度主要受断裂伸长率影响而非定伸模量；STY样品虽交联密度更高，但因SSBR1分子量更大，其断裂伸长率优于VIN样品。"
+        },
+        {
+          "evidence_ids": [
+            "M02",
+            "M03"
+          ],
+          "text_en": "DCPD resin interferes with filler-rubber contact and inhibits sulfur-crosslinking reactions, reducing bound rubber content by approximately 40% and lowering crosslink density by 6% to 10%.",
+          "text_zh": "DCPD树脂会干扰填料-橡胶接触并抑制硫磺交联反应，导致结合胶含量降低约40%且交联密度下降6%-10%。"
+        },
+        {
+          "evidence_ids": [
+            "M05"
+          ],
+          "text_en": "CC abrasion rates correlate positively with crosslink density, where higher crosslink density reduces loss modulus and impairs shock absorption from blade impact; conversely, DIN abrasion rates inversely correlate with bound rubber content, indicating higher bound rubber reduces abrasion.",
+          "text_zh": "CC磨耗速率与交联密度正相关，高交联密度导致损耗模量降低，削弱了材料吸收刀片冲击的能力；而DIN磨耗速率与结合胶含量负相关，高结合胶有助于减少磨耗。"
+        },
+        {
+          "evidence_ids": [
+            "M05"
+          ],
+          "text_en": "In Lambourn and LAT100 tests, DCPD-containing samples (STYR/VINR) exhibited lower abrasion rates despite lower bound rubber and crosslink densities, indicating DCPD significantly enhances abrasion resistance under these conditions.",
+          "text_zh": "在Lambourn和LAT100测试中，尽管含DCPD样品（STYR/VINR）的结合胶与交联密度较低，但其磨耗速率仍更低，表明DCPD能显著提升这两种测试条件下的抗磨耗性。"
+        },
+        {
+          "evidence_ids": [
+            "M04",
+            "M06",
+            "M11"
+          ],
+          "text_en": "The fraction of >1000 µm wear particles in CC tests aligns with elongation at break and tensile strength; lower bound rubber content combined with higher crosslink density tends to generate larger particles, with bound rubber content exerting a greater influence than crosslink density.",
+          "text_zh": "CC测试中>1000 µm的大颗粒磨屑占比与断裂伸长率和拉伸强度一致；较低的结合胶含量与较高的交联密度倾向于产生更大磨屑，且结合胶含量的影响超过交联密度。"
+        },
+        {
+          "evidence_ids": [
+            "M04",
+            "M09"
+          ],
+          "text_en": "Laboratory abrasion testers predominantly generate large wear particles >500 µm, which differs significantly from actual road tire wear particles (TRWPs) that are mostly <200 µm.",
+          "text_zh": "实验室磨耗试验机主要产生>500 µm的大颗粒磨屑，这与实际道路上绝大多数<200 µm的轮胎磨损颗粒（TRWPs）形态存在显著差异。"
+        }
+      ],
+      "limitations_en": [
+        "Laboratory abrasion testers (CC, Lambourn, DIN, LAT100) generate wear particle size distributions dominated by >500 µm particles, which fundamentally differ from actual road tire wear particles (TRWPs, typically <200 µm), limiting direct extrapolation of lab data to real-world conditions.",
+        "Abrasion rate rankings for some testers (e.g., Lambourn and LAT100) do not align with conventional mechanical, bound rubber, or crosslink density trends, and missing data for VINR in the DIN test (marked '---') compromises complete parameter comparison.",
+        "The study did not directly measure dynamic mechanical loss factors (tan delta) or conduct real-vehicle/road tire rolling resistance and abrasion correlation tests, relying instead on static tensile properties and bound rubber/crosslink density to indirectly infer energy dissipation mechanisms."
+      ],
+      "limitations_zh": [
+        "实验室磨耗试验机（CC、Lambourn、DIN、LAT100）产生的磨屑粒径分布（以>500 µm为主）与实际道路轮胎磨损颗粒（TRWPs，通常<200 µm）存在根本性差异，限制了实验室数据向真实路况的直接外推。",
+        "部分磨耗测试（如Lambourn和LAT100）的速率排序与常规力学性能、结合胶或交联密度趋势不一致，且VINR在DIN测试中的磨耗速率数据缺失（标记为“---”），影响了全参数对比的完整性。",
+        "研究未直接测量动态力学损耗因子（tan delta）或进行实车/实路轮胎滚动阻力与磨耗关联测试，仅通过静态拉伸与结合胶/交联密度间接推断能量耗散机制。"
+      ],
+      "methods": [
+        {
+          "condition_en": "Measured 100% to 500% modulus, elongation at break, and tensile strength",
+          "condition_zh": "测定100%至500%定伸应力、断裂伸长率及拉伸强度",
+          "evidence_ids": [
+            "M01"
+          ],
+          "name_en": "Tensile property testing",
+          "name_zh": "拉伸性能测试"
+        },
+        {
+          "condition_en": "Calculated bound rubber percentage and crosslink density (10−5 mol cm−3)",
+          "condition_zh": "计算结合胶百分比与交联密度（10−5 mol cm−3）",
+          "evidence_ids": [
+            "M02",
+            "M03"
+          ],
+          "name_en": "Bound rubber content and crosslink density determination",
+          "name_zh": "结合胶含量与交联密度测定"
+        },
+        {
+          "condition_en": "Recorded abrasion rates (mg min−1) using Cut and Chip, Lambourn, DIN, and LAT100 testers",
+          "condition_zh": "采用Cut and Chip、Lambourn、DIN及LAT100试验机记录磨耗速率（mg min−1）",
+          "evidence_ids": [
+            "M05"
+          ],
+          "name_en": "Multi-mode abrasion testing",
+          "name_zh": "多模式磨耗试验"
+        },
+        {
+          "condition_en": "Quantified weight/volume fractions of wear particles across size ranges (e.g., >1000 µm, 500–1000 µm)",
+          "condition_zh": "统计各试验机下不同粒径区间（如>1000 µm、500–1000 µm等）的占比",
+          "evidence_ids": [
+            "M04",
+            "M06",
+            "M07",
+            "M08",
+            "M09",
+            "M10",
+            "M11"
+          ],
+          "name_en": "Wear particle size distribution analysis",
+          "name_zh": "磨屑粒径分布分析"
+        }
+      ],
+      "results": [
+        {
+          "comparison_en": "-",
+          "comparison_zh": "-",
+          "evidence_ids": [
+            "M01"
+          ],
+          "metric_en": "100% modulus (MPa)",
+          "metric_zh": "100%定伸应力 (MPa)",
+          "sample": "STY",
+          "unit": "MPa",
+          "value": "1.55"
+        },
+        {
+          "comparison_en": "-",
+          "comparison_zh": "-",
+          "evidence_ids": [
+            "M01"
+          ],
+          "metric_en": "Elongation at break (%)",
+          "metric_zh": "断裂伸长率 (%)",
+          "sample": "STYR",
+          "unit": "%",
+          "value": "702"
+        },
+        {
+          "comparison_en": "-",
+          "comparison_zh": "-",
+          "evidence_ids": [
+            "M01"
+          ],
+          "metric_en": "Tensile strength (MPa)",
+          "metric_zh": "拉伸强度 (MPa)",
+          "sample": "VIN",
+          "unit": "MPa",
+          "value": "18.13"
+        },
+        {
+          "comparison_en": "-",
+          "comparison_zh": "-",
+          "evidence_ids": [
+            "M02",
+            "M03"
+          ],
+          "metric_en": "Bound rubber content (%)",
+          "metric_zh": "结合胶含量 (%)",
+          "sample": "VIN",
+          "unit": "%",
+          "value": "76.0"
+        },
+        {
+          "comparison_en": "-",
+          "comparison_zh": "-",
+          "evidence_ids": [
+            "M03"
+          ],
+          "metric_en": "Crosslink density (10−5 mol cm−3)",
+          "metric_zh": "交联密度 (10−5 mol cm−3)",
+          "sample": "STY",
+          "unit": "10−5 mol cm−3",
+          "value": "6.63"
+        },
+        {
+          "comparison_en": "-",
+          "comparison_zh": "-",
+          "evidence_ids": [
+            "M05"
+          ],
+          "metric_en": "CC abrasion rate (mg min−1)",
+          "metric_zh": "CC磨耗速率 (mg min−1)",
+          "sample": "VINR",
+          "unit": "mg min−1",
+          "value": "15"
+        },
+        {
+          "comparison_en": "-",
+          "comparison_zh": "-",
+          "evidence_ids": [
+            "M05"
+          ],
+          "metric_en": "Lambourn abrasion rate (mg min−1)",
+          "metric_zh": "Lambourn磨耗速率 (mg min−1)",
+          "sample": "STY",
+          "unit": "mg min−1",
+          "value": "59"
+        },
+        {
+          "comparison_en": "-",
+          "comparison_zh": "-",
+          "evidence_ids": [
+            "M05"
+          ],
+          "metric_en": "DIN abrasion rate (mg min−1)",
+          "metric_zh": "DIN磨耗速率 (mg min−1)",
+          "sample": "STYR",
+          "unit": "mg min−1",
+          "value": "182"
+        },
+        {
+          "comparison_en": "-",
+          "comparison_zh": "-",
+          "evidence_ids": [
+            "M05"
+          ],
+          "metric_en": "LAT100 abrasion rate (mg min−1)",
+          "metric_zh": "LAT100磨耗速率 (mg min−1)",
+          "sample": "VIN",
+          "unit": "mg min−1",
+          "value": "69"
+        },
+        {
+          "comparison_en": "-",
+          "comparison_zh": "-",
+          "evidence_ids": [
+            "M06"
+          ],
+          "metric_en": "Wear particles >1000 µm fraction (%) (CC)",
+          "metric_zh": ">1000 µm磨屑占比 (CC)",
+          "sample": "STYR",
+          "unit": "%",
+          "value": "99.5"
+        },
+        {
+          "comparison_en": "-",
+          "comparison_zh": "-",
+          "evidence_ids": [
+            "M04"
+          ],
+          "metric_en": "Wear particles >1000 µm fraction (%) (LAT100)",
+          "metric_zh": ">1000 µm磨屑占比 (LAT100)",
+          "sample": "VINR",
+          "unit": "%",
+          "value": "37.5"
+        },
+        {
+          "comparison_en": "29 times greater than STY without resin",
+          "comparison_zh": "较无树脂STY样品高29倍",
+          "evidence_ids": [
+            "M06"
+          ],
+          "metric_en": "Wear particles 500–1000 µm fraction (%) (CC)",
+          "metric_zh": "500–1000 µm磨屑占比 (CC)",
+          "sample": "VIN",
+          "unit": "times greater than STY without resin",
+          "value": "29"
+        }
+      ],
+      "summary_en": "This study systematically evaluated the tensile properties, crosslink density, bound rubber content, and abrasion behaviors with wear particle size distributions of four silica-reinforced solution SBRs (STY, STYR, VIN, VINR) across different abrasion testers (CC, Lambourn, DIN, LAT100). Results indicate that tensile strength is primarily governed by elongation at break. The addition of DCPD resin reduced bound rubber content and crosslink density but significantly improved abrasion resistance in Lambourn and LAT100 tests. Abrasion rate rankings varied in correlation with intrinsic material parameters across testers, and laboratory-generated large wear particles (>500 µm) differed markedly from actual road tire wear particles (<200 µm).",
+      "summary_zh": "本文系统评估了四种二氧化硅增强溶液SSBR（STY、STYR、VIN、VINR）的拉伸性能、交联密度、结合胶含量及在不同磨耗试验机（CC、Lambourn、DIN、LAT100）下的磨耗行为与磨屑粒径分布。结果表明，拉伸强度主要受断裂伸长率影响；DCPD树脂的加入降低了结合胶含量与交联密度，但在Lambourn和LAT100测试中显著提升了抗磨耗性。不同试验机的磨耗速率排序与材料本征参数（交联密度、结合胶）的相关性各异，且实验室磨耗产生的大颗粒磨屑（>500 µm）与实际道路轮胎磨损颗粒（<200 µm）存在显著差异。"
+    }
+  },
+  "received_at": "2026-07-28T07:48:44.932297+00:00",
+  "request_signature": "37ba048feb959a1d1804bb1077ef4d88470b73177fe722dcb3877c1c58c64c78",
+  "schema_version": 1
+}

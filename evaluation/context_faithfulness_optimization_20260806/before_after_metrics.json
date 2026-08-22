@@ -1,0 +1,143 @@
+{
+  "review_date": "2026-08-09",
+  "evaluation_completed_at": "2026-08-07T02:56:46.192818",
+  "dataset_version": "2026-08-06.current-three-library.v1",
+  "language": "zh",
+  "sample_count": 10,
+  "evaluation_mode": "current",
+  "scoring_mode": "strict_ragas",
+  "rule_fallback_enabled": false,
+  "corpus": {
+    "batch_id": "20260723_unified_three_library_v1",
+    "documents": {
+      "journal": 76,
+      "thesis": 77,
+      "patent": 26,
+      "total": 179
+    },
+    "indexed_chunks": 12664
+  },
+  "ragas_stages": {
+    "post_reranker_baseline": {
+      "source": "evaluation/reranker_optimization_20260806/before_after_metrics.json#ragas.after",
+      "faithfulness": 0.4275,
+      "answer_relevancy": 0.6512,
+      "context_precision": 0.3333,
+      "context_recall": 0.4333,
+      "answer_correctness": 0.4789,
+      "citation_accuracy": 1.0,
+      "recommendation_completeness": 0.5,
+      "expected_sample_recall": 1.0,
+      "source_coverage": 1.0,
+      "response_time_ms": 26438.0
+    },
+    "initial_evidence_selector": {
+      "source": "evaluation/context_faithfulness_optimization_20260806/ragas/current_report.md",
+      "faithfulness": 0.825,
+      "answer_relevancy": 0.659,
+      "context_precision": 0.342,
+      "context_recall": 0.392,
+      "answer_correctness": 0.447,
+      "citation_accuracy": 0.7,
+      "recommendation_completeness": 0.275,
+      "expected_sample_recall": 1.0,
+      "source_coverage": 1.0,
+      "response_time_ms": 68066.0
+    },
+    "raw_page_excerpt_intermediate": {
+      "source": "evaluation/context_faithfulness_optimization_20260806/ragas_final/current_report.md",
+      "faithfulness": 0.787,
+      "answer_relevancy": 0.593,
+      "context_precision": 0.025,
+      "context_recall": 0.092,
+      "answer_correctness": 0.359,
+      "citation_accuracy": 1.0,
+      "recommendation_completeness": 1.0,
+      "expected_sample_recall": 1.0,
+      "source_coverage": 1.0,
+      "response_time_ms": 58508.0
+    },
+    "final": {
+      "source": "evaluation/context_faithfulness_optimization_20260806/ragas_final_v2/current_report.md",
+      "report_status": "VALID",
+      "faithfulness": 0.956,
+      "answer_relevancy": 0.623,
+      "context_precision": 0.4,
+      "context_recall": 0.517,
+      "answer_correctness": 0.552,
+      "citation_accuracy": 1.0,
+      "recommendation_completeness": 1.0,
+      "expected_sample_recall": 1.0,
+      "source_coverage": 1.0,
+      "response_time_ms": 56306.0
+    }
+  },
+  "final_minus_post_reranker_baseline": {
+    "faithfulness": 0.5285,
+    "answer_relevancy": -0.0282,
+    "context_precision": 0.0667,
+    "context_recall": 0.0837,
+    "answer_correctness": 0.0731,
+    "citation_accuracy": 0.0,
+    "recommendation_completeness": 0.5,
+    "expected_sample_recall": 0.0,
+    "source_coverage": 0.0,
+    "response_time_ms": 29868.0
+  },
+  "final_minus_raw_page_excerpt_intermediate": {
+    "faithfulness": 0.169,
+    "answer_relevancy": 0.03,
+    "context_precision": 0.375,
+    "context_recall": 0.425,
+    "answer_correctness": 0.193,
+    "citation_accuracy": 0.0,
+    "recommendation_completeness": 0.0,
+    "expected_sample_recall": 0.0,
+    "source_coverage": 0.0,
+    "response_time_ms": -2202.0
+  },
+  "final_per_case": [
+    {"case_id": "CUR-001", "faithfulness": 0.882, "answer_relevancy": 0.685, "context_precision": 0.0, "context_recall": 0.333, "answer_correctness": 0.586, "response_time_ms": 51318},
+    {"case_id": "CUR-002", "faithfulness": 1.0, "answer_relevancy": 0.469, "context_precision": 1.0, "context_recall": 0.5, "answer_correctness": 0.474, "response_time_ms": 48952},
+    {"case_id": "CUR-003", "faithfulness": 1.0, "answer_relevancy": 0.462, "context_precision": 0.0, "context_recall": 0.75, "answer_correctness": 0.557, "response_time_ms": 55290},
+    {"case_id": "CUR-004", "faithfulness": 1.0, "answer_relevancy": 0.86, "context_precision": 1.0, "context_recall": 0.333, "answer_correctness": 0.583, "response_time_ms": 39610},
+    {"case_id": "CUR-005", "faithfulness": 1.0, "answer_relevancy": 0.73, "context_precision": 1.0, "context_recall": 0.667, "answer_correctness": 0.658, "response_time_ms": 54464},
+    {"case_id": "CUR-006", "faithfulness": 0.944, "answer_relevancy": 0.805, "context_precision": 1.0, "context_recall": 0.5, "answer_correctness": 0.693, "response_time_ms": 21135},
+    {"case_id": "CUR-007", "faithfulness": 0.833, "answer_relevancy": 0.603, "context_precision": 0.0, "context_recall": 0.5, "answer_correctness": 0.585, "response_time_ms": 65821},
+    {"case_id": "CUR-008", "faithfulness": 1.0, "answer_relevancy": 0.394, "context_precision": 0.0, "context_recall": 0.667, "answer_correctness": 0.462, "response_time_ms": 70027},
+    {"case_id": "CUR-009", "faithfulness": 0.905, "answer_relevancy": 0.654, "context_precision": 0.0, "context_recall": 0.667, "answer_correctness": 0.525, "response_time_ms": 88854},
+    {"case_id": "CUR-010", "faithfulness": 1.0, "answer_relevancy": 0.57, "context_precision": 0.0, "context_recall": 0.25, "answer_correctness": 0.392, "response_time_ms": 67585}
+  ],
+  "system_coverage": {
+    "source": "evaluation/context_faithfulness_optimization_20260806/system/performance.json",
+    "raw_search": {"expected_sample_recall": 1.0, "source_coverage": 1.0},
+    "reranked_search": {"expected_sample_recall": 1.0, "source_coverage": 1.0},
+    "answer": {"expected_sample_recall": 1.0, "source_coverage": 1.0},
+    "synthesis": {"expected_sample_recall": 1.0, "source_coverage": 1.0}
+  },
+  "targeted_acceptance": {
+    "case_id": "CUR-009",
+    "required_fact_checks": {
+      "hydrogen_peroxide_and_formic_acid": true,
+      "temperature_40_and_50_c_and_time_2h": true,
+      "epoxy_degrees_6_87_14_73_32_68": true,
+      "tensile_strength_22_8_mpa": true,
+      "mooney_viscosity_boundary": true,
+      "waterproof_test_noise_absent": true
+    },
+    "claim_grounding_valid": true,
+    "citation_coverage": 1.0,
+    "numeric_validation_valid": true
+  },
+  "regression": {
+    "zh": {"passed": 534, "failed": 0, "warnings": 2},
+    "en_scoped": {"passed": 125, "failed": 0},
+    "en_full_known_baseline": {
+      "failed": 13,
+      "database_ingestion_path_cache_failures": 12,
+      "legacy_formatter_cross_project_import_failures": 1,
+      "new_failures": 0
+    },
+    "bilingual_faithfulness_and_context_contracts": {"zh_passed": 14, "en_passed": 12}
+  }
+}

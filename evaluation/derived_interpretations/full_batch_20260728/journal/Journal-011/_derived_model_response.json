@@ -1,0 +1,205 @@
+{
+  "input_signature": "a47a9320d83f2aaba917cfbdd670ee145612b76eb02db1461d0250321020ac54",
+  "model": "qwen3.7-flash-2026-07-15",
+  "payload": {
+    "mechanical": {
+      "interpretations": [
+        {
+          "evidence_ids": [
+            "M09"
+          ],
+          "text_en": "Reduced Payne magnitude indicates the silanization reaction consumes silanol groups on silica surfaces, effectively weakening the filler network structure.",
+          "text_zh": "Payne效应幅度减小表明硅烷化反应消耗了二氧化硅表面的硅醇基团，从而有效削弱了填料网络结构。"
+        },
+        {
+          "evidence_ids": [
+            "M08"
+          ],
+          "text_en": "Initial tan δ increase at low strain is mainly attributed to progressive destruction of the filler network, while the decrease at high strain results from complete network disappearance.",
+          "text_zh": "tan δ在低应变区的初始上升主要归因于填料网络的逐步破坏，而在高应变区下降则源于填料网络的完全解离。"
+        },
+        {
+          "evidence_ids": [
+            "M12"
+          ],
+          "text_en": "Bound rubber forms via both physical and chemical interactions; high-temperature extraction specifically isolates chemically bound rubber, verifying enhanced interfacial crosslinking.",
+          "text_zh": "结合胶由物理和化学相互作用共同形成；高温萃取法可特异性分离出化学结合胶，验证了界面交联程度的提升。"
+        }
+      ],
+      "limitations_en": [
+        "tan δ is used solely as a proxy for wet grip (WG) and rolling resistance (RR), with no direct tire road test data provided",
+        "Dynamic mechanical thermal analysis (DMTA) temperature scan range is truncated in the source text, preventing confirmation of the full test interval",
+        "Bound rubber content determination relies on solvent extraction, which may not fully differentiate all types of interfacial interaction strengths"
+      ],
+      "limitations_zh": [
+        "tan δ仅作为湿地抓地力(WG)和滚动阻力(RR)的代理指标，未提供直接轮胎路试数据",
+        "动态热机械分析(DMTA)的温度扫描范围在源文本中截断，无法确认完整测试区间",
+        "结合胶含量测定依赖溶剂萃取，可能无法完全区分所有类型的界面相互作用强度"
+      ],
+      "methods": [
+        {
+          "condition_en": "ISO 289-1, ML(1 1 4)@100 C, TechPro viscTECH1",
+          "condition_zh": "ISO 289-1, ML(1 1 4)@100 C, TechPro viscTECH1",
+          "evidence_ids": [
+            "M03"
+          ],
+          "name_en": "Mooney viscosity measurement",
+          "name_zh": "门尼粘度测试"
+        },
+        {
+          "condition_en": "MDR, 1608C, ISO 6502",
+          "condition_zh": "MDR, 1608C, ISO 6502",
+          "evidence_ids": [
+            "M03"
+          ],
+          "name_en": "Cure characteristics testing",
+          "name_zh": "硫化特性测试"
+        },
+        {
+          "condition_en": "RPA, 1.7 Hz, 1008C, strain 0.56% to 100.02%, ΔG'=G'(0.56%)-G'(100.02%)",
+          "condition_zh": "RPA, 1.7 Hz, 1008C, 应变0.56%至100.02%, ΔG'=G'(0.56%)-G'(100.02%)",
+          "evidence_ids": [
+            "M01",
+            "M03",
+            "M11"
+          ],
+          "name_en": "Payne effect determination",
+          "name_zh": "Payne效应测试"
+        },
+        {
+          "condition_en": "DMTA Gabo Qualimeter Eplexor 25N, tension mode, static strain 1%, dynamic strain 0.15%, frequency 10 Hz, heating rate 2 °C/min, temperature scan range 2608C to [truncated]",
+          "condition_zh": "DMTA Gabo Qualimeter Eplexor 25N, 拉伸模式, 静态应变1%, 动态应变0.15%, 频率10 Hz, 升温速率2 °C/min, 温度扫描范围2608C至[截断]",
+          "evidence_ids": [
+            "M06"
+          ],
+          "name_en": "Dynamic mechanical thermal analysis",
+          "name_zh": "动态热机械分析"
+        },
+        {
+          "condition_en": "Toluene extraction, 0.5 g rubber + 100 mL toluene, 168 h at room temp (physical), 858C for 36 h (chemical)",
+          "condition_zh": "甲苯萃取, 0.5 g橡胶+100 mL甲苯, 室温168 h(物理结合), 858C 36 h(化学结合)",
+          "evidence_ids": [
+            "M11",
+            "M12"
+          ],
+          "name_en": "Bound rubber content determination",
+          "name_zh": "结合胶含量测定"
+        }
+      ],
+      "results": [
+        {
+          "comparison_en": "Higher silanization temperature samples lower than lower temperature samples",
+          "comparison_zh": "高硅烷化温度样品低于低硅烷化温度样品",
+          "evidence_ids": [
+            "M09"
+          ],
+          "metric_en": "Payne magnitude",
+          "metric_zh": "Payne效应幅度",
+          "sample": "-",
+          "unit": "-",
+          "value": "随硅烷化温度升高而降低"
+        },
+        {
+          "comparison_en": "Increases continuously with silanization temperature as a proxy for wet grip (WG)",
+          "comparison_zh": "作为湿抓地力(WG)代理指标呈上升趋势",
+          "evidence_ids": [
+            "M02",
+            "M04"
+          ],
+          "metric_en": "tan δ value at 0°C",
+          "metric_zh": "0°C下tan δ值",
+          "sample": "-",
+          "unit": "-",
+          "value": "随硅烷化温度升高持续增加"
+        },
+        {
+          "comparison_en": "Reflects filler network destruction at low strain and disappearance at high strain",
+          "comparison_zh": "反映填料网络在低应变破坏与高应变消失的过程",
+          "evidence_ids": [
+            "M08"
+          ],
+          "metric_en": "tan δ trend vs dynamic strain",
+          "metric_zh": "tan δ随动态应变变化趋势",
+          "sample": "-",
+          "unit": "-",
+          "value": "应变达3%前上升, 之后下降"
+        },
+        {
+          "comparison_en": "Chemically bound rubber portion obviously higher than physically bound rubber",
+          "comparison_zh": "化学结合胶比例显著高于物理结合胶",
+          "evidence_ids": [
+            "M10"
+          ],
+          "metric_en": "Total BRC",
+          "metric_zh": "总结合胶含量(BRC)",
+          "sample": "-",
+          "unit": "-",
+          "value": "随硅烷化温度升高连续增加"
+        }
+      ],
+      "summary_en": "This study systematically evaluated the effects of silanization temperature on the Payne effect, dynamic mechanical properties (tan δ), bound rubber content (BRC), and processing rheology of silica-filled SSBR vulcanizates using RPA, DMTA, and solvent extraction. Results indicate that increasing silanization temperature effectively disrupts the filler network, reduces Payne magnitude, and enhances the tan δ value at 0 °C (proxy for wet grip) alongside a higher proportion of chemically bound rubber.",
+      "summary_zh": "本文通过RPA、DMTA及溶剂萃取等方法，系统评估了硅烷化温度对二氧化硅填充SSBR硫化胶的Payne效应、动态力学性能（tan δ）、结合胶含量（BRC）及加工流变特性的影响。结果表明，提高硅烷化温度可有效破坏填料网络，降低Payne效应幅度，同时提升0°C下的tan δ值（湿抓地力代理指标）和化学结合胶比例。"
+    },
+    "tem": {
+      "interpretations": [
+        {
+          "evidence_ids": [
+            "T03"
+          ],
+          "text_en": "TEM micrographs visually confirm that higher silanization temperatures promote the reaction between silane coupling agents and silica surfaces, thereby inhibiting filler agglomeration and enhancing dispersion uniformity.",
+          "text_zh": "TEM显微图像直观证实了较高硅烷化温度促进了硅烷偶联剂与二氧化硅表面的反应，从而抑制了填料团聚并提升了分散均匀性。"
+        }
+      ],
+      "limitations_en": [
+        "Qualitative visual assessment based solely on 2D ultra-thin sections, lacking quantitative particle size distribution or agglomerate size statistics",
+        "Observations are limited to local cross-sections and may not fully represent the bulk 3D dispersion state"
+      ],
+      "limitations_zh": [
+        "仅基于二维超薄切片的定性视觉评估，缺乏定量粒径分布或团聚体尺寸统计",
+        "观测结果局限于局部截面，可能无法完全代表材料整体三维分散状态"
+      ],
+      "methods": [
+        {
+          "condition_en": "JEOL JEM-2010, accelerating voltage 200 kV, magnifications x20,000 and x200,000",
+          "condition_zh": "JEOL JEM-2010, 加速电压200 kV, 放大倍数x20,000及x200,000",
+          "evidence_ids": [
+            "T01",
+            "T02",
+            "T03"
+          ],
+          "name_en": "Transmission electron microscopy observation",
+          "name_zh": "透射电镜观察"
+        },
+        {
+          "condition_en": "Ultra-microtome (Leica EM FCS) preparing ultra-thin sections under 2708C conditions",
+          "condition_zh": "超微切片机(Leica EM FCS)在2708C条件下制备超薄切片",
+          "evidence_ids": [
+            "T01"
+          ],
+          "name_en": "Sample preparation",
+          "name_zh": "样品制备"
+        }
+      ],
+      "results": [
+        {
+          "comparison_en": "High-temperature treated samples show more uniform filler distribution",
+          "comparison_zh": "高温处理样品显示更均匀的填料分布",
+          "evidence_ids": [
+            "T02",
+            "T03"
+          ],
+          "metric_en": "Silica dispersion degree",
+          "metric_zh": "二氧化硅分散度",
+          "sample": "HDSi_1208C, HDSi_1408C, HDSi_1608C, CSi_1208C, CSi_1408C, CSi_1608C",
+          "unit": "-",
+          "value": "随硅烷化温度升高而改善"
+        }
+      ],
+      "summary_en": "This study employed transmission electron microscopy (TEM) to observe the microstructure of silica-filled SSBR vulcanizates at various silanization temperatures. Results show that silica filler dispersion improves significantly with increasing silanization temperature.",
+      "summary_zh": "本研究采用透射电子显微镜(TEM)观察了不同硅烷化温度下二氧化硅填充SSBR硫化胶的微观形貌。结果显示，随着硅烷化温度的升高，二氧化硅填料的分散状态得到明显改善。"
+    }
+  },
+  "received_at": "2026-07-28T06:27:15.026380+00:00",
+  "request_signature": "272e139d7e205befe0d316478813e0fa46ca44c74b99d21a6c145ecc3103fe9a",
+  "schema_version": 1
+}

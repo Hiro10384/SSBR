@@ -1,0 +1,376 @@
+{
+  "input_signature": "2d46fac82142cc09b597f76d17a3f15ae8d7688a9756dbf25d6d2bdfa0f8f5c6",
+  "model": "qwen3.7-flash-2026-07-15",
+  "payload": {
+    "dsc": {
+      "interpretations": [
+        {
+          "evidence_ids": [
+            "D05"
+          ],
+          "text_en": "DSC is employed to assist in characterizing thermal transition behaviors of SSBR and its epoxidized derivatives.",
+          "text_zh": "DSC用于辅助表征SSBR及其环氧衍生物的热转变行为。"
+        }
+      ],
+      "limitations_en": [
+        "The provided evidence text and tables do not contain specific DSC test data or reported Tg values."
+      ],
+      "limitations_zh": [
+        "提供的证据文本和表格中未包含具体的DSC测试数据或Tg测定值。"
+      ],
+      "methods": [
+        {
+          "condition_en": "STARe system, nitrogen atmosphere, heating rate 10°C/min",
+          "condition_zh": "STARe系统，氮气氛围，升温速率10°C/min",
+          "evidence_ids": [
+            "D02"
+          ],
+          "name_en": "Differential Scanning Calorimetry (DSC)",
+          "name_zh": "差示扫描量热法"
+        }
+      ],
+      "results": [
+        {
+          "comparison_en": "-",
+          "comparison_zh": "-",
+          "evidence_ids": [
+            "D05"
+          ],
+          "metric_en": "Glass Transition Temperature (Tg)",
+          "metric_zh": "玻璃化转变温度",
+          "sample": "-",
+          "unit": "-",
+          "value": "-"
+        }
+      ],
+      "summary_en": "Differential scanning calorimetry was used to characterize thermal properties of SSBR and ESSBR, but specific glass transition temperature values are not reported in the provided evidence.",
+      "summary_zh": "使用差示扫描量热仪对SSBR和ESSBR进行热性能表征，但未在提供的证据中报告具体的玻璃化转变温度数值。"
+    },
+    "mechanical": {
+      "interpretations": [
+        {
+          "evidence_ids": [
+            "M01"
+          ],
+          "text_en": "Higher epoxy degree strengthens silica-molecular chain binding, restricting chain mobility, which increases modulus and tensile strength while decreasing elongation at break.",
+          "text_zh": "环氧度提高增强了二氧化硅与分子链的结合力，限制链段运动，从而提升定伸模量和拉伸强度，降低断裂伸长率。"
+        },
+        {
+          "evidence_ids": [
+            "M07"
+          ],
+          "text_en": "tanδ at 0°C serves as a proxy for wet-skid resistance (higher is better), while tanδ at 60°C serves as a proxy for rolling resistance (lower is better).",
+          "text_zh": "tanδ在0°C的值作为抗湿滑性能的代理指标，数值越高抗湿滑性越好；tanδ在60°C的值作为滚动阻力的代理指标，数值越低滚动阻力越小。"
+        },
+        {
+          "evidence_ids": [
+            "M02",
+            "M05"
+          ],
+          "text_en": "When epoxy degree reaches 20% or higher, ESSBR improves wet-skid resistance and lowers rolling resistance more effectively than TESPD.",
+          "text_zh": "当环氧度达到20%及以上时，ESSBR改善轮胎胎面抗湿滑性和降低滚动阻力的效果优于TESPD。"
+        }
+      ],
+      "limitations_en": [
+        "tanδ values are proxies for tire performance and lack direct tire road testing validation.",
+        "Mechanical trends are based on specific formulations; different filler loadings or curing systems may yield variations."
+      ],
+      "limitations_zh": [
+        "tanδ仅为轮胎性能的代理指标，未进行直接轮胎路试验证。",
+        "力学趋势基于特定配方体系，不同填料含量或硫化体系可能产生差异。"
+      ],
+      "methods": [
+        {
+          "condition_en": "10 Hz frequency, tension mode, strain amplitude 0.1%, temperature range −80 to 80°C, heating rate 5°C/min",
+          "condition_zh": "10 Hz频率，拉伸模式，应变振幅0.1%，温度范围−80至80°C，升温速率5°C/min",
+          "evidence_ids": [
+            "M09"
+          ],
+          "name_en": "Dynamic Mechanical Thermal Analysis (DMTA)",
+          "name_zh": "动态机械热分析"
+        }
+      ],
+      "results": [
+        {
+          "comparison_en": "-",
+          "comparison_zh": "-",
+          "evidence_ids": [
+            "M03"
+          ],
+          "metric_en": "Elongation at Break (%)",
+          "metric_zh": "断裂伸长率 (%)",
+          "sample": "A1",
+          "unit": "%",
+          "value": "437 ± 39"
+        },
+        {
+          "comparison_en": "-",
+          "comparison_zh": "-",
+          "evidence_ids": [
+            "M03"
+          ],
+          "metric_en": "Modulus at 100% Strain (MPa)",
+          "metric_zh": "100%定伸模量 (MPa)",
+          "sample": "A1",
+          "unit": "MPa",
+          "value": "2.6 ± 0.1"
+        },
+        {
+          "comparison_en": "-",
+          "comparison_zh": "-",
+          "evidence_ids": [
+            "M03"
+          ],
+          "metric_en": "Modulus at 300% Strain (MPa)",
+          "metric_zh": "300%定伸模量 (MPa)",
+          "sample": "A1",
+          "unit": "MPa",
+          "value": "8.2 ± 0.3"
+        },
+        {
+          "comparison_en": "-",
+          "comparison_zh": "-",
+          "evidence_ids": [
+            "M03"
+          ],
+          "metric_en": "Tensile Stress (MPa)",
+          "metric_zh": "拉伸强度 (MPa)",
+          "sample": "A1",
+          "unit": "MPa",
+          "value": "16.5 ± 1.4"
+        },
+        {
+          "comparison_en": "-",
+          "comparison_zh": "-",
+          "evidence_ids": [
+            "M03"
+          ],
+          "metric_en": "Shore A Hardness",
+          "metric_zh": "邵氏A硬度",
+          "sample": "A1",
+          "unit": "-",
+          "value": "64"
+        },
+        {
+          "comparison_en": "-",
+          "comparison_zh": "-",
+          "evidence_ids": [
+            "M02"
+          ],
+          "metric_en": "tanδ@0°C",
+          "metric_zh": "tanδ@0°C",
+          "sample": "PS-SSBR/BR",
+          "unit": "-",
+          "value": "0.213"
+        },
+        {
+          "comparison_en": "-",
+          "comparison_zh": "-",
+          "evidence_ids": [
+            "M02"
+          ],
+          "metric_en": "tanδ@0°C",
+          "metric_zh": "tanδ@0°C",
+          "sample": "TS-SSBR/BR",
+          "unit": "-",
+          "value": "0.246"
+        },
+        {
+          "comparison_en": "-",
+          "comparison_zh": "-",
+          "evidence_ids": [
+            "M02"
+          ],
+          "metric_en": "tanδ@0°C",
+          "metric_zh": "tanδ@0°C",
+          "sample": "E20-SSBR/BR (E3)",
+          "unit": "-",
+          "value": "0.366"
+        },
+        {
+          "comparison_en": "-",
+          "comparison_zh": "-",
+          "evidence_ids": [
+            "M02"
+          ],
+          "metric_en": "tanδ@0°C",
+          "metric_zh": "tanδ@0°C",
+          "sample": "E25-SSBR/BR (F3)",
+          "unit": "-",
+          "value": "0.467"
+        },
+        {
+          "comparison_en": "-",
+          "comparison_zh": "-",
+          "evidence_ids": [
+            "M02"
+          ],
+          "metric_en": "tanδ@60°C",
+          "metric_zh": "tanδ@60°C",
+          "sample": "PS-SSBR/BR",
+          "unit": "-",
+          "value": "0.167"
+        },
+        {
+          "comparison_en": "-",
+          "comparison_zh": "-",
+          "evidence_ids": [
+            "M02"
+          ],
+          "metric_en": "tanδ@60°C",
+          "metric_zh": "tanδ@60°C",
+          "sample": "TS-SSBR/BR",
+          "unit": "-",
+          "value": "0.127"
+        },
+        {
+          "comparison_en": "-",
+          "comparison_zh": "-",
+          "evidence_ids": [
+            "M02"
+          ],
+          "metric_en": "tanδ@60°C",
+          "metric_zh": "tanδ@60°C",
+          "sample": "E20-SSBR/BR (E3)",
+          "unit": "-",
+          "value": "0.108"
+        }
+      ],
+      "summary_en": "Replacing part of SSBR with ESSBR as a coupling agent enhances silica-rubber matrix interaction. Increasing epoxy degree and replacement ratio raises modulus and tensile strength while reducing elongation at break. Dynamic mechanical analysis shows tanδ at 0°C and 60°C serve as proxies for wet-skid resistance and rolling resistance, respectively, with ESSBR outperforming TESPD at epoxy degrees ≥20%.",
+      "summary_zh": "ESSBR作为偶联剂替代部分SSBR可改善二氧化硅与橡胶基体的相互作用。随着环氧度及取代比例增加，硫化胶的定伸模量和拉伸强度上升，断裂伸长率下降。动态力学测试表明，tanδ在0°C和60°C的数值分别作为抗湿滑性能和滚动阻力的代理指标，ESSBR在环氧度≥20%时表现出优于TESPD的综合轮胎性能。"
+    },
+    "nmr": {
+      "interpretations": [
+        {
+          "evidence_ids": [
+            "N01",
+            "N02"
+          ],
+          "text_en": "New peaks at 2.55 ppm and 2.80 ppm correspond to methine resonances of trans and cis epoxy groups, demonstrating successful epoxidization. The peak at 3.64 ppm derives from hydroxyl groups formed during ring-opening, but their amount is minimal and does not significantly affect the epoxy degree.",
+          "text_zh": "2.55 ppm和2.80 ppm处的新峰分别对应反式和顺式环氧基团的次甲基共振，证明SSBR已成功环氧化。3.64 ppm处峰源于环开反应形成的羟基，但含量极少且对环氧度影响很小。"
+        }
+      ],
+      "limitations_en": [
+        "Solid-state NMR is noted for crosslink density characterization but lacks reported Mc or density values.",
+        "Hydroxyl signals are weak, limiting quantitative analysis."
+      ],
+      "limitations_zh": [
+        "固态核磁仅说明用于表征交联密度，未提供具体Mc或交联密度数值。",
+        "羟基信号较弱，定量分析受限。"
+      ],
+      "methods": [
+        {
+          "condition_en": "Bruker AV400 spectrometer, CDCl3 solvent, concentration 7–20 mg/mL",
+          "condition_zh": "Bruker AV400光谱仪，CDCl3溶剂，浓度7–20 mg/mL",
+          "evidence_ids": [
+            "N07"
+          ],
+          "name_en": "Solution 1H NMR Spectroscopy",
+          "name_zh": "溶液核磁共振氢谱"
+        },
+        {
+          "condition_en": "Bruker AVANCE III 400 WB instrument, scanned at 90°C to characterize crosslink density",
+          "condition_zh": "Bruker AVANCE III 400 WB仪器，90°C下扫描以表征交联密度",
+          "evidence_ids": [
+            "N05"
+          ],
+          "name_en": "Solid-State NMR",
+          "name_zh": "固态核磁共振"
+        }
+      ],
+      "results": [
+        {
+          "comparison_en": "-",
+          "comparison_zh": "-",
+          "evidence_ids": [
+            "N01",
+            "N03"
+          ],
+          "metric_en": "Double Bond Proton Peak Positions",
+          "metric_zh": "双键质子峰位置",
+          "sample": "SSBR2557",
+          "unit": "ppm",
+          "value": "4.90, 5.25"
+        },
+        {
+          "comparison_en": "-",
+          "comparison_zh": "-",
+          "evidence_ids": [
+            "N01",
+            "N02"
+          ],
+          "metric_en": "Epoxy Group Methine Resonance Peak Positions",
+          "metric_zh": "环氧基团次甲基共振峰位置",
+          "sample": "ESSBR",
+          "unit": "ppm",
+          "value": "2.55, 2.80"
+        },
+        {
+          "comparison_en": "-",
+          "comparison_zh": "-",
+          "evidence_ids": [
+            "N02"
+          ],
+          "metric_en": "Hydroxyl Group Peak Position",
+          "metric_zh": "羟基峰位置",
+          "sample": "ESSBR",
+          "unit": "ppm",
+          "value": "3.64"
+        }
+      ],
+      "summary_en": "Solution 1H NMR confirmed successful epoxidation of SSBR, showing characteristic methine peaks for epoxy groups and minor hydroxyl peaks from ring-opening. Solid-state NMR was used to characterize composite crosslink density without reporting specific values.",
+      "summary_zh": "通过溶液核磁共振氢谱确认了SSBR成功环氧化，观察到环氧基团次甲基特征峰及少量开环羟基峰。固态核磁用于表征复合材料交联密度，但未提供具体数值。"
+    },
+    "tem": {
+      "interpretations": [
+        {
+          "evidence_ids": [
+            "T04",
+            "T05"
+          ],
+          "text_en": "The darker phase represents silica particles. TEM images confirm that nanosilica achieves good dispersion in the rubber matrix via reaction between epoxy groups and silicon hydroxyl, with no volatile organic compounds emitted.",
+          "text_zh": "较暗相代表二氧化硅颗粒。TEM图像证实，借助环氧基团与硅羟基的反应，纳米二氧化硅在橡胶基体中实现良好分散，且该过程不产生挥发性有机物。"
+        }
+      ],
+      "limitations_en": [
+        "TEM results are qualitative observations without quantitative particle size distribution or agglomerate metrics.",
+        "Nominal filler size is not distinguished from observed TEM size."
+      ],
+      "limitations_zh": [
+        "TEM结果为定性观察，未提供定量粒径分布或团聚体尺寸数据。",
+        "未区分名义填料尺寸与实际观测尺寸。"
+      ],
+      "methods": [
+        {
+          "condition_en": "Tecnai G220 instrument, accelerating voltage 200 kV, ultrathin sections prepared using a microtome and collected on copper grids",
+          "condition_zh": "Tecnai G220仪器，加速电压200 kV，微切机制备超薄切片并置于铜网",
+          "evidence_ids": [
+            "T03"
+          ],
+          "name_en": "Transmission Electron Microscopy (TEM)",
+          "name_zh": "透射电子显微镜"
+        }
+      ],
+      "results": [
+        {
+          "comparison_en": "-",
+          "comparison_zh": "-",
+          "evidence_ids": [
+            "T01",
+            "T05"
+          ],
+          "metric_en": "Silica Dispersion Morphology",
+          "metric_zh": "二氧化硅分散形态",
+          "sample": "A1, A2, B3, C3, D3, E3, F1, F2, F3",
+          "unit": "-",
+          "value": "-"
+        }
+      ],
+      "summary_en": "Transmission electron microscopy observations show that partial replacement of SSBR with ESSBR of varying epoxy degrees yields well-dispersed nanosilica in the rubber matrix, attributed to chemical interaction between epoxy groups and silanol without VOC emission.",
+      "summary_zh": "透射电镜观察显示，当SSBR被不同环氧度的ESSBR部分替代时，纳米二氧化硅在橡胶基体中分散良好，归因于环氧基团与硅羟基的化学作用且无VOC排放。"
+    }
+  },
+  "received_at": "2026-07-28T07:25:59.305968+00:00",
+  "request_signature": "65ceb05f4af1130a323e3c6540b27efa07b93ee878e4a8a469c82986dfb08c07",
+  "schema_version": 1
+}

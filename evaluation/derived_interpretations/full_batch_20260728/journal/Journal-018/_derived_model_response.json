@@ -1,0 +1,158 @@
+{
+  "input_signature": "12053b02fdd4df5688f3b1e19bb507a4a08227d227bb2d5482adb76dbbb2905c",
+  "model": "qwen3.7-flash-2026-07-15",
+  "payload": {
+    "dsc": {
+      "interpretations": [
+        {
+          "evidence_ids": [
+            "D02",
+            "D08"
+          ],
+          "text_en": "Soft segment domain Tg can be tuned independently of hard segments, indicating the macromolecular assembly strategy effectively decouples low-temperature flexibility from high-temperature mechanical stability.",
+          "text_zh": "软段域的Tg可独立于硬段进行调控，表明大分子组装策略能有效解耦低温柔韧性与高温力学稳定性。"
+        }
+      ],
+      "limitations_en": [
+        "DSC reflects only bulk thermal transitions and cannot directly quantify the extent of nanoscale phase separation or specific hard segment domain sizes."
+      ],
+      "limitations_zh": [
+        "DSC仅反映整体热转变行为，无法直接量化纳米级相分离程度或硬段微区的具体尺寸。"
+      ],
+      "methods": [
+        {
+          "condition_en": "-",
+          "condition_zh": "-",
+          "evidence_ids": [
+            "D04",
+            "D07",
+            "D10",
+            "D11"
+          ],
+          "name_en": "Differential Scanning Calorimetry (DSC)",
+          "name_zh": "差示扫描量热法（DSC）"
+        }
+      ],
+      "results": [
+        {
+          "comparison_en": "Lower than the typical range for traditional HTSSBR (-25~-15°C)",
+          "comparison_zh": "低于传统HTSSBR的典型范围（-25~-15°C）",
+          "evidence_ids": [
+            "D04",
+            "D05",
+            "D07"
+          ],
+          "metric_en": "Glass transition temperature (Tg) of pure elastomer",
+          "metric_zh": "纯弹性体玻璃化转变温度（Tg）",
+          "sample": "-",
+          "unit": "°C",
+          "value": "-22.81"
+        },
+        {
+          "comparison_en": "Tg decreases with increasing molecular weight",
+          "comparison_zh": "Tg随分子量增加而降低",
+          "evidence_ids": [
+            "D02"
+          ],
+          "metric_en": "Relationship between Tg and molecular weight",
+          "metric_zh": "Tg与分子量的关系",
+          "sample": "-",
+          "unit": "-",
+          "value": "-"
+        },
+        {
+          "comparison_en": "Soft segment domain Tg can be controlled by varying 1,2-butadiene content",
+          "comparison_zh": "可通过改变1,2-丁二烯含量控制软段域Tg",
+          "evidence_ids": [
+            "D08"
+          ],
+          "metric_en": "Tg tunability",
+          "metric_zh": "Tg的可调性",
+          "sample": "-",
+          "unit": "-",
+          "value": "-"
+        }
+      ],
+      "summary_en": "Differential scanning calorimetry (DSC) determined the glass transition temperature (Tg) of soft segment domains, finding a pure elastomer Tg of -22.81°C. Tg is tunable via 1,2-butadiene content and molecular weight, decreasing as molecular weight increases.",
+      "summary_zh": "采用差示扫描量热法（DSC）测定软段域的玻璃化转变温度（Tg），发现纯弹性体Tg为-22.81°C，且可通过调节1,2-丁二烯含量和分子量进行调控，呈现随分子量增加而降低的趋势。"
+    },
+    "mechanical": {
+      "interpretations": [
+        {
+          "evidence_ids": [
+            "M03",
+            "M08",
+            "M10"
+          ],
+          "text_en": "Modulating soft/hard segment ratios and molecular weight via macromolecular assembly optimizes the temperature dependence of tan δ while maintaining high elastic modulus, balancing wet-skid resistance and rolling resistance.",
+          "text_zh": "通过大分子组装策略调节软硬段比例和分子量，可在保持高弹模量的同时优化tan δ温度依赖性，从而平衡湿地抓地力与滚动阻力。"
+        }
+      ],
+      "limitations_en": [
+        "tan δ serves only as a proxy for tire performance; direct tire testing data are not provided."
+      ],
+      "limitations_zh": [
+        "tan δ仅作为轮胎性能的代理指标，未提供直接轮胎测试数据。"
+      ],
+      "methods": [
+        {
+          "condition_en": "-",
+          "condition_zh": "-",
+          "evidence_ids": [
+            "M02",
+            "M04",
+            "M12"
+          ],
+          "name_en": "Dynamic Mechanical Analysis (DMA)",
+          "name_zh": "动态机械分析（DMA）"
+        }
+      ],
+      "results": [
+        {
+          "comparison_en": "PPDI-based elastomers exhibit the highest tan δ at 0°C; traditional materials show lower values",
+          "comparison_zh": "PPDI基弹性体具有最高的0°C tan δ值；传统材料tan δ较低",
+          "evidence_ids": [
+            "M03",
+            "M05",
+            "M09"
+          ],
+          "metric_en": "tan δ at 0°C (proxy for wet-skid resistance)",
+          "metric_zh": "tan δ在0°C的值（湿地抓地力代理指标）",
+          "sample": "-",
+          "unit": "-",
+          "value": "-"
+        },
+        {
+          "comparison_en": "Increasing molecular weight reduces tan δ at 0°C while causing a twofold increase in tan δ at 60°C",
+          "comparison_zh": "增加分子量导致0°C tan δ降低，同时使60°C tan δ显著增加（约两倍）",
+          "evidence_ids": [
+            "M07",
+            "M08"
+          ],
+          "metric_en": "tan δ at 60°C (proxy for rolling resistance)",
+          "metric_zh": "tan δ在60°C的值（滚动阻力代理指标）",
+          "sample": "-",
+          "unit": "-",
+          "value": "-"
+        },
+        {
+          "comparison_en": "Show notable improvements",
+          "comparison_zh": "表现出显著提升",
+          "evidence_ids": [
+            "M01"
+          ],
+          "metric_en": "Tensile strength and tear strength",
+          "metric_zh": "拉伸强度与撕裂强度",
+          "sample": "-",
+          "unit": "-",
+          "value": "-"
+        }
+      ],
+      "summary_en": "Dynamic mechanical analysis (DMA) evaluated the effects of molecular weight and soft/hard segment ratios on elastomer properties, focusing on tan δ at 0°C and 60°C and their correlation with wet-skid resistance and rolling resistance.",
+      "summary_zh": "基于动态机械分析（DMA）评估了不同分子量及软硬段比例对弹性体力学性能的影响，重点考察了tan δ在0°C和60°C的数值及其与湿地抓地力和滚动阻力的相关性。"
+    }
+  },
+  "received_at": "2026-07-28T06:36:50.444803+00:00",
+  "request_signature": "5842ae7328e2c7e9c123fa696faabe161d14e473aae39399ed202dce8d1888e4",
+  "schema_version": 1
+}

@@ -1,0 +1,205 @@
+{
+  "input_signature": "029aa8ad9f85eb57cdcf97180cb18da64c8eca1b3d11b3b900ca28fcd0e24575",
+  "model": "qwen3.7-flash-2026-07-15",
+  "payload": {
+    "mechanical": {
+      "interpretations": [
+        {
+          "evidence_ids": [
+            "M01",
+            "M04",
+            "M06",
+            "M10"
+          ],
+          "text_en": "RPA‑tanδ(7％) serves as a rolling resistance proxy; lower values indicate reduced rolling resistance, with all example values falling below comparative counterparts.",
+          "text_zh": "RPA‑tanδ(7％)为滚动阻力代理指标, 值越小滚动阻力越低, 实施例数据均低于对比例。"
+        },
+        {
+          "evidence_ids": [
+            "M02",
+            "M03",
+            "M05",
+            "M10"
+          ],
+          "text_en": "DMA‑tanδ(0℃) acts as a wet grip proxy; higher values denote superior wet grip performance, with all example values exceeding comparative counterparts.",
+          "text_zh": "DMA‑tanδ(0℃)为抗湿滑性代理指标, 值越大抗湿滑性越好, 实施例数据均高于对比例。"
+        },
+        {
+          "evidence_ids": [
+            "M07",
+            "M12"
+          ],
+          "text_en": "Patent example data indicate that the tread compound system simultaneously reduces rolling resistance and heat buildup while enhancing wet grip and abrasion resistance, aligning with green tire tread design objectives.",
+          "text_zh": "专利实施例结果表明该胎面材料体系在降低滚动阻力与生热的同时, 有效提升了抗湿滑性与耐磨性, 符合绿色轮胎胎面设计目标。"
+        }
+      ],
+      "limitations_en": [
+        "Patent document nature implies some data represent optimized examples or claim scopes rather than independent third-party validation.",
+        "Tan delta metrics are laboratory dynamic mechanical proxies; no direct tire dynamometer test data are provided.",
+        "Only specific frequency (10 Hz) and strain (0.1%) DMA results are reported, lacking broad frequency sweep or large-strain nonlinear response data.",
+        "No quantitative characterization of filler dispersion, molecular weight distribution, or vulcanization network crosslink density is included."
+      ],
+      "limitations_zh": [
+        "专利文件性质导致部分数据为优化实施例或权利要求范围, 非独立第三方验证。",
+        "tanδ指标为实验室动态力学代理参数, 未提供直接轮胎台架测试数据。",
+        "仅报告特定频率(10Hz)与应变(0.1%)下的DMA结果, 缺乏宽频域或大应变非线性响应数据。",
+        "未提供填料分散状态、分子量分布及硫化网络交联密度的定量表征。"
+      ],
+      "methods": [
+        {
+          "condition_en": "Dumbbell specimens (2 mm thick, 6 mm wide), SANS‑CMT‑4104 instrument, ASTM D412 standard, room temperature, 500 mm/min crosshead speed",
+          "condition_zh": "哑铃形试样(厚2mm、宽6mm), SANS‑CMT‑4104仪器, ASTM D412标准, 室温, 500mm/min拉伸速率",
+          "evidence_ids": [
+            "M08"
+          ],
+          "name_en": "Tensile Test",
+          "name_zh": "拉伸测试"
+        },
+        {
+          "condition_en": "Rectangular bars, DMTA VA3000 instrument, tension mode, 10 Hz frequency, 0.1% strain, 3 °C/min heating rate, -80 °C to 80 °C range",
+          "condition_zh": "矩形样条, DMTA VA3000仪器, 拉伸模式, 10Hz频率, 0.1%应变, 3℃/min升温速率, -80℃～80℃温度区间",
+          "evidence_ids": [
+            "M09"
+          ],
+          "name_en": "Dynamic Mechanical Analysis (DMA)",
+          "name_zh": "动态热机械分析(DMA)"
+        },
+        {
+          "condition_en": "RPA‑tanδ(7％) defined as loss tangent at 7% strain; DMA‑tanδ(0℃) defined as loss tangent at 0 °C",
+          "condition_zh": "RPA‑tanδ(7％)定义为应变7％处的损耗角正切, DMA‑tanδ(0℃)定义为0℃下的损耗角正切",
+          "evidence_ids": [
+            "M10"
+          ],
+          "name_en": "Proxy Metric Definition",
+          "name_zh": "代理指标定义"
+        }
+      ],
+      "results": [
+        {
+          "comparison_en": "Example 1 is lower",
+          "comparison_zh": "实施例1更低",
+          "evidence_ids": [
+            "M01"
+          ],
+          "metric_en": "RPA‑tanδ(7％)",
+          "metric_zh": "RPA‑tanδ(7％)",
+          "sample": "实施例1 vs 对比例1",
+          "unit": "-",
+          "value": "0.110 vs 0.129"
+        },
+        {
+          "comparison_en": "Example 1 is higher",
+          "comparison_zh": "实施例1更高",
+          "evidence_ids": [
+            "M02"
+          ],
+          "metric_en": "DMA‑tanδ(0℃)",
+          "metric_zh": "DMA‑tanδ(0℃)",
+          "sample": "实施例1 vs 对比例1",
+          "unit": "-",
+          "value": "0.34 vs 0.30"
+        },
+        {
+          "comparison_en": "Example 3 is higher",
+          "comparison_zh": "实施例3更高",
+          "evidence_ids": [
+            "M03"
+          ],
+          "metric_en": "DMA‑tanδ(0℃)",
+          "metric_zh": "DMA‑tanδ(0℃)",
+          "sample": "实施例3 vs 对比例2",
+          "unit": "-",
+          "value": "0.4 vs 0.28"
+        },
+        {
+          "comparison_en": "Example 3 is lower",
+          "comparison_zh": "实施例3更低",
+          "evidence_ids": [
+            "M04"
+          ],
+          "metric_en": "RPA‑tanδ(7％)",
+          "metric_zh": "RPA‑tanδ(7％)",
+          "sample": "实施例3 vs 对比例2",
+          "unit": "-",
+          "value": "0.118 vs 0.125"
+        },
+        {
+          "comparison_en": "Example 4 is higher",
+          "comparison_zh": "实施例4更高",
+          "evidence_ids": [
+            "M05"
+          ],
+          "metric_en": "DMA‑tanδ(0℃)",
+          "metric_zh": "DMA‑tanδ(0℃)",
+          "sample": "实施例4 vs 对比例3~5",
+          "unit": "-",
+          "value": "0.43 vs 0.31/0.36/0.25"
+        },
+        {
+          "comparison_en": "Example 4 is lower",
+          "comparison_zh": "实施例4更低",
+          "evidence_ids": [
+            "M06"
+          ],
+          "metric_en": "RPA‑tanδ(7％)",
+          "metric_zh": "RPA‑tanδ(7％)",
+          "sample": "实施例4 vs 对比例3~5",
+          "unit": "-",
+          "value": "0.109 vs 0.124/0.121/0.129"
+        },
+        {
+          "comparison_en": "All fall within favorable ranges",
+          "comparison_zh": "均处于优良区间",
+          "evidence_ids": [
+            "M07"
+          ],
+          "metric_en": "Comprehensive Performance Ranges",
+          "metric_zh": "综合性能范围",
+          "sample": "实施例1~6",
+          "unit": "-",
+          "value": "DMA‑tanδ(0℃)=0.31~0.56; RPA‑tanδ(7％)=0.109~0.118; 压缩疲劳温升=27.2~29.6℃; 磨耗=0.112~0.119cm³"
+        }
+      ],
+      "summary_en": "This patent evaluates the mechanical and dynamic properties of high-performance tire tread compounds via tensile testing, dynamic mechanical analysis (DMA), and rubber processing analyzer (RPA) measurements. Compared to comparative examples, the inventive examples exhibit lower RPA‑tanδ(7％) and higher DMA‑tanδ(0℃) at 10 Hz/0.1% strain, indicating reduced rolling resistance and improved wet grip. The materials also demonstrate lower compression fatigue temperature rise and excellent abrasion resistance.",
+      "summary_zh": "该专利通过拉伸测试、动态热机械分析(DMA)及橡胶加工分析仪(RPA)评估了高性能轮胎胎面材料的力学与动态性能。结果表明，相较于对比例，实施例材料在10Hz/0.1%条件下表现出更低的RPA‑tanδ(7％)和更高的DMA‑tanδ(0℃)，对应更低的滚动阻力与更优的抗湿滑性；同时具备较低的压缩疲劳温升与优异的磨耗性能。"
+    },
+    "nmr": {
+      "interpretations": [
+        {
+          "evidence_ids": [
+            "N01"
+          ],
+          "text_en": "1H NMR combined with a specified mathematical formula is employed to quantitatively assess the epoxidation degree of rubber components, verifying functionalization or epoxidation modification efficacy.",
+          "text_zh": "采用¹H NMR结合特定数学公式用于定量评估橡胶组分中的环氧度, 以验证官能化或环氧化改性效果。"
+        }
+      ],
+      "limitations_en": [
+        "Evidence contains only methodological descriptions; no specific epoxidation degree values, spectra, or formula details are provided.",
+        "No information on deuterated solvent residual peak subtraction, baseline correction, or internal standard quantification strategies is given, affecting transparency for absolute epoxidation degree calculation.",
+        "Patent examples typically prioritize formulation and macroscopic performance; structural characterization data often serve as supporting rather than core disclosed content."
+      ],
+      "limitations_zh": [
+        "证据仅包含测试方法描述, 未提供具体的环氧度数值、谱图或计算公式细节。",
+        "未说明氘代溶剂残留峰扣除、基线校正或内标定量策略, 影响绝对环氧度计算的透明度。",
+        "专利实施例通常侧重配方与宏观性能, 结构表征数据往往作为支撑而非核心公开内容。"
+      ],
+      "methods": [
+        {
+          "condition_en": "~5 mg rubber dissolved in CDCl3 solvent, Bruker AV400 spectrometer (600 MHz), epoxidation degree calculated from spectra and formula",
+          "condition_zh": "CDCl3溶剂溶解约5mg橡胶, Bruker AV400光谱仪(600MHz), 依据谱图及公式计算环氧度",
+          "evidence_ids": [
+            "N01"
+          ],
+          "name_en": "1H NMR Spectroscopy",
+          "name_zh": "核磁共振氢谱测试"
+        }
+      ],
+      "results": [],
+      "summary_en": "The patent employs 1H NMR spectroscopy combined with a specified formula to quantitatively assess the epoxidation degree of rubber components, verifying functionalization or epoxidation modification efficacy. The evidence contains only methodological and instrumental condition descriptions, without providing specific numerical values or spectral data.",
+      "summary_zh": "该专利采用核磁共振氢谱技术结合特定公式用于定量评估橡胶组分中的环氧度，以验证官能化或环氧化改性效果。证据中仅包含测试方法与仪器条件描述，未提供具体数值或谱图数据。"
+    }
+  },
+  "received_at": "2026-07-28T08:59:41.419704+00:00",
+  "request_signature": "12a1ead96aa40445c1bec36e09173e9f6d4038d95481f17f1b7944d72c816cce",
+  "schema_version": 1
+}

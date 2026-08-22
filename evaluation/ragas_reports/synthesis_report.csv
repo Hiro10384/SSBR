@@ -1,0 +1,13 @@
+﻿question,mode,sample_count,response_time_ms,faithfulness,answer_relevancy,context_precision,context_recall,citation_accuracy,recommendation_completeness,answer_preview
+如何通过官能化改善白炭黑分散性？,single,0,0,1.000,0.000,0.000,0.000,1.000,0.000,Error: [QA005] 综合回答生成失败: 所有 LLM 提供商都不可用: Error code: 403 - {'error': {'message': 'The free tier of t
+官能化程度如何影响 Payne 效应？最佳官能化程度是多少？,single,0,0,1.000,0.000,0.000,0.000,1.000,0.000,Error: [QA005] 综合回答生成失败: 所有 LLM 提供商都不可用: Error code: 403 - {'error': {'message': 'The free tier of t
+羟基官能化和羧基官能化哪个更适合改善力学性能？,single,0,0,1.000,0.000,0.000,0.000,1.000,0.000,Error: [QA005] 综合回答生成失败: 所有 LLM 提供商都不可用: Error code: 403 - {'error': {'message': 'The free tier of t
+如何设计一个同时具有高湿地抓地力和低滚动阻力的 SSBR 配方？,single,0,0,1.000,0.000,0.000,0.000,1.000,0.000,Error: [QA005] 综合回答生成失败: 所有 LLM 提供商都不可用: Error code: 403 - {'error': {'message': 'The free tier of t
+不同文献中羧基官能化 SSBR 的性能有什么共性和差异？,single,0,0,1.000,0.000,0.000,0.000,1.000,0.000,Error: [QA005] 综合回答生成失败: 所有 LLM 提供商都不可用: Error code: 403 - {'error': {'message': 'The free tier of t
+环氧基官能化 SSBR 有哪些优势？适合什么应用场景？,single,0,0,1.000,0.000,0.000,0.000,1.000,0.000,Error: [QA005] 综合回答生成失败: 所有 LLM 提供商都不可用: Error code: 403 - {'error': {'message': 'The free tier of t
+星型支化 SSBR 相比线型 SSBR 有什么优势？,single,0,0,1.000,0.000,0.000,0.000,1.000,0.000,Error: [QA005] 综合回答生成失败: 所有 LLM 提供商都不可用: Error code: 429 - {'error': {'message': 'You have exceeded 
+如何通过官能化改善 SSBR 的玻璃化转变温度 (Tg)？,single,0,0,1.000,0.000,0.000,0.000,1.000,0.000,Error: [QA005] 综合回答生成失败: 所有 LLM 提供商都不可用: Error code: 403 - {'error': {'message': 'The free tier of t
+活性阴离子聚合法合成官能化 SSBR 有什么优点？,single,0,0,1.000,0.000,0.000,0.000,1.000,0.000,Error: [QA005] 综合回答生成失败: 所有 LLM 提供商都不可用: Error code: 403 - {'error': {'message': 'The free tier of t
+如何选择合适的官能化试剂？不同试剂对性能有什么影响？,single,0,0,1.000,0.000,0.000,0.000,1.000,0.000,Error: [QA005] 综合回答生成失败: 所有 LLM 提供商都不可用: Error code: 403 - {'error': {'message': 'The free tier of t
+SSBR 与炭黑填充体系相比，白炭黑填充体系有什么优势？,single,0,0,1.000,0.000,0.000,0.000,1.000,0.000,Error: [QA005] 综合回答生成失败: 所有 LLM 提供商都不可用: Error code: 403 - {'error': {'message': 'The free tier of t
+高苯乙烯含量和高乙烯基含量对 SSBR 性能有什么影响？,single,0,0,1.000,0.000,0.000,0.000,1.000,0.000,Error: [QA005] 综合回答生成失败: 所有 LLM 提供商都不可用: Error code: 403 - {'error': {'message': 'The free tier of t

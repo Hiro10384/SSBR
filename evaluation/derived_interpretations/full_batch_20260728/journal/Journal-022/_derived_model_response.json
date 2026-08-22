@@ -1,0 +1,563 @@
+{
+  "input_signature": "0e103f959e0d085ac7ba023f6551bca0d607075bfd038fcfd7740314bf9afd1d",
+  "model": "qwen3.7-flash-2026-07-15",
+  "payload": {
+    "dsc": {
+      "interpretations": [
+        {
+          "evidence_ids": [
+            "D03",
+            "D04"
+          ],
+          "text_en": "The significant Tg increase in SSBR-g-MPL70 is attributed to grafted polar hydroxyl groups enhancing intermolecular interactions.",
+          "text_zh": "SSBR-g-MPL70的Tg显著升高归因于接枝的极性羟基增强了分子间相互作用。"
+        },
+        {
+          "evidence_ids": [
+            "D06"
+          ],
+          "text_en": "Flexible alkyl side chains introduced in SSBR-g-MUA partially offset intermolecular interactions, moderating the Tg rise.",
+          "text_zh": "SSBR-g-MUA70中引入的柔性烷基侧链部分抵消了分子间作用力，从而缓和了Tg的上升幅度。"
+        },
+        {
+          "evidence_ids": [
+            "D06"
+          ],
+          "text_en": "Due to the low polarity of siloxane groups, the Tg of SSBR-g-MPTES70 did not change significantly compared to SSBR.",
+          "text_zh": "硅氧烷基团极性较低，导致SSBR-g-MPTES70的Tg未发生显著偏移。"
+        },
+        {
+          "evidence_ids": [
+            "D05"
+          ],
+          "text_en": "The significant Tg elevation in vulcanized composites is attributed to the restriction on movement of rubber chains by the “glass polymer layer” at the silica interface.",
+          "text_zh": "硫化复合材料Tg的大幅提升源于二氧化硅界面处形成的“玻璃聚合物层”对橡胶链运动的物理限制。"
+        }
+      ],
+      "limitations_en": [
+        "The DSC heating range (80–160 °C) may not capture critical low-temperature transitions relevant to cold-weather performance.",
+        "The source states Tg was measured using DSC thermograms but does not specify whether onset, midpoint, or inflection point criteria were applied.",
+        "Measurements performed on neat polymers/vulcanizates may mask complex interfacial dynamics present in filled composite systems."
+      ],
+      "limitations_zh": [
+        "DSC测试温度范围（80至160 °C）可能无法捕获与低温耐寒性相关的关键低温转变。",
+        "源文献仅说明基于DSC热图测定Tg，未明确指定采用 onset、midpoint 或 inflection point 定义。",
+        "测量对象为纯聚合物或硫化胶，可能掩盖填充复合材料中复杂的界面动力学效应。"
+      ],
+      "methods": [
+        {
+          "condition_en": "Mettler-Toledo DSC instrument under nitrogen atmosphere at a heating rate of 10 °C min⁻¹ from 80 to 160 °C",
+          "condition_zh": "Mettler-Toledo仪器，氮气气氛，升温速率10 °C min⁻¹，温度范围80至160 °C",
+          "evidence_ids": [
+            "D01",
+            "D02"
+          ],
+          "name_en": "Differential scanning calorimetry (DSC)",
+          "name_zh": "差示扫描量热法"
+        }
+      ],
+      "results": [
+        {
+          "comparison_en": "Significantly increased compared to neat SSBR",
+          "comparison_zh": "较纯SSBR显著升高",
+          "evidence_ids": [
+            "D03",
+            "D04"
+          ],
+          "metric_en": "Tg change of SSBR-g-MPL70",
+          "metric_zh": "SSBR-g-MPL70 Tg变化",
+          "sample": "SSBR-g-MPL70",
+          "unit": "-",
+          "value": "-"
+        },
+        {
+          "comparison_en": "Slightly higher than neat SSBR, increase lower than MPL70",
+          "comparison_zh": "略高于纯SSBR，增幅低于MPL70",
+          "evidence_ids": [
+            "D04",
+            "D06"
+          ],
+          "metric_en": "Tg change of SSBR-g-MUA70",
+          "metric_zh": "SSBR-g-MUA70 Tg变化",
+          "sample": "SSBR-g-MUA70",
+          "unit": "-",
+          "value": "-"
+        },
+        {
+          "comparison_en": "No significant change compared to neat SSBR",
+          "comparison_zh": "与纯SSBR相比无显著变化",
+          "evidence_ids": [
+            "D06"
+          ],
+          "metric_en": "Tg change of SSBR-g-MPTES70",
+          "metric_zh": "SSBR-g-MPTES70 Tg变化",
+          "sample": "SSBR-g-MPTES70",
+          "unit": "-",
+          "value": "-"
+        },
+        {
+          "comparison_en": "Significantly increased compared to silica/SSBR vulcanizate",
+          "comparison_zh": "较silica/SSBR硫化胶显著升高",
+          "evidence_ids": [
+            "D05"
+          ],
+          "metric_en": "Tg change of silica/F-SSBR vulcanizates",
+          "metric_zh": "硫化胶Tg变化",
+          "sample": "Silica/F-SSBR vulcanizates",
+          "unit": "-",
+          "value": "-"
+        }
+      ],
+      "summary_en": "DSC thermal analysis reveals that grafting different functional groups significantly affects the glass transition temperature (Tg) of SSBR. Grafting polar hydroxyl groups causes a substantial Tg increase, flexible alkyl chains partially offset intermolecular interactions leading to a moderate Tg rise, while low-polarity siloxane groups have negligible impact on Tg. The significant Tg elevation in vulcanized composites is attributed to the restriction of rubber chain motion by an interfacial “glass polymer layer”.",
+      "summary_zh": "DSC热分析显示，不同官能团接枝显著影响SSBR的玻璃化转变温度（Tg）。极性羟基接枝导致Tg大幅上升，柔性烷基链部分抵消了分子间作用力使Tg温和升高，而低极性硅氧烷基团对Tg影响不显著。硫化后复合材料Tg的显著提升归因于界面“玻璃聚合物层”对橡胶链运动的限制。"
+    },
+    "mechanical": {
+      "interpretations": [
+        {
+          "evidence_ids": [
+            "M01"
+          ],
+          "text_en": "Interfacial interaction modes follow an order of single hydrogen bonds to dual hydrogen/covalent bonds to single covalent bonds, directly causing gradual increases in bound rubber content and filler-rubber bridging networks.",
+          "text_zh": "界面相互作用模式按单氢键、双氢键/共价键、单共价键顺序增强，直接导致结合胶含量与填料-橡胶桥接网络逐步增加。"
+        },
+        {
+          "evidence_ids": [
+            "M05"
+          ],
+          "text_en": "Destruction of filler-filler networks can be ignored at low DMTA strains; macromolecular chain segment relaxation is the main source of internal friction loss in the glass-transition zone. Enhanced interfacial interactions restrict trapped rubber chains, thereby decreasing tan δmax.",
+          "text_zh": "低应变DMTA实验中填料-填料网络破坏可忽略，玻璃化转变区内的内耗主要源于大分子链段弛豫；增强的界面相互作用限制了被困橡胶链，从而降低tan δmax。"
+        },
+        {
+          "evidence_ids": [
+            "M11"
+          ],
+          "text_en": "The tan δ curve divides into two zones: below 3.6% strain, viscous properties of effective deformable polymer dominate; above 3.6% strain, gradual destruction of filler-filler networks dominates internal friction changes.",
+          "text_zh": "tan δ曲线分为两个区域：应变<3.6%时有效可变聚合物的黏性为主因；应变>3.6%时填料-填料网络逐渐破坏主导内耗变化。"
+        },
+        {
+          "evidence_ids": [
+            "M07",
+            "M12"
+          ],
+          "text_en": "Strong covalent bond-derived filler-rubber networks in MPTES70 improve dispersion but significantly restrict chain movement, leading to elevated G0 and the lowest tan δ values across the entire strain range.",
+          "text_zh": "MPTES70中强共价键形成的填料-橡胶网络虽改善分散，但大幅限制链段运动，导致G0升高且全应变范围内tan δ最低。"
+        }
+      ],
+      "limitations_en": [
+        "DMTA temperature range is limited to 80–100 °C, failing to cover the wide temperature spectrum of actual tire service conditions.",
+        "tan δ serves only as a proxy for wet skid resistance and rolling resistance without direct tire bench testing validation.",
+        "Crosslink density determined via static equilibrium swelling may not fully capture dynamic network behavior under deformation."
+      ],
+      "limitations_zh": [
+        "DMTA测试温度范围仅限80至100 °C，无法覆盖轮胎实际服役的宽温域。",
+        "tan δ仅作为湿抓地力与滚动阻力的代理指标，未进行直接轮胎台架测试验证。",
+        "交联密度通过静态溶胀法测定，可能无法完全反映动态变形下的网络行为。"
+      ],
+      "methods": [
+        {
+          "condition_en": "Thermogravimetric analysis (Q5000-TA) under nitrogen atmosphere from 40 to 750 °C at a heating rate of 10 °C min⁻¹",
+          "condition_zh": "氮气气氛下40至750 °C热重分析（Q5000-TA），升温速率10 °C min⁻¹",
+          "evidence_ids": [
+            "M10"
+          ],
+          "name_en": "Bound rubber content measurement",
+          "name_zh": "结合胶含量测定"
+        },
+        {
+          "condition_en": "CMT4104 Electrical Tensile Tester according to ASTM D638 with a tensile rate of 500 mm min⁻¹",
+          "condition_zh": "CMT4104电子拉力机，ASTM D638标准，拉伸速率500 mm min⁻¹",
+          "evidence_ids": [
+            "M04"
+          ],
+          "name_en": "Tensile mechanical properties testing",
+          "name_zh": "拉伸力学性能测试"
+        },
+        {
+          "condition_en": "Equilibrium swelling measurement using toluene as solvent",
+          "condition_zh": "甲苯溶剂平衡溶胀法",
+          "evidence_ids": [
+            "M04",
+            "M05"
+          ],
+          "name_en": "Crosslink density determination",
+          "name_zh": "交联密度测定"
+        },
+        {
+          "condition_en": "VA3000 DMTA in tension mode at 10 Hz with a heating rate of 3 °C min⁻¹ from 80 to 100 °C",
+          "condition_zh": "VA3000 DMTA，拉伸模式，10 Hz，升温速率3 °C min⁻¹，温度范围80至100 °C",
+          "evidence_ids": [
+            "M04"
+          ],
+          "name_en": "Dynamic mechanical thermal analysis (DMTA)",
+          "name_zh": "动态热机械分析"
+        },
+        {
+          "condition_en": "Compounds tested over strain range 0.28–400% at 1 Hz; vulcanizates tested over strain range 0.28–41.99% at 10 Hz",
+          "condition_zh": "化合物应变范围0.28–400%（1 Hz）；硫化胶应变范围0.28–41.99%（10 Hz）",
+          "evidence_ids": [
+            "M09"
+          ],
+          "name_en": "Rubber process analyzer (RPA) testing",
+          "name_zh": "橡胶加工分析仪测试"
+        }
+      ],
+      "results": [
+        {
+          "comparison_en": "Lower than other modified systems",
+          "comparison_zh": "低于其他改性体系",
+          "evidence_ids": [
+            "M02"
+          ],
+          "metric_en": "Bound rubber content",
+          "metric_zh": "结合胶含量",
+          "sample": "Silica/SSBR-g-MPL70",
+          "unit": "%",
+          "value": "20.56"
+        },
+        {
+          "comparison_en": "Higher than MPL70, lower than MPTES series",
+          "comparison_zh": "高于MPL70，低于MPTES系列",
+          "evidence_ids": [
+            "M02"
+          ],
+          "metric_en": "Bound rubber content",
+          "metric_zh": "结合胶含量",
+          "sample": "Silica/SSBR-g-MUA70",
+          "unit": "%",
+          "value": "39.32"
+        },
+        {
+          "comparison_en": "-",
+          "comparison_zh": "-",
+          "evidence_ids": [
+            "M02"
+          ],
+          "metric_en": "Bound rubber content",
+          "metric_zh": "结合胶含量",
+          "sample": "Silica/SSBR-g-MPTES13",
+          "unit": "%",
+          "value": "55.28"
+        },
+        {
+          "comparison_en": "-",
+          "comparison_zh": "-",
+          "evidence_ids": [
+            "M02"
+          ],
+          "metric_en": "Bound rubber content",
+          "metric_zh": "结合胶含量",
+          "sample": "Silica/SSBR-g-MPTES42",
+          "unit": "%",
+          "value": "67.82"
+        },
+        {
+          "comparison_en": "Maximum value reaches 80.20%",
+          "comparison_zh": "最高值达80.20%",
+          "evidence_ids": [
+            "M02"
+          ],
+          "metric_en": "Bound rubber content",
+          "metric_zh": "结合胶含量",
+          "sample": "Silica/SSBR-g-MPTES70",
+          "unit": "%",
+          "value": "46.23, 57.61, 80.20"
+        },
+        {
+          "comparison_en": "Compared with silica/SSBR",
+          "comparison_zh": "对比silica/SSBR",
+          "evidence_ids": [
+            "M03"
+          ],
+          "metric_en": "Tensile strength increase",
+          "metric_zh": "拉伸强度增幅",
+          "sample": "Silica/SSBR-g-MUA70",
+          "unit": "%",
+          "value": "73.3"
+        },
+        {
+          "comparison_en": "Compared with silica/SSBR/Si69",
+          "comparison_zh": "对比silica/SSBR/Si69",
+          "evidence_ids": [
+            "M03"
+          ],
+          "metric_en": "Tensile strength increase",
+          "metric_zh": "拉伸强度增幅",
+          "sample": "Silica/SSBR-g-MUA70",
+          "unit": "%",
+          "value": "23.8"
+        },
+        {
+          "comparison_en": "silica/SSBR < silica/SSBR/Si69 < silica/SSBR-g-MPL70 < silica/SSBR-g-MUA70 < silica/SSBR-g-MPTES70",
+          "comparison_zh": "silica/SSBR < silica/SSBR/Si69 < silica/SSBR-g-MPL70 < silica/SSBR-g-MUA70 < silica/SSBR-g-MPTES70",
+          "evidence_ids": [
+            "M06"
+          ],
+          "metric_en": "tan δ at 0 °C ordering (proxy for wet skid resistance)",
+          "metric_zh": "0 °C tan δ排序（湿抓地力代理指标）",
+          "sample": "All silica/F-SSBR vulcanizates",
+          "unit": "-",
+          "value": "-"
+        },
+        {
+          "comparison_en": "silica/SSBR > silica/SSBR/Si69 > silica/SSBR-g-MPL70 > silica/SSBR-g-MUA70 > silica/SSBR-g-MPTES70",
+          "comparison_zh": "silica/SSBR > silica/SSBR/Si69 > silica/SSBR-g-MPL70 > silica/SSBR-g-MUA70 > silica/SSBR-g-MPTES70",
+          "evidence_ids": [
+            "M08"
+          ],
+          "metric_en": "tan δ at 7% strain ordering (proxy for rolling resistance)",
+          "metric_zh": "7%应变 tan δ排序（滚动阻力代理指标）",
+          "sample": "All silica/F-SSBR vulcanizates",
+          "unit": "-",
+          "value": "-"
+        },
+        {
+          "comparison_en": "silica/SSBR > silica/SSBR/Si69 > silica/SSBR-g-MPL70 > silica/SSBR-g-MUA70 > silica/SSBR-g-MPTES70",
+          "comparison_zh": "silica/SSBR > silica/SSBR/Si69 > silica/SSBR-g-MPL70 > silica/SSBR-g-MUA70 > silica/SSBR-g-MPTES70",
+          "evidence_ids": [
+            "M07",
+            "T07"
+          ],
+          "metric_en": "Storage modulus G0 ordering at high-elastic state",
+          "metric_zh": "高弹态储能模量G0排序",
+          "sample": "All silica/F-SSBR vulcanizates",
+          "unit": "-",
+          "value": "-"
+        }
+      ],
+      "summary_en": "Modulating interfacial interaction modes from single hydrogen bonds to dual hydrogen/covalent bonds and finally to single covalent bonds enhances the filler-rubber interface, significantly increasing bound rubber content, crosslink density, and filler network strength. Mechanical and rheological tests demonstrate that modified composites exhibit superior comprehensive performance in wet skid resistance, rolling resistance, and dynamic modulus compared to conventional systems.",
+      "summary_zh": "通过单氢键、双氢键/共价键到单共价键的界面作用模式调控，功能化SSBR与二氧化硅的界面相互作用增强，显著提高了结合胶含量、交联密度及填料网络强度。力学与流变测试表明，改性复合材料在湿抓地力、滚动阻力及动态模量方面均表现出优于传统体系的综合性能。"
+    },
+    "nmr": {
+      "interpretations": [
+        {
+          "evidence_ids": [
+            "N03",
+            "N06"
+          ],
+          "text_en": "The appearance of characteristic peaks confirms that MPL, MUA, and MPTES were successfully grafted to SSBR via the thiol–ene click addition reaction.",
+          "text_zh": "特定化学位移峰的清晰出现证实了MPL、MUA和MPTES通过硫醇-烯点击加成反应成功接枝至SSBR。"
+        },
+        {
+          "evidence_ids": [
+            "N04"
+          ],
+          "text_en": "Variations in grafting degrees among different functional groups reflect differences in monomer reactivity and steric hindrance, providing a stoichiometric basis for modulating interfacial bonding strength.",
+          "text_zh": "不同官能团的接枝率差异反映了单体反应活性与空间位阻的不同，为调控界面键合强度提供了化学计量依据。"
+        }
+      ],
+      "limitations_en": [
+        "Solution-state 1H NMR in CDCl₃ may not fully represent the complex microenvironment of solid-state filler-polymer interfaces.",
+        "Grafting degree calculation relies on a single empirical equation assuming uniform proton response, potentially overlooking microstructural heterogeneity.",
+        "GPC-derived molecular weight data excluded per constraints; molecular weight distribution information not reported."
+      ],
+      "limitations_zh": [
+        "溶液态1H NMR（CDCl₃）难以完全模拟固态填料-聚合物界面的复杂微环境。",
+        "接枝率计算基于单一经验公式，假设质子响应均匀，可能忽略微观结构异质性。",
+        "GPC衍生分子量数据已按要求排除，未提供分子量分布信息。"
+      ],
+      "methods": [
+        {
+          "condition_en": "ARX400 spectrometer (400 MHz) using CDCl₃ as solvent",
+          "condition_zh": "ARX400光谱仪（400 MHz），CDCl₃溶剂",
+          "evidence_ids": [
+            "N02",
+            "N03"
+          ],
+          "name_en": "1H nuclear magnetic resonance (1H NMR)",
+          "name_zh": "核磁共振氢谱"
+        },
+        {
+          "condition_en": "Calculated from 1H NMR spectra using eqn (S9)",
+          "condition_zh": "基于1H NMR谱图使用公式(S9)计算",
+          "evidence_ids": [
+            "N04"
+          ],
+          "name_en": "Grafting degree calculation",
+          "name_zh": "接枝率定量计算"
+        }
+      ],
+      "results": [
+        {
+          "comparison_en": "Corresponds to methylene protons in –CH₂OH",
+          "comparison_zh": "对应–CH₂OH亚甲基质子",
+          "evidence_ids": [
+            "N03"
+          ],
+          "metric_en": "Characteristic peak position for SSBR-g-MPL",
+          "metric_zh": "SSBR-g-MPL特征峰位置",
+          "sample": "SSBR-g-MPL",
+          "unit": "ppm",
+          "value": "3.70–3.85"
+        },
+        {
+          "comparison_en": "Corresponds to methylene protons in –CH₂COOH",
+          "comparison_zh": "对应–CH₂COOH亚甲基质子",
+          "evidence_ids": [
+            "N03"
+          ],
+          "metric_en": "Characteristic peak position for SSBR-g-MUA",
+          "metric_zh": "SSBR-g-MUA特征峰位置",
+          "sample": "SSBR-g-MUA",
+          "unit": "ppm",
+          "value": "2.30–2.40"
+        },
+        {
+          "comparison_en": "Corresponds to protons in –Si–(OCH₂CH₃)₃",
+          "comparison_zh": "对应–Si–(OCH₂CH₃)₃质子",
+          "evidence_ids": [
+            "N03"
+          ],
+          "metric_en": "Characteristic peak position for SSBR-g-MPTES",
+          "metric_zh": "SSBR-g-MPTES特征峰位置",
+          "sample": "SSBR-g-MPTES",
+          "unit": "ppm",
+          "value": "3.80–3.92"
+        },
+        {
+          "comparison_en": "-",
+          "comparison_zh": "-",
+          "evidence_ids": [
+            "N04"
+          ],
+          "metric_en": "Grafting degree",
+          "metric_zh": "接枝率",
+          "sample": "SSBR-g-MPL70",
+          "unit": "%",
+          "value": "3.6"
+        },
+        {
+          "comparison_en": "-",
+          "comparison_zh": "-",
+          "evidence_ids": [
+            "N04"
+          ],
+          "metric_en": "Grafting degree",
+          "metric_zh": "接枝率",
+          "sample": "SSBR-g-MUA70",
+          "unit": "%",
+          "value": "8.7"
+        },
+        {
+          "comparison_en": "-",
+          "comparison_zh": "-",
+          "evidence_ids": [
+            "N04"
+          ],
+          "metric_en": "Grafting degree",
+          "metric_zh": "接枝率",
+          "sample": "SSBR-g-MPTES13",
+          "unit": "%",
+          "value": "1.7"
+        },
+        {
+          "comparison_en": "-",
+          "comparison_zh": "-",
+          "evidence_ids": [
+            "N04"
+          ],
+          "metric_en": "Grafting degree",
+          "metric_zh": "接枝率",
+          "sample": "SSBR-g-MPTES42",
+          "unit": "%",
+          "value": "5.8"
+        },
+        {
+          "comparison_en": "-",
+          "comparison_zh": "-",
+          "evidence_ids": [
+            "N04"
+          ],
+          "metric_en": "Grafting degree",
+          "metric_zh": "接枝率",
+          "sample": "SSBR-g-MPTES70",
+          "unit": "%",
+          "value": "9.5"
+        }
+      ],
+      "summary_en": "1H NMR spectra confirm the successful grafting of MPL, MUA, and MPTES onto the SSBR backbone via thiol-ene click chemistry. Characteristic peak shifts clearly correspond to target functional groups, and quantitative calculations reveal varying grafting ratios among modified samples, providing a structural foundation for constructing subsequent interfacial interaction strengths.",
+      "summary_zh": "1H NMR谱图证实了MPL、MUA和MPTES通过硫醇-烯点击反应成功接枝至SSBR主链。特征峰位移明确对应目标官能团，定量计算表明各改性样品的接枝率存在差异，为后续界面相互作用强度的构建提供了结构基础。"
+    },
+    "tem": {
+      "interpretations": [
+        {
+          "evidence_ids": [
+            "T01"
+          ],
+          "text_en": "Strong covalent bond interactions in MPTES70 improve both dispersion and the amount/extent of restricted F-SSBR chains, thereby elevating G0 despite better dispersion.",
+          "text_zh": "MPTES70中强共价键形成的填料-橡胶网络不仅改善了分散，还大幅增加了受限F-SSBR链的数量与程度，从而提升G0。"
+        },
+        {
+          "evidence_ids": [
+            "T07"
+          ],
+          "text_en": "Improved microscopic dispersion quality correlates with macroscopic viscoelastic trends, confirming that interfacial interaction strength directly governs filler distribution uniformity and final composite performance.",
+          "text_zh": "微观分散质量的提升与宏观粘弹性趋势吻合，证实界面相互作用强度直接决定填料分布均匀性及复合材料最终性能。"
+        }
+      ],
+      "limitations_en": [
+        "TEM imaging relies primarily on qualitative visual assessment, lacking quantitative particle size distribution or agglomeration index metrics.",
+        "Sectioning at 100 °C may introduce minor thermal history or alter native filler morphology.",
+        "Single accelerating voltage (200 kV) limits contrast resolution for nanoscale interfacial transition layers."
+      ],
+      "limitations_zh": [
+        "TEM图像主要为定性视觉评估，缺乏定量粒径分布或团聚指数数据。",
+        "100 °C热切片过程可能引入轻微热历史或改变原生填料形态。",
+        "单一加速电压（200 kV）限制了纳米级界面过渡层的衬度分辨能力。"
+      ],
+      "methods": [
+        {
+          "condition_en": "Tecnai G2 20 TEM with an accelerating voltage of 200 kV",
+          "condition_zh": "Tecnai G2 20型，加速电压200 kV",
+          "evidence_ids": [
+            "T02",
+            "T05"
+          ],
+          "name_en": "Transmission electron microscopy (TEM)",
+          "name_zh": "透射电子显微镜"
+        },
+        {
+          "condition_en": "Ultrathin vulcanizates cut by a microtome at 100 °C",
+          "condition_zh": "微切片机于100 °C切割硫化胶超薄切片",
+          "evidence_ids": [
+            "T05"
+          ],
+          "name_en": "Ultrathin sectioning sample preparation",
+          "name_zh": "超薄切片制样"
+        }
+      ],
+      "results": [
+        {
+          "comparison_en": "Dispersion in MPTES70 is better than in MUA70",
+          "comparison_zh": "MPTES70分散性优于MUA70",
+          "evidence_ids": [
+            "T01",
+            "T06"
+          ],
+          "metric_en": "Silica dispersion morphology comparison",
+          "metric_zh": "二氧化硅分散形貌对比",
+          "sample": "Silica/SSBR-g-MPTES70 vs Silica/SSBR-g-MUA70",
+          "unit": "-",
+          "value": "-"
+        },
+        {
+          "comparison_en": "TEM observations align with G0 ordering trends",
+          "comparison_zh": "TEM观察结果与G0排序趋势一致",
+          "evidence_ids": [
+            "T07",
+            "T09"
+          ],
+          "metric_en": "Consistency between dispersion and rheological G0",
+          "metric_zh": "分散性与流变G0一致性",
+          "sample": "All silica/F-SSBR vulcanizates",
+          "unit": "-",
+          "value": "-"
+        }
+      ],
+      "summary_en": "Transmission electron microscopy visually reveals the dispersion state of silica within different modified SSBR matrices. The filler dispersion in the MPTES70 composite is superior to that in the MUA70 system. This microscopic morphological result aligns closely with the macroscopic rheological storage modulus (G0) ordering, confirming that strong interfacial interactions effectively promote uniform filler dispersion and restrict segmental motion.",
+      "summary_zh": "透射电镜观察直观揭示了二氧化硅在不同改性SSBR基体中的分散状态。MPTES70复合材料的填料分散性优于MUA70体系，该微观形貌结果与宏观流变学储能模量（G0）排序高度一致，证实强界面相互作用有效促进了填料均匀分散并限制了链段运动。"
+    }
+  },
+  "received_at": "2026-07-28T06:39:42.460961+00:00",
+  "request_signature": "33896511389a3a8f380573846042f97d70722f2b8b6c5a449296da8856f4ab1b",
+  "schema_version": 1
+}

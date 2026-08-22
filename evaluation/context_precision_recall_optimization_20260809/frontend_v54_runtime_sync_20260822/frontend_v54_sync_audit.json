@@ -1,0 +1,413 @@
+{
+  "generated_at": "2026-08-22T03:53:03.964474+00:00",
+  "public_url": "http://localhost:7870",
+  "languages": [
+    "zh",
+    "en"
+  ],
+  "generation_model": "qwen3.8-max",
+  "judge_scope": "evaluation-only: deepseek-v4-pro-0813",
+  "checks": [
+    {
+      "name": "project-local roots are distinct",
+      "passed": true,
+      "detail": "Chinese and English applications use separate project roots."
+    },
+    {
+      "name": "zh active three-library browser inventory",
+      "passed": true,
+      "detail": "localized browser summaries 179/179; journal=76/76 (active); thesis=77/77 (active); patent=26/26 (active)"
+    },
+    {
+      "name": "zh active OPENAI_MODEL",
+      "passed": true,
+      "detail": "OPENAI_MODEL=qwen3.8-max; expected qwen3.8-max"
+    },
+    {
+      "name": "zh template OPENAI_MODEL",
+      "passed": true,
+      "detail": "OPENAI_MODEL=qwen3.8-max; expected qwen3.8-max"
+    },
+    {
+      "name": "zh active LLM_STREAM",
+      "passed": true,
+      "detail": "LLM_STREAM=true; expected true"
+    },
+    {
+      "name": "zh template LLM_STREAM",
+      "passed": true,
+      "detail": "LLM_STREAM=true; expected true"
+    },
+    {
+      "name": "zh active LLM_THINKING_BUDGET",
+      "passed": true,
+      "detail": "LLM_THINKING_BUDGET=4096; expected 4096"
+    },
+    {
+      "name": "zh template LLM_THINKING_BUDGET",
+      "passed": true,
+      "detail": "LLM_THINKING_BUDGET=4096; expected 4096"
+    },
+    {
+      "name": "zh active QA_ANSWER_THINKING_BUDGET",
+      "passed": true,
+      "detail": "QA_ANSWER_THINKING_BUDGET=4096; expected 4096"
+    },
+    {
+      "name": "zh template QA_ANSWER_THINKING_BUDGET",
+      "passed": true,
+      "detail": "QA_ANSWER_THINKING_BUDGET=4096; expected 4096"
+    },
+    {
+      "name": "zh active LLM_ENABLE_FALLBACK",
+      "passed": true,
+      "detail": "LLM_ENABLE_FALLBACK=false; expected false"
+    },
+    {
+      "name": "zh template LLM_ENABLE_FALLBACK",
+      "passed": true,
+      "detail": "LLM_ENABLE_FALLBACK=false; expected false"
+    },
+    {
+      "name": "zh active RAG_UI_ENABLE_RERANK",
+      "passed": true,
+      "detail": "RAG_UI_ENABLE_RERANK=true; expected true"
+    },
+    {
+      "name": "zh template RAG_UI_ENABLE_RERANK",
+      "passed": true,
+      "detail": "RAG_UI_ENABLE_RERANK=true; expected true"
+    },
+    {
+      "name": "zh active RAG_WORKFLOW_VERSION",
+      "passed": true,
+      "detail": "RAG_WORKFLOW_VERSION=v2; expected v2"
+    },
+    {
+      "name": "zh template RAG_WORKFLOW_VERSION",
+      "passed": true,
+      "detail": "RAG_WORKFLOW_VERSION=v2; expected v2"
+    },
+    {
+      "name": "zh active HF_HOME",
+      "passed": true,
+      "detail": "HF_HOME=.cache/huggingface; expected .cache/huggingface"
+    },
+    {
+      "name": "zh template HF_HOME",
+      "passed": true,
+      "detail": "HF_HOME=.cache/huggingface; expected .cache/huggingface"
+    },
+    {
+      "name": "zh active LOCAL_EMBEDDING_MODEL",
+      "passed": true,
+      "detail": "LOCAL_EMBEDDING_MODEL=BAAI/bge-small-zh-v1.5; expected BAAI/bge-small-zh-v1.5"
+    },
+    {
+      "name": "zh template LOCAL_EMBEDDING_MODEL",
+      "passed": true,
+      "detail": "LOCAL_EMBEDDING_MODEL=BAAI/bge-small-zh-v1.5; expected BAAI/bge-small-zh-v1.5"
+    },
+    {
+      "name": "zh active RERANK_MODEL",
+      "passed": true,
+      "detail": "RERANK_MODEL=BAAI/bge-reranker-base; expected BAAI/bge-reranker-base"
+    },
+    {
+      "name": "zh template RERANK_MODEL",
+      "passed": true,
+      "detail": "RERANK_MODEL=BAAI/bge-reranker-base; expected BAAI/bge-reranker-base"
+    },
+    {
+      "name": "zh active RERANK_DEVICE",
+      "passed": true,
+      "detail": "RERANK_DEVICE=auto; expected auto"
+    },
+    {
+      "name": "zh template RERANK_DEVICE",
+      "passed": true,
+      "detail": "RERANK_DEVICE=auto; expected auto"
+    },
+    {
+      "name": "zh accepted V54 RERANK_MAX_LENGTH",
+      "passed": true,
+      "detail": "RERANK_MAX_LENGTH=512; expected accepted V54 value 512"
+    },
+    {
+      "name": "zh template accepted V54 RERANK_MAX_LENGTH",
+      "passed": true,
+      "detail": "RERANK_MAX_LENGTH=512; expected accepted V54 value 512"
+    },
+    {
+      "name": "zh accepted V54 RERANK_BATCH_SIZE",
+      "passed": true,
+      "detail": "RERANK_BATCH_SIZE=32; expected accepted V54 value 32"
+    },
+    {
+      "name": "zh template accepted V54 RERANK_BATCH_SIZE",
+      "passed": true,
+      "detail": "RERANK_BATCH_SIZE=32; expected accepted V54 value 32"
+    },
+    {
+      "name": "zh accepted V54 RERANK_MAX_DOCUMENT_CHARS",
+      "passed": true,
+      "detail": "RERANK_MAX_DOCUMENT_CHARS=3200; expected accepted V54 value 3200"
+    },
+    {
+      "name": "zh template accepted V54 RERANK_MAX_DOCUMENT_CHARS",
+      "passed": true,
+      "detail": "RERANK_MAX_DOCUMENT_CHARS=3200; expected accepted V54 value 3200"
+    },
+    {
+      "name": "zh UI full-rerank default",
+      "passed": true,
+      "detail": "The frontend defaults to the full reranked QA path."
+    },
+    {
+      "name": "zh project-local QA import",
+      "passed": true,
+      "detail": "The UI imports its project-local QA engine."
+    },
+    {
+      "name": "zh complete frontend task routing",
+      "passed": true,
+      "detail": "answer, synthesis, search, comparison, and formula routes are preserved."
+    },
+    {
+      "name": "zh judge remains evaluation-only",
+      "passed": true,
+      "detail": "No RAGAS judge call is added to the user-facing frontend."
+    },
+    {
+      "name": "zh project-local model asset BAAI/bge-small-zh-v1.5",
+      "passed": true,
+      "detail": "complete local snapshot: 7999e1d3359715c523056ef9478215996d62a620"
+    },
+    {
+      "name": "zh project-local model asset BAAI/bge-reranker-base",
+      "passed": true,
+      "detail": "complete local snapshot: 2cfc18c9415c912f9d8155881c133215df768a70"
+    },
+    {
+      "name": "zh V54 candidate and context contract",
+      "passed": true,
+      "detail": "12/24 internal candidates and 20-item/24,000-character selection are active."
+    },
+    {
+      "name": "zh V54 answer-contract routing",
+      "passed": true,
+      "detail": "The frontend generator uses selected evidence and the V54 answer contract."
+    },
+    {
+      "name": "en active three-library browser inventory",
+      "passed": true,
+      "detail": "localized browser summaries 179/179; journal=76/76 (active); thesis=77/77 (active); patent=26/26 (active)"
+    },
+    {
+      "name": "en active OPENAI_MODEL",
+      "passed": true,
+      "detail": "OPENAI_MODEL=qwen3.8-max; expected qwen3.8-max"
+    },
+    {
+      "name": "en template OPENAI_MODEL",
+      "passed": true,
+      "detail": "OPENAI_MODEL=qwen3.8-max; expected qwen3.8-max"
+    },
+    {
+      "name": "en active LLM_STREAM",
+      "passed": true,
+      "detail": "LLM_STREAM=true; expected true"
+    },
+    {
+      "name": "en template LLM_STREAM",
+      "passed": true,
+      "detail": "LLM_STREAM=true; expected true"
+    },
+    {
+      "name": "en active LLM_THINKING_BUDGET",
+      "passed": true,
+      "detail": "LLM_THINKING_BUDGET=4096; expected 4096"
+    },
+    {
+      "name": "en template LLM_THINKING_BUDGET",
+      "passed": true,
+      "detail": "LLM_THINKING_BUDGET=4096; expected 4096"
+    },
+    {
+      "name": "en active QA_ANSWER_THINKING_BUDGET",
+      "passed": true,
+      "detail": "QA_ANSWER_THINKING_BUDGET=4096; expected 4096"
+    },
+    {
+      "name": "en template QA_ANSWER_THINKING_BUDGET",
+      "passed": true,
+      "detail": "QA_ANSWER_THINKING_BUDGET=4096; expected 4096"
+    },
+    {
+      "name": "en active LLM_ENABLE_FALLBACK",
+      "passed": true,
+      "detail": "LLM_ENABLE_FALLBACK=false; expected false"
+    },
+    {
+      "name": "en template LLM_ENABLE_FALLBACK",
+      "passed": true,
+      "detail": "LLM_ENABLE_FALLBACK=false; expected false"
+    },
+    {
+      "name": "en active RAG_UI_ENABLE_RERANK",
+      "passed": true,
+      "detail": "RAG_UI_ENABLE_RERANK=true; expected true"
+    },
+    {
+      "name": "en template RAG_UI_ENABLE_RERANK",
+      "passed": true,
+      "detail": "RAG_UI_ENABLE_RERANK=true; expected true"
+    },
+    {
+      "name": "en active RAG_WORKFLOW_VERSION",
+      "passed": true,
+      "detail": "RAG_WORKFLOW_VERSION=v2; expected v2"
+    },
+    {
+      "name": "en template RAG_WORKFLOW_VERSION",
+      "passed": true,
+      "detail": "RAG_WORKFLOW_VERSION=v2; expected v2"
+    },
+    {
+      "name": "en active HF_HOME",
+      "passed": true,
+      "detail": "HF_HOME=.cache/huggingface; expected .cache/huggingface"
+    },
+    {
+      "name": "en template HF_HOME",
+      "passed": true,
+      "detail": "HF_HOME=.cache/huggingface; expected .cache/huggingface"
+    },
+    {
+      "name": "en active LOCAL_EMBEDDING_MODEL",
+      "passed": true,
+      "detail": "LOCAL_EMBEDDING_MODEL=BAAI/bge-small-zh-v1.5; expected BAAI/bge-small-zh-v1.5"
+    },
+    {
+      "name": "en template LOCAL_EMBEDDING_MODEL",
+      "passed": true,
+      "detail": "LOCAL_EMBEDDING_MODEL=BAAI/bge-small-zh-v1.5; expected BAAI/bge-small-zh-v1.5"
+    },
+    {
+      "name": "en active RERANK_MODEL",
+      "passed": true,
+      "detail": "RERANK_MODEL=BAAI/bge-reranker-base; expected BAAI/bge-reranker-base"
+    },
+    {
+      "name": "en template RERANK_MODEL",
+      "passed": true,
+      "detail": "RERANK_MODEL=BAAI/bge-reranker-base; expected BAAI/bge-reranker-base"
+    },
+    {
+      "name": "en active RERANK_DEVICE",
+      "passed": true,
+      "detail": "RERANK_DEVICE=auto; expected auto"
+    },
+    {
+      "name": "en template RERANK_DEVICE",
+      "passed": true,
+      "detail": "RERANK_DEVICE=auto; expected auto"
+    },
+    {
+      "name": "en accepted V54 RERANK_MAX_LENGTH",
+      "passed": true,
+      "detail": "RERANK_MAX_LENGTH=192; expected accepted V54 value 192"
+    },
+    {
+      "name": "en template accepted V54 RERANK_MAX_LENGTH",
+      "passed": true,
+      "detail": "RERANK_MAX_LENGTH=192; expected accepted V54 value 192"
+    },
+    {
+      "name": "en accepted V54 RERANK_BATCH_SIZE",
+      "passed": true,
+      "detail": "RERANK_BATCH_SIZE=8; expected accepted V54 value 8"
+    },
+    {
+      "name": "en template accepted V54 RERANK_BATCH_SIZE",
+      "passed": true,
+      "detail": "RERANK_BATCH_SIZE=8; expected accepted V54 value 8"
+    },
+    {
+      "name": "en accepted V54 RERANK_MAX_DOCUMENT_CHARS",
+      "passed": true,
+      "detail": "RERANK_MAX_DOCUMENT_CHARS=1800; expected accepted V54 value 1800"
+    },
+    {
+      "name": "en template accepted V54 RERANK_MAX_DOCUMENT_CHARS",
+      "passed": true,
+      "detail": "RERANK_MAX_DOCUMENT_CHARS=1800; expected accepted V54 value 1800"
+    },
+    {
+      "name": "en UI full-rerank default",
+      "passed": true,
+      "detail": "The frontend defaults to the full reranked QA path."
+    },
+    {
+      "name": "en project-local QA import",
+      "passed": true,
+      "detail": "The UI imports its project-local QA engine."
+    },
+    {
+      "name": "en complete frontend task routing",
+      "passed": true,
+      "detail": "answer, synthesis, search, comparison, and formula routes are preserved."
+    },
+    {
+      "name": "en judge remains evaluation-only",
+      "passed": true,
+      "detail": "No RAGAS judge call is added to the user-facing frontend."
+    },
+    {
+      "name": "en project-local model asset BAAI/bge-small-zh-v1.5",
+      "passed": true,
+      "detail": "complete local snapshot: 7999e1d3359715c523056ef9478215996d62a620"
+    },
+    {
+      "name": "en project-local model asset BAAI/bge-reranker-base",
+      "passed": true,
+      "detail": "complete local snapshot: 2cfc18c9415c912f9d8155881c133215df768a70"
+    },
+    {
+      "name": "en V54 candidate and context contract",
+      "passed": true,
+      "detail": "12/24 internal candidates and 20-item/24,000-character selection are active."
+    },
+    {
+      "name": "en V54 answer-contract routing",
+      "passed": true,
+      "detail": "The frontend generator uses selected evidence and the V54 answer contract."
+    },
+    {
+      "name": "bilingual V54 answer-contract parity",
+      "passed": true,
+      "detail": "shared SHA-256=58ac60e4ff34ebfe3e6734e113bd3dff2192034e38930a49259288109b062ac4"
+    },
+    {
+      "name": "bilingual strict-ingestion compatibility parity",
+      "passed": true,
+      "detail": "Both project-local vector stores can load and rebuild strict RAG v2 caches."
+    },
+    {
+      "name": "unified children use their project-local interpreters",
+      "passed": true,
+      "detail": "Each managed child is launched from its own root and virtual environment."
+    },
+    {
+      "name": "English standalone launcher is project-local",
+      "passed": true,
+      "detail": "Port 7862 no longer imports or executes the Chinese project."
+    },
+    {
+      "name": "latest public launcher remains unified",
+      "passed": true,
+      "detail": "The public URL and bilingual gateway remain unchanged."
+    }
+  ],
+  "passed": true
+}

@@ -1,0 +1,327 @@
+{
+  "input_signature": "51fa616fc085d25b5a4d7c826fc3a98bcedd27c3919f1387ac69d952eb91ccc4",
+  "model": "qwen3.7-flash-2026-07-15",
+  "payload": {
+    "dsc": {
+      "interpretations": [
+        {
+          "evidence_ids": [
+            "D01",
+            "D02"
+          ],
+          "text_en": "Precise Tg control can be achieved by designing the relative proportions of styrene, 1,2-butadiene, and 1,4-butadiene.",
+          "text_zh": "通过设计苯乙烯、1,2-丁二烯和1,4-丁二烯的相对比例，可实现Tg的精确控制。"
+        },
+        {
+          "evidence_ids": [
+            "D08"
+          ],
+          "text_en": "The amorphous nature of HTSSBR-PUs soft segments aligns with DSC measurements, corroborated by a dispersion peak near 2𝜃≈20° in XRD.",
+          "text_zh": "HTSSBR-PUs软段的非晶态特征与DSC测量结果一致，XRD在2𝜃≈20°处的弥散峰佐证了这一点。"
+        }
+      ],
+      "limitations_en": [],
+      "limitations_zh": [],
+      "methods": [
+        {
+          "condition_en": "NETZSCH 204F instrument, heated from room temperature to 100 °C",
+          "condition_zh": "NETZSCH 204F仪器，从室温加热至100 °C",
+          "evidence_ids": [
+            "D03",
+            "D10"
+          ],
+          "name_en": "Differential Scanning Calorimetry",
+          "name_zh": "差示扫描量热法"
+        }
+      ],
+      "results": [
+        {
+          "comparison_en": "Increasing styrene content causes rapid Tg rise, driven by phenyl ring rigidity and steric effects",
+          "comparison_zh": "苯乙烯含量增加导致Tg快速上升，受苯环刚性与位阻效应驱动",
+          "evidence_ids": [
+            "D01",
+            "D05"
+          ],
+          "metric_en": "Tg trend in HTSSBRs",
+          "metric_zh": "HTSSBRs的Tg趋势",
+          "sample": "-",
+          "unit": "-",
+          "value": "-"
+        },
+        {
+          "comparison_en": "Phenyl content increase raises Tg (higher chain friction); HS content increase lowers Tg (enhanced phase separation)",
+          "comparison_zh": "苯基含量增加使Tg升高（链摩擦增大）；HS含量增加使Tg降低（相分离加剧）",
+          "evidence_ids": [
+            "D04",
+            "D07"
+          ],
+          "metric_en": "Tg trend in HTSSBR-PUs",
+          "metric_zh": "HTSSBR-PUs的Tg趋势",
+          "sample": "-",
+          "unit": "-",
+          "value": "-"
+        },
+        {
+          "comparison_en": "Only Tg observed without crystal melting peaks, indicating amorphous soft segments",
+          "comparison_zh": "仅观察到Tg，无晶体熔融峰，软段呈非晶态",
+          "evidence_ids": [
+            "D04",
+            "D08"
+          ],
+          "metric_en": "Crystallization behavior",
+          "metric_zh": "结晶行为",
+          "sample": "-",
+          "unit": "-",
+          "value": "-"
+        }
+      ],
+      "summary_en": "DSC testing via NETZSCH 204F revealed only Tg without crystallization peaks for HTSSBR-PUs. Tg rises with styrene and phenyl content due to chain friction and steric hindrance, but decreases with higher HS content due to enhanced phase separation. Precise Tg control is achievable by adjusting monomer ratios.",
+      "summary_zh": "使用NETZSCH 204F进行DSC测试。HTSSBR-PUs仅显示玻璃化转变温度（Tg）而无结晶峰。Tg随苯乙烯和苯基含量增加而升高，受链段摩擦与位阻影响；随HS含量增加而降低，归因于微相分离程度提高。通过调节单体比例可实现Tg的精确调控。"
+    },
+    "mechanical": {
+      "interpretations": [
+        {
+          "evidence_ids": [
+            "M03",
+            "M05"
+          ],
+          "text_en": "High rigidity and steric hindrance of styrene side groups limit relative molecular chain slip, thereby increasing tensile strength.",
+          "text_zh": "苯乙烯侧基的高刚性和空间位阻限制分子链相对滑移，从而提升拉伸强度。"
+        },
+        {
+          "evidence_ids": [
+            "M11",
+            "M12"
+          ],
+          "text_en": "HTSSBR-PUs feature self-reinforcing hard segments without additional fillers, exhibiting superior damping compared to common polyurethanes and unfilled SSBR composites.",
+          "text_zh": "HTSSBR-PUs的硬段自增强且无需额外填料，阻尼性能优于普通聚氨酯和未填充SSBR复合材料。"
+        },
+        {
+          "evidence_ids": [
+            "M08"
+          ],
+          "text_en": "Polyurethane microphase separation structures improve damping performance, driven by polarity differences between soft and hard segments.",
+          "text_zh": "聚氨酯的微相分离结构可改善阻尼性能，极性差异驱动软硬段分离。"
+        }
+      ],
+      "limitations_en": [
+        "Sample S35-45 exceeds optimal crosslink density due to oversized hard segments, weakening nanoscale reinforcement effects.",
+        "Unfilled SSBR inherently possesses poor mechanical properties, relying on hard-segment self-reinforcement designs to compensate."
+      ],
+      "limitations_zh": [
+        "S35-45样品因硬段尺寸过大超出最佳交联密度，导致纳米尺度增强效应减弱。",
+        "未填充SSBR本身机械性能较差，依赖硬段自增强设计弥补。"
+      ],
+      "methods": [
+        {
+          "condition_en": "Q800 instrument, strain 0.1%, frequency 1 Hz, heating rate 3 °C min−1, temperature range -100 to 100 °C",
+          "condition_zh": "Q800仪器，应变0.1%，频率1 Hz，升温速率3 °C min−1，温度范围-100至100 °C",
+          "evidence_ids": [
+            "M01"
+          ],
+          "name_en": "Dynamic Mechanical Analysis",
+          "name_zh": "动态力学分析"
+        },
+        {
+          "condition_en": "CMT4104 electrical tensile tester, stretching rate 100 mm min−1",
+          "condition_zh": "CMT4104电子拉力机，拉伸速率100 mm min−1",
+          "evidence_ids": [
+            "M01"
+          ],
+          "name_en": "Static Tensile Testing",
+          "name_zh": "静态拉伸测试"
+        }
+      ],
+      "results": [
+        {
+          "comparison_en": "Temperature increase triggers glass-to-rubber transition with sharp storage modulus drop",
+          "comparison_zh": "温度升高引发玻璃态向橡胶态转变，储能模量急剧下降",
+          "evidence_ids": [
+            "M12"
+          ],
+          "metric_en": "Storage modulus and tan δ vs temperature",
+          "metric_zh": "储能模量与tan δ随温度变化",
+          "sample": "-",
+          "unit": "-",
+          "value": "-"
+        },
+        {
+          "comparison_en": "Temperature range where tan δ > 0.3",
+          "comparison_zh": "tan δ > 0.3对应的温度区间",
+          "evidence_ids": [
+            "M06"
+          ],
+          "metric_en": "Effective damping-temperature range definition",
+          "metric_zh": "有效阻尼温域定义",
+          "sample": "-",
+          "unit": "-",
+          "value": "-"
+        },
+        {
+          "comparison_en": "Oversized HS causes uneven stress on crosslink network, breaking before large HS functions",
+          "comparison_zh": "HS尺寸过大导致交联网络受力不均，大尺寸HS未及发挥作用即断裂",
+          "evidence_ids": [
+            "M02",
+            "M03"
+          ],
+          "metric_en": "S35-45 tensile strength anomaly",
+          "metric_zh": "S35-45拉伸强度异常",
+          "sample": "S35-45",
+          "unit": "-",
+          "value": "-"
+        },
+        {
+          "comparison_en": "Increased HS content promotes microphase separation, raising tensile strength and reducing elongation at break",
+          "comparison_zh": "HS含量增加促进微相分离，提高拉伸强度并降低断裂伸长率",
+          "evidence_ids": [
+            "M03",
+            "M09"
+          ],
+          "metric_en": "HS content effect on mechanical properties",
+          "metric_zh": "HS含量对力学性能影响",
+          "sample": "-",
+          "unit": "-",
+          "value": "-"
+        }
+      ],
+      "summary_en": "Dynamic and static mechanical tests evaluated HTSSBR-PUs. Styrene side-group rigidity and hard segment (HS) content enhance tensile strength, though S35-45 exhibits anomalous strength due to oversized HS disrupting optimal crosslinking. DMTA indicates superior damping and a wide effective temperature range, driven by pronounced microphase separation.",
+      "summary_zh": "通过动态与静态力学测试评估HTSSBR-PUs性能。苯乙烯侧基刚性与硬段（HS）含量提升拉伸强度，但S35-45因HS尺寸过大导致交联网络受力不均而强度反常。DMTA表明其具备优异阻尼特性与宽有效温域，微相分离结构是核心机制。"
+    },
+    "nmr": {
+      "interpretations": [
+        {
+          "evidence_ids": [
+            "N02",
+            "N03"
+          ],
+          "text_en": "The presence of the 3.75 ppm peak confirms the successful introduction of terminal hydroxyl functional groups via anionic polymerization.",
+          "text_zh": "3.75 ppm峰的存在确证了阴离子聚合成功引入了端羟基官能团。"
+        }
+      ],
+      "limitations_en": [],
+      "limitations_zh": [],
+      "methods": [
+        {
+          "condition_en": "AVANCE DRX 400 MHz spectrometer, CDCl3 solvent (0.15 g mL−1), TMS internal reference at 0 ppm",
+          "condition_zh": "AVANCE DRX 400 MHz谱仪，CDCl3溶剂（0.15 g mL−1），TMS内标0 ppm",
+          "evidence_ids": [
+            "N01"
+          ],
+          "name_en": "1H Nuclear Magnetic Resonance Spectroscopy",
+          "name_zh": "核磁共振氢谱"
+        }
+      ],
+      "results": [
+        {
+          "comparison_en": "Characteristic signal for methylene linked to terminal hydroxyl group",
+          "comparison_zh": "亚甲基连接末端羟基的特征信号",
+          "evidence_ids": [
+            "N02",
+            "N03"
+          ],
+          "metric_en": "End-hydroxyl characteristic peak",
+          "metric_zh": "端羟基特征峰",
+          "sample": "-",
+          "unit": "ppm",
+          "value": "3.75"
+        },
+        {
+          "comparison_en": "Corresponding to chemical shifts labeled g, h, i, j respectively",
+          "comparison_zh": "分别对应标记g, h, i, j的化学位移",
+          "evidence_ids": [
+            "N02"
+          ],
+          "metric_en": "1,2-butadiene characteristic peaks",
+          "metric_zh": "1,2-丁二烯特征峰",
+          "sample": "-",
+          "unit": "ppm",
+          "value": "1.28, 2.27, 5.55, 4.96"
+        },
+        {
+          "comparison_en": "Corresponding to chemical shifts labeled c, d respectively",
+          "comparison_zh": "分别对应标记c, d的化学位移",
+          "evidence_ids": [
+            "N02"
+          ],
+          "metric_en": "cis-1,4-butadiene characteristic peaks",
+          "metric_zh": "顺式-1,4-丁二烯特征峰",
+          "sample": "-",
+          "unit": "ppm",
+          "value": "2.15, 5.22"
+        }
+      ],
+      "summary_en": "400 MHz 1H NMR in CDCl3 characterized HTSSBRs chemical structures. A peak at 3.75 ppm confirmed successful end-hydroxyl introduction. Signals at 1.28, 2.27, 5.55, and 4.96 ppm were assigned to 1,2-butadiene units, while 2.15 and 5.22 ppm corresponded to cis-1,4-butadiene units, defining the microchemical composition and functional group status.",
+      "summary_zh": "采用400 MHz 1H NMR在CDCl3中表征HTSSBRs化学结构。3.75 ppm处特征峰证实端羟基成功引入。1.28、2.27、5.55、4.96 ppm信号归属1,2-丁二烯单元，2.15、5.22 ppm信号归属顺式-1,4-丁二烯单元，明确了微观化学组成与官能团状态。"
+    },
+    "tem": {
+      "interpretations": [
+        {
+          "evidence_ids": [
+            "T05",
+            "T06"
+          ],
+          "text_en": "AFM and TEM images collectively confirm the presence of significant microphase separation structures within HTSSBR-PUs.",
+          "text_zh": "AFM与TEM图像共同证实了HTSSBR-PUs内部存在显著的微相分离结构。"
+        },
+        {
+          "evidence_ids": [
+            "T04"
+          ],
+          "text_en": "Pronounced phase separation is induced by thermodynamic incompatibility and kinetic factors, forming physical crosslink networks.",
+          "text_zh": "明显的相分离由热力学不相容与动力学因素共同引起，形成物理交联网络。"
+        }
+      ],
+      "limitations_en": [
+        "When the average hard segment size is excessively large, its reinforcement effect in HTSSBR-PUs may be limited."
+      ],
+      "limitations_zh": [
+        "当硬段平均尺寸过大时，其在HTSSBR-PUs中的增强作用可能受到限制。"
+      ],
+      "methods": [
+        {
+          "condition_en": "JEM-3010 instrument, liquid nitrogen-polished samples, osmium tetroxide (OsO4) staining",
+          "condition_zh": "JEM-3010仪器，液氮抛光样品，四氧化锇（OsO4）染色",
+          "evidence_ids": [
+            "T01",
+            "T02",
+            "T04"
+          ],
+          "name_en": "Transmission Electron Microscopy",
+          "name_zh": "透射电子显微镜"
+        }
+      ],
+      "results": [
+        {
+          "comparison_en": "HTSSBR soft segments stain dark due to double bonds, hard segments appear bright, with clear boundaries",
+          "comparison_zh": "含双键的HTSSBR软段染色后呈暗色，硬段呈亮色，边界清晰",
+          "evidence_ids": [
+            "T04"
+          ],
+          "metric_en": "Phase morphology and contrast",
+          "metric_zh": "相区形貌与对比度",
+          "sample": "-",
+          "unit": "-",
+          "value": "-"
+        },
+        {
+          "comparison_en": "TEM images of samples with varying HS contents reveal dispersed phase size distribution characteristics",
+          "comparison_zh": "不同HS含量样品的TEM图像显示分散相尺寸分布特征",
+          "evidence_ids": [
+            "T03",
+            "T07"
+          ],
+          "metric_en": "Hard segment particle size distribution",
+          "metric_zh": "硬段粒径分布",
+          "sample": "-",
+          "unit": "-",
+          "value": "-"
+        }
+      ],
+      "summary_en": "TEM imaging using JEM-3010 with osmium tetroxide staining visualized HTSSBR-PUs morphology. Continuous dark regions represent soft segments, while dispersed bright domains indicate hard segments with sharp interfaces. This confirms significant microphase separation driven by thermodynamic and dynamic factors. Excessively large average hard segment sizes may limit material reinforcement.",
+      "summary_zh": "利用JEM-3010透射电镜结合四氧化锇染色观察HTSSBR-PUs形貌。连续暗区为软段，分散亮区为硬段，界面清晰。证实了热力学与动力学因素导致的显著微相分离。硬段平均尺寸过大会限制材料的增强效果。"
+    }
+  },
+  "received_at": "2026-07-28T07:32:57.578453+00:00",
+  "request_signature": "d9b50245eb7bc93c1c56fc64c54c3e66754f6d2224cdab23b65eccb8af90c93a",
+  "schema_version": 1
+}

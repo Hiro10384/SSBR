@@ -1,0 +1,214 @@
+{
+  "input_signature": "927c497de7fdce85126fe44f1f3f80b31fa147e5b88a3b354ce38af1827d18c4",
+  "model": "qwen3.7-flash-2026-07-15",
+  "payload": {
+    "mechanical": {
+      "interpretations": [
+        {
+          "evidence_ids": [
+            "M01"
+          ],
+          "text_en": "The plasticization effect of TDAE increases polymer chain flexibility, improving elongation at break.",
+          "text_zh": "TDAE的增塑作用提高了聚合物链的柔韧性，从而改善断裂伸长率。"
+        },
+        {
+          "evidence_ids": [
+            "M01"
+          ],
+          "text_en": "High 20 phr content dilutes polymer chain contact points, reducing bounded rubber structure and rubber-filler interactions, leading to lower tensile strength and hardness.",
+          "text_zh": "20 phr高用量稀释了聚合物链接触点，削弱了结合橡胶结构和橡胶-填料相互作用，导致拉伸强度和硬度下降。"
+        },
+        {
+          "evidence_ids": [
+            "M11"
+          ],
+          "text_en": "Reduction in Payne effect and slight LP increase indicate better silica dispersion and less flocculation.",
+          "text_zh": "Payne效应降低和LP轻微上升表明白炭黑分散性更好且团聚减少。"
+        },
+        {
+          "evidence_ids": [
+            "M03"
+          ],
+          "text_en": "Lowest tan δ at 60 °C for 5 phr added at 1.5 min is attributed to a less developed filler-filler network; higher tan δ at 20 phr stems from high loss modulus contribution and energy dissipation via interfacial slippage.",
+          "text_zh": "5 phr TDAE在1.5分钟添加时tan δ最低，归因于填料-填料网络发育较弱；20 phr时tan δ升高源于高损耗模量贡献及橡胶-填料界面滑移导致的能量耗散。"
+        }
+      ],
+      "limitations_en": [
+        "Hysteresis and energy dissipation are assessed solely via tan δ without direct tire rolling resistance or wet grip testing.",
+        "The study is limited to binary SBR/BR blends, restricting generalizability to more complex multi-component rubber systems.",
+        "Different addition times for 5 phr TDAE caused no remarkable difference in mechanical properties, preventing clear structure-property relationships for this condition.",
+        "Ambiguity in extracted table column alignment necessitates cross-referencing with original figures for precise metric-to-condition mapping."
+      ],
+      "limitations_zh": [
+        "仅通过tan δ评估滞后与能量耗散，未进行直接轮胎滚动阻力或湿地抓地力测试。",
+        "研究局限于二元SBR/BR共混物，结果可能不适用于更复杂的多组分橡胶体系。",
+        "5 phr TDAE的不同添加时间对力学性能未产生显著差异，难以建立明确的结构-性能关系。",
+        "部分表格数据提取存在列对齐模糊，精确对应特定添加时间与含量的数值需结合原文图表核对。"
+      ],
+      "methods": [
+        {
+          "condition_en": "Tension mode, 150 N force head, DIN 53513 standard; strain sweep 0.01% to 11%, frequency 10 Hz, test temperature 60 °C",
+          "condition_zh": "张力模式，150 N力头，DIN 53513标准；应变扫描0.01%至11%，频率10 Hz，测试温度60 °C",
+          "evidence_ids": [
+            "M04"
+          ],
+          "name_en": "Dynamic Mechanical Analysis (DMA)",
+          "name_zh": "动态机械分析 (DMA)"
+        },
+        {
+          "condition_en": "DIN 53504 standard, S2 type specimens, test speed 200 mm/min, five specimens per blend tested with average values recorded",
+          "condition_zh": "DIN 53504标准，S2型试样，测试速度200 mm/min，每组分测试5个试样取平均值",
+          "evidence_ids": [
+            "M04",
+            "M07"
+          ],
+          "name_en": "Tensile Properties Evaluation",
+          "name_zh": "拉伸性能测试"
+        },
+        {
+          "condition_en": "DIN ISO 7619-1 standard",
+          "condition_zh": "DIN ISO 7619-1标准",
+          "evidence_ids": [
+            "M07"
+          ],
+          "name_en": "Shore A Hardness Determination",
+          "name_zh": "邵氏A硬度测试"
+        }
+      ],
+      "results": [
+        {
+          "comparison_en": "Slight initial increase at 5 phr, decreases at 20 phr",
+          "comparison_zh": "5 phr添加初期略有上升，20 phr时下降",
+          "evidence_ids": [
+            "M03",
+            "M06"
+          ],
+          "metric_en": "Rubber Layer (LP)",
+          "metric_zh": "橡胶层(LP)",
+          "sample": "0 phr / 5 phr(0 min) / 5 phr(1.5 min) / 5 phr(3 min) / 20 phr(1.5 min)",
+          "unit": "-",
+          "value": "0.45 / 0.47 / 0.46 / 0.43 / 0.42"
+        },
+        {
+          "comparison_en": "Highest without oil, significantly reduced with 5 phr",
+          "comparison_zh": "无油最高，5 phr显著降低",
+          "evidence_ids": [
+            "M02",
+            "M06",
+            "M08"
+          ],
+          "metric_en": "Storage Tensile Modulus (E') at small strains",
+          "metric_zh": "小应变储能拉伸模量(E')",
+          "sample": "0 phr / 20 phr / 5 phr",
+          "unit": "MPa",
+          "value": "13.97 / 13.57 / 8.28"
+        },
+        {
+          "comparison_en": "Pronounced reduction among low oil content vulcanizates",
+          "comparison_zh": "低油含量样品中降幅明显",
+          "evidence_ids": [
+            "M02",
+            "M06",
+            "M09"
+          ],
+          "metric_en": "Storage Tensile Modulus (E') at high amplitudes",
+          "metric_zh": "大应变储能拉伸模量(E')",
+          "sample": "20 phr",
+          "unit": "MPa",
+          "value": "4.49"
+        },
+        {
+          "comparison_en": "No consequential change at 5 phr, decreased at 20 phr",
+          "comparison_zh": "5 phr变化不显著，20 phr明显下降",
+          "evidence_ids": [
+            "M03"
+          ],
+          "metric_en": "Tensile Stress at 100% Elongation (σ100%)",
+          "metric_zh": "定伸应力σ100%(MPa)",
+          "sample": "5 phr(0 min) / 5 phr(1.5 min) / 5 phr(3 min) / 20 phr(1.5 min) / 20 phr(other)",
+          "unit": "MPa",
+          "value": "5.83±0.11 / 5.22±0.18 / 5.06±0.28 / 5.21±0.22 / 3.27±0.05"
+        },
+        {
+          "comparison_en": "Similar trend to σ100%",
+          "comparison_zh": "趋势同σ100%",
+          "evidence_ids": [
+            "M03"
+          ],
+          "metric_en": "Tensile Stress at 200% Elongation (σ200%)",
+          "metric_zh": "定伸应力σ200%(MPa)",
+          "sample": "同上",
+          "unit": "MPa",
+          "value": "13.6±0.16 / 12.4±0.12 / 11.4±0.96 / 12.2±0.13 / 7.55±0.09"
+        },
+        {
+          "comparison_en": "Fluctuates slightly at 5 phr, decreases at 20 phr",
+          "comparison_zh": "5 phr波动不大，20 phr略降",
+          "evidence_ids": [
+            "M03"
+          ],
+          "metric_en": "Tensile Strength (σM)",
+          "metric_zh": "拉伸强度σM(MPa)",
+          "sample": "同上",
+          "unit": "MPa",
+          "value": "12.9±2.57 / 12.4±1.25 / 12.7±1.14 / 13.2±1.37 / 12.3±0.96"
+        },
+        {
+          "comparison_en": "Significantly increased with higher oil concentration",
+          "comparison_zh": "随油量增加显著提高",
+          "evidence_ids": [
+            "M03"
+          ],
+          "metric_en": "Elongation at Break (εR)",
+          "metric_zh": "断裂伸长率εR(%)",
+          "sample": "同上",
+          "unit": "%",
+          "value": "191±31.6 / 200±14.0 / 218±16.7 / 210±17.5 / 281±14.8"
+        },
+        {
+          "comparison_en": "Decreasing trend with increasing oil content",
+          "comparison_zh": "随油量增加呈下降趋势",
+          "evidence_ids": [
+            "M03"
+          ],
+          "metric_en": "Shore A Hardness",
+          "metric_zh": "邵氏A硬度",
+          "sample": "同上",
+          "unit": "Shore A",
+          "value": "73.7±1.1 / 71.6±0.6 / 70.6±0.5 / 68.8±0.4 / 65.2±0.6"
+        },
+        {
+          "comparison_en": "As a proxy for hysteresis and energy dissipation, lowest for 5 phr(1.5 min); highest for 20 phr",
+          "comparison_zh": "作为滞后与能量耗散的代理指标，5 phr(1.5 min)最低；20 phr最高",
+          "evidence_ids": [
+            "M03"
+          ],
+          "metric_en": "tan δ at 60 °C",
+          "metric_zh": "60°C tan δ",
+          "sample": "5 phr(1.5 min) / 0 phr & 5 phr(0,3 min) / 20 phr",
+          "unit": "-",
+          "value": "-"
+        },
+        {
+          "comparison_en": "Reduced with increasing TDAE content",
+          "comparison_zh": "随TDAE含量增加而降低",
+          "evidence_ids": [
+            "M10",
+            "M11",
+            "M12"
+          ],
+          "metric_en": "Payne Effect (∆G′0.1%–100%) and G′100%",
+          "metric_zh": "Payne效应(∆G′0.1%–100%)与G′100%",
+          "sample": "不同TDAE含量",
+          "unit": "-",
+          "value": "-"
+        }
+      ],
+      "summary_en": "The addition of treated distillate aromatic extract (TDAE) significantly influences the mechanical properties and filler network of silica-filled SBR/BR blends. Increasing TDAE content reduces storage modulus, tensile stress at set elongations, tensile strength, and hardness, while increasing elongation at break. The 5 phr TDAE blend added at 1.5 min exhibits the lowest tan δ at 60 °C, indicating minimal hysteresis, whereas 20 phr leads to higher energy dissipation due to interfacial slippage and reduced filler-filler networking. DMA and tensile testing confirm the plasticizing effect of the oil and alterations in rubber-filler interactions.",
+      "summary_zh": "处理馏分芳香提取物（TDAE）的添加显著影响白炭黑填充SBR/BR共混物的力学性能与填料网络。随着TDAE用量增加，储能模量、定伸应力和拉伸强度下降，而断裂伸长率上升，硬度降低。5 phr TDAE在1.5分钟添加时表现出最低的60°C tan δ值，表明滞后损失最小；20 phr高用量则因界面滑移和填料网络破坏导致能量耗散增加。DMA与拉伸测试证实油类增塑作用及橡胶-填料相互作用的变化。"
+    }
+  },
+  "received_at": "2026-07-28T07:59:10.529483+00:00",
+  "request_signature": "c3ae68562bef6e41f2fd5e0bd291b827e0494c4fd9f36931309cd30563ff1ce1",
+  "schema_version": 1
+}

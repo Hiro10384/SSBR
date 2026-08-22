@@ -1,0 +1,4 @@
+interface:
+  display_name: "Canonical SSBR TEM"
+  short_description: "Analyze canonical SSBR TEM source evidence."
+  default_prompt: "Use $ssbr-canonical-tem to extract and interpret TEM and morphology evidence from this canonical SSBR package."

@@ -1,0 +1,262 @@
+{
+  "input_signature": "a21fc1d69f19867c8741842325e74627c40b85632d48c776afa6a8edae89140d",
+  "model": "qwen3.7-flash-2026-07-15",
+  "payload": {
+    "mechanical": {
+      "interpretations": [
+        {
+          "evidence_ids": [
+            "M01"
+          ],
+          "text_en": "Shore hardness progressively increased with liquid rubber addition, attributed to a higher degree of vulcanization forming a denser cross-linking network.",
+          "text_zh": "邵氏硬度随液体橡胶添加而升高，归因于交联度提高形成更致密的网络结构。"
+        },
+        {
+          "evidence_ids": [
+            "M01"
+          ],
+          "text_en": "Direct physical addition of ITPB reduced tensile modulus and tensile strength, attributed to plasticizing effects during processing and reduced rubber-filler interactions.",
+          "text_zh": "直接物理添加ITPB降低了拉伸模量和拉伸强度，归因于加工中的增塑效应及橡胶-填料相互作用减弱。"
+        },
+        {
+          "evidence_ids": [
+            "M08",
+            "M10"
+          ],
+          "text_en": "Chemical grafting concentrates ITPB at the silica-rubber interface, enhancing interfacial interaction and cross-link strength, yielding optimal reinforcement for P5-SBR.",
+          "text_zh": "化学接枝改性使ITPB集中于二氧化硅与橡胶基体界面，增强界面相互作用与交联强度，P5-SBR表现出最佳增强效果。"
+        },
+        {
+          "evidence_ids": [
+            "M03"
+          ],
+          "text_en": "tanδ at 0 °C serves as a proxy for wet skid resistance; P0-SBR shows the highest value, indicating ITPB does not enhance wet skid resistance.",
+          "text_zh": "tanδ在0°C的值作为湿地抓地力的代理指标，P0-SBR最高，表明ITPB未提升湿地抓地力。"
+        },
+        {
+          "evidence_ids": [
+            "M03",
+            "M04"
+          ],
+          "text_en": "tanδ at 60 °C serves as a proxy for rolling resistance; values increase with ITPB modification due to an increase in free end chains.",
+          "text_zh": "tanδ在60°C的值作为滚动阻力的代理指标，ITPB改性后升高，归因于自由端链增多。"
+        },
+        {
+          "evidence_ids": [
+            "M08"
+          ],
+          "text_en": "Peak height of tan δ indirectly indicates filler dispersion; uniform dispersion minimizes restriction on rubber chain motion caused by filler-filler interactions.",
+          "text_zh": "tanδ峰值高度间接反映填料分散性，均匀分散可最小化填料网络对橡胶链运动的限制。"
+        }
+      ],
+      "limitations_en": [
+        "tanδ is used solely as a proxy for tire wet skid resistance and rolling resistance, without direct tire testing validation.",
+        "Only a limited number of ITPB loading levels were evaluated, not covering the full concentration range.",
+        "Crosslink density calculations are derived from DMA data rather than direct chemical titration methods."
+      ],
+      "limitations_zh": [
+        "tanδ仅作为轮胎湿地抓地力和滚动阻力的代理指标，未进行直接轮胎测试验证。",
+        "仅评估了有限数量的ITPB掺量水平，未覆盖全浓度范围。",
+        "交联密度计算基于DMA数据推导，非直接化学滴定法测定。"
+      ],
+      "methods": [
+        {
+          "condition_en": "160 °C, t90 + 3 min",
+          "condition_zh": "160 °C, t90 + 3 min",
+          "evidence_ids": [
+            "M01",
+            "M09"
+          ],
+          "name_en": "Vulcanization process",
+          "name_zh": "硫化工艺"
+        },
+        {
+          "condition_en": "Dumbbell-shaped strips (gauge length 25 mm, width 6 mm, thickness 2 mm), universal testing machine, rate 500 mm/min",
+          "condition_zh": "哑铃型试样（标距25 mm，宽6 mm，厚2 mm），万能试验机，速率500 mm/min",
+          "evidence_ids": [
+            "M01",
+            "M06"
+          ],
+          "name_en": "Tensile testing",
+          "name_zh": "拉伸测试"
+        },
+        {
+          "condition_en": "DMA (Q800, TA Instruments), temperature range -60 to 60 °C, heating rate 3 °C/min, tensile strain 0.1%, frequency 10 Hz",
+          "condition_zh": "DMA (Q800, TA Instruments)，温度范围-60至60 °C，升温速率3 °C/min，拉伸应变0.1%，频率10 Hz",
+          "evidence_ids": [
+            "M05",
+            "M12"
+          ],
+          "name_en": "Dynamic mechanical thermal analysis",
+          "name_zh": "动态热机械分析"
+        }
+      ],
+      "results": [
+        {
+          "comparison_en": "Control baseline",
+          "comparison_zh": "基准对照",
+          "evidence_ids": [
+            "M02"
+          ],
+          "metric_en": "Tensile Strength",
+          "metric_zh": "拉伸强度",
+          "sample": "P0-SBR",
+          "unit": "MPa",
+          "value": "11.3"
+        },
+        {
+          "comparison_en": "Lower than P0-SBR",
+          "comparison_zh": "低于P0-SBR",
+          "evidence_ids": [
+            "M02"
+          ],
+          "metric_en": "Tensile Strength",
+          "metric_zh": "拉伸强度",
+          "sample": "ITPB-SBR",
+          "unit": "MPa",
+          "value": "10.8"
+        },
+        {
+          "comparison_en": "Highest value",
+          "comparison_zh": "最高值",
+          "evidence_ids": [
+            "M02"
+          ],
+          "metric_en": "Tensile Strength",
+          "metric_zh": "拉伸强度",
+          "sample": "P5-SBR",
+          "unit": "MPa",
+          "value": "12.6"
+        },
+        {
+          "comparison_en": "Decreased",
+          "comparison_zh": "下降",
+          "evidence_ids": [
+            "M02"
+          ],
+          "metric_en": "Tensile Strength",
+          "metric_zh": "拉伸强度",
+          "sample": "P10-SBR",
+          "unit": "MPa",
+          "value": "10.5"
+        },
+        {
+          "comparison_en": "Control baseline",
+          "comparison_zh": "基准对照",
+          "evidence_ids": [
+            "M02"
+          ],
+          "metric_en": "Fracture Strength",
+          "metric_zh": "断裂强力",
+          "sample": "P0-SBR",
+          "unit": "N",
+          "value": "169.2"
+        },
+        {
+          "comparison_en": "Reduced",
+          "comparison_zh": "降低",
+          "evidence_ids": [
+            "M02"
+          ],
+          "metric_en": "Fracture Strength",
+          "metric_zh": "断裂强力",
+          "sample": "ITPB-SBR",
+          "unit": "N",
+          "value": "135.6"
+        },
+        {
+          "comparison_en": "Highest value",
+          "comparison_zh": "最高值",
+          "evidence_ids": [
+            "M02"
+          ],
+          "metric_en": "Fracture Strength",
+          "metric_zh": "断裂强力",
+          "sample": "P5-SBR",
+          "unit": "N",
+          "value": "185.0"
+        },
+        {
+          "comparison_en": "Control baseline",
+          "comparison_zh": "基准对照",
+          "evidence_ids": [
+            "M02"
+          ],
+          "metric_en": "Elongation at Break",
+          "metric_zh": "断裂伸长率",
+          "sample": "P0-SBR",
+          "unit": "%",
+          "value": "412.1"
+        },
+        {
+          "comparison_en": "Increased",
+          "comparison_zh": "升高",
+          "evidence_ids": [
+            "M02"
+          ],
+          "metric_en": "Elongation at Break",
+          "metric_zh": "断裂伸长率",
+          "sample": "ITPB-SBR",
+          "unit": "%",
+          "value": "469.5"
+        },
+        {
+          "comparison_en": "Control baseline",
+          "comparison_zh": "基准对照",
+          "evidence_ids": [
+            "M02"
+          ],
+          "metric_en": "Crosslink Density",
+          "metric_zh": "交联密度",
+          "sample": "P0-SBR",
+          "unit": "10−4 mol/cm3",
+          "value": "0.027"
+        },
+        {
+          "comparison_en": "Reduced",
+          "comparison_zh": "降低",
+          "evidence_ids": [
+            "M02"
+          ],
+          "metric_en": "Crosslink Density",
+          "metric_zh": "交联密度",
+          "sample": "ITPB-SBR",
+          "unit": "10−4 mol/cm3",
+          "value": "0.023"
+        },
+        {
+          "comparison_en": "Highest value",
+          "comparison_zh": "最高值",
+          "evidence_ids": [
+            "M02"
+          ],
+          "metric_en": "Crosslink Density",
+          "metric_zh": "交联密度",
+          "sample": "P5-SBR",
+          "unit": "10−4 mol/cm3",
+          "value": "0.028"
+        }
+      ],
+      "summary_en": "Chemical grafting of ITPB onto silica-filled SBR composites significantly improved filler dispersion and interfacial interaction, optimizing crosslink density and static mechanical properties. However, ITPB introduction increased free end chains, raising rolling resistance (tanδ at 60 °C), while direct physical blending of ITPB reduced tensile strength and modulus.",
+      "summary_zh": "通过ITPB化学接枝改性二氧化硅填充SBR复合材料，显著提升了填料分散性与界面相互作用，进而优化了交联密度与静态力学性能；但ITPB的引入增加了自由端链，导致滚动阻力（tanδ 60°C）上升，且直接物理添加ITPB会降低拉伸强度与模量。"
+    },
+    "nmr": {
+      "interpretations": [],
+      "limitations_en": [
+        "The provided evidence contains no actual NMR test data, methods, or results, only a citation regarding hydroxyl group content determination.",
+        "No quantitative or qualitative NMR information can be extracted."
+      ],
+      "limitations_zh": [
+        "提供的证据中未包含实际的NMR测试数据、方法或结果，仅引用了关于羟基含量测定的相关文献。",
+        "无法提取任何NMR相关的定量或定性信息。"
+      ],
+      "methods": [],
+      "results": [],
+      "summary_en": "-",
+      "summary_zh": "-"
+    }
+  },
+  "received_at": "2026-07-28T07:58:06.286865+00:00",
+  "request_signature": "f9cec8d51a3b223bb66ff29a1c2e73376f718d647d341b4869428165e2f83cc0",
+  "schema_version": 1
+}

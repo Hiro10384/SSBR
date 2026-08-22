@@ -1,0 +1,280 @@
+{
+  "input_signature": "66fba44570be0ee13f84e656648939a0a5699cf66748af448796fd9b32f26dc3",
+  "model": "qwen3.7-flash-2026-07-15",
+  "payload": {
+    "mechanical": {
+      "interpretations": [
+        {
+          "evidence_ids": [
+            "M02",
+            "M07"
+          ],
+          "text_en": "Addition of SiO2 shifts Tg peaks right and widens them. Compared with SSBR/CB, tan delta at 0 °C increases while at 60 °C slightly decreases or remains stable. SSBR/SiO2/CB (20/50) exhibits the largest tan delta at 0 °C and smallest at 60 °C, serving as a proxy for improved wet-skid resistance, lower rolling resistance, and higher wear resistance.",
+          "text_zh": "添加SiO2使SSBR复合材料Tg峰右移并变宽。与SSBR/CB相比，tan delta在0 °C时升高，而在60 °C时略有下降或基本不变。SSBR/SiO2/CB (20/50)在0 °C的tan delta最大，在60 °C最小，作为轮胎性能的代理指标，表明其具有更好的湿滑阻力、更低的滚动阻力和更高的耐磨性。"
+        },
+        {
+          "evidence_ids": [
+            "M08",
+            "M10",
+            "M12"
+          ],
+          "text_en": "In the 0.28–10% strain range, tan delta values for SiO2/CB composites fall between SSBR/CB and SSBR/SiO2, with the 20/50 ratio showing the minimum due to superior filler dispersion and reduced aggregate breakup. Above 10% strain, SSBR/SiO2 tan delta rises sharply from filler network destruction and interfacial friction, whereas SiO2/CB composites avoid this sharp increase. An appropriate SiO2/CB ratio reduces filler networks and rolling resistance via enhanced polymer-filler interaction and suppressed filler-filler interaction.",
+          "text_zh": "在0.28–10%应变范围内，SiO2/CB复合材料的tan delta介于SSBR/CB与SSBR/SiO2之间，其中20/50配比因填料分散良好且团聚体破碎较少而最低。应变大于10%时，SSBR/SiO2因填料网络破坏和界面摩擦急剧上升，而SiO2/CB复合材料无此剧烈上升。适当的SiO2/CB比例通过增强聚合物-填料相互作用和抑制填料-填料相互作用，显著减少填料网络并降低滚动阻力。"
+        },
+        {
+          "evidence_ids": [
+            "M05",
+            "M06"
+          ],
+          "text_en": "Surface and volume resistivity are lowest for SSBR/CB due to CB conductive networks. Resistivity increases with SiO2 content, rising one order of magnitude with 15–20 phr SiO2. The 35/35 SiO2/CB ratio marks the percolation threshold for antistatic properties; ratios below 35/35 satisfy antistatic requirements. The 20/50 composite demonstrates a synergistic effect with good dispersion, low heat generation, and balanced magic-triangle properties.",
+          "text_zh": "SSBR/CB的表面和体积电阻率最低，归因于CB形成的导电网络。随SiO2含量增加电阻率逐渐上升，增加15–20 phr SiO2时电阻率增加一个数量级。35/35 SiO2/CB比例为抗静电性能的逾渗阈值；低于该比例可满足抗静电要求。20/50复合材料表现出协同效应，具有良好的分散性、低生热和平衡的“魔三角”性能。"
+        }
+      ],
+      "limitations_en": [
+        "Explicit sample labels mapping to the five numerical series in Tables III and IV are absent from the provided text.",
+        "Abrasion volume data is truncated in the source document, preventing complete extraction.",
+        "Tan delta is used as a proxy for tire performance metrics (wet-skid, rolling resistance) rather than derived from direct tire testing."
+      ],
+      "limitations_zh": [
+        "提供的文本中未明确给出表III和IV中五组数值数据对应的具体样品标签。",
+        "磨耗体积数据在源文件中被截断，无法提取完整数值。",
+        "tan delta仅作为轮胎性能（湿滑阻力、滚动阻力）的代理指标，未提供直接轮胎测试结果。"
+      ],
+      "methods": [
+        {
+          "condition_en": "VA3000-type DMTA, -100 to 100 °C, 3 °C/min, 10 Hz, 0.1% strain amplitude, tension mode",
+          "condition_zh": "VA3000型DMTA，-100至100 °C，升温速率3 °C/min，频率10 Hz，应变振幅0.1%，拉伸模式",
+          "evidence_ids": [
+            "M03"
+          ],
+          "name_en": "Dynamic mechanical property (temperature sweep)",
+          "name_zh": "动态力学性能（温度扫描）"
+        },
+        {
+          "condition_en": "ASTM D638, 25 ± 2 °C, 500 mm/min, dumbbell specimen 25 ± 2 mm, nicked angle tear specimen 100 × 19 × 2 mm, Shore A hardness apparatus",
+          "condition_zh": "ASTM D638标准，25 ± 2 °C，拉伸速率500 mm/min，哑铃型试样25 ± 2 mm，切口角撕裂试样100 × 19 × 2 mm，邵氏A硬度计",
+          "evidence_ids": [
+            "M04"
+          ],
+          "name_en": "Mechanical properties and hardness",
+          "name_zh": "机械性能与硬度"
+        },
+        {
+          "condition_en": "RPA2000 rubber process analyzer, 60 °C, strain 0.28 to 42%, 10 Hz",
+          "condition_zh": "RPA2000橡胶加工分析仪，60 °C，应变0.28至42%，频率10 Hz",
+          "evidence_ids": [
+            "M09"
+          ],
+          "name_en": "Dynamic mechanical property (strain sweep)",
+          "name_zh": "动态力学性能（应变扫描）"
+        }
+      ],
+      "results": [
+        {
+          "comparison_en": "-",
+          "comparison_zh": "-",
+          "evidence_ids": [
+            "M01"
+          ],
+          "metric_en": "t10 (min)",
+          "metric_zh": "t10 (min)",
+          "sample": "-",
+          "unit": "min",
+          "value": "5.0, 4.2, 4.4, 4.3, 4.5"
+        },
+        {
+          "comparison_en": "-",
+          "comparison_zh": "-",
+          "evidence_ids": [
+            "M01"
+          ],
+          "metric_en": "t90 (min)",
+          "metric_zh": "t90 (min)",
+          "sample": "-",
+          "unit": "min",
+          "value": "8.3, 8.2, 9.2, 11.0, 17.1"
+        },
+        {
+          "comparison_en": "-",
+          "comparison_zh": "-",
+          "evidence_ids": [
+            "M01"
+          ],
+          "metric_en": "Shore A hardness",
+          "metric_zh": "Shore A hardness",
+          "sample": "-",
+          "unit": "-",
+          "value": "68, 68, 65, 65, 64"
+        },
+        {
+          "comparison_en": "-",
+          "comparison_zh": "-",
+          "evidence_ids": [
+            "M01"
+          ],
+          "metric_en": "Modulus at 300% (MPa)",
+          "metric_zh": "Modulus at 300% (MPa)",
+          "sample": "-",
+          "unit": "MPa",
+          "value": "11.6, 18.3, 15.6, 15.1, 12.8"
+        },
+        {
+          "comparison_en": "-",
+          "comparison_zh": "-",
+          "evidence_ids": [
+            "M01"
+          ],
+          "metric_en": "Tensile strength (MPa)",
+          "metric_zh": "Tensile strength (MPa)",
+          "sample": "-",
+          "unit": "MPa",
+          "value": "17.3, 22.8, 22.2, 21.5, 20.3"
+        },
+        {
+          "comparison_en": "-",
+          "comparison_zh": "-",
+          "evidence_ids": [
+            "M01"
+          ],
+          "metric_en": "Elongation at break (%)",
+          "metric_zh": "Elongation at break (%)",
+          "sample": "-",
+          "unit": "%",
+          "value": "356, 378, 409, 454, 402"
+        },
+        {
+          "comparison_en": "-",
+          "comparison_zh": "-",
+          "evidence_ids": [
+            "M01"
+          ],
+          "metric_en": "Permanent set (%)",
+          "metric_zh": "Permanent set (%)",
+          "sample": "-",
+          "unit": "%",
+          "value": "4, 8, 15, 20, 16"
+        },
+        {
+          "comparison_en": "-",
+          "comparison_zh": "-",
+          "evidence_ids": [
+            "M01"
+          ],
+          "metric_en": "Tear strength (KNm-1)",
+          "metric_zh": "Tear strength (KNm-1)",
+          "sample": "-",
+          "unit": "KNm-1",
+          "value": "46.6, 48.1, 57.9, 50.7, 46.9"
+        },
+        {
+          "comparison_en": "-",
+          "comparison_zh": "-",
+          "evidence_ids": [
+            "M07"
+          ],
+          "metric_en": "Tg (°C)",
+          "metric_zh": "Tg (°C)",
+          "sample": "-",
+          "unit": "°C",
+          "value": "-30.1, -29.1, -30.5, -29.6, -28.0"
+        },
+        {
+          "comparison_en": "-",
+          "comparison_zh": "-",
+          "evidence_ids": [
+            "M07"
+          ],
+          "metric_en": "Tan delta (0 °C)",
+          "metric_zh": "Tan delta (0 °C)",
+          "sample": "-",
+          "unit": "-",
+          "value": "0.18, 0.23, 0.22, 0.22, 0.21"
+        },
+        {
+          "comparison_en": "-",
+          "comparison_zh": "-",
+          "evidence_ids": [
+            "M07"
+          ],
+          "metric_en": "Tan delta (60 °C)",
+          "metric_zh": "Tan delta (60 °C)",
+          "sample": "-",
+          "unit": "-",
+          "value": "0.12, 0.11, 0.11, 0.13, 0.12"
+        }
+      ],
+      "summary_en": "This study investigates the structure-mechanical property relationships and antistatic characteristics of SiO2/CB-filled SSBR composites. Through DMA temperature/strain sweeps, tensile/hardness testing, and resistivity measurements, the impact of varying SiO2/CB ratios on curing characteristics, dynamic mechanical behavior, rolling resistance, wet-skid resistance, and conductive networks was systematically evaluated. Results indicate that the 20/50 ratio yields optimal filler dispersion, the lowest Payne effect, and a balanced \"magic-triangle\" property profile, while the 35/35 ratio represents the antistatic percolation threshold.",
+      "summary_zh": "本文研究了SiO2/CB填充SSBR复合材料的结构与力学性能关系及抗静电特性。通过DMA温度/应变扫描、拉伸硬度测试及电阻率测量，系统评估了不同SiO2/CB比例对硫化特性、动态力学行为、滚动阻力、湿滑阻力及导电网络的影响。结果表明20/50配比具有最佳的填料分散性、最低的Payne效应和综合的“魔三角”性能平衡，而35/35为抗静电逾渗阈值。"
+    },
+    "tem": {
+      "interpretations": [
+        {
+          "evidence_ids": [
+            "T03",
+            "M08"
+          ],
+          "text_en": "Optimal SiO2/CB ratios (e.g., 20/50) yield uniform nano-scale filler distribution, minimizing aggregate formation, which correlates with the low Payne effect observed in dynamic mechanical testing.",
+          "text_zh": "最佳SiO2/CB比例（如20/50）实现均匀的纳米级填料分布，最小化团聚体形成，这与动态力学测试中观察到的低Payne效应一致。"
+        },
+        {
+          "evidence_ids": [
+            "T04"
+          ],
+          "text_en": "Increased aggregate formation at high filler loadings under shear leads to greater aggregate breakup, corresponding to higher DG0 values and elevated energy dissipation.",
+          "text_zh": "高填料负载下的团聚体形成在剪切作用下导致更大的团聚体破碎，对应更高的DG0值和升高的能量耗散。"
+        }
+      ],
+      "limitations_en": [
+        "TEM analysis is purely qualitative; no quantitative particle size distributions or nominal filler size comparisons are provided.",
+        "Payne effect trends are inferred from morphology and DMA rather than directly quantified within the TEM section."
+      ],
+      "limitations_zh": [
+        "TEM分析仅为定性观察，未提供定量粒径分布或与名义填料尺寸的对比数据。",
+        "Payne效应趋势由形貌和DMA推断得出，未在TEM部分直接量化。"
+      ],
+      "methods": [
+        {
+          "condition_en": "H-800-1-type Transmission Electron Microscopy (TEM), observing SSBR composites with different SiO2/CB ratios (0/70, 20/50, 35/35, 70/0)",
+          "condition_zh": "H-800-1型透射电子显微镜（TEM），观察不同SiO2/CB比例（0/70, 20/50, 35/35, 70/0）的SSBR复合材料",
+          "evidence_ids": [
+            "T02",
+            "T05"
+          ],
+          "name_en": "Microstructure and morphology observation",
+          "name_zh": "微观结构与形貌观察"
+        }
+      ],
+      "results": [
+        {
+          "comparison_en": "Composites filled with SiO2/CB show low Payne effect and good nano-scale dispersion with few aggregates. The 20/50 ratio exhibits the lowest Payne effect.",
+          "comparison_zh": "含SiO2/CB的复合材料显示低Payne效应和良好的纳米级分散（少团聚）。20/50比例时Payne效应最低。",
+          "evidence_ids": [
+            "T03"
+          ],
+          "metric_en": "Filler dispersion state",
+          "metric_zh": "填料分散状态",
+          "sample": "-",
+          "unit": "-",
+          "value": "-"
+        },
+        {
+          "comparison_en": "High filler content systems present poor dispersion characterized by obvious filler particle aggregates.",
+          "comparison_zh": "高填料含量体系呈现较差的分散性，存在明显的填料颗粒团聚体。",
+          "evidence_ids": [
+            "T04"
+          ],
+          "metric_en": "High filler content dispersion",
+          "metric_zh": "高填料含量分散性",
+          "sample": "-",
+          "unit": "-",
+          "value": "-"
+        }
+      ],
+      "summary_en": "Transmission electron microscopy was employed to observe the microstructure and filler dispersion state of SSBR composites across different SiO2/CB ratios. Findings reveal that balanced SiO2/CB blending (e.g., 20/50) achieves uniform nano-scale dispersion and significantly reduces the Payne effect, whereas high filler loading systems exhibit pronounced filler aggregation, with increased aggregate breakup under shear action.",
+      "summary_zh": "利用透射电镜观察了不同SiO2/CB比例下SSBR复合材料的微观形貌与填料分散状态。结果显示，适量SiO2/CB共混（如20/50）可实现纳米级均匀分散并显著降低Payne效应；而高填料含量体系则出现明显的填料团聚现象，剪切作用下团聚体破碎程度增加。"
+    }
+  },
+  "received_at": "2026-07-28T06:02:46.273636+00:00",
+  "request_signature": "0275e893e4afb36a812d068d33710cb3a695bbe7e08cce41530ad76a5d9e0ab6",
+  "schema_version": 1
+}

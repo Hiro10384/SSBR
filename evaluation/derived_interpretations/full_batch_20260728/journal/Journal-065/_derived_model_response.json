@@ -1,0 +1,465 @@
+{
+  "input_signature": "d314dc32f50b6f6546ae16ecb8cc0f5f54a10eb48460149363c9d413199e2b6d",
+  "model": "qwen3.7-flash-2026-07-15",
+  "payload": {
+    "dsc": {
+      "interpretations": [
+        {
+          "evidence_ids": [
+            "D02"
+          ],
+          "text_en": "Tg shows no distinct variation after silica compounding, indicating that the DMA-observed Tg shift primarily stems from structural changes in the raw rubber.",
+          "text_zh": "填充二氧化硅后 Tg 未发生显著变化，说明 DMA 观测到的 Tg 偏移主要源于生胶结构改变。"
+        },
+        {
+          "evidence_ids": [
+            "D03",
+            "D06"
+          ],
+          "text_en": "DCp increases with modification agent content, reflecting a larger fraction of polymer chains participating in the glass transition and increased internal degrees of molecular motion.",
+          "text_zh": "DCp 随改性剂含量增加而增大，反映更多聚合物链参与玻璃化转变，内部运动自由度增加。"
+        }
+      ],
+      "limitations_en": [
+        "DSC cannot directly quantify the specific contribution of the bound rubber layer to heat capacity; only overall compound Tg and DCp are reported."
+      ],
+      "limitations_zh": [
+        "DSC 无法直接量化结合橡胶层对热容的具体贡献；仅报告了整体化合物的 Tg 和 DCp。"
+      ],
+      "methods": [
+        {
+          "condition_en": "Nitrogen atmosphere, scanning rate 10 °C min⁻¹, temperature range -100 °C to 50 °C",
+          "condition_zh": "氮气气氛，扫描速率 10 °C min⁻¹，温度范围 -100 °C 至 50 °C",
+          "evidence_ids": [
+            "D04"
+          ],
+          "name_en": "Differential Scanning Calorimetry (DSC)",
+          "name_zh": "差示扫描量热法 (DSC)"
+        }
+      ],
+      "results": [
+        {
+          "comparison_en": "-",
+          "comparison_zh": "-",
+          "evidence_ids": [
+            "D01"
+          ],
+          "metric_en": "Tg-c (DSC for compounds)",
+          "metric_zh": "Tg-c (DSC化合物)",
+          "sample": "M0/Silica",
+          "unit": "°C",
+          "value": "-27.2"
+        },
+        {
+          "comparison_en": "-",
+          "comparison_zh": "-",
+          "evidence_ids": [
+            "D01"
+          ],
+          "metric_en": "Tg-c (DSC for compounds)",
+          "metric_zh": "Tg-c (DSC化合物)",
+          "sample": "M1/Silica",
+          "unit": "°C",
+          "value": "-26.7"
+        },
+        {
+          "comparison_en": "-",
+          "comparison_zh": "-",
+          "evidence_ids": [
+            "D01"
+          ],
+          "metric_en": "Tg-c (DSC for compounds)",
+          "metric_zh": "Tg-c (DSC化合物)",
+          "sample": "M2/Silica",
+          "unit": "°C",
+          "value": "-25.4"
+        },
+        {
+          "comparison_en": "-",
+          "comparison_zh": "-",
+          "evidence_ids": [
+            "D01"
+          ],
+          "metric_en": "Tg-c (DSC for compounds)",
+          "metric_zh": "Tg-c (DSC化合物)",
+          "sample": "M3/Silica",
+          "unit": "°C",
+          "value": "-23.9"
+        },
+        {
+          "comparison_en": "-",
+          "comparison_zh": "-",
+          "evidence_ids": [
+            "D01"
+          ],
+          "metric_en": "Tg-r (DSC for raw rubbers)",
+          "metric_zh": "Tg-r (DSC生胶)",
+          "sample": "M0",
+          "unit": "°C",
+          "value": "-26.8"
+        },
+        {
+          "comparison_en": "-",
+          "comparison_zh": "-",
+          "evidence_ids": [
+            "D01"
+          ],
+          "metric_en": "Tg-r (DSC for raw rubbers)",
+          "metric_zh": "Tg-r (DSC生胶)",
+          "sample": "M1",
+          "unit": "°C",
+          "value": "-26.4"
+        },
+        {
+          "comparison_en": "-",
+          "comparison_zh": "-",
+          "evidence_ids": [
+            "D01"
+          ],
+          "metric_en": "Tg-r (DSC for raw rubbers)",
+          "metric_zh": "Tg-r (DSC生胶)",
+          "sample": "M2",
+          "unit": "°C",
+          "value": "-25.8"
+        },
+        {
+          "comparison_en": "-",
+          "comparison_zh": "-",
+          "evidence_ids": [
+            "D01"
+          ],
+          "metric_en": "Tg-r (DSC for raw rubbers)",
+          "metric_zh": "Tg-r (DSC生胶)",
+          "sample": "M3",
+          "unit": "°C",
+          "value": "-24.4"
+        },
+        {
+          "comparison_en": "-",
+          "comparison_zh": "-",
+          "evidence_ids": [
+            "D03",
+            "D06",
+            "N06"
+          ],
+          "metric_en": "Heat capacity change (DCp)",
+          "metric_zh": "DCp",
+          "sample": "M0/Silica",
+          "unit": "J g⁻¹ K⁻¹",
+          "value": "0.23"
+        },
+        {
+          "comparison_en": "-",
+          "comparison_zh": "-",
+          "evidence_ids": [
+            "D03",
+            "D06",
+            "N06"
+          ],
+          "metric_en": "Heat capacity change (DCp)",
+          "metric_zh": "DCp",
+          "sample": "M1/Silica",
+          "unit": "J g⁻¹ K⁻¹",
+          "value": "0.24"
+        },
+        {
+          "comparison_en": "-",
+          "comparison_zh": "-",
+          "evidence_ids": [
+            "D03",
+            "D06",
+            "N06"
+          ],
+          "metric_en": "Heat capacity change (DCp)",
+          "metric_zh": "DCp",
+          "sample": "M2/Silica",
+          "unit": "J g⁻¹ K⁻¹",
+          "value": "0.26"
+        },
+        {
+          "comparison_en": "-",
+          "comparison_zh": "-",
+          "evidence_ids": [
+            "D03",
+            "D06",
+            "N06"
+          ],
+          "metric_en": "Heat capacity change (DCp)",
+          "metric_zh": "DCp",
+          "sample": "M3/Silica",
+          "unit": "J g⁻¹ K⁻¹",
+          "value": "0.29"
+        }
+      ],
+      "summary_en": "Differential scanning calorimetry was used to measure the glass transition temperature and heat capacity change of unfilled raw rubbers and silica-filled compounds. Results show no distinct Tg variation after compounding, but the heat capacity increment increases with modification agent content, indicating a higher fraction of polymer chains participating in the glass transition.",
+      "summary_zh": "使用差示扫描量热法测定了未填充生胶及二氧化硅填充化合物的玻璃化转变温度和热容变化。结果显示，填充后 Tg 无明显变化，但热容增量随改性剂含量增加，表明参与玻璃化转变的聚合物链比例提高。"
+    },
+    "mechanical": {
+      "interpretations": [
+        {
+          "evidence_ids": [
+            "M02",
+            "M09"
+          ],
+          "text_en": "Lower tan d and G'' in the 50–80 °C range indicate that modifications enhance rubber-filler interactions, thereby reducing energy dissipation.",
+          "text_zh": "50–80 °C 范围内较低的 tan d 和 G'' 表明改性增强了橡胶-填料相互作用，从而降低了能量耗散。"
+        },
+        {
+          "evidence_ids": [
+            "M02",
+            "D02"
+          ],
+          "text_en": "The shift of DMA-measured Tg to higher temperatures is attributed to changes in the raw rubber's Tg rather than silica-rubber interfacial interactions.",
+          "text_zh": "DMA 测得的 Tg 向高温移动归因于生胶本身的 Tg 变化，而非二氧化硅与橡胶的界面相互作用。"
+        }
+      ],
+      "limitations_en": [
+        "DMA-defined Tg is based on the tan d peak maximum, differing from the DSC definition; only a single filler loading (50 phr) and coupling agent system were evaluated."
+      ],
+      "limitations_zh": [
+        "DMA 定义的 Tg 基于 tan d 峰值，与 DSC 定义不同；仅评估了单一填料负载量（50 phr）和偶联剂体系。"
+      ],
+      "methods": [
+        {
+          "condition_en": "Frequency 10 Hz, static prestrain 1.0%, dynamic load 0.25% strain, temperature range -80 °C to 80 °C",
+          "condition_zh": "频率 10 Hz，静态预应变 1.0%，动态载荷 0.25% 应变，温度范围 -80 °C 至 80 °C",
+          "evidence_ids": [
+            "M04"
+          ],
+          "name_en": "Dynamic Mechanical Analysis (DMA)",
+          "name_zh": "动态力学分析 (DMA)"
+        },
+        {
+          "condition_en": "70 °C, dynamic strain 0.7–100%, frequency 1 Hz; temperature-dependent tests 60–120 °C, strain 0.5–35%",
+          "condition_zh": "70 °C，动态应变 0.7–100%，频率 1 Hz；温度依赖测试 60–120 °C，应变 0.5–35%",
+          "evidence_ids": [
+            "M03"
+          ],
+          "name_en": "Strain Sweep (RPA2000)",
+          "name_zh": "应变扫描 (RPA2000)"
+        }
+      ],
+      "results": [
+        {
+          "comparison_en": "Increases with modification agent content",
+          "comparison_zh": "随改性剂含量增加而升高",
+          "evidence_ids": [
+            "M01",
+            "M02",
+            "M11",
+            "M12"
+          ],
+          "metric_en": "Maximum tan d value",
+          "metric_zh": "tan dmax",
+          "sample": "M0/Silica",
+          "unit": "-",
+          "value": "1.07"
+        },
+        {
+          "comparison_en": "-",
+          "comparison_zh": "-",
+          "evidence_ids": [
+            "M01",
+            "M02",
+            "M11",
+            "M12"
+          ],
+          "metric_en": "Maximum tan d value",
+          "metric_zh": "tan dmax",
+          "sample": "M1/Silica",
+          "unit": "-",
+          "value": "1.11"
+        },
+        {
+          "comparison_en": "-",
+          "comparison_zh": "-",
+          "evidence_ids": [
+            "M01",
+            "M02",
+            "M11",
+            "M12"
+          ],
+          "metric_en": "Maximum tan d value",
+          "metric_zh": "tan dmax",
+          "sample": "M2/Silica",
+          "unit": "-",
+          "value": "1.19"
+        },
+        {
+          "comparison_en": "-",
+          "comparison_zh": "-",
+          "evidence_ids": [
+            "M01",
+            "M02",
+            "M11",
+            "M12"
+          ],
+          "metric_en": "Maximum tan d value",
+          "metric_zh": "tan dmax",
+          "sample": "M3/Silica",
+          "unit": "-",
+          "value": "1.30"
+        },
+        {
+          "comparison_en": "Increases with modification agent content",
+          "comparison_zh": "随改性剂含量增加而上升",
+          "evidence_ids": [
+            "M08"
+          ],
+          "metric_en": "Activation energy (Ea)",
+          "metric_zh": "活化能 (Ea)",
+          "sample": "-",
+          "unit": "-",
+          "value": "-"
+        },
+        {
+          "comparison_en": "Decreases with increasing temperature",
+          "comparison_zh": "随温度升高而降低",
+          "evidence_ids": [
+            "M10"
+          ],
+          "metric_en": "Magnitude of Payne effect",
+          "metric_zh": "Payne效应幅度",
+          "sample": "-",
+          "unit": "-",
+          "value": "-"
+        }
+      ],
+      "summary_en": "Dynamic mechanical analysis and strain sweeps were conducted to investigate the viscoelastic behavior of modified solution-polymerized SBR/silica composites. Results indicate that introducing polar groups enhances rubber-filler interactions, improves dispersion, reduces energy dissipation at elevated temperatures, and increases Tg relaxation intensity.",
+      "summary_zh": "通过动态力学分析和应变扫描研究了改性溶液聚合SBR/二氧化硅复合材料的粘弹性行为。结果表明，引入极性基团增强了橡胶与填料的相互作用，改善了分散性，降低了高温区的能量耗散，并提高了Tg松弛强度。"
+    },
+    "nmr": {
+      "interpretations": [
+        {
+          "evidence_ids": [
+            "N01",
+            "N03",
+            "N04"
+          ],
+          "text_en": "The appearance of the characteristic peak and selective decrease in 1,2-units confirm that the addition reaction occurs between the vinyl groups of 1,2-polybutadiene and the sulfhydryl groups of 3-mercaptopropionic acid.",
+          "text_zh": "特征峰的出现及 1,2-单元含量的选择性下降证实加成反应发生在 1,2-聚丁二烯的乙烯基与 3-巯基丙酸的巯基之间。"
+        }
+      ],
+      "limitations_en": [
+        "NMR testing was performed post-extraction, potentially failing to fully characterize the chemical environment in the unextracted portion or crosslinked network."
+      ],
+      "limitations_zh": [
+        "NMR 测试在萃取后进行，可能无法完全表征未提取部分或交联网络中的化学环境。"
+      ],
+      "methods": [
+        {
+          "condition_en": "BRUKER AMX 600 MHz spectrometer, tetramethylsilane (TMS) internal reference",
+          "condition_zh": "BRUKER AMX 600 MHz 光谱仪，四甲基硅烷 (TMS) 内标参考",
+          "evidence_ids": [
+            "N02"
+          ],
+          "name_en": "1H Nuclear Magnetic Resonance (1H NMR)",
+          "name_zh": "核磁共振氢谱 (1H NMR)"
+        }
+      ],
+      "results": [
+        {
+          "comparison_en": "Corresponds to –SCH2– group",
+          "comparison_zh": "对应 –SCH2– 基团",
+          "evidence_ids": [
+            "N03",
+            "N04"
+          ],
+          "metric_en": "Characteristic peak shift",
+          "metric_zh": "特征峰位移",
+          "sample": "-",
+          "unit": "ppm",
+          "value": "2.75"
+        },
+        {
+          "comparison_en": "Decreases with increasing modification agent content",
+          "comparison_zh": "随改性剂含量增加而降低",
+          "evidence_ids": [
+            "N01"
+          ],
+          "metric_en": "Molar content of 1,2-polybutadiene units",
+          "metric_zh": "1,2-聚丁二烯单元摩尔含量",
+          "sample": "-",
+          "unit": "-",
+          "value": "-"
+        },
+        {
+          "comparison_en": "Remains unchanged",
+          "comparison_zh": "保持不变",
+          "evidence_ids": [
+            "N01"
+          ],
+          "metric_en": "Molar content of 1,4-polybutadiene units",
+          "metric_zh": "1,4-聚丁二烯单元摩尔含量",
+          "sample": "-",
+          "unit": "-",
+          "value": "-"
+        }
+      ],
+      "summary_en": "1H NMR spectroscopy was employed to analyze the structural characteristics of the grafting modification reaction. Results confirm the successful grafting of 3-mercaptopropionic acid onto S-SBR, with molar content of 1,2-polybutadiene units decreasing as modification agent increases, while 1,4-polybutadiene remains constant.",
+      "summary_zh": "采用 1H NMR 光谱分析了接枝改性反应的结构特征。结果证实 3-巯基丙酸成功接枝到 S-SBR 上，1,2-聚丁二烯单元摩尔含量随改性剂增加而下降，而 1,4-聚丁二烯保持不变。"
+    },
+    "tem": {
+      "interpretations": [
+        {
+          "evidence_ids": [
+            "T03",
+            "T04",
+            "T05"
+          ],
+          "text_en": "Large agglomerates in the unmodified sample indicate weak filler-rubber interactions; the improved dispersion after modification confirms that introducing polar groups enhances interfacial adhesion strength.",
+          "text_zh": "未改性样品中的大团聚体表明填料-橡胶相互作用较弱；改性后的分散改善证实了极性基团引入增强了界面粘附力。"
+        }
+      ],
+      "limitations_en": [
+        "TEM provides only qualitative morphological assessment without quantitative particle size distribution or agglomerate statistical parameters."
+      ],
+      "limitations_zh": [
+        "TEM 仅提供定性形态学评估，未提供定量粒径分布或团聚体统计参数。"
+      ],
+      "methods": [
+        {
+          "condition_en": "JEOL JEM-2010 instrument, accelerating voltage 200 kV, ultrathin section preparation",
+          "condition_zh": "JEOL JEM-2010 仪器，加速电压 200 kV，超薄切片制备",
+          "evidence_ids": [
+            "T01"
+          ],
+          "name_en": "Transmission Electron Microscopy (TEM)",
+          "name_zh": "透射电子显微镜 (TEM)"
+        }
+      ],
+      "results": [
+        {
+          "comparison_en": "Contains large amounts of large-sized silica agglomerates",
+          "comparison_zh": "存在大量大尺寸二氧化硅团聚体",
+          "evidence_ids": [
+            "T03",
+            "T04"
+          ],
+          "metric_en": "Dispersion morphology of unmodified sample",
+          "metric_zh": "未改性样品分散形貌",
+          "sample": "S-SBR/Silica",
+          "unit": "-",
+          "value": "-"
+        },
+        {
+          "comparison_en": "Silica dispersion state is somewhat improved",
+          "comparison_zh": "二氧化硅分散状态有所改善",
+          "evidence_ids": [
+            "T04"
+          ],
+          "metric_en": "Dispersion morphology of modified sample",
+          "metric_zh": "改性样品分散形貌",
+          "sample": "M-S-SBR/Silica (2.4 wt mol%)",
+          "unit": "-",
+          "value": "-"
+        }
+      ],
+      "summary_en": "Transmission electron microscopy observations revealed the impact of modification on silica dispersion. Large silica agglomerates are present in the unmodified sample, while dispersion improves upon grafting 2.4 wt mol% modification agent, supporting stronger filler-rubber interactions.",
+      "summary_zh": "透射电子显微镜观察揭示了改性对二氧化硅分散状态的影响。未改性样品中存在大量二氧化硅团聚体，而接枝 2.4 wt mol% 改性剂后分散状态有所改善，支持了更强的填料-橡胶相互作用。"
+    }
+  },
+  "received_at": "2026-07-28T07:59:53.333618+00:00",
+  "request_signature": "88b9f823bb7eea9cfde7b8f3c394dab0aad93167b1ccaaf0be6b0ff9ee6d65c3",
+  "schema_version": 1
+}

@@ -1,0 +1,34 @@
+---
+schema_version: 1
+visible_id: Patent-002
+internal_id: 2dbdc350-1dc5-5cab-9271-42b054312dd5
+library: patent
+document_type: patent
+interpretation_type: tem
+locale: en
+availability: not_reported
+evidence_status: searched_not_found
+source_sha256: 69bc9c3703d1b3dffb1cef4dd3e3069357aa55ec6d2129cf714a270573bf0226
+full_text_sha256: 93732abad3f67ea887165e479662347e0144474e916872da0e0c84040541df97
+skill_name: ssbr-canonical-tem
+skill_version: 1.0.1
+pipeline_version: ssbr-derived-v1.1
+evidence_count: 0
+---
+# Patent-002 TEM Morphology and Dispersion Interpretation
+
+## Document Identity and Scope
+
+- **Canonical document ID:** Patent-002
+- **Library:** patent
+- **Scope:** TEM methods, image contrast, morphology, dimensions, and filler-dispersion evidence
+- **Evidence status:** not_reported
+
+## Search Outcome
+
+The page-addressable canonical full text was searched, but no reliable test or result attributable to this characterization type was located. This means not reported in the current full text, not that the material lacks the property.
+
+## Professional Boundaries and Limitations
+
+- No particle size, count, or area fraction was measured from images. Local TEM observations are not automatically generalized to the whole batch.
+- No zero value, rating, or inferred experimental conclusion was created.

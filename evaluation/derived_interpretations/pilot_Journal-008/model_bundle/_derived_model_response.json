@@ -1,0 +1,470 @@
+{
+  "input_signature": "dd36551aec3840c2d4bcb7fb18bffe740b01a7de8c9e6735e287f2a97b7d0754",
+  "model": "qwen3.7-flash-2026-07-15",
+  "payload": {
+    "dsc": {
+      "interpretations": [
+        {
+          "evidence_ids": [
+            "D03"
+          ],
+          "text_en": "The Tg increment is partly caused by strengthened interfacial bonding in SiO2/A-SSBR-1 and partly by an extended crosslinked network among reactive eSi(OCH3)3 groups, collectively increasing resistance to polymer segment slippage and motion.",
+          "text_zh": "Tg的升高部分归因于SiO2/A-SSBR-1强化的界面键合，部分归因于反应性eSi(OCH3)3基团间形成的扩展交联网络，共同降低了聚合物链段的滑移和运动阻力。"
+        }
+      ],
+      "limitations_en": [
+        "Only a single heating scan was used; cooling or secondary heating cycles were not recorded to assess thermal history or physical aging effects.",
+        "Only one filled rubber system (SiO2/A-SSBR-1) was evaluated for Tg shift, without comparing other degrees of end-group functionalization or filler contents.",
+        "DSC-measured Tg reflects macroscopic segmental motion, which may differ in scale from constrained dynamics at local filler interfaces."
+      ],
+      "limitations_zh": [
+        "仅使用单次加热扫描，未记录冷却或二次加热循环以评估热历史或物理老化影响。",
+        "仅评估了一种填充橡胶体系(SiO2/A-SSBR-1)的Tg偏移，未比较其他端基功能化程度或填料含量的影响。",
+        "DSC测得的Tg反映宏观链段运动，可能与局部填料界面处的受限动力学存在尺度差异。"
+      ],
+      "methods": [
+        {
+          "condition_en": "STARe system DSC, 3-6 mg samples, nitrogen atmosphere, heated from -80 to 40°C at 10°C/min. Tg defined as the inflection point of the Cp step.",
+          "condition_zh": "STARe系统DSC仪，样品3-6 mg，氮气氛围，-80至40°C以10°C/min升温。Tg定义为比热容(Cp)台阶的拐点。",
+          "evidence_ids": [
+            "D01",
+            "D04"
+          ],
+          "name_en": "Differential scanning calorimetry (DSC)",
+          "name_zh": "差示扫描量热法(DSC)"
+        }
+      ],
+      "results": [
+        {
+          "comparison_en": "Baseline value",
+          "comparison_zh": "基准值",
+          "evidence_ids": [
+            "D02"
+          ],
+          "metric_en": "Tg of pure A-SSBR-1 rubber",
+          "metric_zh": "A-SSBR-1纯橡胶Tg",
+          "sample": "A-SSBR-1",
+          "unit": "°C",
+          "value": "-38.5"
+        },
+        {
+          "comparison_en": "Increased by ~2°C compared to pure rubber",
+          "comparison_zh": "较纯橡胶升高约2°C",
+          "evidence_ids": [
+            "D02",
+            "D03"
+          ],
+          "metric_en": "Tg of SiO2/A-SSBR-1 co-coagulated rubber",
+          "metric_zh": "SiO2/A-SSBR-1共凝聚橡胶Tg",
+          "sample": "SiO2/A-SSBR-1",
+          "unit": "°C",
+          "value": "-36.7"
+        }
+      ],
+      "summary_en": "Glass transition temperatures (Tg) of pure rubber and silica co-coagulated rubber were determined by differential scanning calorimetry (DSC). Addition of silica increased Tg from -38.5°C to -36.7°C, an increment of ~2°C, indicating that strengthened interfacial bonding and an extended crosslinked network restricted segmental motion.",
+      "summary_zh": "采用差示扫描量热法(DSC)测定了纯橡胶与二氧化硅共凝聚橡胶的玻璃化转变温度(Tg)。添加二氧化硅后，Tg从-38.5°C升高至-36.7°C，增幅约2°C，表明界面键合增强和交联网络扩展限制了链段运动。"
+    },
+    "mechanical": {
+      "interpretations": [
+        {
+          "evidence_ids": [
+            "M04"
+          ],
+          "text_en": "End-group functionalization significantly improved filler dispersion and interfacial interaction in the A-SSBR-1/silica system via a two-step reactive blending method, thereby enhancing comprehensive mechanical properties and tear resistance of the vulcanizates.",
+          "text_zh": "端基功能化通过两步反应法显著改善了A-SSBR-1/二氧化硅体系的填料分散和界面相互作用，从而提升了硫化胶的综合力学性能和抗撕裂能力。"
+        },
+        {
+          "evidence_ids": [
+            "M08"
+          ],
+          "text_en": "The highest 0°C tan δ and lowest 60°C tan δ of vulcanizate 2# demonstrate that end-group functionalization achieves an ideal balance between high wet skid resistance and low rolling resistance.",
+          "text_zh": "2#胶料在0°C tan δ最高和60°C tan δ最低的表现，证明端基功能化能在高湿地抓地力和低滚动阻力之间实现理想平衡。"
+        },
+        {
+          "evidence_ids": [
+            "M11",
+            "M12"
+          ],
+          "text_en": "The presence of CPTMO likely promotes filler dispersion or reduces the reinforcing effect of rigid inorganic particles, thereby decreasing storage shear modulus and minimizing frictional heat loss during dynamic compression.",
+          "text_zh": "CPTMO的存在可能促进填料分散或降低刚性无机粒子的增强效应，从而降低储能剪切模量并减少动态压缩过程中的摩擦热损耗。"
+        }
+      ],
+      "limitations_en": [
+        "Specific values for modulus at 100% and 300% elongation are missing from Table 8, preventing quantitative comparison.",
+        "Exact tan δ values at 0°C and 60°C are not listed in the text, only relative rankings are provided.",
+        "Only three formulations were tested, excluding broader variations in filler loading or curing systems.",
+        "tan δ serves as a proxy for actual tire performance and may differ from direct road test results."
+      ],
+      "limitations_zh": [
+        "表8中定伸应力(100%和300%)的具体数值缺失，无法进行定量对比。",
+        "0°C和60°C下的tan δ具体数值未在文本中列出，仅提供了相对排序。",
+        "仅测试了三种配方，未涵盖更广泛的填料含量或硫化体系变化。",
+        "tan δ作为轮胎实际性能的代理指标，与实际道路测试结果存在差异。"
+      ],
+      "methods": [
+        {
+          "condition_en": "Per ASTM D412, D624, D2240, D395; CMT4104 tester, 500 mm/min, 25±2°C, initial gauge length 25 mm",
+          "condition_zh": "依据ASTM D412、D624、D2240、D395；CMT4104拉力机，500 mm/min，25±2°C，初始标距25 mm",
+          "evidence_ids": [
+            "M02"
+          ],
+          "name_en": "Static mechanical property testing",
+          "name_zh": "静态力学性能测试"
+        },
+        {
+          "condition_en": "DMTA V analyzer, rectangular tension mode, frequency 10 Hz, heating rate 3°C/min, strain amplitude 0.1%, range -100 to 100°C",
+          "condition_zh": "DMTA V分析仪，矩形拉伸模式，频率10 Hz，升温速率3°C/min，应变振幅0.1%，范围-100至100°C",
+          "evidence_ids": [
+            "M03"
+          ],
+          "name_en": "Dynamic mechanical analysis (DMA) temperature sweep",
+          "name_zh": "动态机械分析（DMA）温度扫描"
+        },
+        {
+          "condition_en": "~2 g compound in 75 μm mesh steel wire, toluene extraction 3 days (changed every 24 h), acetone extraction 1 day, dried at room temperature 2 days to constant mass",
+          "condition_zh": "75 μm孔径钢网包裹约2 g胶料，甲苯萃取3天（每24 h换液），丙酮萃取1天，室温干燥2天至恒重",
+          "evidence_ids": [
+            "M05"
+          ],
+          "name_en": "Bound rubber content determination",
+          "name_zh": "结合胶含量测定"
+        },
+        {
+          "condition_en": "Based on storage modulus G0 vs strain ε% curve, calculating ΔG' between ε=0.28% and ε=100%",
+          "condition_zh": "基于储能模量G0对应变ε%曲线，计算ε=0.28%与ε=100%之间的ΔG'",
+          "evidence_ids": [
+            "M09"
+          ],
+          "name_en": "Payne effect evaluation",
+          "name_zh": "Payne效应评估"
+        }
+      ],
+      "results": [
+        {
+          "comparison_en": "1# highest, related to poorer silica dispersion",
+          "comparison_zh": "1#最高，与二氧化硅分散较差相关",
+          "evidence_ids": [
+            "M01",
+            "M07"
+          ],
+          "metric_en": "Shore A hardness",
+          "metric_zh": "邵氏A硬度",
+          "sample": "1#/2#/3#",
+          "unit": "-",
+          "value": "68/60/60"
+        },
+        {
+          "comparison_en": "Data not provided",
+          "comparison_zh": "数据未提供",
+          "evidence_ids": [
+            "M01"
+          ],
+          "metric_en": "Modulus at 100%/300% elongation",
+          "metric_zh": "定伸应力(100%/300%)",
+          "sample": "1#/2#/3#",
+          "unit": "MPa",
+          "value": "-/-/-"
+        },
+        {
+          "comparison_en": "2# highest, indicating improved filler dispersion and external force resistance",
+          "comparison_zh": "2#最高，表明填料分散和抗外力能力改善",
+          "evidence_ids": [
+            "M01",
+            "M04"
+          ],
+          "metric_en": "Tensile strength",
+          "metric_zh": "拉伸强度",
+          "sample": "1#/2#/3#",
+          "unit": "MPa",
+          "value": "14.3/17.6/16.0"
+        },
+        {
+          "comparison_en": "1# highest, 2# lowest",
+          "comparison_zh": "1#最高，2#最低",
+          "evidence_ids": [
+            "M01"
+          ],
+          "metric_en": "Elongation at break",
+          "metric_zh": "断裂伸长率",
+          "sample": "1#/2#/3#",
+          "unit": "%",
+          "value": "593/440/459"
+        },
+        {
+          "comparison_en": "2# and 3# lowest and identical",
+          "comparison_zh": "2#和3#最低且相同",
+          "evidence_ids": [
+            "M01"
+          ],
+          "metric_en": "Permanent set",
+          "metric_zh": "永久变形",
+          "sample": "1#/2#/3#",
+          "unit": "%",
+          "value": "18/10/10"
+        },
+        {
+          "comparison_en": "2# highest, tear crack propagation paths lengthened",
+          "comparison_zh": "2#最高，裂纹扩展路径延长",
+          "evidence_ids": [
+            "M01",
+            "M04"
+          ],
+          "metric_en": "Tear strength",
+          "metric_zh": "撕裂强度",
+          "sample": "1#/2#/3#",
+          "unit": "kN·m⁻¹",
+          "value": "31.9/38.0/37.4"
+        },
+        {
+          "comparison_en": "2# lowest, consistent with 60°C tan δ trend, enhanced interfacial bonding reduces friction heat loss",
+          "comparison_zh": "2#最低，与60°C下tan δ趋势一致，界面键合增强减少摩擦热损失",
+          "evidence_ids": [
+            "M01",
+            "M12"
+          ],
+          "metric_en": "Compression heat build-up",
+          "metric_zh": "压缩生热",
+          "sample": "1#/2#/3#",
+          "unit": "°C",
+          "value": "14.9/8.5/10.2"
+        },
+        {
+          "comparison_en": "2# highest, 3# second, 1# lowest, reflecting effective enhancement of filler-polymer interaction by end-group functionalization",
+          "comparison_zh": "2#最高，3#次之，1#最低，反映端基功能化有效增强填料-聚合物相互作用",
+          "evidence_ids": [
+            "M06",
+            "M10"
+          ],
+          "metric_en": "Bound rubber content",
+          "metric_zh": "结合胶含量",
+          "sample": "1#/2#/3#",
+          "unit": "%",
+          "value": "14.69/59.52/48.95"
+        },
+        {
+          "comparison_en": "2# highest, indicating excellent wet skid resistance",
+          "comparison_zh": "2#最高，表明湿地抓地力优异",
+          "evidence_ids": [
+            "M08"
+          ],
+          "metric_en": "tan δ at 0°C (proxy for wet skid resistance)",
+          "metric_zh": "0°C tan δ（湿地抓地力代理指标）",
+          "sample": "2#",
+          "unit": "-",
+          "value": "-"
+        },
+        {
+          "comparison_en": "2# lowest, indicating low rolling resistance",
+          "comparison_zh": "2#最低，表明滚动阻力低",
+          "evidence_ids": [
+            "M08"
+          ],
+          "metric_en": "tan δ at 60°C (proxy for rolling resistance)",
+          "metric_zh": "60°C tan δ（滚动阻力代理指标）",
+          "sample": "2#",
+          "unit": "-",
+          "value": "-"
+        },
+        {
+          "comparison_en": "2# and 3# lower and similar, 1# highest, attributed to filler aggregates restricting matrix mobility in 1#",
+          "comparison_zh": "2#和3#较低且接近，1#最高，归因于1#内填料聚集体限制基体流动性",
+          "evidence_ids": [
+            "M11"
+          ],
+          "metric_en": "Storage modulus (G0)",
+          "metric_zh": "储能模量(G0)",
+          "sample": "1#/2#/3#",
+          "unit": "-",
+          "value": "-"
+        },
+        {
+          "comparison_en": "2# and 3# lower than 1#, indicating weaker filler network, better dispersion, and stronger filler-polymer interaction",
+          "comparison_zh": "2#和3#低于1#，表明填料网络更弱、分散更好、填料-聚合物相互作用更强",
+          "evidence_ids": [
+            "M09"
+          ],
+          "metric_en": "Payne effect (ΔG')",
+          "metric_zh": "Payne效应(ΔG')",
+          "sample": "1#/2#/3#",
+          "unit": "-",
+          "value": "-"
+        }
+      ],
+      "summary_en": "Static mechanical, dynamic mechanical, and filler network properties of three vulcanizates were tested per ASTM standards. End-group functionalization significantly improved silica dispersion and filler-polymer interaction, yielding optimal tensile strength, tear strength, modulus, and compression heat build-up for vulcanizate 2#, while balancing wet skid resistance and rolling resistance.",
+      "summary_zh": "通过ASTM标准测试了三种硫化胶的静态力学、动态机械及填料网络特性。端基功能化显著改善了二氧化硅分散和填料-聚合物相互作用，使2#胶料在拉伸强度、撕裂强度、定伸模量及压缩生热方面表现最优，并在湿抓地力与滚动阻力之间取得平衡。"
+    },
+    "nmr": {
+      "interpretations": [
+        {
+          "evidence_ids": [
+            "N08"
+          ],
+          "text_en": "The disappearance of the alkoxysilane peak at 3.562 ppm in the 1H NMR spectrum confirms that eSi(OCH3)3 groups of A-SSBR-1 underwent condensation reactions with eSi-OH groups on silica surfaces, forming direct silica-rubber chemical bonds.",
+          "text_zh": "1H NMR谱中3.562 ppm处烷氧基硅烷峰的消失证实了A-SSBR-1的eSi(OCH3)3基团与二氧化硅表面eSi-OH基团发生了缩合反应，形成了直接的二氧化硅-橡胶化学键。"
+        },
+        {
+          "evidence_ids": [
+            "N12"
+          ],
+          "text_en": "End-group functionalization and condensation with silica restrict the free movement of macromolecular chain ends, resulting in increased crosslink density and enhanced interfacial bonding, consistent with bound rubber content data.",
+          "text_zh": "端基功能化与二氧化硅的缩合反应限制了大分子链末端的自由运动，导致交联密度增加和界面键合增强，这与结合胶含量数据一致。"
+        }
+      ],
+      "limitations_en": [
+        "NMR relaxation testing was conducted at 80°C (above Tg), neglecting intermolecular dipole interactions, which may underestimate the overall contribution of filler-rubber dynamic constraints.",
+        "End-functionalized efficiency was calculated indirectly via peak area ratios, relying on specific stoichiometric assumptions and integration accuracy.",
+        "GPC-derived molecular weight distributions were not reported; only Mc estimated via relaxation method limits comprehensive characterization of polydispersity effects on network structure."
+      ],
+      "limitations_zh": [
+        "NMR弛豫测试在80°C（高于Tg）下进行，忽略了分子间偶极相互作用，可能低估了填料-橡胶动态约束的整体贡献。",
+        "端基功能化效率通过峰面积比间接计算得出，依赖于特定的化学计量假设和积分准确性。",
+        "未报告GPC衍生的分子量分布，仅依赖弛豫法估算Mc，无法全面表征多分散性对网络结构的影响。"
+      ],
+      "methods": [
+        {
+          "condition_en": "Bruker AV600 spectrometer, 600 MHz, room temperature (25°C), CDCl3 solvent. Monitoring benzene ring protons (6.85-7.40 ppm) and eSi-O(CH3)3 protons (3.40-3.60 ppm).",
+          "condition_zh": "Bruker AV600谱仪，600 MHz，室温(25°C)，CDCl3溶剂。监测苯环质子(6.85-7.40 ppm)及eSi-O(CH3)3质子(3.40-3.60 ppm)。",
+          "evidence_ids": [
+            "N01",
+            "N09"
+          ],
+          "name_en": "1H nuclear magnetic resonance (1H NMR) spectroscopy",
+          "name_zh": "1H核磁共振波谱(1H NMR)"
+        },
+        {
+          "condition_en": "XLDS-15 crosslink density analyzer, magnetic field intensity 15 MHz, testing temperature 80°C. 64 relaxation time measurements collected, fitted according to a Gaussian-exponential function.",
+          "condition_zh": "XLDS-15交叉密度分析仪，磁场强度15 MHz，测试温度80°C。采集64个不同值的弛豫时间数据，按高斯-指数函数拟合。",
+          "evidence_ids": [
+            "N03",
+            "N04"
+          ],
+          "name_en": "Crosslink density (NMR relaxation method)",
+          "name_zh": "交联密度(NMR弛豫法)"
+        }
+      ],
+      "results": [
+        {
+          "comparison_en": "Both modified rubbers achieved high functionalization levels",
+          "comparison_zh": "两种改性胶均达到较高官能化水平",
+          "evidence_ids": [
+            "N10"
+          ],
+          "metric_en": "End-functionalized efficiency",
+          "metric_zh": "端基功能化效率",
+          "sample": "A-SSBR-1/A-SSBR-2",
+          "unit": "%",
+          "value": "71-76"
+        },
+        {
+          "comparison_en": "Completely disappeared compared to the spectrum before co-coagulation",
+          "comparison_zh": "与共凝聚前A-SSBR-1谱图相比，该峰完全消失",
+          "evidence_ids": [
+            "N08"
+          ],
+          "metric_en": "Disappearance of 3.562 ppm characteristic peak",
+          "metric_zh": "3.562 ppm特征峰消失",
+          "sample": "SiO2/A-SSBR-1",
+          "unit": "ppm",
+          "value": "-"
+        },
+        {
+          "comparison_en": "2# lowest, 3# second, 1# highest, indicating densest chemical crosslinking in 2#",
+          "comparison_zh": "2#最低，3#次之，1#最高，表明2#化学交联最致密",
+          "evidence_ids": [
+            "N12"
+          ],
+          "metric_en": "Molecular weight between crosslinking points (Mc)",
+          "metric_zh": "交联点间分子量(Mc)",
+          "sample": "1#/2#/3#",
+          "unit": "g/mol",
+          "value": "-/最低/次低"
+        },
+        {
+          "comparison_en": "2# exhibits highest A(Mc) and lowest A(T2), corresponding to maximum chemical bonding and minimum mobile fraction",
+          "comparison_zh": "2#的A(Mc)最高，A(T2)最低，对应最大化学键合量和最小可移动组分",
+          "evidence_ids": [
+            "N12"
+          ],
+          "metric_en": "Relaxation parameters A(Mc) and A(T2)",
+          "metric_zh": "弛豫参数A(Mc)与A(T2)",
+          "sample": "2#",
+          "unit": "-",
+          "value": "最高/最低"
+        }
+      ],
+      "summary_en": "1H NMR spectroscopy confirmed random styrene distribution and characteristic peaks of terminal alkoxysilane groups, verifying condensation reactions between end-groups and silica surfaces. NMR relaxation measurements determined the molecular weight between crosslinking points (Mc), showing that end-group functionalization significantly increased chemical crosslink density and restricted macromolecular chain end mobility.",
+      "summary_zh": "利用1H NMR谱确认了苯乙烯无规分布及端基烷氧基硅烷特征峰，证实了端基与二氧化硅表面的缩合反应。NMR弛豫法测定了交联点间分子量(Mc)，显示端基功能化显著增加了化学交联密度并限制了分子链末端运动。"
+    },
+    "tem": {
+      "interpretations": [
+        {
+          "evidence_ids": [
+            "T04"
+          ],
+          "text_en": "The end-group functionalization method successfully achieved good nanoscale dispersion of silica, effectively reducing stress concentration and molecular friction heat, thereby yielding a lower Payne effect, excellent mechanical properties, and balanced dynamic rolling resistance.",
+          "text_zh": "端基功能化方法成功实现了二氧化硅在纳米尺度的良好分散，有效降低了应力集中和分子摩擦热，进而带来较低的Payne效应、优异的力学性能和平衡的动态滚动阻力。"
+        },
+        {
+          "evidence_ids": [
+            "T03"
+          ],
+          "text_en": "Although end-group reactions cannot completely immobilize the free movement of molecular chain ends, experimental results confirm the effectiveness of the original molecular design, with TEM photographs intuitively reflecting optimized dispersion structures.",
+          "text_zh": "尽管端基反应不能完全固定分子链末端的自由运动，但实验结果证实了原始分子设计的有效性，TEM照片直观反映了分散结构的优化。"
+        }
+      ],
+      "limitations_en": [
+        "TEM provides only qualitative visual assessment of two-dimensional ultrathin sections, lacking quantitative particle size distribution or dispersion index data.",
+        "Two-dimensional sections may not fully represent the true spatial configuration of the three-dimensional filler network in bulk material.",
+        "Image comparison relies primarily on subjective visual judgment, without automated image analysis or statistical validation."
+      ],
+      "limitations_zh": [
+        "TEM仅提供二维超薄切片的定性视觉评估，缺乏定量粒径分布或分散指数数据。",
+        "二维截面可能无法完全代表块体材料中三维填料网络的真实空间构型。",
+        "图像对比主要依赖主观视觉判断，未进行自动化图像分析或统计验证。"
+      ],
+      "methods": [
+        {
+          "condition_en": "Hitachi H-800 microscope, acceleration voltage 200 kV, magnification 5×10⁴. Samples ultramicrotomed at -100°C (liquid nitrogen cooling) to 70-90 nm thickness, placed on carbon-film-coated 200 mesh copper grids.",
+          "condition_zh": "Hitachi H-800电镜，加速电压200 kV，放大倍数5×10⁴。样品在液氮冷却(-100°C)下超薄切片至70-90 nm，置于碳膜镀层200目铜网上。",
+          "evidence_ids": [
+            "T01"
+          ],
+          "name_en": "Transmission electron microscopy (TEM) observation",
+          "name_zh": "透射电子显微镜(TEM)观察"
+        }
+      ],
+      "results": [
+        {
+          "comparison_en": "Evident filler aggregation and poor dispersion visible",
+          "comparison_zh": "可见明显的填料团聚和分散不良",
+          "evidence_ids": [
+            "T02"
+          ],
+          "metric_en": "Microstructure of vulcanizate 1#",
+          "metric_zh": "1#胶料微观形貌",
+          "sample": "1#",
+          "unit": "-",
+          "value": "-"
+        },
+        {
+          "comparison_en": "Significantly improved silica dispersion, showing uniform nanoscale distribution",
+          "comparison_zh": "二氧化硅分散明显改善，呈纳米级均匀分布",
+          "evidence_ids": [
+            "T03",
+            "T04"
+          ],
+          "metric_en": "Microstructure of vulcanizates 2#/3#",
+          "metric_zh": "2#/3#胶料微观形貌",
+          "sample": "2#/3#",
+          "unit": "-",
+          "value": "-"
+        }
+      ],
+      "summary_en": "Transmission electron microscopy (TEM) observations visually demonstrated the improvement in nanoscale silica dispersion achieved by end-group functionalization. Vulcanizate 1# exhibited evident filler aggregation and poor dispersion, whereas 2# and 3# showed uniform dispersion states, reducing stress concentration and molecular friction heat.",
+      "summary_zh": "透射电子显微镜(TEM)观察直观显示了端基功能化对纳米级二氧化硅分散的改善作用。1#胶料呈现明显的填料团聚和分散不良，而2#和3#胶料显示出均匀的分散状态，减少了应力集中和分子摩擦热。"
+    }
+  },
+  "received_at": "2026-07-28T04:11:07.451679+00:00",
+  "request_signature": "e3ff93ac0ad9906a5343f478edb92849e498549805db7b26a1547e80c358d879",
+  "schema_version": 1
+}

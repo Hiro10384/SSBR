@@ -1,0 +1,196 @@
+{
+  "input_signature": "423b4a9b6147af0a8f4cbb8a90b7c864f5128c6b359194d1aa74543c60c82673",
+  "model": "qwen3.7-flash-2026-07-15",
+  "payload": {
+    "mechanical": {
+      "interpretations": [
+        {
+          "evidence_ids": [
+            "M01",
+            "M06",
+            "M11"
+          ],
+          "text_en": "ESSBR was covalently grafted onto polydopamine-modified silica surfaces, enhancing interfacial interactions and improving dispersion. Strengthened interface restricts polymer chain slip under external force, boosting tensile and tear strength while reducing elongation at break.",
+          "text_zh": "ESSBR通过共价键接枝到聚多巴胺改性二氧化硅表面，增强了填料与橡胶基体间的界面相互作用，改善了分散性。界面作用增强限制了外力下聚合物链的滑移，从而提高了拉伸和撕裂强度，但降低了断裂伸长率。"
+        },
+        {
+          "evidence_ids": [
+            "M09",
+            "M10",
+            "M12"
+          ],
+          "text_en": "The tanδ peak reflects filler dispersion. Coating SiO2 with ESSBR increases the tanδ peak, indicating improved dispersion consistent with RPA analysis. Enhanced interfacial compatibility shifts Tg to higher temperatures, thereby increasing tanδ at 0°C and wet grip performance.",
+          "text_zh": "tanδ峰值反映填料分散状态。ESSBR包覆SiO2后tanδ峰值升高，表明填料分散改善，与RPA分析结论一致。界面相容性增强使玻璃化转变温度(Tg)向高温移动，进而提升0°C时的tanδ值及湿抓地性能。"
+        },
+        {
+          "evidence_ids": [
+            "M03",
+            "M08",
+            "M10"
+          ],
+          "text_en": "In the tire industry, tanδ serves as a proxy for rolling resistance and wet traction. Increasing ESSBR content raises tanδ at 0°C, enhancing wet grip, while changes at 60°C influence rolling resistance assessment.",
+          "text_zh": "在轮胎工业中，tanδ被用作滚动阻力和湿抓地力的代理指标。随着ESSBR含量增加，0°C tanδ上升增强湿抓地力，而60°C tanδ的变化影响滚动阻力评估。"
+        }
+      ],
+      "limitations_en": [
+        "Tensile strength, tear strength, and elongation at break are reported only as relative percentage changes compared to the unmodified composite; absolute values are absent.",
+        "Tanδ is used as a proxy for tire performance metrics (rolling resistance, wet traction) rather than direct tire testing.",
+        "Dynamic mechanical analysis conditions (10 Hz frequency, 0.1%/0.5% strain) differ from typical service conditions, limiting direct extrapolation to real-world tire dynamics."
+      ],
+      "limitations_zh": [
+        "拉伸强度、撕裂强度和断裂伸长率仅报告了相对于未改性复合材料的百分比变化，未提供绝对数值。",
+        "tanδ作为轮胎性能（滚动阻力、湿抓地力）的代理指标，并非直接轮胎测试数据。",
+        "动态力学分析条件（频率10 Hz，应变0.1%/0.5%）与实际轮胎服役条件存在差异，限制了对真实工况性能的直接外推。"
+      ],
+      "methods": [
+        {
+          "condition_en": "GoTech-AI-7000-MGD universal testing machine, ISO 37-2005 standard",
+          "condition_zh": "GoTech-AI-7000-MGD万能试验机，ISO 37-2005标准",
+          "evidence_ids": [
+            "M04"
+          ],
+          "name_en": "Static mechanical property testing",
+          "name_zh": "静态力学性能测试"
+        },
+        {
+          "condition_en": "RPA2000 rubber process analyzer, 60°C, 1 Hz",
+          "condition_zh": "RPA2000橡胶加工分析仪，60°C，1 Hz",
+          "evidence_ids": [
+            "M04"
+          ],
+          "name_en": "Dynamic rheological property analysis",
+          "name_zh": "动态流变性能分析"
+        },
+        {
+          "condition_en": "Tension mode, -65°C to 65°C, heating rate 2°C/min, dynamic strain 0.1%, static strain 0.5%, constant frequency 10 Hz",
+          "condition_zh": "拉伸模式，-65°C至65°C，升温速率2°C/min，动态应变0.1%，静态应变0.5%，恒定频率10 Hz",
+          "evidence_ids": [
+            "M04"
+          ],
+          "name_en": "Dynamic mechanical analysis",
+          "name_zh": "动态力学分析"
+        }
+      ],
+      "results": [
+        {
+          "comparison_en": "Increased by 43.9% compared to unmodified composite",
+          "comparison_zh": "较未改性复合材料提高43.9%",
+          "evidence_ids": [
+            "M01",
+            "M06",
+            "M07",
+            "M11"
+          ],
+          "metric_en": "Tensile strength",
+          "metric_zh": "拉伸强度",
+          "sample": "ESBR/SiO2@ESSBR-10 vs ESBR/SiO2",
+          "unit": "-",
+          "value": "-"
+        },
+        {
+          "comparison_en": "Increased by 24% compared to unmodified composite",
+          "comparison_zh": "较未改性复合材料提高24%",
+          "evidence_ids": [
+            "M01",
+            "M06",
+            "M07",
+            "M11"
+          ],
+          "metric_en": "Tear strength",
+          "metric_zh": "撕裂强度",
+          "sample": "ESBR/SiO2@ESSBR-10 vs ESBR/SiO2",
+          "unit": "-",
+          "value": "-"
+        },
+        {
+          "comparison_en": "Decreased by 21.8% compared to unmodified composite",
+          "comparison_zh": "较未改性复合材料降低21.8%",
+          "evidence_ids": [
+            "M01",
+            "M06",
+            "M07",
+            "M11"
+          ],
+          "metric_en": "Elongation at break",
+          "metric_zh": "断裂伸长率",
+          "sample": "ESBR/SiO2@ESSBR-10 vs ESBR/SiO2",
+          "unit": "-",
+          "value": "-"
+        },
+        {
+          "comparison_en": "Significantly reduced after ESSBR modification",
+          "comparison_zh": "ESSBR改性后显著降低",
+          "evidence_ids": [
+            "M05"
+          ],
+          "metric_en": "Interfacial tension (γij)",
+          "metric_zh": "界面张力 (γij)",
+          "sample": "SiO2/ESBR, SiO2@ESSBR/ESBR",
+          "unit": "mN/m",
+          "value": "62.54, 7.85"
+        },
+        {
+          "comparison_en": "Significantly increased after ESSBR modification",
+          "comparison_zh": "ESSBR改性后显著提高",
+          "evidence_ids": [
+            "M05"
+          ],
+          "metric_en": "Work of adhesion (Wij)",
+          "metric_zh": "粘附功 (Wij)",
+          "sample": "SiO2/ESBR, SiO2@ESSBR/ESBR",
+          "unit": "mN/m",
+          "value": "45.87, 69.54"
+        },
+        {
+          "comparison_en": "Proxy for wet traction; rises with ESSBR grafting amount",
+          "comparison_zh": "湿抓地力代理指标，随ESSBR接枝量增加而上升",
+          "evidence_ids": [
+            "M02",
+            "M08",
+            "M09",
+            "M10"
+          ],
+          "metric_en": "Tanδ at 0°C (strain 7%)",
+          "metric_zh": "应变7%下0°C时的tanδ",
+          "sample": "ESBR/SiO2, ESBR/SiO2@ESSBR-2.5, ESBR/SiO2@ESSBR-5, ESBR/SiO2@ESSBR-7.5",
+          "unit": "-",
+          "value": "0.193, 0.205, 0.206, 0.227"
+        },
+        {
+          "comparison_en": "Proxy for rolling resistance; shows decreasing/stable low trend with ESSBR grafting",
+          "comparison_zh": "滚动阻力代理指标，随ESSBR接枝量增加呈下降/低位稳定趋势",
+          "evidence_ids": [
+            "M02",
+            "M03",
+            "M08",
+            "M10"
+          ],
+          "metric_en": "Tanδ at 60°C (strain 7%)",
+          "metric_zh": "应变7%下60°C时的tanδ",
+          "sample": "ESBR/SiO2, ESBR/SiO2@ESSBR-2.5, ESBR/SiO2@ESSBR-5, ESBR/SiO2@ESSBR-7.5",
+          "unit": "-",
+          "value": "0.082, 0.080, 0.079, 0.078"
+        },
+        {
+          "comparison_en": "Unmodified shows strong filler network and pronounced Payne effect; ESSBR modification lowers initial G' and weakens Payne effect",
+          "comparison_zh": "未改性填料网络强、Payne效应显著；ESSBR改性后G'初始值下降，Payne效应减弱",
+          "evidence_ids": [
+            "M03",
+            "M11",
+            "M12"
+          ],
+          "metric_en": "Initial storage modulus (G') and Payne effect",
+          "metric_zh": "初始储能模量(G')及Payne效应",
+          "sample": "ESBR/SiO2, ESBR/SiO2@ESSBR系列",
+          "unit": "-",
+          "value": "-"
+        }
+      ],
+      "summary_en": "Polydopamine-modified silica grafted with epoxidized elastomer (ESSBR) significantly improves filler dispersion and interfacial interaction with the rubber matrix. Increasing ESSBR grafting enhances tensile and tear strength, while stronger interfacial constraints reduce elongation at break. Dynamic mechanical analysis confirms a weakened Payne effect and elevated tanδ peaks, indicating improved dispersion. Trends in tanδ at 0°C and 60°C reflect optimized wet traction and rolling resistance proxies.",
+      "summary_zh": "通过聚多巴胺改性二氧化硅并接枝环氧基弹性体(ESSBR)，显著改善了填料分散性与橡胶基体界面相互作用。ESSBR接枝量的增加提升了复合材料的拉伸强度与撕裂强度，同时因界面约束增强导致断裂伸长率下降。动态力学分析显示，改性有效削弱了Payne效应，tanδ峰值升高证实分散改善，且0°C与60°C下的tanδ变化分别对应湿抓地力与滚动阻力的优化趋势。"
+    }
+  },
+  "received_at": "2026-07-28T07:45:38.419593+00:00",
+  "request_signature": "cfa86a1858429f2c68880c3fe18a9f20c4219e4132bfff737b090978e629d74c",
+  "schema_version": 1
+}

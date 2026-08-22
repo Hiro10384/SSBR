@@ -1,0 +1,4 @@
+interface:
+  display_name: "SSBR English Patent Synthesis"
+  short_description: "Create evidence-grounded English SSBR patent summaries"
+  default_prompt: "Use $ssbr-english-patent-synthesis to extract this patent with OCR fallback and produce a page-cited English evidence summary."

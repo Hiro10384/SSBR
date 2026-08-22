@@ -1,0 +1,32 @@
+﻿case_id,language,dataset_version,task_type,question,mode,category,difficulty,sample_count,response_time_ms,faithfulness,answer_relevancy,context_precision,context_recall,answer_correctness,citation_accuracy,recommendation_completeness,expected_sample_recall,source_coverage,retrieved_sources,retrieved_samples,answer_preview
+CUR-001,zh,2026-08-06.current-three-library.v1,answer,Journal-071 中氨基官能化如何改变白炭黑分散和轮胎动态性能？,current,journal_pure,medium,3,81802,1.000,0.782,1.000,1.000,0.655,1.000,,1.000,1.000,journal,journal::Journal-071|journal::Journal-071|journal::Journal-071,"## 通过引入氨基官能团改善溶聚丁苯橡胶中白炭黑的分散性
+- 机理: 通过活性阴离子聚合将含氨基的1,1-二苯基乙烯(DPE)衍生物引入SSBR链中或链端,利用氨基与白炭黑表面羟基的氢键作用显著改善白"
+CUR-002,zh,2026-08-06.current-three-library.v1,answer,Journal-029 的 BEP 无 VOC 偶联剂相对 Si-69 有哪些机理和动态性能优势？,current,journal_pure,easy,3,31816,0.733,0.664,1.000,1.000,0.565,0.000,,1.000,1.000,journal,journal::Journal-029|journal::Journal-029|journal::Journal-029,"## 采用无VOC界面白炭黑偶联剂提升橡胶复合材料性能
+- 机理: 界面改性机制 - 环氧基开环与 SiO2 硅羟基反应 - 多硫键 (-Sx-) 参与硫化交联 - 形成填料-偶联剂-橡胶共价网络。
+"
+CUR-003,zh,2026-08-06.current-three-library.v1,answer,Thesis-014 中 POSS 双端基官能化 SSBR 的推荐封端条件和封端效率是多少？,current,thesis_pure,medium,3,27982,1.000,0.820,1.000,1.000,0.818,1.000,1.000,1.000,1.000,thesis,thesis::Thesis-014|thesis::Thesis-014|thesis::Thesis-014,"## POSS 双端基官能化 SSBR 合成研究
+- 工艺条件: 关键工艺条件:最佳条件:THF/Li 摩尔比大于 5,POSS/Li 摩尔比等于 1.1,反应温度 60°C,反应时间 50 min,"
+CUR-004,zh,2026-08-06.current-three-library.v1,answer,Thesis-035 如何评价 ESSBR 作为无 VOC 大分子偶联剂的收益和局限？,current,thesis_pure,medium,3,10410,0.933,0.459,1.000,1.000,0.519,1.000,,1.000,1.000,thesis,thesis::Thesis-035|thesis::Thesis-035|thesis::Thesis-035,"## 环氧化溶聚丁苯橡胶/纳米填料复合材料的制备及性能研究
+- 收益: 环氧基团与硅羟基硅醇基的开环反应不产生挥发性有机化合物; 制备具有不同环氧度的环氧化溶聚丁苯橡胶(ESSBR),将其用作大分子偶"
+CUR-005,zh,2026-08-06.current-three-library.v1,answer,Patent-001 对端基官能化 SSBR/白炭黑复合材料限定了哪些关键工艺窗口，实施例 1 的动态性能如何？,current,patent_pure,hard,3,89851,1.000,0.698,1.000,1.000,0.908,1.000,,1.000,1.000,patent,patent::Patent-001|patent::Patent-001|patent::Patent-001,"## 端基官能化溶聚丁苯橡胶填充白炭黑复合材料的制备方法
+- 工艺条件: 在氮气保护下加入溶剂环己烷、质量比为1:3~4的苯乙烯和丁二烯的混合物、双锂引发剂的四氢呋喃溶液,50°C反应3小时后,然后升"
+CUR-006,zh,2026-08-06.current-three-library.v1,answer,Patent-026 的低 Tg 官能化 SBR 胎面配方边界是什么，实施例 W1 是否改善了制动与滚阻平衡？,current,patent_pure,hard,3,27210,0.900,0.767,1.000,0.000,0.589,1.000,,1.000,1.000,patent,patent::Patent-026|patent::Patent-026|patent::Patent-026,"## 具有低Tg官能化SBR的轮胎胎面
+- 动态性能: 在轮胎测试中作为基准(归一化为100),湿制动指数为88.1,干制动指数为96.4,滚动阻力指数为107.7。
+- 配方边界: 0至20 phr"
+CUR-007,zh,2026-08-06.current-three-library.v1,synthesize,请综合 Journal-029 的 BEP 与 Thesis-035 的 ESSBR 两种无 VOC 白炭黑界面改性路线。,current,journal_thesis,hard,5,52389,0.958,0.565,0.500,1.000,0.617,1.000,,1.000,1.000,journal|thesis,journal::Journal-029|thesis::Thesis-035|thesis::Thesis-035|journal::Journal-029|thesis::Thesis-035,"## 直接回答：共同点、差异与证据角色
+- 跨文献证据关系：Journal-029提供机理与微观分散证据；Thesis-035覆盖机理证据。
+
+## 各文献关键证据
+### 采用无VOC界面白炭黑偶联"
+CUR-008,zh,2026-08-06.current-three-library.v1,synthesize,请综合 Journal-071 与 Patent-026 的含氨基官能化路线：它们如何作用于白炭黑体系，又分别提供了什么证据？,current,journal_patent,hard,5,117447,0.929,0.574,0.000,1.000,0.822,1.000,,1.000,1.000,journal|patent,journal::Journal-071|journal::Journal-071|patent::Patent-026|journal::Journal-071|journal::Journal-071,"## 直接回答：共同点、差异与证据角色
+- 跨文献证据关系：Journal-071提供机理与微观分散证据；Patent-026提供权利要求边界与实施例性能证据。
+
+## 各文献关键证据
+### 通过引"
+CUR-009,zh,2026-08-06.current-three-library.v1,synthesize,Patent-002 的 ESSBR 制备证据与 Thesis-035 的复合材料应用证据如何互补？,current,thesis_patent,hard,5,146643,1.000,0.573,1.000,0.667,0.535,1.000,,1.000,1.000,thesis|patent,thesis::Thesis-035|thesis::Thesis-035|thesis::Thesis-035|thesis::Thesis-035|patent::Patent-002,"## 直接回答：共同点、差异与证据角色
+- 跨文献证据关系：Thesis-035回答材料如何应用及其性能边界；Patent-002回答材料如何制备。
+
+## 各文献关键证据
+### 环氧化溶聚丁苯橡胶"
+CUR-010,zh,2026-08-06.current-three-library.v1,synthesize,综合 Journal-071、Thesis-038 和 Patent-001 的证据，说明氨基官能化、硅氧烷添加剂和卤代硅烷端封路线改善 SSBR/白炭黑界面的机理与量化效果。,current,three_library,hard,5,106486,0.957,0.661,1.000,1.000,0.868,1.000,,1.000,1.000,thesis|journal|patent,thesis::Thesis-038|journal::Journal-071|journal::Journal-071|thesis::Thesis-038|patent::Patent-001,"## 直接回答：共同点、差异与证据角色
+- 跨文献证据关系：Thesis-038覆盖机理, 量化效果证据；Journal-071提供机理与微观分散证据；Patent-001提供权利要求边界与实施例性能"

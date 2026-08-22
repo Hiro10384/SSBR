@@ -1,0 +1,52 @@
+{
+  "availability": {
+    "dsc": "insufficient_evidence",
+    "mechanical": "available",
+    "nmr": "not_reported",
+    "tem": "available"
+  },
+  "candidate_counts": {
+    "dsc": 2,
+    "mechanical": 12,
+    "nmr": 0,
+    "tem": 3
+  },
+  "evidence_hashes": [
+    "0a03361942a4a980c9a129a9abc71d7ae789fd3cb29231aa371d1f22ccb0d238",
+    "2da90aa3baef20dfd10ce864d4e3bee92da27c6c1b222c28faed8a764fb0e08c",
+    "375b2811ff4b4b26fc9609cc7e20578cbde5832ecd56360c9c650023ea57d820",
+    "510b55d5340fa2a9f3115f26f4af1947f2975a7ea41704732b623a8d9a917139",
+    "7f441e3591a0515cc3933b556d48aa9a851b886be71bee86f21d9443a8745b57",
+    "86fc62365ccac1f64e6d2cf30e535e79476db391c08dbe78f6ac4873a96d8ab7",
+    "8a33bbf9184937ee2706c6723aedf9cbeb779e369b0d70d58c69bfa2bfa71e09",
+    "8a722ea075dbf35fe0cf83fc8787f65c8a54918286ef889678e797430b19dff9",
+    "8e353f66308d5dfbade18928e2f7917ab98c3f5ff42aff9e492c9c89be3b3a7e",
+    "92cb0c106b37f129eeb0e2ce9a4c4d4b37820f0201baa2655e179f150d8caf65",
+    "a7f114b02e5484010c4fabfab22f7f67053ba5fcc86b0e9d442bd9e7cb862af4",
+    "bd3b9fb328cf0d84ba618e72d8b7144a11a9e2e362279f49c4baec893d2616d4",
+    "c8c3d1ff297d1e019cc1576229f51726866a0245f5efb7778c8a4502d2a4a7af",
+    "e03663c3f744c4f273152841b4b1bbe9bbbce01a94dfca7baefa3be7995626c3",
+    "e6a38b351267fa24cf9f4266175a3f8c3d3fb1bcf4416c9c3b377639d6d89726",
+    "f3f34e0fc430d7d8c7cf489ad90c2f01deef0447751386bf34bf48caadc7af38",
+    "fc5a89e8d0aad5333fdede96604a895d786e7a894eb0bf3259f8294842a14f4b"
+  ],
+  "generated_at": "2026-07-28T09:25:13.432374+00:00",
+  "implementation_signature": "4e2dcced9e17a0b148d02a62666c6249c5f50a0657d3991c6c2fde673baa3a81",
+  "input_signature": "b4d86abf1ebfd22bf9339ff4f867a0e234e0b7ff4d615f66bc1ca3e7f33fc093",
+  "internal_id": "ebfdee4f-5385-5c14-b0a7-f9eaf12a55d8",
+  "library": "journal",
+  "mode": "model",
+  "model": "qwen3.7-flash-2026-07-15",
+  "model_payload_sha256": "cc052e045e1c1a54580a10200386cc0b8fcb78d5e13cc28082bf64d103d58e82",
+  "pipeline_version": "ssbr-derived-v1.1",
+  "schema_version": 1,
+  "skill_version": "1.0.1",
+  "validation": {
+    "available_documents": 6,
+    "file_count": 12,
+    "ok": true,
+    "page_locator_count": 126,
+    "placeholder_documents": 6
+  },
+  "visible_id": "Journal-037"
+}

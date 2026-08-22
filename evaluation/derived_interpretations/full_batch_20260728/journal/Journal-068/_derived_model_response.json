@@ -1,0 +1,314 @@
+{
+  "input_signature": "71279f809d2703142e340c1fcb88849d7b18550201e1838d4a88839f95c3ba96",
+  "model": "qwen3.7-flash-2026-07-15",
+  "payload": {
+    "mechanical": {
+      "interpretations": [
+        {
+          "evidence_ids": [
+            "M01",
+            "M08"
+          ],
+          "text_en": "End-group silanes of F-LIR react with silica surface silanols and co-crosslink with SSBR, strengthening polymer-filler interfacial interactions and suppressing filler flocculation, thereby enhancing tensile strength and moduli at low loadings (0–6 phr).",
+          "text_zh": "F-LIR端基硅烷与二氧化硅表面硅醇反应并与SSBR共交联，增强了聚合物-填料界面相互作用，抑制了填料絮凝，从而在低添加量（0–6 phr）下提升拉伸强度与模量。"
+        },
+        {
+          "evidence_ids": [
+            "M01"
+          ],
+          "text_en": "At F-LIR contents exceeding 4 phr, combined self-crosslinking and plasticization effects induce stress concentration and reduce effective sulfur content, leading to decreased tensile strength.",
+          "text_zh": "当F-LIR含量超过4 phr时，自交联与增塑效应的叠加导致应力集中及有效硫磺含量降低，致使拉伸强度下降。"
+        },
+        {
+          "evidence_ids": [
+            "M03",
+            "M06",
+            "M10"
+          ],
+          "text_en": "tan δ values serve solely as indirect proxies in this work; 4 phr F-LIR achieves an optimal balance between wet skid and rolling resistance by optimizing filler networking and interfacial bonding.",
+          "text_zh": "tan δ值在此研究中仅作为间接代理指标；4 phr F-LIR通过优化填料网络与界面结合，在湿滑阻力与滚动阻力之间取得最佳平衡。"
+        }
+      ],
+      "limitations_en": [
+        "Tested F-LIR loadings are capped at 8 phr, leaving higher concentrations unexplored",
+        "Dynamic mechanical characterization is restricted to a single temperature (40 °C) strain sweep",
+        "tan δ data functions solely as an indirect proxy without direct tire tread validation",
+        "Plasticization and self-crosslinking effects at high F-LIR concentrations limit further potential for tensile strength enhancement"
+      ],
+      "limitations_zh": [
+        "测试的F-LIR添加量上限为8 phr，未探索更高浓度下的性能演变",
+        "动态力学表征仅限于单一温度（40 °C）下的应变扫描",
+        "tan δ数据仅作为轮胎性能的间接代理，缺乏直接胎面测试验证",
+        "高浓度F-LIR引发的增塑与自交联效应限制了其进一步用于提升拉伸强度的潜力"
+      ],
+      "methods": [
+        {
+          "condition_en": "Room temperature, crosshead speed 500 mm/min, per ASTM D412-16(2021)",
+          "condition_zh": "室温，十字头速度 500 mm/min，依据 ASTM D412-16(2021)",
+          "evidence_ids": [
+            "M05"
+          ],
+          "name_en": "Tensile testing",
+          "name_zh": "拉伸测试"
+        },
+        {
+          "condition_en": "Strain range 0.1%–20%, frequency 10 Hz, temperature 40 °C",
+          "condition_zh": "应变范围 0.1%–20%，频率 10 Hz，温度 40 °C",
+          "evidence_ids": [
+            "M11"
+          ],
+          "name_en": "Dynamic mechanical analysis (strain sweep)",
+          "name_zh": "动态力学分析（应变扫描）"
+        },
+        {
+          "condition_en": "Temperature 160 °C",
+          "condition_zh": "温度 160 °C",
+          "evidence_ids": [
+            "M04"
+          ],
+          "name_en": "Curing characteristics testing",
+          "name_zh": "硫化特性测试"
+        }
+      ],
+      "results": [
+        {
+          "comparison_en": "Increases then decreases with F-LIR content, peaking at 6 phr",
+          "comparison_zh": "随F-LIR含量增加先升高后降低，在6 phr处达峰值",
+          "evidence_ids": [
+            "M01"
+          ],
+          "metric_en": "Tensile strength",
+          "metric_zh": "拉伸强度",
+          "sample": "0 phr, 2 phr, 4 phr, 6 phr, 8 phr F-LIR",
+          "unit": "MPa",
+          "value": "18.43, 20.45, 22.22, 22.92, 19.38"
+        },
+        {
+          "comparison_en": "Follows tensile strength trend, peaking at 4 phr",
+          "comparison_zh": "趋势与拉伸强度一致，在4 phr处达峰值",
+          "evidence_ids": [
+            "M01"
+          ],
+          "metric_en": "Modulus at 100%",
+          "metric_zh": "100%定伸模量",
+          "sample": "0 phr, 2 phr, 4 phr, 6 phr, 8 phr F-LIR",
+          "unit": "MPa",
+          "value": "2.39, 2.56, 2.58, 2.41, 1.96"
+        },
+        {
+          "comparison_en": "Reflects crosslinking density, peaking at 4 phr",
+          "comparison_zh": "反映交联密度，在4 phr处达峰值",
+          "evidence_ids": [
+            "M01"
+          ],
+          "metric_en": "Modulus at 300%",
+          "metric_zh": "300%定伸模量",
+          "sample": "0 phr, 2 phr, 4 phr, 6 phr, 8 phr F-LIR",
+          "unit": "MPa",
+          "value": "8.20, 10.02, 10.91, 10.01, 7.75"
+        },
+        {
+          "comparison_en": "Recovers at 6 phr and 8 phr",
+          "comparison_zh": "在6 phr和8 phr时回升",
+          "evidence_ids": [
+            "M01"
+          ],
+          "metric_en": "Elongation at break",
+          "metric_zh": "断裂伸长率",
+          "sample": "0 phr, 2 phr, 4 phr, 6 phr, 8 phr F-LIR",
+          "unit": "%",
+          "value": "517, 496, 481, 523, 534"
+        },
+        {
+          "comparison_en": "Peaks at 6 phr",
+          "comparison_zh": "在6 phr处达峰值",
+          "evidence_ids": [
+            "M01"
+          ],
+          "metric_en": "Tear strength",
+          "metric_zh": "撕裂强度",
+          "sample": "0 phr, 2 phr, 4 phr, 6 phr, 8 phr F-LIR",
+          "unit": "KN/m",
+          "value": "34.88, 35.40, 36.07, 36.54, 32.43"
+        },
+        {
+          "comparison_en": "Varies slightly, relatively higher at 2 phr and 4 phr (66 Shore A)",
+          "comparison_zh": "变化轻微，2 phr和4 phr时相对较高（66 Shore A）",
+          "evidence_ids": [
+            "M01",
+            "M02"
+          ],
+          "metric_en": "Shore A hardness",
+          "metric_zh": "邵氏A硬度",
+          "sample": "0 phr, 2 phr, 4 phr, 6 phr, 8 phr F-LIR",
+          "unit": "-",
+          "value": "65, 66, 66, 65, 64"
+        },
+        {
+          "comparison_en": "Higher than F-LIR-free sample, comparable across 2/4/6 phr, serving as a proxy for wet skid resistance",
+          "comparison_zh": "高于无F-LIR样品，2/4/6 phr间相当，作为湿滑阻力代理指标",
+          "evidence_ids": [
+            "M03",
+            "M06",
+            "M10"
+          ],
+          "metric_en": "tan δ at 0 °C",
+          "metric_zh": "0 °C下tan δ",
+          "sample": "F-LIR含样",
+          "unit": "-",
+          "value": "-"
+        },
+        {
+          "comparison_en": "Lowest for 4 phr sample, serving as a proxy for rolling resistance",
+          "comparison_zh": "4 phr样品最低，作为滚动阻力代理指标",
+          "evidence_ids": [
+            "M06",
+            "M10"
+          ],
+          "metric_en": "tan δ at 60 °C",
+          "metric_zh": "60 °C下tan δ",
+          "sample": "F-LIR含样",
+          "unit": "-",
+          "value": "-"
+        }
+      ],
+      "summary_en": "This study systematically evaluates the interfacial role and mechanical performance of functionalized liquid polyisoprene rubber (F-LIR) in SSBR/silica composites. Results indicate that moderate F-LIR additions (2–6 phr) significantly improve filler dispersion, crosslink density, and bound rubber content through end-group silane reactions with silica silanols and co-crosslinking with SSBR chains. Tensile strength, moduli, and tear strength peak at 6 phr. Dynamic mechanical analysis reveals that F-LIR incorporation elevates tan δ at 0 °C (proxy for wet skid resistance), while the 4 phr formulation exhibits the lowest tan δ at 60 °C (proxy for rolling resistance). Excess loading (>4 phr) triggers self-crosslinking and plasticization, reducing effective sulfur content and tensile strength due to stress concentration. Overall, 4 phr F-LIR delivers an optimal balance between mechanical reinforcement and the wet skid/rolling resistance trade-off.",
+      "summary_zh": "本文系统评估了官能化液体聚异戊二烯橡胶（F-LIR）在SSBR/白炭黑复合材料中的界面作用与力学性能。结果表明，适量添加F-LIR（2–6 phr）可通过端基硅烷与二氧化硅表面硅醇反应及与SSBR共交联，显著改善填料分散性、提高交联密度与结合胶含量，从而使拉伸强度、模量及撕裂强度在6 phr处达到峰值。动态力学测试显示，F-LIR的引入提升了0 °C下的tan δ（湿滑阻力代理指标），且4 phr样品在60 °C下tan δ最低（滚动阻力代理指标）。过量添加（>4 phr）会因自交联与增塑效应导致有效硫磺含量下降及应力集中，反而削弱拉伸强度。综合而言，4 phr F-LIR实现了力学增强与轮胎滚动/湿滑阻力平衡的最优配置。"
+    },
+    "nmr": {
+      "interpretations": [
+        {
+          "evidence_ids": [
+            "N03",
+            "N08"
+          ],
+          "text_en": "Comparative 1H-NMR spectra confirm that functionalization agent reactions occur exclusively at the anion active species termini, leaving the polymer backbone microstructure (cis/trans-1,4 and 3,4 ratios) unaltered.",
+          "text_zh": "1H-NMR谱图对比证实，功能化试剂的反应仅发生在阴离子活性种末端，聚合物主链微观结构（顺式/反式-1,4及3,4-比例）未发生改变。"
+        },
+        {
+          "evidence_ids": [
+            "N01",
+            "N06"
+          ],
+          "text_en": "The newly added methoxysilyl signal at 3.5 ppm directly visualizes successful end-group modification, enabling F-LIR to act as a multifunctional interfacial bridge between silica and the rubber matrix.",
+          "text_zh": "3.5 ppm处新增的甲氧基硅烷信号直接可视化了端基修饰的成功，使F-LIR能够作为二氧化硅与橡胶基体间的多功能界面桥连剂。"
+        }
+      ],
+      "limitations_en": [
+        "NMR qualitatively confirms end-group presence via peak shifts alone; quantitative efficiency relies on combined FT-IR/GPC analysis",
+        "Testing utilized CDCl3 solvent; potential solvent effects on end-group signal resolution were not investigated",
+        "Relaxation time measurements were not performed to derive crosslink molecular weight (Mc)",
+        "Absolute functionality or precise average number of grafted silane groups per polymer chain was not calculated"
+      ],
+      "limitations_zh": [
+        "NMR仅通过特征峰位移定性确认端基存在，定量效率需依赖FT-IR/GPC联合分析",
+        "测试溶剂为CDCl3，未考察不同氘代溶剂对端基信号解析的潜在影响",
+        "未进行弛豫时间测量以推导交联点间分子量（Mc）",
+        "未提供绝对官能度或每个分子链平均接枝硅烷基团数量的精确计算"
+      ],
+      "methods": [
+        {
+          "condition_en": "Instrument Avance 500 MHz (Bruker), sample ~20 mg F-LIR dissolved in CDCl3 containing 0.03% TMS, room temperature",
+          "condition_zh": "仪器 Avance 500 MHz (Bruker)，样品约 20 mg F-LIR 溶解于含 0.03% TMS 的 CDCl3，室温测试",
+          "evidence_ids": [
+            "N07"
+          ],
+          "name_en": "1H-NMR spectroscopy",
+          "name_zh": "1H核磁共振波谱"
+        }
+      ],
+      "results": [
+        {
+          "comparison_en": "Peak assignment clear, retained in both samples",
+          "comparison_zh": "峰位归属明确，两样品均保留该特征",
+          "evidence_ids": [
+            "N01"
+          ],
+          "metric_en": "Chemical shift of α-CH3 protons in cis-1,4 structure",
+          "metric_zh": "顺式-1,4结构α-CH3质子化学位移",
+          "sample": "LIR, F-LIR",
+          "unit": "ppm",
+          "value": "1.64~1.68"
+        },
+        {
+          "comparison_en": "Peak assignment clear, retained in both samples",
+          "comparison_zh": "峰位归属明确，两样品均保留该特征",
+          "evidence_ids": [
+            "N01"
+          ],
+          "metric_en": "Chemical shift of α-CH3 protons in trans-1,4 structure",
+          "metric_zh": "反式-1,4结构α-CH3质子化学位移",
+          "sample": "LIR, F-LIR",
+          "unit": "ppm",
+          "value": "1.56~1.62"
+        },
+        {
+          "comparison_en": "Peak assignment clear, retained in both samples",
+          "comparison_zh": "峰位归属明确，两样品均保留该特征",
+          "evidence_ids": [
+            "N02"
+          ],
+          "metric_en": "Chemical shift of vinyl protons in c=CH2 of 3,4-structure",
+          "metric_zh": "3,4-结构c=CH2乙烯基质子化学位移",
+          "sample": "LIR, F-LIR",
+          "unit": "ppm",
+          "value": "4.25~4.85"
+        },
+        {
+          "comparison_en": "Peak assignment clear, retained in both samples",
+          "comparison_zh": "峰位归属明确，两样品均保留该特征",
+          "evidence_ids": [
+            "N02"
+          ],
+          "metric_en": "Chemical shift of δ-CH= protons in 1,4-structure",
+          "metric_zh": "1,4-结构δ-CH=质子化学位移",
+          "sample": "LIR, F-LIR",
+          "unit": "ppm",
+          "value": "4.85~5.15"
+        },
+        {
+          "comparison_en": "No characteristic peak detected at ~5.70 ppm, indicating backbone predominantly consists of 1,4- and 3,4-configurations",
+          "comparison_zh": "约 5.70 ppm 处未检测到特征峰，表明主链主要为 1,4-与 3,4-构型",
+          "evidence_ids": [
+            "N03"
+          ],
+          "metric_en": "Characteristic resonance for 1,2-structure",
+          "metric_zh": "1,2-结构特征共振峰",
+          "sample": "LIR, F-LIR",
+          "unit": "ppm",
+          "value": "-"
+        },
+        {
+          "comparison_en": "New absorption peak appears exclusively in F-LIR, confirming successful attachment of silicon-methoxy groups to LIR termini",
+          "comparison_zh": "仅在F-LIR中显现新吸收峰，证实硅甲氧基成功接枝至LIR末端",
+          "evidence_ids": [
+            "N01"
+          ],
+          "metric_en": "Chemical shift of methyl protons in -Si-(O-CH3)3 end-groups",
+          "metric_zh": "端基-Si-(O-CH3)3甲基质子化学位移",
+          "sample": "F-LIR",
+          "unit": "ppm",
+          "value": "3.4~3.5 (specifically 3.5)"
+        },
+        {
+          "comparison_en": "Confirmed successful grafting ratio combining FT-IR and 1H-NMR",
+          "comparison_zh": "结合FT-IR与1H-NMR确认的成功接枝比例",
+          "evidence_ids": [
+            "N09",
+            "N10"
+          ],
+          "metric_en": "End-group functionalization efficiency",
+          "metric_zh": "端基官能化效率",
+          "sample": "F-LIR",
+          "unit": "%",
+          "value": "~60"
+        }
+      ],
+      "summary_en": "This study utilizes 1H-NMR spectroscopy to confirm the end-group functionalization and backbone microstructure of liquid polyisoprene rubber (LIR) grafted with KH-560 during the termination stage of anionic polymerization. Spectra show preserved characteristic proton peaks for cis-1,4, trans-1,4, and 3,4-structures, alongside a new signal at 3.5 ppm corresponding to methoxysilyl groups, confirming successful terminal grafting without backbone alteration. Combined with complementary techniques, the end-group functionalization efficiency is approximately 60%.",
+      "summary_zh": "本研究利用1H-NMR光谱确认了液体聚异戊二烯橡胶（LIR）经阴离子聚合终止阶段接枝KH-560后的端基官能化效果及主链微观结构。谱图显示顺式-1,4、反式-1,4及3,4-结构的特征质子峰位置保持不变，且在3.5 ppm处出现新的甲氧基硅烷基团信号，证实硅烷成功接枝至分子链末端而未改变主链构型。结合其他表征手段，端基官能化效率约为60%。"
+    }
+  },
+  "received_at": "2026-07-28T09:23:24.825758+00:00",
+  "request_signature": "4f58eff271343ee09ffb7e59dfcc6e79ba67e8fe4ab5ec0ae0fc011e7e008772",
+  "schema_version": 1
+}

@@ -1,0 +1,288 @@
+[
+  {
+    "question": "Thesis-035 如何评价 ESSBR 作为无 VOC 大分子偶联剂的收益和局限？",
+    "answer": "### 收益\n- 无 VOC 排放：ESSBR 作为高分子偶联剂，有利于绿色轮胎胎面用 SiO₂/SSBR/BR 纳米复合材料获得更好的抗湿滑性能和更低的滚动阻力，且无 VOCs 排放，有望取代传统含 VOC 排放的硅烷偶联剂 TESPD。\n- 力学性能优势：拉伸强度最高达 22.8 MPa（样品 g），与 TESPD 改性的二氧化硅/橡胶纳米复合材料相比具有更好的性能。\n- 改善填料分散：环氧化后 G′明显减小，白炭黑在环氧化溶聚丁苯橡胶中通常不会出现聚集，填料聚集趋势明显减小。\n- 动态性能提升：环氧化后 0°C 的 tanδ 值上升，有利于抗湿滑性能。\n\n### 局限\n- 加工性变差：高环氧度的橡胶加工性变差，门尼粘度升高，混炼工艺难度增大；因此 ESSBR 只能作为大分子偶联剂使用，不能作为基体胶。\n- 门尼粘度随环氧度上升：SSBR2557 为 54.2，ESSBR 1% 为 54.7，3% 为 56.5，5% 为 58.8，7% 为 61.1，随环氧化程度增加明显提升。",
+    "contexts": [
+      "【thesis::Thesis-035 | 环氧化溶聚丁苯橡胶/纳米填料复合材料的制备及性能研究 | 问题相关证据维度: benefits, limitations】\n- 拉伸强度 | 不同复合材料样品 | 最高达到 22.8 MPa (样品 g) | 与 TESPD 改性的二氧化硅/橡胶纳米复合材料相比,具有更好的性能 | PDF p.98,L1,reported | / - **潜在代价**:高环氧度橡胶加工性变差,门尼粘度升高,混炼工艺难度增大 | [应用价值与限制] 高环氧度的橡胶加工性变差,所以作为大分子偶联剂使用,不能作为基体胶 [ev-summary-eb7827b72dca]\n- SYS-01:环氧化溶聚丁苯橡胶(ESSBR)制备 | 性能或结构指标 | 样品/条件 | 数值或趋势 | 对照 | 证据 | 门尼粘度 | 不同环氧度 | SSBR2557 为 54.2,ESSBR 1% 为 54.7,3% 为 56.5,5% 为 58.8,7% 为 61.1,随环氧化程度增加明显提升 | 环氧化后门尼粘度升高 | PDF p.70,L1,reported | | 性能或结构指标 | 样品/条件 | 数值或趋势 | 对照 | 证据 | 0°C tanδ | 不同环氧度 | 环氧化后 0°C的 tanδ值上升 | 抗湿 ... ed | | 性能或结构指标 | 样品/条件 | 数值或趋势 | 对照 | 证据 | Payne 效应 (G') | 环氧化后 | G′明显减小 | 白炭黑在环氧化溶聚丁苯橡胶中通常不会出现聚集的情况,填料聚集趋势明显减小 | PDF p.70,L2,reported [ev-summary-eb7827b72dca]\n- ESSBR 作为高分子偶联剂,有利于绿色轮胎胎面用 SiO2/SSBR/BR 纳米复合材料获得更好的抗湿滑性能和更低的滚动阻力,且无 VOCs 排放,有望取代传统含有 VOCs 排放的硅烷偶联剂 TESPD。 [ev-summary-eb7827b72dca]\n- [SYS-01:环氧化溶聚丁苯橡胶(ESSBR)制备] - **表征方法**:傅里叶变换红外光谱(FTIR),核磁共振(NMR),门尼粘度测试,动态力学分析(DMA) [ev-summary-eb7827b72dca]\n- [SYS-02:二氧化硅/ESSBR/SSBR/BR 纳米复合材料] - **改性/官能化路线**:用 ESSBR 部分取代 SSBR,利用环氧基团与硅羟基反应 [ev-summary-eb7827b72dca]"
+    ],
+    "ground_truth": "ESSBR 的环氧基与白炭黑硅羟基发生开环反应且不产生 VOC，可作为大分子偶联剂部分取代 SSBR，并有望替代传统 TESPD。相关 SiO2/ESSBR/SSBR/BR 复合材料拉伸强度最高达到 22.8 MPa，兼具良好抗湿滑和低滚阻；但环氧度升高会使门尼黏度从基胶 54.2 持续上升，因此高环氧度 ESSBR 加工性较差，只适合作为偶联剂而非基体胶。",
+    "ground_truth_context": [
+      "Thesis-035：ESSBR 环氧基与白炭黑硅羟基开环反应，制造过程没有 VOC 排放，可作为大分子偶联剂替代 TESPD。",
+      "SiO2/ESSBR/SSBR/BR 复合材料的拉伸强度最高达到 22.8 MPa，并具有良好抗湿滑和低滚阻性能。",
+      "门尼黏度随环氧度由 SSBR2557 的 54.2 上升至 ESSBR 7% 的 61.1；高环氧度材料只适合作为偶联剂，不能作为基体胶。"
+    ],
+    "expected_samples": [
+      "thesis::Thesis-035"
+    ],
+    "expected_sources": [
+      "thesis"
+    ],
+    "category": "thesis_pure",
+    "difficulty": "medium",
+    "retrieved_samples": [
+      "thesis::Thesis-035",
+      "thesis::Thesis-035",
+      "thesis::Thesis-035"
+    ],
+    "retrieved_sources": [
+      "thesis"
+    ],
+    "response_time_ms": 87189,
+    "sample_count": 3,
+    "mode": "current",
+    "case_id": "CUR-004",
+    "language": "zh",
+    "task_type": "answer",
+    "context_provenance": "generation_evidence_packets",
+    "post_generation_validation": {
+      "valid": true,
+      "unsupported_numbers": [],
+      "packet_count": 1,
+      "claim_grounding": {
+        "valid": true,
+        "claim_count": 6,
+        "cited_claim_count": 6,
+        "citation_coverage": 1.0,
+        "valid_evidence_ids": [
+          "ev-summary-eb7827b72dca"
+        ],
+        "used_evidence_ids": [
+          "ev-summary-eb7827b72dca"
+        ],
+        "invalid_citations": [],
+        "uncited_claims": [],
+        "numeric_validation": {
+          "valid": true,
+          "unsupported_numbers": [],
+          "packet_count": 1
+        }
+      },
+      "answer_obligation_coverage": {
+        "required_obligation_ids": [
+          "document:thesis::Thesis-035",
+          "document_facet:thesis::Thesis-035:benefits",
+          "document_facet:thesis::Thesis-035:limitations",
+          "field:tensile strength",
+          "field:Mooney viscosity"
+        ],
+        "missing_before": [],
+        "appended_count": 0,
+        "missing_after": [],
+        "missing_outcomes_before": [],
+        "missing_outcomes_after": [],
+        "document_packet_count": 1
+      },
+      "generation_error": null,
+      "used_evidence_bounded_fallback": false,
+      "initial_claim_grounding": {
+        "valid": true,
+        "claim_count": 6,
+        "cited_claim_count": 6,
+        "citation_coverage": 1.0,
+        "valid_evidence_ids": [
+          "ev-summary-eb7827b72dca"
+        ],
+        "used_evidence_ids": [
+          "ev-summary-eb7827b72dca"
+        ],
+        "invalid_citations": [],
+        "uncited_claims": [],
+        "numeric_validation": {
+          "valid": true,
+          "unsupported_numbers": [],
+          "packet_count": 1
+        }
+      },
+      "grounding_repair_attempted": false,
+      "rag_v2_sufficiency": {
+        "status": "sufficient",
+        "missing_requirements": [],
+        "allowed_answer_modes": [
+          "evidence-bound answer"
+        ],
+        "blocked_claim_types": [],
+        "rationale": "All hard evidence requirements for this query plan are satisfied.",
+        "coverage": {},
+        "formula_decision_coverage": {},
+        "output_mode": "strict",
+        "scoped_conflicts": [],
+        "warnings": []
+      }
+    }
+  },
+  {
+    "question": "请综合 Journal-029 的 BEP 与 Thesis-035 的 ESSBR 两种无 VOC 白炭黑界面改性路线。",
+    "answer": "## 证据约束回答\n\n### Journal-029\n- 机理 / 量化效果: [DMA tan δ-温度曲线] - 环氧基开环与 SiO2 硅羟基反应 - 形成填料-偶联剂-橡胶共价网络 / 3. | 指标 | Si-69 | BEP | 改善幅度 | tan δ @ 60°C | 0.12 | 0.08 | -33% | | 指标 | Si-69 | BEP | 改善幅度 | tan δ @ 0°C | 0.35 | 0.40 | +14%\n- 收益: [1.] VOC-Free 技术优势 - BEP 不释放乙醇等挥发性副产物 - 符合日益严格的环保法规 - 混炼车间空气质量改善\n###\n- 机理: 环氧基团与硅羟基硅醇基的开环反应不产生挥发性有机化合物(PDF p.70,L4,reported)\n- 机理: [构效关系与机理] ESSBR 与 SSBR/BR 基体具有良好的相容性,可以与橡胶基体交联,可以有效形成 SiO2-ESSBR-橡胶基体化学键(PDF p.110,L4,reported)\n- 量化效果: 环氧化溶聚丁苯橡胶可以制作绿色轮胎胎面胶,环氧度为 8% 时,橡胶的 0°C损耗因子较高且低于硅烷改性剂样品,说明环氧化改性的样品抗湿滑和低滚阻不亚于硅烷改性剂且无 VOC 排放。\n- 量化效果 / 局限: 拉伸强度 | 不同复合材料样品 | 最高达到 22.8 MPa (样品 g) | 与 TESPD 改性的二氧化硅/橡胶纳米复合材料相比,具有更好的性能 | PDF p.98,高（直接报告）,reported | - 不可外推范围:高环氧度丁苯橡胶不能作为基体胶,仅适合作为偶联剂使用 | - 潜在代价:高环氧度橡胶加工性变差,门尼粘度升高,混炼工艺难度增大\n\n## 必需证据补充\n\n- 跨文献证据关系：Journal-029提供机理与微观分散证据；Thesis-035覆盖机理证据。",
+    "contexts": [
+      "【journal::Journal-029 | 采用无VOC界面白炭黑偶联剂提升橡胶复合材料性能 | 问题相关证据维度: mechanism, quantitative_effect, benefits】\n- [DMA tan δ-温度曲线] - 环氧基开环与 SiO2 硅羟基反应 - 形成填料-偶联剂-橡胶共价网络 / 3. | 指标 | Si-69 | BEP | 改善幅度 | tan δ @ 60°C | 0.12 | 0.08 | -33% | | 指标 | Si-69 | BEP | 改善幅度 | tan δ @ 0°C | 0.35 | 0.40 | +14% [ev-summary-2ec27d4757d4]\n- [1.] VOC-Free 技术优势 - BEP 不释放乙醇等挥发性副产物 - 符合日益严格的环保法规 - 混炼车间空气质量改善 [ev-summary-2ec27d4757d4]",
+      "【thesis::Thesis-035 | 环氧化溶聚丁苯橡胶/纳米填料复合材料的制备及性能研究 | 问题相关证据维度: mechanism, quantitative_effect, benefits, limitations】\n- 环氧基团与硅羟基硅醇基的开环反应不产生挥发性有机化合物(PDF p.70,L4,reported) [ev-summary-8baa8c36cde9]\n- [构效关系与机理] ESSBR 与 SSBR/BR 基体具有良好的相容性,可以与橡胶基体交联,可以有效形成 SiO2-ESSBR-橡胶基体化学键(PDF p.110,L4,reported) [ev-summary-8baa8c36cde9]\n- 环氧化溶聚丁苯橡胶可以制作绿色轮胎胎面胶,环氧度为 8% 时,橡胶的 0°C损耗因子较高且低于硅烷改性剂样品,说明环氧化改性的样品抗湿滑和低滚阻不亚于硅烷改性剂且无 VOC 排放。 [ev-summary-8baa8c36cde9]\n- 拉伸强度 | 不同复合材料样品 | 最高达到 22.8 MPa (样品 g) | 与 TESPD 改性的二氧化硅/橡胶纳米复合材料相比,具有更好的性能 | PDF p.98,L1,reported | - **不可外推范围**:高环氧度丁苯橡胶不能作为基体胶,仅适合作为偶联剂使用 | - **潜在代价**:高环氧度橡胶加工性变差,门尼粘度升高,混炼工艺难度增大 [ev-summary-8baa8c36cde9]"
+    ],
+    "ground_truth": "BEP 是小分子环氧基多硫偶联剂：环氧基与硅羟基开环，多硫键参与硫化，不释放乙醇；Journal-029 给出 tan δ@60°C 0.08、tan δ@0°C 0.40。ESSBR 是大分子偶联剂，通过环氧基与硅羟基反应且无 VOC，Thesis-035 报告复合材料拉伸强度最高 22.8 MPa。两者均避免传统硅烷 VOC，但高环氧度 ESSBR 门尼黏度升高，只宜作为偶联剂。",
+    "ground_truth_context": [
+      "Journal-029：BEP 为环氧基多硫无 VOC 偶联剂，tan δ@60°C=0.08，tan δ@0°C=0.40。",
+      "Thesis-035：ESSBR 作为大分子偶联剂与白炭黑硅羟基反应，制造过程无 VOC，复合材料拉伸强度最高 22.8 MPa。",
+      "Thesis-035 同时指出高环氧度 ESSBR 门尼黏度上升、加工性变差，只适合作为偶联剂。"
+    ],
+    "expected_samples": [
+      "journal::Journal-029",
+      "thesis::Thesis-035"
+    ],
+    "expected_sources": [
+      "journal",
+      "thesis"
+    ],
+    "category": "journal_thesis",
+    "difficulty": "hard",
+    "retrieved_samples": [
+      "journal::Journal-029",
+      "thesis::Thesis-035",
+      "thesis::Thesis-035",
+      "journal::Journal-029",
+      "thesis::Thesis-035"
+    ],
+    "retrieved_sources": [
+      "journal",
+      "thesis"
+    ],
+    "response_time_ms": 94159,
+    "sample_count": 5,
+    "mode": "current",
+    "case_id": "CUR-007",
+    "language": "zh",
+    "task_type": "synthesize",
+    "context_provenance": "generation_evidence_packets",
+    "post_generation_validation": {
+      "valid": true,
+      "unsupported_numbers": [],
+      "packet_count": 2,
+      "claim_grounding": {
+        "valid": true,
+        "claim_count": 7,
+        "cited_claim_count": 7,
+        "citation_coverage": 1.0,
+        "valid_evidence_ids": [
+          "ev-summary-2ec27d4757d4",
+          "ev-summary-8baa8c36cde9"
+        ],
+        "used_evidence_ids": [
+          "ev-summary-2ec27d4757d4",
+          "ev-summary-8baa8c36cde9"
+        ],
+        "invalid_citations": [],
+        "uncited_claims": [],
+        "numeric_validation": {
+          "valid": true,
+          "unsupported_numbers": [],
+          "packet_count": 2
+        }
+      },
+      "answer_obligation_coverage": {
+        "required_obligation_ids": [
+          "document:journal::Journal-029",
+          "document_facet:journal::Journal-029:mechanism",
+          "document:thesis::Thesis-035",
+          "document_facet:thesis::Thesis-035:mechanism",
+          "cross_document_relation",
+          "document_outcome:journal::Journal-029",
+          "document_outcome:thesis::Thesis-035"
+        ],
+        "missing_before": [],
+        "appended_count": 0,
+        "missing_after": [],
+        "missing_outcomes_before": [],
+        "missing_outcomes_after": [],
+        "document_packet_count": 2
+      },
+      "grounding_repair_attempted": true,
+      "generation_error": "RuntimeError",
+      "used_evidence_bounded_fallback": false
+    }
+  },
+  {
+    "question": "请综合 Journal-071 与 Patent-026 的含氨基官能化路线：它们如何作用于白炭黑体系，又分别提供了什么证据？",
+    "answer": "## 证据约束回答\n\n### Journal-071\n- 机理 / 收益: 通过活性阴离子聚合将含氨基的1,1-二苯基乙烯(DPE)衍生物引入SSBR链中或链端,利用氨基与白炭黑表面羟基的氢键作用显著改善白炭黑分散并提升轮胎胎面胶的综合性能\n- 量化效果: [5.] α-SSBR在0°C下tan δ较高,抗湿滑性更好\n- 量化效果 / 收益: [5.] F-SSBR复合材料在60°C下的tan δ降低,表明滚动阻力减小\n- 量化效果 / 收益: [1.] 引入氨基后,白炭黑聚集体尺寸从约200 nm显著降低至90-125 nm,三维TXM和SEM均证实分散性大幅提升\n### Patent-026\n- 量化效果: 实施例W1表现出0.87 MPa的剪切模量G*(60°C下测量),落在0.7 MPa至1.1 MPa的目标范围内,同时保持了相对于对照C1的湿制动(100)和干制动(100)性能 [PDF p.17]\n- 量化效果 / 收益: 每100重量份橡胶(phr)包含大于80 phr的改性苯乙烯-丁二烯橡胶(SBR)组分,该组分在其聚合物链内具有带有胺官能团的烷氧基硅烷部分[PDF p.19] - 包含0至20 phr的额外高不饱和二烯弹性体[PDF p.19] - 增塑系统的有效量使橡胶组合物在60°C下测得的剪切模量G*介于0.7 MPa和1.1 MPa之间[PDF p.19] - 包含80 phr至150 phr的无机增强填料[PDF p.19]\n- 收益: 实施例W1的滚动阻力指数为100,优于对比例C1的107.7和对比例C3的111.2(数值越高表示滚动阻力越大/性能越差),表明了在不牺牲制动性能的情况下降低了滚动阻力 [PDF p.17]\n\n## 必需证据补充\n\n- 跨文献证据关系：Journal-071提供机理与微观分散证据；Patent-026回答材料如何制备。",
+    "contexts": [
+      "【journal::Journal-071 | 通过引入氨基官能团改善溶聚丁苯橡胶中白炭黑的分散性 | 问题相关证据维度: mechanism, quantitative_effect, benefits】\n- 通过活性阴离子聚合将含氨基的1,1-二苯基乙烯(DPE)衍生物引入SSBR链中或链端,利用氨基与白炭黑表面羟基的氢键作用显著改善白炭黑分散并提升轮胎胎面胶的综合性能 [ev-summary-1aab96bdd18e]\n- [5.] α-SSBR在0°C下tan δ较高,抗湿滑性更好 [ev-summary-1aab96bdd18e]\n- [5.] F-SSBR复合材料在60°C下的tan δ降低,表明滚动阻力减小 [ev-summary-1aab96bdd18e]\n- [1.] 引入氨基后,白炭黑聚集体尺寸从约200 nm显著降低至90-125 nm,三维TXM和SEM均证实分散性大幅提升 [ev-summary-1aab96bdd18e]",
+      "【patent::Patent-026 | 具有低Tg官能化SBR的轮胎胎面 | 问题相关证据维度: quantitative_effect, benefits】\n- 实施例W1表现出0.87 MPa的剪切模量G*(60°C下测量),落在0.7 MPa至1.1 MPa的目标范围内,同时保持了相对于对照C1的湿制动(100)和干制动(100)性能 [PDF p.17] [ev-summary-552a4a059366]\n- 每100重量份橡胶(phr)包含大于80 phr的改性苯乙烯-丁二烯橡胶(SBR)组分,该组分在其聚合物链内具有带有胺官能团的烷氧基硅烷部分[PDF p.19] - 包含0至20 phr的额外高不饱和二烯弹性体[PDF p.19] - 增塑系统的有效量使橡胶组合物在60°C下测得的剪切模量G*介于0.7 MPa和1.1 MPa之间[PDF p.19] - 包含80 phr至150 phr的无机增强填料[PDF p.19] [ev-summary-552a4a059366]\n- 实施例W1的滚动阻力指数为100,优于对比例C1的107.7和对比例C3的111.2(数值越高表示滚动阻力越大/性能越差),表明了在不牺牲制动性能的情况下降低了滚动阻力 [PDF p.17] [ev-summary-552a4a059366]"
+    ],
+    "ground_truth": "Journal-071 采用含氨基 DPE 衍生物做链中或链端官能化，氢键使白炭黑聚集体由约 200 nm 降至 90–125 nm，并给出 0°C/60°C tan δ 的趋势证据。Patent-026 则限定链内含胺官能团的烷氧基硅烷改性 SBR 及 80–150 phr 无机填料的胎面配方，实施例 W1 给出 G*@60°C=0.87 MPa 和制动/滚阻指数。前者提供微观分散机理，后者提供配方权利要求与轮胎级性能边界。",
+    "ground_truth_context": [
+      "Journal-071：DPE 氨基链中/链端官能化通过氢键使白炭黑聚集体由约 200 nm 降至 90–125 nm。",
+      "Patent-026：改性 SBR 链内含胺官能团烷氧基硅烷部分，胎面含 80–150 phr 无机填料。",
+      "Patent-026 的 W1 在 60°C 的 G* 为 0.87 MPa，湿制动、干制动和滚动阻力指数均为 100。"
+    ],
+    "expected_samples": [
+      "journal::Journal-071",
+      "patent::Patent-026"
+    ],
+    "expected_sources": [
+      "journal",
+      "patent"
+    ],
+    "category": "journal_patent",
+    "difficulty": "hard",
+    "retrieved_samples": [
+      "journal::Journal-071",
+      "journal::Journal-071",
+      "patent::Patent-026",
+      "journal::Journal-071",
+      "journal::Journal-071"
+    ],
+    "retrieved_sources": [
+      "journal",
+      "patent"
+    ],
+    "response_time_ms": 67039,
+    "sample_count": 5,
+    "mode": "current",
+    "case_id": "CUR-008",
+    "language": "zh",
+    "task_type": "synthesize",
+    "context_provenance": "generation_evidence_packets",
+    "post_generation_validation": {
+      "valid": true,
+      "unsupported_numbers": [],
+      "packet_count": 2,
+      "claim_grounding": {
+        "valid": true,
+        "claim_count": 8,
+        "cited_claim_count": 8,
+        "citation_coverage": 1.0,
+        "valid_evidence_ids": [
+          "ev-summary-1aab96bdd18e",
+          "ev-summary-552a4a059366"
+        ],
+        "used_evidence_ids": [
+          "ev-summary-1aab96bdd18e",
+          "ev-summary-552a4a059366"
+        ],
+        "invalid_citations": [],
+        "uncited_claims": [],
+        "numeric_validation": {
+          "valid": true,
+          "unsupported_numbers": [],
+          "packet_count": 2
+        }
+      },
+      "answer_obligation_coverage": {
+        "required_obligation_ids": [
+          "document:journal::Journal-071",
+          "document_facet:journal::Journal-071:mechanism",
+          "document:patent::Patent-026",
+          "cross_document_relation",
+          "document_outcome:journal::Journal-071",
+          "document_outcome:patent::Patent-026"
+        ],
+        "missing_before": [],
+        "appended_count": 0,
+        "missing_after": [],
+        "missing_outcomes_before": [],
+        "missing_outcomes_after": [],
+        "document_packet_count": 2
+      },
+      "grounding_repair_attempted": true,
+      "generation_error": "RuntimeError",
+      "used_evidence_bounded_fallback": false
+    }
+  }
+]

@@ -1,0 +1,27 @@
+﻿case_id,language,dataset_version,task_type,question,mode,category,difficulty,sample_count,response_time_ms,faithfulness,answer_relevancy,context_precision,context_recall,answer_correctness,citation_accuracy,recommendation_completeness,expected_sample_recall,source_coverage,retrieved_sources,retrieved_samples,answer_preview
+CUR-001,zh,2026-08-06.current-three-library.v1,answer,Journal-071 中氨基官能化如何改变白炭黑分散和轮胎动态性能？,current,journal_pure,medium,3,18314,1.000,0.737,1.000,0.667,0.449,1.000,0.000,1.000,1.000,journal,journal::Journal-071|journal::Journal-071|journal::Journal-071,"氨基官能化通过强氢键作用显著细化白炭黑分散，并优化轮胎动态力学性能。具体机制与效果如下：
+
+在分散性方面，F-SSBR链上的氨基与白炭黑表面羟基形成强氢键。该氢键在机械混炼过程中有效传递剪切力，促使白"
+CUR-002,zh,2026-08-06.current-three-library.v1,answer,Journal-029 的 BEP 无 VOC 偶联剂相对 Si-69 有哪些机理和动态性能优势？,current,journal_pure,easy,3,23504,0.389,0.804,1.000,0.500,0.743,1.000,0.250,1.000,1.000,journal,journal::Journal-029|journal::Journal-029|journal::Journal-029,"BEP无VOC偶联剂相较于传统Si-69，在反应机理上实现了零挥发性副产物释放，并在动态力学性能上同步优化了低滚阻与高湿抓地力。具体优势如下：
+
+**机理优势：** 传统Si-69在与白炭黑表面羟基发"
+CUR-003,zh,2026-08-06.current-three-library.v1,answer,Thesis-014 中 POSS 双端基官能化 SSBR 的推荐封端条件和封端效率是多少？,current,thesis_pure,medium,3,52266,0.846,0.727,0.000,0.000,0.344,1.000,0.000,1.000,1.000,thesis,thesis::Thesis-014|thesis::Thesis-014|thesis::Thesis-014,"## 证据约束回答
+
+- POSS双端基官能化SSBR合成研究 3.3丄1封端前加入DPE 在保持反应条件一致条件下, 在聚合反应结束时先加入DPE与链端活性种反应, 15分钟后打入封端剂POSS对 "
+CUR-004,zh,2026-08-06.current-three-library.v1,answer,Thesis-035 如何评价 ESSBR 作为无 VOC 大分子偶联剂的收益和局限？,current,thesis_pure,medium,3,23932,0.812,0.723,1.000,0.500,0.672,1.000,0.000,1.000,1.000,thesis,thesis::Thesis-035|thesis::Thesis-035|thesis::Thesis-035,环氧化溶聚丁苯橡胶（ESSBR）作为无VOC大分子偶联剂在绿色轮胎胎面胶体系中具备突出的环保与综合性能优势，但面临加工窗口收窄的工艺挑战。其核心收益在于：利用环氧基团与二氧化硅表面硅羟基发生化学反应，
+CUR-005,zh,2026-08-06.current-three-library.v1,answer,Patent-001 对端基官能化 SSBR/白炭黑复合材料限定了哪些关键工艺窗口，实施例 1 的动态性能如何？,current,patent_pure,hard,3,104245,0.923,0.711,0.167,1.000,0.303,0.000,0.250,1.000,1.000,patent,patent::Patent-001|patent::Patent-001|patent::Patent-001,"## 证据约束回答
+
+- 200810116804.2 说明书第10/11页在氮气保护下加入计量的1300ml溶剂环己烷、32g苯乙烯和128g丁二烯、、溶于四氢呋喃的双锂引发剂(由萘锂与丁二烯在 2"
+CUR-006,zh,2026-08-06.current-three-library.v1,answer,Patent-026 的低 Tg 官能化 SBR 胎面配方边界是什么，实施例 W1 是否改善了制动与滚阻平衡？,current,patent_pure,hard,3,45590,0.857,0.486,0.250,0.667,0.289,0.000,0.000,1.000,1.000,patent,patent::Patent-026|patent::Patent-026|patent::Patent-026,"## 证据约束回答
+
+- WO2020/068128 PCT/US2018/053531 [00o5]Particular embodiments of such rubber composition"
+CUR-007,zh,2026-08-06.current-three-library.v1,synthesize,请综合 Journal-029 的 BEP 与 Thesis-035 的 ESSBR 两种无 VOC 白炭黑界面改性路线。,current,journal_thesis,hard,5,105001,0.906,0.731,0.000,0.333,0.372,1.000,0.750,1.000,1.000,journal|thesis,journal::Journal-029|thesis::Thesis-035|thesis::Thesis-035|journal::Journal-029|thesis::Thesis-035,"### 1. 直接回答
+Journal-029 报道的小分子环氧基偶联剂（BEP）与 报道的大分子环氧化溶聚丁苯橡胶（ESSBR）均提供了消除挥发性有机化合物（VOC）排放的白炭黑界面改性方案，二者均"
+CUR-008,zh,2026-08-06.current-three-library.v1,synthesize,请综合 Journal-071 与 Patent-026 的含氨基官能化路线：它们如何作用于白炭黑体系，又分别提供了什么证据？,current,journal_patent,hard,5,154663,1.000,0.615,0.000,0.000,0.592,1.000,1.000,1.000,1.000,journal|patent,journal::Journal-071|journal::Journal-071|patent::Patent-026|journal::Journal-071|journal::Journal-071,"### 1. 直接回答
+Journal-071 阐明了含氨基官能团（F-SSBR）通过氢键作用改善白炭黑分散的微观机理与界面结构特征（参考文献：《通过引入氨基官能团改善溶聚丁苯橡胶中白炭黑的分散性》；"
+CUR-009,zh,2026-08-06.current-three-library.v1,synthesize,Patent-002 的 ESSBR 制备证据与 Thesis-035 的复合材料应用证据如何互补？,current,thesis_patent,hard,5,90574,0.636,0.500,0.000,0.000,0.380,0.000,0.250,1.000,1.000,thesis|patent,thesis::Thesis-035|thesis::Thesis-035|thesis::Thesis-035|thesis::Thesis-035|patent::Patent-002,"## 证据约束回答
+
+- [0007]本发明的有益之处为:要制备具有高弹性防水耐蚀材料,常用方法是橡胶与环氧树脂混拼,并添加大量表面活性剂、偶联剂来改善橡胶、环氧树脂与无机粒子之间的相容性,提高材.."
+CUR-010,zh,2026-08-06.current-three-library.v1,synthesize,综合 Journal-071、Thesis-038 和 Patent-001 的证据，说明氨基官能化、硅氧烷添加剂和卤代硅烷端封路线改善 SSBR/白炭黑界面的机理与量化效果。,current,three_library,hard,5,62569,0.875,0.554,0.000,0.250,0.329,1.000,0.250,1.000,1.000,thesis|journal|patent,thesis::Thesis-038|journal::Journal-071|journal::Journal-071|thesis::Thesis-038|patent::Patent-001,"## 证据约束回答
+
+- 说明了端基官能化胶料与白炭黑经过充分的缩合反应之后,能够很好地加强填料-聚合物间相互作用,提高填料在基体中的分散性,降低胶料的内摩擦损耗值,减少生热。 （参考文献：《端基官能"

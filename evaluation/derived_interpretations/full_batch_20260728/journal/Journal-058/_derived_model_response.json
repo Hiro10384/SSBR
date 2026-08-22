@@ -1,0 +1,264 @@
+{
+  "input_signature": "3f350cc2a28e81018059c00e9b62bff6981841e2f79b7a8f84976a32d7d864e9",
+  "model": "qwen3.7-flash-2026-07-15",
+  "payload": {
+    "mechanical": {
+      "interpretations": [
+        {
+          "evidence_ids": [
+            "M12"
+          ],
+          "text_en": "Silane coupling agents improve nano/microscale dispersion, yielding smoother abraded surfaces compared to unmodified precipitated or in-situ silica samples (M12).",
+          "text_zh": "硅烷偶联剂改善纳米/微米级分散性，使磨耗表面较未改性沉淀或原位二氧化硅样品更平滑（M12）。"
+        },
+        {
+          "evidence_ids": [
+            "M12"
+          ],
+          "text_en": "After matching crosslink densities by adjusting cure state (TC90 to TC50), in-situ silica compounds without silane modification exhibit superior crack propagation properties compared to precipitated silica, while silane incorporation slightly reduces these properties (M12).",
+          "text_zh": "通过调整硫化状态(TC90至TC50)匹配交联密度后，原位二氧化硅未改性化合物表现出优于外源二氧化硅的裂纹扩展性能；但引入硅烷会略微降低裂纹扩展特性（M12）。"
+        },
+        {
+          "evidence_ids": [
+            "M08",
+            "M09",
+            "M11"
+          ],
+          "text_en": "SSBR is a non-crystallizable synthetic rubber lacking self-reinforcement under mechanical deformation, resulting in poorer tear strength and crack propagation characteristics that heavily depend on filler reinforcement (M08, M09, M11).",
+          "text_zh": "SSBR为不可结晶合成橡胶，缺乏机械变形下的自增强行为，因此撕裂强度与裂纹扩展性能较差，高度依赖填料补强（M08, M09, M11）。"
+        },
+        {
+          "evidence_ids": [
+            "M06"
+          ],
+          "text_en": "tan δ near 60°C serves as a proxy for rolling resistance and fuel efficiency rather than direct tire testing (M06).",
+          "text_zh": "约60°C附近的tan δ被用作滚动阻力与燃油效率的代理指标，而非直接轮胎测试（M06）。"
+        }
+      ],
+      "limitations_en": [
+        "Friction tester velocity limit is below 1 m/s, necessitating WLF-based temperature extrapolation for 10 mm/s testing conditions, introducing model assumption errors (M03).",
+        "Rolling resistance assessment relies solely on tan δ measurements around 60°C as a proxy, without direct tire road testing validation (M06).",
+        "SSBR inherently lacks mechanically induced crystallization capability, limiting intrinsic self-reinforcement and making performance gains entirely dependent on filler system selection (M08, M09, M11).",
+        "Abraded surface morphology is evaluated qualitatively via SEM roughness differences without quantitative surface roughness parameters (M12)."
+      ],
+      "limitations_zh": [
+        "摩擦测试仪速度上限低于1 m/s，需依赖WLF原理外推计算10 mm/s条件下的测试温度，存在模型假设误差（M03）。",
+        "滚动阻力评估仅基于60°C附近的tan δ作为代理参数，未进行直接轮胎路试验证（M06）。",
+        "SSBR本身不具备机械变形诱导结晶能力，限制了本征自增强效果，性能提升完全依赖填料体系选择（M08, M09, M11）。",
+        "磨耗表面形貌仅通过SEM定性观察粗糙度差异，缺乏定量表面粗糙度参数（M12）。"
+      ],
+      "methods": [
+        {
+          "condition_en": "Velocity <1 m/s, calculated test temperature for 10 mm/s using WLF constants C1=17.44, C2=51.6 K and composite Tg",
+          "condition_zh": "速度<1 m/s，基于WLF常数C1=17.44、C2=51.6 K及复合材料Tg推算10 mm/s对应测试温度",
+          "evidence_ids": [
+            "M03"
+          ],
+          "name_en": "Linear Friction Tester with WLF Correction",
+          "name_zh": "线性摩擦测试仪与WLF修正"
+        },
+        {
+          "condition_en": "Bareiss Prüfgerätebau GmbH equipment, DIN ISO 4649 standard, 10 N static load, ∅16.1 mm × 4.2 mm circular samples",
+          "condition_zh": "Bareiss Prüfgerätebau GmbH设备，DIN ISO 4649标准，10 N静态载荷，∅16.1 mm × 4.2 mm圆形样品",
+          "evidence_ids": [
+            "M01"
+          ],
+          "name_en": "Rotary Drum Abrasion Test",
+          "name_zh": "旋转鼓式磨耗测试"
+        },
+        {
+          "condition_en": "Un-notched specimens with widths W1=80 mm and W2=60 mm, measuring elastic pure shear strain-energy density w from stress-strain curve unloading cycle to eliminate edge effect contribution",
+          "condition_zh": "无缺口试样宽度W1=80 mm与W2=60 mm，从应力-应变曲线卸载循环测量弹性纯剪切应变能密度w以消除边缘效应",
+          "evidence_ids": [
+            "M10"
+          ],
+          "name_en": "Tear Fatigue Analyzer / Pure Shear Test",
+          "name_zh": "撕裂疲劳分析仪/纯剪切测试"
+        },
+        {
+          "condition_en": "Temperature sweep mode at 10 Hz frequency to determine Tg of unfilled rubber and silica-filled composites",
+          "condition_zh": "温度扫描模式，频率10 Hz，用于测定未填充橡胶及二氧化硅复合材料的Tg",
+          "evidence_ids": [
+            "M03"
+          ],
+          "name_en": "Dynamic Mechanical Analysis (DMA)",
+          "name_zh": "动态机械分析(DMA)"
+        }
+      ],
+      "results": [
+        {
+          "comparison_en": "Unfilled baseline",
+          "comparison_zh": "未填充基准",
+          "evidence_ids": [
+            "M01"
+          ],
+          "metric_en": "Glass transition temperature (Tg)",
+          "metric_zh": "玻璃化转变温度",
+          "sample": "Gum",
+          "unit": "°C",
+          "value": "-27.8"
+        },
+        {
+          "comparison_en": "In-situ silane modified",
+          "comparison_zh": "原位硅烷改性",
+          "evidence_ids": [
+            "M01"
+          ],
+          "metric_en": "Glass transition temperature (Tg)",
+          "metric_zh": "玻璃化转变温度",
+          "sample": "i-30s",
+          "unit": "°C",
+          "value": "-26.0"
+        },
+        {
+          "comparison_en": "Ex-situ silane modified",
+          "comparison_zh": "外源硅烷改性",
+          "evidence_ids": [
+            "M01"
+          ],
+          "metric_en": "Glass transition temperature (Tg)",
+          "metric_zh": "玻璃化转变温度",
+          "sample": "x-30s",
+          "unit": "°C",
+          "value": "-26.8"
+        },
+        {
+          "comparison_en": "WLF extrapolation (10 mm/s)",
+          "comparison_zh": "WLF推算(10 mm/s)",
+          "evidence_ids": [
+            "M01"
+          ],
+          "metric_en": "Calculated friction test temperature (Tcalc)",
+          "metric_zh": "计算摩擦测试温度",
+          "sample": "Gum",
+          "unit": "°C",
+          "value": "14.96"
+        },
+        {
+          "comparison_en": "In-situ silane modified",
+          "comparison_zh": "原位硅烷改性",
+          "evidence_ids": [
+            "M01"
+          ],
+          "metric_en": "Hardness",
+          "metric_zh": "硬度",
+          "sample": "i-30s",
+          "unit": "Shore A",
+          "value": "59"
+        },
+        {
+          "comparison_en": "Unfilled baseline",
+          "comparison_zh": "未填充基准",
+          "evidence_ids": [
+            "M01"
+          ],
+          "metric_en": "Crosslink density",
+          "metric_zh": "交联密度",
+          "sample": "Gum",
+          "unit": "10−4 g/cm3",
+          "value": "1.463"
+        },
+        {
+          "comparison_en": "In-situ silane modified",
+          "comparison_zh": "原位硅烷改性",
+          "evidence_ids": [
+            "M01"
+          ],
+          "metric_en": "Crosslink density",
+          "metric_zh": "交联密度",
+          "sample": "i-30s",
+          "unit": "10−4 g/cm3",
+          "value": "2.718"
+        },
+        {
+          "comparison_en": "Unfilled baseline",
+          "comparison_zh": "未填充基准",
+          "evidence_ids": [
+            "M02"
+          ],
+          "metric_en": "Crosslink density",
+          "metric_zh": "交联密度",
+          "sample": "SSBR-Gum",
+          "unit": "10−4 g/cm3",
+          "value": "1.463"
+        },
+        {
+          "comparison_en": "TC50 cure state",
+          "comparison_zh": "TC50硫化状态",
+          "evidence_ids": [
+            "M02"
+          ],
+          "metric_en": "Crosslink density",
+          "metric_zh": "交联密度",
+          "sample": "i-30s_TC50",
+          "unit": "10−4 g/cm3",
+          "value": "2.232"
+        },
+        {
+          "comparison_en": "Unfilled baseline",
+          "comparison_zh": "未填充基准",
+          "evidence_ids": [
+            "M02"
+          ],
+          "metric_en": "Tear fatigue metric",
+          "metric_zh": "撕裂疲劳指标",
+          "sample": "SSBR-Gum",
+          "unit": "-",
+          "value": "2.9"
+        },
+        {
+          "comparison_en": "TC50 cure state",
+          "comparison_zh": "TC50硫化状态",
+          "evidence_ids": [
+            "M02"
+          ],
+          "metric_en": "Tear fatigue metric",
+          "metric_zh": "撕裂疲劳指标",
+          "sample": "i-30s_TC50",
+          "unit": "-",
+          "value": "5.4"
+        },
+        {
+          "comparison_en": "Lower hysteresis and smaller tan δ around ca 60°C indicate lower rolling resistance",
+          "comparison_zh": "约60°C温区较低滞后与较小tan δ指示更低滚动阻力",
+          "evidence_ids": [
+            "M06"
+          ],
+          "metric_en": "Rolling resistance proxy (tan δ)",
+          "metric_zh": "滚动阻力代理指标(tan δ)",
+          "sample": "-",
+          "unit": "-",
+          "value": "-"
+        }
+      ],
+      "summary_en": "Linear friction testing with WLF correction, rotary drum abrasion, and pure shear tear fatigue analysis were employed to evaluate friction, wear, and crack propagation behaviors of SSBR composites filled with in-situ and ex-situ silica. Combined with DMA-derived Tg and crosslink density, the study elucidates how silane modification, filler type, and cure state govern dispersion, surface morphology, and tear resistance.",
+      "summary_zh": "针对原位与外源二氧化硅填充的SSBR复合材料，采用WLF修正的线性摩擦测试、旋转鼓式磨耗测试及纯剪切撕裂疲劳分析评估其摩擦、耐磨与裂纹扩展行为。结合DMA测定玻璃化转变温度与交联密度，阐明硅烷偶联剂改性、填料类型及硫化状态对分散性、表面形貌及抗撕裂性能的调控机制。"
+    },
+    "tem": {
+      "interpretations": [
+        {
+          "evidence_ids": [
+            "T01"
+          ],
+          "text_en": "Fundamental differences in microscopic morphology and particle size between in-situ and precipitated silica lead to distinct reinforcement mechanisms; matching crosslink densities highlights the dominant role of filler intrinsic structure on crack propagation (T01).",
+          "text_zh": "原位二氧化硅与沉淀二氧化硅在微观形貌与粒径上存在本质区别，导致补强机制不同；交联密度匹配后凸显填料本体结构对裂纹扩展的主导作用（T01）。"
+        }
+      ],
+      "limitations_en": [
+        "Current evidence only cites qualitative SEM/TEM conclusions from prior investigations, lacking direct TEM observational data or specific particle size values from this study.",
+        "The magnitude of silane's negative impact on crack propagation is not quantified, and TEM observed sizes are not distinguished from nominal filler sizes."
+      ],
+      "limitations_zh": [
+        "当前证据仅引用先前研究的SEM/TEM定性结论，未提供本次实验的直接TEM观测数据或具体粒径数值。",
+        "硅烷对裂纹扩展的负面影响程度未量化，且未区分TEM观测尺寸与标称填料尺寸。"
+      ],
+      "methods": [],
+      "results": [],
+      "summary_en": "SEM and TEM analyses from prior investigations reveal distinct differences in particle size, morphology, and reinforcement characteristics between precipitated and in-situ silica. After matching crosslink densities via equilibrium swelling and the Flory-Rehner equation, in-situ silica compounds without silane modification exhibit superior crack propagation properties compared to precipitated silica, while silane incorporation slightly reduces these properties.",
+      "summary_zh": "基于先前研究的SEM与TEM分析表明，沉淀法与原位法二氧化硅的粒径与形貌存在显著差异，且补强特性截然不同。通过平衡溶胀法与Flory-Rehner方程测定交联密度并匹配后，证实原位二氧化硅未改性化合物的裂纹扩展性能优于外源二氧化硅，而硅烷的引入会轻微削弱该特性。"
+    }
+  },
+  "received_at": "2026-07-28T07:51:09.334970+00:00",
+  "request_signature": "53850ae8e2f24035fa1bc816cc30c72ea34dd35f8947abd660428a9929d49be8",
+  "schema_version": 1
+}

@@ -1,0 +1,14 @@
+{
+  "batch_root": "E:\\桌面\\SSBR\\knowledge_base\\.staging\\20260723_unified_three_library_v1",
+  "case_count": 501,
+  "case_counts": {
+    "current_visible_id": 172,
+    "legacy_alias": 277,
+    "patent_publication_number": 26,
+    "patent_application_number": 26
+  },
+  "legacy_thesis_identifier_count": 77,
+  "failure_count": 0,
+  "failures": [],
+  "valid": true
+}

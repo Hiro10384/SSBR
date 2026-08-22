@@ -1,0 +1,448 @@
+{
+  "input_signature": "72d122253cc291398bb13f708e551bd85b499b0a9ab2b5d6c0f76db60005852c",
+  "model": "qwen3.7-flash-2026-07-15",
+  "payload": {
+    "dsc": {
+      "interpretations": [
+        {
+          "evidence_ids": [
+            "D04"
+          ],
+          "text_en": "Two baseline drifts on DSC curves for PSB-b-PMy and s-PSB-b-PMy corresponded to Tg of styrene-butadiene and myrcene sections, successfully proving successful synthesis of micro-phase separated structures.",
+          "text_zh": "PSB-b-PMy与s-PSB-b-PMy的DSC曲线出现两条基线漂移，分别对应苯乙烯-丁二烯段与月桂烯段的Tg，成功证明了微相分离结构的合成。"
+        },
+        {
+          "evidence_ids": [
+            "D05",
+            "D07",
+            "D08"
+          ],
+          "text_en": "Tire tread elastomers require low Tg and high room-temperature flexibility; reduced side-chain content and increased main-chain flexibility facilitate chain segment conformational transformation, thereby lowering Tg.",
+          "text_zh": "轮胎胎面胶需要低Tg和高室温柔性；侧链比例减少与主链柔性增加有利于链段构象转变，从而降低Tg。"
+        }
+      ],
+      "limitations_en": [
+        "DSC measures bulk thermal transitions and cannot directly quantify interfacial filler-rubber interactions or hysteresis behavior under dynamic loading conditions."
+      ],
+      "limitations_zh": [
+        "DSC测量的是本体热转变，无法直接量化填料-橡胶界面在动态载荷下的相互作用或滞后行为。"
+      ],
+      "methods": [
+        {
+          "condition_en": "Q2000 instrument, nitrogen purge, 10 °C/min heating rate, -100 to 100 °C, Tg determined from second heating run",
+          "condition_zh": "Q2000仪器，氮气保护，10 °C/min升温速率，-100至100 °C，取第二次加热曲线测定Tg",
+          "evidence_ids": [
+            "D01"
+          ],
+          "name_en": "Differential scanning calorimetry",
+          "name_zh": "差示扫描量热法"
+        }
+      ],
+      "results": [
+        {
+          "comparison_en": "Tg increased after adjusting from random to block bottlebrush structure",
+          "comparison_zh": "由无规调整为嵌段瓶刷结构后Tg升高",
+          "evidence_ids": [
+            "D02"
+          ],
+          "metric_en": "Tg of PSB-b-PMy (26% My)",
+          "metric_zh": "PSB-b-PMy(26%) Tg",
+          "sample": "PSB-b-PMy (26% My)",
+          "unit": "°C",
+          "value": "-22.9"
+        },
+        {
+          "comparison_en": "Star-block structure further lowered Tg",
+          "comparison_zh": "星型结构进一步降低Tg",
+          "evidence_ids": [
+            "D02"
+          ],
+          "metric_en": "Tg of s-PSB-b-PMy (26% My)",
+          "metric_zh": "s-PSB-b-PMy(26%) Tg",
+          "sample": "s-PSB-b-PMy (26% My)",
+          "unit": "°C",
+          "value": "-30.5"
+        },
+        {
+          "comparison_en": "Decreased myrcene content led to lower Tg",
+          "comparison_zh": "月桂烯含量降低导致Tg下降",
+          "evidence_ids": [
+            "D02"
+          ],
+          "metric_en": "Tg of PSB-b-PMy (16% My)",
+          "metric_zh": "PSB-b-PMy(16%) Tg",
+          "sample": "PSB-b-PMy (16% My)",
+          "unit": "°C",
+          "value": "-35.5"
+        },
+        {
+          "comparison_en": "Single transition points confirmed completely amorphous state",
+          "comparison_zh": "单一转变点，证实完全非晶态",
+          "evidence_ids": [
+            "D05"
+          ],
+          "metric_en": "Tg range of homopolymers/random copolymers",
+          "metric_zh": "均聚物/无规共聚物 Tg范围",
+          "sample": "PSB, PMy, PSBMy",
+          "unit": "°C",
+          "value": "-51.2 to -55.5, -32.5 to -18.5"
+        },
+        {
+          "comparison_en": "Content decrease caused slight Tg reduction in myrcene segment",
+          "comparison_zh": "含量下降导致月桂烯段Tg轻微降低",
+          "evidence_ids": [
+            "D03",
+            "D04"
+          ],
+          "metric_en": "Rigid 3,4-myrcene microstructure content",
+          "metric_zh": "3,4-月桂烯微结构含量",
+          "sample": "PMy (16% vs 26% My)",
+          "unit": "%",
+          "value": "78 to 51"
+        }
+      ],
+      "summary_en": "DSC analysis revealed micro-phase separation in polymers with bottlebrush structures, exhibiting two glass transition temperatures. Tg shifted with variations in styrene content and side-chain proportion, confirming the correlation between microstructure and thermal properties.",
+      "summary_zh": "DSC测试表明，引入瓶刷结构后聚合物呈现微相分离特征，具有两个玻璃化转变温度。随着苯乙烯含量增加或侧链比例变化，Tg发生相应偏移，证实了微结构与热性能的关联。"
+    },
+    "mechanical": {
+      "interpretations": [
+        {
+          "evidence_ids": [
+            "M01"
+          ],
+          "text_en": "Physical blending improved CB dispersibility but increased rubber macromolecule free-end concentration, strengthening rolling resistance and offsetting modification benefits.",
+          "text_zh": "物理共混虽改善炭黑分散，但增加了橡胶大分子自由端浓度，反而强化了滚动阻力，抵消了改性收益。"
+        },
+        {
+          "evidence_ids": [
+            "M01"
+          ],
+          "text_en": "Copolymerization integration strengthened filler-matrix networks, limiting chain movement to raise Tg and shift peaks rightward; weakened filler networks reduced chain bondage, involving more chains in glass transition and increasing internal friction and tan δmax.",
+          "text_zh": "共聚集成方法增强了填料-基质网络，限制链段运动使Tg升高且峰右移；同时弱化的填料网络减少了对橡胶链的束缚，参与玻璃化转变的链段增多，内摩擦增大导致tan δmax升高。"
+        },
+        {
+          "evidence_ids": [
+            "M03",
+            "M04"
+          ],
+          "text_en": "Coupling linear blocks into star structures (s-b-SBMR(26)) reduced hysteresis loss, achieving the lowest tan δ at 60 °C, proving bottlebrush segment introduction effectively optimizes dynamic mechanical properties.",
+          "text_zh": "将线性嵌段耦合为星型结构（s-b-SBMR(26)）降低了滞后损失，获得最低60°C tan δ，证明瓶刷链段引入能有效优化动态力学性能。"
+        },
+        {
+          "evidence_ids": [
+            "M01",
+            "M04",
+            "M05"
+          ],
+          "text_en": "Laboratory DMA tan δ values serve merely as proxies for tire rolling resistance and wet skid resistance, without full-scale real-tire road testing validation.",
+          "text_zh": "实验室DMA测得的tan δ仅作为轮胎滚动阻力与湿地抓地力的代理指标，未进行全尺寸实胎路试验证。"
+        }
+      ],
+      "limitations_en": [
+        "Dynamic mechanical property evaluation relies on tan δ proxy metrics, lacking full-scale tire testing data under actual road operating conditions.",
+        "Cross-link density measured via equilibrium swelling may not fully capture spatial heterogeneity and local cross-linking unevenness in the vulcanized network."
+      ],
+      "limitations_zh": [
+        "动态力学性能评估依赖tan δ代理指标，缺乏实际道路工况下的全尺寸轮胎测试数据。",
+        "交联密度通过平衡溶胀法测定，可能无法完全反映硫化网络的空间异质性与局部交联不均。"
+      ],
+      "methods": [
+        {
+          "condition_en": "GT-7082S2 instrument, 100 °C",
+          "condition_zh": "GT-7082S2仪器，100 °C",
+          "evidence_ids": [
+            "M09"
+          ],
+          "name_en": "Mooney viscosity",
+          "name_zh": "门尼粘度"
+        },
+        {
+          "condition_en": "CMT4104 instrument, ISO 372,005 and ISO 34/1-1994 protocols",
+          "condition_zh": "CMT4104仪器，ISO 372,005与ISO 34/1-1994标准",
+          "evidence_ids": [
+            "M09",
+            "M12"
+          ],
+          "name_en": "Tensile and tear properties",
+          "name_zh": "拉伸与撕裂性能"
+        },
+        {
+          "condition_en": "VA 3000 analyzer, tension mode, 1 Hz frequency, 0.1% dynamic strain, -80 to 80 °C sweep",
+          "condition_zh": "VA 3000仪器，拉伸模式，1 Hz频率，0.1%动态应变，-80至80 °C温区",
+          "evidence_ids": [
+            "M10",
+            "M11"
+          ],
+          "name_en": "Dynamic mechanical thermal analysis",
+          "name_zh": "动态机械热分析"
+        },
+        {
+          "condition_en": "Equilibrium swelling method",
+          "condition_zh": "平衡溶胀法测定",
+          "evidence_ids": [
+            "M12"
+          ],
+          "name_en": "Chemical cross-link density",
+          "name_zh": "化学交联密度"
+        }
+      ],
+      "results": [
+        {
+          "comparison_en": "Star-block maintained highest value, physical blending slightly decreased",
+          "comparison_zh": "星型结构保持最高值，物理共混略降",
+          "evidence_ids": [
+            "M02"
+          ],
+          "metric_en": "Tensile strength",
+          "metric_zh": "拉伸强度",
+          "sample": "SBR, SBR(75)+MR, r-SBMR(26), b-SBMR(16), b-SBMR(26), b-SBMR(35), s-b-SBMR(26)",
+          "unit": "MPa",
+          "value": "15.1±0.5, 13.8±0.1, 15.1±0.4, 15.0±0.5, 14.4±0.2, 14.5±0.1, 15.5±0.3"
+        },
+        {
+          "comparison_en": "Star-block highest, block structures generally lower than unmodified SBR",
+          "comparison_zh": "星型结构最高，嵌段结构普遍低于未改性SBR",
+          "evidence_ids": [
+            "M02"
+          ],
+          "metric_en": "300% modulus",
+          "metric_zh": "300%定伸应力",
+          "sample": "SBR, SBR(75)+MR, r-SBMR(26), b-SBMR(16), b-SBMR(26), b-SBMR(35), s-b-SBMR(26)",
+          "unit": "MPa",
+          "value": "10.1, 8.5, 9.2, 9.5, 9.1, 8.9, 10.5"
+        },
+        {
+          "comparison_en": "Star-block increased by 8.30% compared to unmodified SBR",
+          "comparison_zh": "星型结构较未改性SBR提升8.30%",
+          "evidence_ids": [
+            "M02",
+            "M07"
+          ],
+          "metric_en": "Elongation at break",
+          "metric_zh": "断裂伸长率",
+          "sample": "SBR, SBR(75)+MR, r-SBMR(26), b-SBMR(16), b-SBMR(26), b-SBMR(35), s-b-SBMR(26)",
+          "unit": "%",
+          "value": "409, 443, 430, 411, 426, 440, 412"
+        },
+        {
+          "comparison_en": "b-SBMR(16) reached peak at 5.91 kN/m",
+          "comparison_zh": "b-SBMR(16)达峰值5.91 kN/m",
+          "evidence_ids": [
+            "M02"
+          ],
+          "metric_en": "Tear strength",
+          "metric_zh": "撕裂强度",
+          "sample": "SBR, SBR(75)+MR, r-SBMR(26), b-SBMR(16), b-SBMR(26), b-SBMR(35), s-b-SBMR(26)",
+          "unit": "kN/m",
+          "value": "3.60, 3.74, 4.38, 5.91, 4.41, 4.73, 4.20"
+        },
+        {
+          "comparison_en": "High myrcene content block structures showed significant hardness reduction",
+          "comparison_zh": "高月桂烯含量嵌段结构硬度显著下降",
+          "evidence_ids": [
+            "M02"
+          ],
+          "metric_en": "Shore A",
+          "metric_zh": "邵氏A硬度",
+          "sample": "SBR, SBR(75)+MR, r-SBMR(26), b-SBMR(16), b-SBMR(26), b-SBMR(35), s-b-SBMR(26)",
+          "unit": "-",
+          "value": "38.8±0.2, 36.8±0.2, 39.4±0.1, 36.0±0.3, 29.4±0.2, 29.1±0.2, 38.1±0.1"
+        },
+        {
+          "comparison_en": "Copolymer modification slightly reduced cross-link density",
+          "comparison_zh": "共聚改性略微降低交联密度",
+          "evidence_ids": [
+            "M02"
+          ],
+          "metric_en": "Cross-link density",
+          "metric_zh": "交联密度",
+          "sample": "SBR, SBR(75)+MR, r-SBMR(26), b-SBMR(16), b-SBMR(26), b-SBMR(35), s-b-SBMR(26)",
+          "unit": "10^-4 mol/cm3",
+          "value": "70, 69, 64, 65, 65, 63, 67"
+        },
+        {
+          "comparison_en": "b-SBMR(26) highest, serving as wet skid resistance proxy superior to other modified systems",
+          "comparison_zh": "b-SBMR(26)最高，作为湿地抓地力代理指标优于其他改性体系",
+          "evidence_ids": [
+            "M05"
+          ],
+          "metric_en": "tan δ at 0 °C",
+          "metric_zh": "0°C损耗因子",
+          "sample": "SBR, SBR(75)+MR, r-SBMR(26), b-SBMR(16), b-SBMR(26), b-SBMR(35), s-b-SBMR(26)",
+          "unit": "-",
+          "value": "0.430, 0.372, 0.473, 0.568, 0.752, 0.716, 0.467"
+        },
+        {
+          "comparison_en": "s-b-SBMR(26) lowest, optimal as rolling resistance proxy",
+          "comparison_zh": "s-b-SBMR(26)最低，作为滚动阻力代理指标最优",
+          "evidence_ids": [
+            "M05"
+          ],
+          "metric_en": "tan δ at 60 °C",
+          "metric_zh": "60°C损耗因子",
+          "sample": "SBR, SBR(75)+MR, r-SBMR(26), b-SBMR(16), b-SBMR(26), b-SBMR(35), s-b-SBMR(26)",
+          "unit": "-",
+          "value": "0.149, 0.146, 0.130, 0.122, 0.101, 0.123, 0.089"
+        },
+        {
+          "comparison_en": "Block structure showed greater deformation resistance than random structure",
+          "comparison_zh": "嵌段结构抗变形能力高于无规结构",
+          "evidence_ids": [
+            "M06"
+          ],
+          "metric_en": "G0",
+          "metric_zh": "零剪切平台模量",
+          "sample": "r-SBMR(26), b-SBMR(26)",
+          "unit": "kPa",
+          "value": "778.98, 718.86"
+        },
+        {
+          "comparison_en": "Star-block structure showed most significant filler network weakening",
+          "comparison_zh": "星型结构填料网络弱化最显著",
+          "evidence_ids": [
+            "M08"
+          ],
+          "metric_en": "Payne effect reduction",
+          "metric_zh": "Payne效应降幅",
+          "sample": "s-b-SBMR(26) vs SBR",
+          "unit": "%",
+          "value": "87.1"
+        },
+        {
+          "comparison_en": "Copolymer modification reduced rolling resistance across the board, star-block showed largest drop",
+          "comparison_zh": "共聚改性均降低滚动阻力，星型结构降幅最大",
+          "evidence_ids": [
+            "M04"
+          ],
+          "metric_en": "Rolling resistance change",
+          "metric_zh": "滚动阻力变化",
+          "sample": "SBR(75)+MR, r-SBMR(26), b-SBMR(26), s-b-SBMR(26) vs SBR",
+          "unit": "%",
+          "value": "2.01, 12.7, 32.2, 40.2"
+        },
+        {
+          "comparison_en": "Star-block structure significantly enhanced wet skid resistance",
+          "comparison_zh": "星型结构湿地抓地力显著提升",
+          "evidence_ids": [
+            "M07"
+          ],
+          "metric_en": "Wet skid resistance change",
+          "metric_zh": "湿地抓地力变化",
+          "sample": "s-b-SBMR(26) vs SBR",
+          "unit": "%",
+          "value": "74.8"
+        }
+      ],
+      "summary_en": "Incorporating β-myrcene bottlebrush segments via physical blending and chemical copolymerization (random, block, star-block) significantly improved carbon black dispersibility and optimized dynamic mechanical properties. The star-block structure exhibited the lowest tan δ at 60 °C and highest tan δ at 0 °C due to reduced free-end concentration, yielding superior comprehensive rolling resistance and wet skid resistance.",
+      "summary_zh": "通过物理共混与化学共聚（无规、嵌段、星型嵌段）引入β-月桂烯瓶刷链段，显著改善了炭黑分散性并优化了动态力学性能。星型结构因自由端浓度降低而表现出最低的60°C tan δ和最高的0°C tan δ，综合滚动阻力与湿地抓地力表现最优。"
+    },
+    "nmr": {
+      "interpretations": [
+        {
+          "evidence_ids": [
+            "N02",
+            "N03"
+          ],
+          "text_en": "1H NMR spectra effectively distinguished micro-sequence structures of random, block, and star copolymers, providing direct structural evidence for bottlebrush segment construction.",
+          "text_zh": "1H NMR谱图有效区分了无规、嵌段与星型共聚物的微观序列结构，为瓶刷链段的构建提供了直接的结构证据。"
+        }
+      ],
+      "limitations_en": [
+        "1H NMR provides qualitative structural confirmation and microstructural ratio data but lacks direct capability for absolute quantification of branching density or molecular weight distributions."
+      ],
+      "limitations_zh": [
+        "1H NMR仅提供定性结构确认与微结构比例数据，缺乏对支化密度绝对定量或分子量分布的直接表征能力。"
+      ],
+      "methods": [
+        {
+          "condition_en": "ARX400 (400 MHz) spectrometer, deuterated chloroform (3 wt%) solvent, tetramethylsilane internal reference",
+          "condition_zh": "ARX400 (400 MHz)谱仪，氘代氯仿(3 wt%)溶剂，四甲基硅烷内标",
+          "evidence_ids": [
+            "N01"
+          ],
+          "name_en": "1H NMR spectroscopy",
+          "name_zh": "质子核磁共振波谱"
+        }
+      ],
+      "results": [
+        {
+          "comparison_en": "Characteristic peaks clearly assigned, confirming successful incorporation of myrcene units",
+          "comparison_zh": "特征峰明确归属，证实月桂烯单元成功接入",
+          "evidence_ids": [
+            "N02",
+            "N03"
+          ],
+          "metric_en": "Chemical shift of methylene protons of 3,4-My double bonds",
+          "metric_zh": "3,4-月桂烯双键亚甲基质子化学位移",
+          "sample": "PSB, PMy, PSBMy, PSB-b-PMy, s-PSB-b-PMy",
+          "unit": "ppm",
+          "value": "4.60–4.80"
+        }
+      ],
+      "summary_en": "1H NMR spectra confirmed the chemical structures of all raw elastomers, with characteristic peak assignments verifying the presence of 3,4-myrcene units and differences in copolymer sequence distribution.",
+      "summary_zh": "1H NMR谱图确认了各原始弹性体的化学结构，特征峰归属验证了3,4-月桂烯单元的存在及共聚物序列分布的差异。"
+    },
+    "tem": {
+      "interpretations": [
+        {
+          "evidence_ids": [
+            "T03",
+            "T04",
+            "T06"
+          ],
+          "text_en": "Flexible side chains in myrcene bottlebrush segments beneficially spread and infiltrate on filler surfaces, significantly improving CB dispersibility and inhibiting strong filler-filler interactions.",
+          "text_zh": "月桂烯瓶刷链段的柔性侧链有利于在填料表面铺展与渗透，显著改善炭黑分散性并抑制强填料-填料相互作用。"
+        }
+      ],
+      "limitations_en": [
+        "TEM and SEM provide static 2D morphological snapshots and cannot quantify 3D filler network topology or dynamic interfacial bonding strength under shear deformation."
+      ],
+      "limitations_zh": [
+        "TEM与SEM提供的是静态二维形貌快照，无法量化三维填料网络拓扑结构或剪切变形下的动态界面结合强度。"
+      ],
+      "methods": [
+        {
+          "condition_en": "Tecnai G2 20 S-Twin microscope, 100 kV accelerating voltage, ultramicrotomed samples",
+          "condition_zh": "Tecnai G2 20 S-Twin电镜，100 kV加速电压，超薄切片样品",
+          "evidence_ids": [
+            "T01",
+            "T02"
+          ],
+          "name_en": "Transmission electron microscopy",
+          "name_zh": "透射电子显微镜"
+        },
+        {
+          "condition_en": "JEOL JSM5310 microscope, liquid nitrogen freeze-fracture, gold sputter-coated for 1.5 min under argon",
+          "condition_zh": "JEOL JSM5310电镜，液氮冷冻断裂，氩气下金溅射1.5 min",
+          "evidence_ids": [
+            "T01",
+            "T02"
+          ],
+          "name_en": "Scanning electron microscopy",
+          "name_zh": "扫描电子显微镜"
+        }
+      ],
+      "results": [
+        {
+          "comparison_en": "Star-block structure achieved optimal dispersibility",
+          "comparison_zh": "星型嵌段结构实现最佳分散",
+          "evidence_ids": [
+            "T03",
+            "T04",
+            "T06"
+          ],
+          "metric_en": "Degree of CB dispersibility improvement ranking",
+          "metric_zh": "炭黑分散性改善程度排序",
+          "sample": "SBR, SBR(75)+MR(25), r-SBMR(26), b-SBMR(26), s-b-SBMR(26)",
+          "unit": "-",
+          "value": "SBR < SBR(75)+MR(25) < r-SBMR(26) < b-SBMR(26) < s-b-SBMR(26)"
+        }
+      ],
+      "summary_en": "TEM and SEM morphology analyses visually demonstrated the dispersion state of carbon black within the rubber matrix. Effective spreading and infiltration of bottlebrush side chains significantly inhibited filler network aggregation, with dispersibility progressively improving as the copolymer structure evolved from random to star-block.",
+      "summary_zh": "TEM与SEM形貌分析直观展示了炭黑在橡胶基体中的分散状态。瓶刷侧链的有效铺展与渗透显著抑制了填料网络聚集，分散度随共聚结构从无规向星型演变而逐级提升。"
+    }
+  },
+  "received_at": "2026-07-28T07:25:23.396663+00:00",
+  "request_signature": "0ff77bad20bed7f61e7c3229053be071770ca201fa475765d2b3b62ed911ff53",
+  "schema_version": 1
+}

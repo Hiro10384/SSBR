@@ -1,0 +1,231 @@
+{
+  "input_signature": "fe8c2eb6f55bc463302eeed4be915c74472d8670517f58c798503bcdd1296b20",
+  "model": "qwen3.7-flash-2026-07-15",
+  "payload": {
+    "dsc": {
+      "interpretations": [
+        {
+          "evidence_ids": [
+            "D02"
+          ],
+          "text_en": "Amino groups on the PPD-GO surface scavenge free radicals produced during thermal-oxidative degradation, delaying the primary breakdown of rubber chains, evidenced by shifted degradation onset and reduced exothermic effects.",
+          "text_zh": "PPD-GO表面的氨基通过捕获热氧降解产生的自由基，延缓了橡胶链的主降解进程，表现为降解起始温度上移和放热效应减弱。"
+        },
+        {
+          "evidence_ids": [
+            "D03",
+            "D04"
+          ],
+          "text_en": "Incorporation of PPD-GO significantly enhances the thermo-oxidative stability of SSBR composites.",
+          "text_zh": "PPD-GO的引入显著提升了SSBR复合材料的热氧稳定性。"
+        }
+      ],
+      "limitations_en": [
+        "Testing was conducted under pure oxygen/air atmosphere, which may differ from complex real-world service environments.",
+        "Analysis focuses exclusively on thermal degradation kinetics; glass transition temperatures (Tg) were not extracted or reported from the DSC curves."
+      ],
+      "limitations_zh": [
+        "测试在纯氧/空气气氛下进行，可能与复杂实际服役环境存在差异。",
+        "分析聚焦于热降解动力学，未从DSC曲线中提取或报告玻璃化转变温度（Tg）。"
+      ],
+      "methods": [
+        {
+          "condition_en": "NETZSCH STA449F3 Jupiter instrument, heating rate 10 °C/min, 40 °C to 800 °C, oxygen/air atmosphere",
+          "condition_zh": "NETZSCH STA449F3 Jupiter仪器，升温速率10 °C/min，40 °C至800 °C，氧气/空气气氛",
+          "evidence_ids": [
+            "D01",
+            "D02",
+            "D05"
+          ],
+          "name_en": "Thermogravimetric-differential scanning calorimetry (TGA-DSC)",
+          "name_zh": "热重-差示扫描量热同步分析（TGA-DSC）"
+        }
+      ],
+      "results": [
+        {
+          "comparison_en": "10 °C higher than SSBR",
+          "comparison_zh": "较纯SSBR高10 °C",
+          "evidence_ids": [
+            "D02"
+          ],
+          "metric_en": "Maximum degradation rate temperature (primary stage)",
+          "metric_zh": "主降解阶段最高失重速率温度",
+          "sample": "SSBR/PPD-GO",
+          "unit": "°C",
+          "value": "-"
+        },
+        {
+          "comparison_en": "More pronounced for SSBR than SSBR/PPD-GO",
+          "comparison_zh": "纯SSBR的放热峰比SSBR/PPD-GO更明显",
+          "evidence_ids": [
+            "D02"
+          ],
+          "metric_en": "Exothermic peak intensity during degradation",
+          "metric_zh": "降解过程放热峰强度",
+          "sample": "SSBR vs SSBR/PPD-GO",
+          "unit": "-",
+          "value": "-"
+        }
+      ],
+      "summary_en": "Synchronous thermal analysis (TGA-DSC) demonstrates that amino groups on PPD-GO scavenge free radicals generated during thermal-oxidative degradation. This shifts the maximum degradation rate temperature of the primary rubber chain breakdown stage upward by approximately 10 °C and markedly reduces the exothermic peak intensity, thereby substantially improving the composite's thermo-oxidative stability.",
+      "summary_zh": "同步热分析（TGA-DSC）表明，PPD-GO中的氨基能够捕获热氧降解过程中产生的自由基，使SSBR复合材料主降解阶段（200–440 °C）的最高失重速率温度提高约10 °C，并显著减弱降解过程中的放热峰强度，从而有效提升材料的热氧稳定性。"
+    },
+    "mechanical": {
+      "interpretations": [
+        {
+          "evidence_ids": [
+            "M01",
+            "M03"
+          ],
+          "text_en": "PPD-GO exhibits optimal reinforcement at 4 phr; increasing to 5 phr induces filler agglomeration, causing mechanical property degradation.",
+          "text_zh": "PPD-GO在4 phr时发挥最佳增强效果；添加量增至5 phr时发生填料团聚，导致力学性能回落。"
+        },
+        {
+          "evidence_ids": [
+            "M02",
+            "M04",
+            "M08"
+          ],
+          "text_en": "As a proxy for tire performance, the increased tanδ at 0 °C and decreased tanδ at 60 °C collectively indicate that PPD-GO effectively improves wet-skid resistance while reducing rolling loss.",
+          "text_zh": "tanδ作为轮胎性能的代理指标，其0 °C值升高与60 °C值降低共同表明PPD-GO有效改善了湿滑阻力并降低了滚动损失。"
+        }
+      ],
+      "limitations_en": [
+        "Optimal performance is restricted to a 4 phr loading; higher contents induce agglomeration.",
+        "tanδ serves as a proxy for tire performance without direct tire testing validation.",
+        "Thermo-oxidative aging was evaluated under a single condition (90 °C, 96 h)."
+      ],
+      "limitations_zh": [
+        "最佳性能仅局限于4 phr添加量，更高用量引发团聚。",
+        "tanδ仅作为轮胎性能的代理指标，未进行直接轮胎路试验证。",
+        "热氧老化仅在单一条件（90 °C，96 h）下评估。"
+      ],
+      "methods": [
+        {
+          "condition_en": "MTS CMT 6104 universal tensile testing machine, GB/T528-2009 standard, dumbbell-shaped samples, 2 mm thickness, 6 mm width, 25 mm gauge length",
+          "condition_zh": "MTS CMT 6104万能试验机，GB/T528-2009标准，哑铃型试样，厚度2 mm，宽度6 mm，标距25 mm",
+          "evidence_ids": [
+            "M06"
+          ],
+          "name_en": "Tensile test",
+          "name_zh": "拉伸测试"
+        },
+        {
+          "condition_en": "TA Q800 apparatus, heating rate 3 °C/min, −80 °C to 60 °C, amplitude 15 μm, frequency 1 Hz, sample size 60×12.8×2 mm",
+          "condition_zh": "TA Q800仪器，升温速率3 °C/min，−80 °C至60 °C，振幅15 μm，频率1 Hz，样品尺寸60×12.8×2 mm",
+          "evidence_ids": [
+            "M05"
+          ],
+          "name_en": "Dynamic mechanical analysis (DMA)",
+          "name_zh": "动态力学分析（DMA）"
+        },
+        {
+          "condition_en": "90 °C, 96 h",
+          "condition_zh": "90 °C，96 h",
+          "evidence_ids": [
+            "M01"
+          ],
+          "name_en": "Thermal-oxygen aging test",
+          "name_zh": "热氧老化试验"
+        }
+      ],
+      "results": [
+        {
+          "comparison_en": "29.5% higher than SSBR",
+          "comparison_zh": "较纯SSBR提高29.5%",
+          "evidence_ids": [
+            "M01",
+            "M03",
+            "D02"
+          ],
+          "metric_en": "Tensile strength (before aging)",
+          "metric_zh": "拉伸强度（老化前）",
+          "sample": "SSBR/PPD-GO4",
+          "unit": "MPa",
+          "value": "21.5"
+        },
+        {
+          "comparison_en": "16.7% higher than SSBR",
+          "comparison_zh": "较纯SSBR提高16.7%",
+          "evidence_ids": [
+            "M01",
+            "M03",
+            "D02"
+          ],
+          "metric_en": "Elongation at break (before aging)",
+          "metric_zh": "断裂伸长率（老化前）",
+          "sample": "SSBR/PPD-GO4",
+          "unit": "%",
+          "value": "350"
+        },
+        {
+          "comparison_en": "~1.3 MPa higher than SSBR",
+          "comparison_zh": "较纯SSBR高约1.3 MPa",
+          "evidence_ids": [
+            "M01",
+            "M03"
+          ],
+          "metric_en": "Tensile strength (after aging)",
+          "metric_zh": "拉伸强度（老化后）",
+          "sample": "SSBR/PPD-GO4",
+          "unit": "MPa",
+          "value": "-"
+        },
+        {
+          "comparison_en": "Almost equivalent to SSBR",
+          "comparison_zh": "与纯SSBR基本相当",
+          "evidence_ids": [
+            "M01"
+          ],
+          "metric_en": "Elongation at break (after aging)",
+          "metric_zh": "断裂伸长率（老化后）",
+          "sample": "SSBR/PPD-GO4",
+          "unit": "%",
+          "value": "-"
+        },
+        {
+          "comparison_en": "5.5% increase over SSBR",
+          "comparison_zh": "较纯SSBR增加5.5%",
+          "evidence_ids": [
+            "M04"
+          ],
+          "metric_en": "tanδ value at 0 °C",
+          "metric_zh": "0 °C下tanδ值",
+          "sample": "SSBR/PPD-GO1",
+          "unit": "-",
+          "value": "0.153"
+        },
+        {
+          "comparison_en": "Decreased with increasing PPD-GO content",
+          "comparison_zh": "随PPD-GO含量增加而降低",
+          "evidence_ids": [
+            "M04"
+          ],
+          "metric_en": "tanδ value trend at 60 °C",
+          "metric_zh": "60 °C下tanδ值趋势",
+          "sample": "SSBR/PPD-GO系列",
+          "unit": "-",
+          "value": "-"
+        },
+        {
+          "comparison_en": "Shifted to higher temperature with PPD-GO content",
+          "comparison_zh": "随PPD-GO含量增加向高温移动",
+          "evidence_ids": [
+            "M08",
+            "M12"
+          ],
+          "metric_en": "tanδ peak temperature shift",
+          "metric_zh": "tanδ峰值温度偏移",
+          "sample": "SSBR/PPD-GO系列",
+          "unit": "°C",
+          "value": "-"
+        }
+      ],
+      "summary_en": "Incorporating organic amine-modified graphene oxide (PPD-GO) significantly enhances the tensile strength, elongation at break, and thermo-oxidative aging resistance of SSBR composites. A loading of 4 phr yields optimal improvements, while higher contents induce filler agglomeration. Dynamic mechanical analysis reveals increased tanδ at 0 °C (improving wet-skid resistance) and decreased tanδ at 60 °C (reducing rolling loss), alongside a high-temperature shift of the mechanical loss peak.",
+      "summary_zh": "通过添加有机胺改性氧化石墨烯（PPD-GO）可显著提升SSBR复合材料的拉伸强度、断裂伸长率及热氧老化抗性。4 phr为最佳添加量，过量会导致填料团聚。动态力学分析表明，PPD-GO的引入提高了0 °C下的tanδ值（改善湿滑阻力）并降低了60 °C下的tanδ值（降低滚动损失），同时使力学损耗峰向高温移动。"
+    }
+  },
+  "received_at": "2026-07-28T06:58:56.009029+00:00",
+  "request_signature": "fe78c3a2c795abf174eb3beb3a6692e0657b7527d7722af5948c3aaa26be4071",
+  "schema_version": 1
+}

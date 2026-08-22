@@ -1,0 +1,214 @@
+{
+  "input_signature": "8271e3e4aed99154069a8364ac37111e76a2ab0f258afb1c64cc2c5a318ade21",
+  "model": "qwen3.7-flash-2026-07-15",
+  "payload": {
+    "mechanical": {
+      "interpretations": [
+        {
+          "evidence_ids": [
+            "M01",
+            "M11"
+          ],
+          "text_en": "Branched SBR chains contain more functional groups per molecule, reacting with silica or forming silica-silane-polymer bonds to yield more bound rubber and stronger polymer-filler interactions.",
+          "text_zh": "支链SBR分子内官能团数量更多，与白炭黑或硅烷反应可形成更多结合胶，增强聚合物-填料相互作用。"
+        },
+        {
+          "evidence_ids": [
+            "M01",
+            "M11"
+          ],
+          "text_en": "Alkoxy silane functionalization reduces tan δ more significantly than amine functionalization; the higher number of amine groups in branched SBR accelerates silanization, further reducing tan δ.",
+          "text_zh": "烷氧基硅烷官能化对降低tan δ的影响大于胺官能化；支链结构中更高的胺官能团数量加速了硅烷化进程，从而进一步降低tan δ。"
+        },
+        {
+          "evidence_ids": [
+            "M04"
+          ],
+          "text_en": "Storage modulus at high strain (100%) reflects crosslinks in the rubber matrix, comprising sulfur crosslinking, silica-silane-polymer coupling, and functionalized polymer-silica coupling.",
+          "text_zh": "高应变（100%）下的储能模量反映橡胶基体中的交联密度，包括硫交联、二氧化硅-硅烷-聚合物耦合及官能化聚合物-二氧化硅耦合。"
+        },
+        {
+          "evidence_ids": [
+            "M05"
+          ],
+          "text_en": "A plateau at low strain for functionalized SBR 3 and 4 indicates strong filler-polymer interaction prevents filler clusters from breaking easily during deformation, significantly reducing ΔG’.",
+          "text_zh": "功能化SBR 3和4在低应变区出现平台期，表明强填料-聚合物相互作用使填料团聚体难以被变形破坏，导致ΔG’显著降低。"
+        },
+        {
+          "evidence_ids": [
+            "M12"
+          ],
+          "text_en": "Differences exist between the size ranges detected by Payne effect (<2 μm micro-dispersion) and SAXS (nm to hundreds nm); since the exact silica particle size influencing Payne effect is unclear, the measurements detect slightly different ranges, resulting in divergent trends.",
+          "text_zh": "Payne效应与SAXS检测的尺寸范围存在差异（前者针对<2 μm填料分散，后者为nm至数百nm），且确切影响Payne效应的二氧化硅粒径不明确，导致两者趋势不同。"
+        }
+      ],
+      "limitations_en": [
+        "Elongation at break did not reach 300%, necessitating the use of S200 instead of stress at 300% elongation.",
+        "Tan δ serves merely as a proxy indicator for rolling resistance rather than a direct tire road test result.",
+        "The exact silica particle size influencing the Payne effect remains unclear, and discrepancies exist between the size ranges detected by Payne effect and SAXS, limiting precise correlation between micro-dispersion and macroscopic rheology."
+      ],
+      "limitations_zh": [
+        "试样断裂伸长率未达到300%，因此采用S200（200%应变应力）替代300%定伸应力进行表征。",
+        "tan δ仅作为滚动阻力的代理指标，并非直接轮胎路试结果。",
+        "影响Payne效应的确切二氧化硅粒径尚不明确，且Payne效应与SAXS的检测尺寸范围存在差异，限制了微观分散度与宏观流变性能的精确对应。"
+      ],
+      "methods": [
+        {
+          "condition_en": "Cured at 160 °C and 100 bar for t90 + 5 min, cooled to 70 °C for 10 min, then measured at 70 °C, 0.56% − 400% strain, 10 Hz",
+          "condition_zh": "160 °C, 100 bar, t90 + 5 min硫化后冷却至70 °C保持10 min，随后在70 °C、0.56% − 400%应变、10 Hz下测量",
+          "evidence_ids": [
+            "M08"
+          ],
+          "name_en": "Dynamic rheology and storage modulus testing",
+          "name_zh": "动态流变与储能模量测试"
+        },
+        {
+          "condition_en": "Measured at 100 °C, 0.56% − 400% strain, 1 Hz using RPA 2000",
+          "condition_zh": "100 °C, 0.56% − 400%应变, 1 Hz, 使用RPA 2000仪器",
+          "evidence_ids": [
+            "M09"
+          ],
+          "name_en": "Green compound Payne effect measurement",
+          "name_zh": "生胶Payne效应测试"
+        },
+        {
+          "condition_en": "0.2 g green compound immersed in toluene at room temperature for 7 days, dried at 70 °C in vacuum oven for 24 h",
+          "condition_zh": "0.2 g生胶化合物浸入甲苯室温7天，70 °C真空干燥24 h",
+          "evidence_ids": [
+            "M10"
+          ],
+          "name_en": "Bound rubber measurement",
+          "name_zh": "结合胶测定"
+        },
+        {
+          "condition_en": "Measured S200 (stress at 200% strain), TS, and EB; stress at 300% elongation omitted because elongation did not reach 300%",
+          "condition_zh": "测定S200（200%应变应力）、TS和EB，因伸长率未达300%故未测300%定伸应力",
+          "evidence_ids": [
+            "M03"
+          ],
+          "name_en": "Tensile property testing",
+          "name_zh": "拉伸性能测试"
+        }
+      ],
+      "results": [
+        {
+          "comparison_en": "-",
+          "comparison_zh": "-",
+          "evidence_ids": [
+            "M01"
+          ],
+          "metric_en": "Stress at 200% strain (MPa)",
+          "metric_zh": "S200 (MPa)",
+          "sample": "SBR1-SBR8",
+          "unit": "MPa",
+          "value": "11.1, 10.7, 9.5, 11.6, 12.3, 13.2, 11.9, 13.5"
+        },
+        {
+          "comparison_en": "-",
+          "comparison_zh": "-",
+          "evidence_ids": [
+            "M01"
+          ],
+          "metric_en": "Tensile strength (MPa)",
+          "metric_zh": "TS (MPa)",
+          "sample": "SBR1-SBR8",
+          "unit": "MPa",
+          "value": "16.2, 15.5, 16.4, 17.7, 16.8, 16.5, 15.5, 18.1"
+        },
+        {
+          "comparison_en": "-",
+          "comparison_zh": "-",
+          "evidence_ids": [
+            "M01"
+          ],
+          "metric_en": "Elongation at break (%)",
+          "metric_zh": "EB (%)",
+          "sample": "SBR1-SBR8",
+          "unit": "%",
+          "value": "276, 262, 297, 272, 263, 242, 241, 250"
+        },
+        {
+          "comparison_en": "-",
+          "comparison_zh": "-",
+          "evidence_ids": [
+            "M06"
+          ],
+          "metric_en": "Storage modulus at 0.56% strain (kPa)",
+          "metric_zh": "G’ at 0.56% strain (kPa)",
+          "sample": "SBR1-SBR8",
+          "unit": "kPa",
+          "value": "2291, 1619, 1301, 1322, 1909, 1618, 910, 1281"
+        },
+        {
+          "comparison_en": "-",
+          "comparison_zh": "-",
+          "evidence_ids": [
+            "M06"
+          ],
+          "metric_en": "Storage modulus at 100% strain (kPa)",
+          "metric_zh": "G’ at 100% strain (kPa)",
+          "sample": "SBR1-SBR8",
+          "unit": "kPa",
+          "value": "66, 88, 145, 178, 148, 208, 115, 196"
+        },
+        {
+          "comparison_en": "-",
+          "comparison_zh": "-",
+          "evidence_ids": [
+            "M06"
+          ],
+          "metric_en": "Payne effect indicator ΔG’ (kPa)",
+          "metric_zh": "ΔG’ (kPa)",
+          "sample": "SBR1-SBR8",
+          "unit": "kPa",
+          "value": "2226, 1531, 1155, 1144, 1760, 1411, 795, 1085"
+        },
+        {
+          "comparison_en": "Branched SBRs show lower tan δ than linear types; alkoxy silane functionalized SBR 3/4 significantly reduce tan δ; branched amine functionalized SBR 7 is lower than non-functionalized SBR 6",
+          "comparison_zh": "支链型SBR的tan δ普遍低于线性型；烷氧基硅烷官能化SBR 3/4显著降低tan δ；支链胺官能化SBR 7低于非官能化SBR 6",
+          "evidence_ids": [
+            "M01",
+            "M08",
+            "M11"
+          ],
+          "metric_en": "Tan delta at 70 °C",
+          "metric_zh": "tan δ (70 °C)",
+          "sample": "SBR1-SBR8",
+          "unit": "-",
+          "value": "-"
+        },
+        {
+          "comparison_en": "Highest value obtained for alkoxy silane functionalized SBR 4",
+          "comparison_zh": "烷氧基硅烷官能化SBR 4获得最高值",
+          "evidence_ids": [
+            "M04",
+            "M06"
+          ],
+          "metric_en": "High strain storage modulus (100%)",
+          "metric_zh": "高应变储能模量 (100%)",
+          "sample": "SBR4",
+          "unit": "kPa",
+          "value": "178"
+        },
+        {
+          "comparison_en": "Branched amine functionalized SBR 6 is higher than non-functionalized SBR 5",
+          "comparison_zh": "支链胺官能化SBR 6高于非官能化SBR 5",
+          "evidence_ids": [
+            "M02",
+            "M06"
+          ],
+          "metric_en": "High strain storage modulus (100%)",
+          "metric_zh": "高应变储能模量 (100%)",
+          "sample": "SBR6 vs SBR5",
+          "unit": "kPa",
+          "value": "208 vs 148"
+        }
+      ],
+      "summary_en": "This study systematically evaluates the influence of functionalized solution styrene-butadiene rubber (S-SBR) on the mechanical and rheological properties of silica-filled compounds. RPA and dynamic mechanical testing reveal that combining branched topology with amine or alkoxy silane functionalization significantly enhances polymer-filler interactions, increases bound rubber content, and reduces the Payne effect (ΔG’) and tan δ at 70 °C (proxy for rolling resistance). High-strain storage modulus varies with functional group type and molecular topology, with alkoxy silane functionalized SBR 4 showing the highest contribution to the crosslinked network. Due to elongation limits, S200 substitutes stress at 300% elongation; discrepancies between Payne effect and SAXS trends arise from differing detection size ranges.",
+      "summary_zh": "本文系统评估了官能化溶聚丁苯橡胶（S-SBR）对白炭黑填充胶料力学与流变性能的影响。通过RPA与动态力学测试发现，支链结构结合胺或烷氧基硅烷官能化可显著提升聚合物-填料相互作用，增加结合胶含量，降低Payne效应（ΔG’）与70 °C下的tan δ（滚动阻力代理指标）。高应变储能模量随官能团类型与分子拓扑结构变化，其中烷氧基硅烷官能化SBR 4表现出最高的交联网络贡献。由于伸长率限制，采用S200替代300%定伸应力；Payne效应与SAXS因检测尺寸范围差异呈现不同趋势。"
+    }
+  },
+  "received_at": "2026-07-28T08:04:25.847800+00:00",
+  "request_signature": "26d363b636448fbb1163576f3cd659d359a2fadc0d512f1951986ab1c2cbe082",
+  "schema_version": 1
+}

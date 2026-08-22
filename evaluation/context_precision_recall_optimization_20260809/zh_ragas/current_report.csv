@@ -1,0 +1,29 @@
+﻿case_id,language,dataset_version,task_type,question,mode,category,difficulty,sample_count,response_time_ms,faithfulness,answer_relevancy,context_precision,context_recall,answer_correctness,citation_accuracy,recommendation_completeness,expected_sample_recall,source_coverage,retrieved_sources,retrieved_samples,answer_preview
+CUR-001,zh,2026-08-06.current-three-library.v1,answer,Journal-071 中氨基官能化如何改变白炭黑分散和轮胎动态性能？,current,journal_pure,medium,3,47763,0.875,0.673,0.000,0.333,0.636,1.000,1.000,1.000,1.000,journal,journal::Journal-071|journal::Journal-071|journal::Journal-071,- 白炭黑分散：通过在溶聚丁苯橡胶（SSBR）分子末端引入氨基官能团（参考文献：《通过引入氨基官能团改善溶聚丁苯橡胶中白炭黑的分散性》；作者：Chongzhi Sun、Shipeng Wen、Hong
+CUR-002,zh,2026-08-06.current-three-library.v1,answer,Journal-029 的 BEP 无 VOC 偶联剂相对 Si-69 有哪些机理和动态性能优势？,current,journal_pure,easy,3,51788,0.429,0.399,1.000,0.500,0.553,1.000,1.000,1.000,1.000,journal,journal::Journal-029|journal::Journal-029|journal::Journal-029,"## 证据约束回答
+
+- 关键特征值: - Tg (tan δ 峰值): -26 ℃ - tan δ (0 ℃): 0.4(湿地抓地力指标) - tan δ (60 ℃): ~0.08(滚动阻力指标)"
+CUR-003,zh,2026-08-06.current-three-library.v1,answer,Thesis-014 中 POSS 双端基官能化 SSBR 的推荐封端条件和封端效率是多少？,current,thesis_pure,medium,3,64550,0.941,0.836,0.500,0.500,0.625,1.000,1.000,1.000,1.000,thesis,thesis::Thesis-014|thesis::Thesis-014|thesis::Thesis-014,"推荐封端条件
+- 温度与时间：封端温度为60°C，反应时间为50 min；加入DPE后15分钟打入封端剂（参考文献：《POSS 双端基官能化 SSBR 合成研究》；作者：李双珑；来源：学位论文；年份："
+CUR-004,zh,2026-08-06.current-three-library.v1,answer,Thesis-035 如何评价 ESSBR 作为无 VOC 大分子偶联剂的收益和局限？,current,thesis_pure,medium,3,96547,1.000,0.570,1.000,0.333,0.737,1.000,1.000,1.000,1.000,thesis,thesis::Thesis-035|thesis::Thesis-035|thesis::Thesis-035,"## 证据约束回答
+
+- 0 ℃ tanδ | 不同环氧度 | 环氧化后 0°C的 tanδ值上升 | 抗湿滑性能随着环氧化程度的提高而增强 | PDF p.73,中（经整理或换算）,reported"
+CUR-005,zh,2026-08-06.current-three-library.v1,answer,Patent-001 对端基官能化 SSBR/白炭黑复合材料限定了哪些关键工艺窗口，实施例 1 的动态性能如何？,current,patent_pure,hard,3,59354,0.933,0.735,1.000,0.333,0.691,1.000,1.000,1.000,1.000,patent,patent::Patent-001|patent::Patent-001|patent::Patent-001,"## 证据约束回答
+
+- 另取相同单体在50°C反应3小时后升温至65 ℃,加入γ-氯丙基三甲氧基硅烷(与引发剂摩尔比2:1)封端1小时,再加入基胶质量5%的纳米白炭黑(50g/L环己烷溶液),70°"
+CUR-006,zh,2026-08-06.current-three-library.v1,answer,Patent-026 的低 Tg 官能化 SBR 胎面配方边界是什么，实施例 W1 是否改善了制动与滚阻平衡？,current,patent_pure,hard,3,53883,0.929,0.821,1.000,0.500,0.755,1.000,1.000,1.000,1.000,patent,patent::Patent-026|patent::Patent-026|patent::Patent-026,Patent-026低Tg官能化SBR胎面配方的边界条件如下：每100重量份橡胶(phr)包含大于80 phr的改性苯乙烯-丁二烯橡胶(SBR)组分，该组分在其聚合物链内具有带有胺官能团的烷氧基硅烷部
+CUR-007,zh,2026-08-06.current-three-library.v1,synthesize,请综合 Journal-029 的 BEP 与 Thesis-035 的 ESSBR 两种无 VOC 白炭黑界面改性路线。,current,journal_thesis,hard,5,84484,0.917,0.577,0.000,0.500,0.431,1.000,1.000,1.000,1.000,journal|thesis,journal::Journal-029|thesis::Thesis-035|thesis::Thesis-035|journal::Journal-029|thesis::Thesis-035,"## 证据约束回答
+
+- Journal-029 来自 Ye 等人 (Composites Part B, 2020) 的研究,使用商业 SSBR (Buna VSL 5025-2HM) 与 SiO2"
+CUR-008,zh,2026-08-06.current-three-library.v1,synthesize,请综合 Journal-071 与 Patent-026 的含氨基官能化路线：它们如何作用于白炭黑体系，又分别提供了什么证据？,current,journal_patent,hard,5,84779,1.000,0.410,0.000,0.667,0.553,1.000,1.000,1.000,1.000,journal|patent,journal::Journal-071|journal::Journal-071|patent::Patent-026|journal::Journal-071|journal::Journal-071,"## 证据约束回答
+
+- α,ω-SSBR/白炭黑复合材料的紧密结合橡胶层厚度最大(25.6 nm),界面相互作用最强。
+- 本发明提供了一种用于轮胎胎面的橡胶组合物,其基于每100重量份橡胶(phr"
+CUR-009,zh,2026-08-06.current-three-library.v1,synthesize,Patent-002 的 ESSBR 制备证据与 Thesis-035 的复合材料应用证据如何互补？,current,thesis_patent,hard,5,110382,0.625,0.666,0.000,0.333,0.615,1.000,1.000,1.000,1.000,thesis|patent,thesis::Thesis-035|thesis::Thesis-035|thesis::Thesis-035|thesis::Thesis-035|patent::Patent-002,"## 证据约束回答
+
+- 实施例3中,使用环戊烷溶剂、40°C反应2小时且甲酸与过氧化氢用量较低时,制得的环氧化溶聚丁苯橡胶干燥后测得环氧度为6.87% [PDF p.4]。
+- 0 ℃ tanδ |"
+CUR-010,zh,2026-08-06.current-three-library.v1,synthesize,综合 Journal-071、Thesis-038 和 Patent-001 的证据，说明氨基官能化、硅氧烷添加剂和卤代硅烷端封路线改善 SSBR/白炭黑界面的机理与量化效果。,current,three_library,hard,5,91384,0.850,0.618,0.000,0.500,0.381,1.000,1.000,0.667,0.667,thesis|journal,thesis::Thesis-038|journal::Journal-071|journal::Journal-071|thesis::Thesis-038|journal::Journal-071,"## 证据约束回答
+
+- tanδ (0 ℃) | V4 组 | 0.877 | V4 > V5 (0.850) | PDF p.57,低（图表估读）,reported
+- 动态力学 | 60°C下的"

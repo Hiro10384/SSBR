@@ -1,0 +1,194 @@
+{
+  "input_signature": "8c3b629ae71dc76d3744e50c3644134a44364fca4911a4600b731520f32c2370",
+  "model": "qwen3.7-flash-2026-07-15",
+  "payload": {
+    "dsc": {
+      "interpretations": [
+        {
+          "evidence_ids": [
+            "D01"
+          ],
+          "text_en": "The DSC-measured melting peak is utilized as a processing target to tune crystalline polymer thermal behavior; lower melting points are claimed to facilitate reduced dynamic hysteresis and enhanced wet traction.",
+          "text_zh": "DSC测得的熔点峰值被用作调控结晶聚合物热行为的工艺目标；较低的熔点被认为有利于降低动态滞后并提升湿地牵引力。"
+        }
+      ],
+      "limitations_en": [
+        "Only patent-recommended melting point thresholds are listed without actual sample DSC measured values or complete thermograms",
+        "DSC is solely used to define melting point parameters and does not report glass transition temperature (Tg) or other thermal transitions"
+      ],
+      "limitations_zh": [
+        "仅列出专利推荐的熔点阈值，未提供实际样品的DSC实测数值或完整热谱图",
+        "DSC仅用于定义熔点参数，未涉及玻璃化转变温度（Tg）或其他热转变的测定"
+      ],
+      "methods": [
+        {
+          "condition_en": "Record melting curve and determine peak heat absorption temperature",
+          "condition_zh": "记录熔融曲线并确定吸热峰值温度",
+          "evidence_ids": [
+            "D01"
+          ],
+          "name_en": "Differential Scanning Calorimetry (DSC)",
+          "name_zh": "差示扫描量热法 (DSC)"
+        }
+      ],
+      "results": [
+        {
+          "comparison_en": "Patent recommended range",
+          "comparison_zh": "专利推荐范围",
+          "evidence_ids": [
+            "D01"
+          ],
+          "metric_en": "Preferred upper limit for melting point",
+          "metric_zh": "熔点优选上限",
+          "sample": "-",
+          "unit": "°C",
+          "value": "140"
+        },
+        {
+          "comparison_en": "Patent recommended range",
+          "comparison_zh": "专利推荐范围",
+          "evidence_ids": [
+            "D01"
+          ],
+          "metric_en": "More preferred upper limit for melting point",
+          "metric_zh": "熔点更优选上限",
+          "sample": "-",
+          "unit": "°C",
+          "value": "135"
+        }
+      ],
+      "summary_en": "Differential scanning calorimetry (DSC) is referenced to define the melting point of a crystalline polymer component, corresponding to the temperature of peak heat absorption in the melting curve. The patent states that maintaining the melting point at 140°C or lower (more preferably 135°C or lower) achieves sufficient low hysteresis loss and wet grip properties.",
+      "summary_zh": "差示扫描量热法（DSC）用于界定结晶聚合物组分的熔点，定义为熔融曲线中吸热量峰值对应的温度。专利指出将熔点控制在140°C或更低（优选135°C或更低）有助于实现低滞后损失与优异湿抓地力。"
+    },
+    "mechanical": {
+      "interpretations": [
+        {
+          "evidence_ids": [
+            "M01",
+            "M02",
+            "M03",
+            "M04"
+          ],
+          "text_en": "Tan δ indices serve as proxies for wet grip (0°C) and rolling resistance/fuel efficiency (50°C); patent claims specify that weight-average molecular weight and 1,2-vinyl bond content must fall within defined ranges to balance tensile strength, processability, and wear resistance.",
+          "text_zh": "tanδ指数作为湿抓地力（0℃）与滚动阻力/燃油效率（50℃）的代理指标；专利权利要求指出重均分子量与1,2-乙烯基键含量需控制在特定范围以平衡拉伸强度、加工性与耐磨性。"
+        }
+      ],
+      "limitations_en": [
+        "Tan δ data provided only as relative indices without absolute loss factor values",
+        "Extracted text lacks explicit mapping between specific example sample labels and numerical values",
+        "No direct tire road test data provided to validate dynamic mechanical performance"
+      ],
+      "limitations_zh": [
+        "tanδ数据仅以相对指数形式提供，未报告绝对损耗因子值",
+        "提取文本中未包含各具体实施例样品标签与数值的明确对应关系",
+        "未提供直接轮胎路试数据验证动态力学性能"
+      ],
+      "methods": [
+        {
+          "condition_en": "50°C, shear strain 5.0%, angular velocity 100 radians/second",
+          "condition_zh": "50°C, 剪切应变 5.0%, 角速度 100 radians/second",
+          "evidence_ids": [
+            "M01"
+          ],
+          "name_en": "Dynamic Mechanical Analysis (DMA)",
+          "name_zh": "动态机械分析 (DMA)"
+        }
+      ],
+      "results": [
+        {
+          "comparison_en": "Relative to Comparative Example 1 (100)",
+          "comparison_zh": "相对于对比实施例1（100）",
+          "evidence_ids": [
+            "M03",
+            "M01"
+          ],
+          "metric_en": "0°C tanδ index",
+          "metric_zh": "0℃ tanδ 指数",
+          "sample": "-",
+          "unit": "-",
+          "value": "100, 144, 127, 142, 147, 151, 130, 145, 144, 140, 148"
+        },
+        {
+          "comparison_en": "Relative to Comparative Example 1 (100)",
+          "comparison_zh": "相对于对比实施例1（100）",
+          "evidence_ids": [
+            "M04",
+            "M01"
+          ],
+          "metric_en": "50°C tanδ index",
+          "metric_zh": "50℃ tanδ 指数",
+          "sample": "-",
+          "unit": "-",
+          "value": "100, 124, 95, 122, 120, 118, 125, 124, 122, 117, 110"
+        }
+      ],
+      "summary_en": "The patent evaluates dynamic mechanical properties of crosslinked rubber compositions via tan δ indices at 0°C and 50°C using an ARES-RDA rheometer. Testing was performed at 50°C with 5.0% shear strain and 100 radians/second angular velocity. Results are reported as normalized indices relative to Comparative Example 1 set at 100.",
+      "summary_zh": "专利通过ARES-RDA流变仪测定了橡胶组合物交联产物的动态力学性能，以0℃和50℃下的tanδ指数评估湿抓地力与滚动阻力。测试条件为50°C、剪切应变5.0%、角速度100 radians/second。结果以对比实施例1的100为基准进行归一化索引表示。"
+    },
+    "nmr": {
+      "interpretations": [
+        {
+          "evidence_ids": [
+            "N01",
+            "N02",
+            "N03",
+            "N04"
+          ],
+          "text_en": "NMR-determined chemical composition serves as a core formulation constraint in the patent; controlling 1,2-vinyl bond content ensures wear resistance, while tuning aromatic monomer ratios optimizes the balance between low hysteresis loss and wet skid resistance.",
+          "text_zh": "NMR测定的化学组成是专利配方设计的核心约束；控制1,2-乙烯基键含量可确保耐磨性，而调节芳香族单体比例则优化低滞后损失与湿地抗滑性的平衡。"
+        }
+      ],
+      "limitations_en": [
+        "Only patent-recommended compositional thresholds are listed without actual sample NMR integration data, chemical shifts, or spectra",
+        "No NMR relaxation-derived Mc values or GPC-derived molecular weight distribution parameters are reported"
+      ],
+      "limitations_zh": [
+        "仅列出专利推荐的化学组成阈值，未提供实际样品的NMR积分数据、化学位移或谱图",
+        "未报告任何基于NMR弛豫的Mc值或GPC衍生的分子量分布参数"
+      ],
+      "methods": [
+        {
+          "condition_en": "Measure 1,2-vinyl bond content and aromatic structural unit ratio",
+          "condition_zh": "测定1,2-乙烯基键含量与芳香族结构单元比例",
+          "evidence_ids": [
+            "N01",
+            "N03"
+          ],
+          "name_en": "Proton Nuclear Magnetic Resonance (1H-NMR) Spectroscopy",
+          "name_zh": "核磁共振氢谱 (1H-NMR)"
+        }
+      ],
+      "results": [
+        {
+          "comparison_en": "Patent recommended range",
+          "comparison_zh": "专利推荐范围",
+          "evidence_ids": [
+            "N01"
+          ],
+          "metric_en": "Preferred upper limit for 1,2-vinyl bond content",
+          "metric_zh": "1,2-乙烯基键含量优选上限",
+          "sample": "-",
+          "unit": "mass%",
+          "value": "70"
+        },
+        {
+          "comparison_en": "Patent recommended range",
+          "comparison_zh": "专利推荐范围",
+          "evidence_ids": [
+            "N03"
+          ],
+          "metric_en": "Preferred range for aromatic vinyl compound structural unit content",
+          "metric_zh": "芳香族乙烯基化合物结构单元含量优选范围",
+          "sample": "-",
+          "unit": "mass%",
+          "value": "3 to 55"
+        }
+      ],
+      "summary_en": "Proton nuclear magnetic resonance (1H-NMR) spectroscopy is specified for quantifying the 1,2-vinyl bond content and aromatic vinyl compound structural unit content in the modified conjugated diene-based polymer. The patent specifies preferred limits of ≤70 mass% for vinyl bonds and 3 to 55 mass% for aromatic units, which are targeted to balance wear resistance and wet skid resistance.",
+      "summary_zh": "核磁共振氢谱（1H-NMR）被指定用于定量测定改性共轭二烯基聚合物中的1,2-乙烯基键含量及芳香族乙烯基化合物结构单元含量。专利规定1,2-乙烯基键含量优选不高于70 mass%，芳香族结构单元含量优选为3至55 mass%，这些化学计量参数旨在平衡耐磨性与湿地牵引力。"
+    }
+  },
+  "received_at": "2026-07-28T09:01:17.974676+00:00",
+  "request_signature": "8e9e0edd788132efe1543e6b6b0475c3425b1f6d0df980106ddd0b4bd31e9b7e",
+  "schema_version": 1
+}

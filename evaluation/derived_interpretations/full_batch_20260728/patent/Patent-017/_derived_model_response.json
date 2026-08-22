@@ -1,0 +1,107 @@
+{
+  "input_signature": "a44064517ea642d087ac422689cafa199a7314d5edbeec622923fcabe3d9a356",
+  "model": "qwen3.7-flash-2026-07-15",
+  "payload": {
+    "mechanical": {
+      "interpretations": [
+        {
+          "evidence_ids": [
+            "M01"
+          ],
+          "text_en": "In-chain functionalized polybutadiene enables more uniform dispersion of precipitated silica throughout the rubber composition, preventing concentration primarily in the styrene-containing terminal portion, thereby improving rebound at 23°C and indicating reduced hysteresis and internal tire heat buildup.",
+          "text_zh": "链内官能化聚丁二烯促使沉淀法二氧化硅在橡胶组合物中分散更均匀，避免其主要富集于含苯乙烯的末端部分，从而提升23°C回弹值，表明材料滞后降低且轮胎内部生热减少。"
+        }
+      ],
+      "limitations_en": [
+        "Source is a patent specification without independent third-party reproducibility data",
+        "Table values contain OCR artifacts (e.g., “S16”, “SO6”, “1O.S”), requiring verification against original documents",
+        "Only two base elastomer systems were compared, excluding comprehensive parameter sweeps for filler loading, cure systems, or processing conditions"
+      ],
+      "limitations_zh": [
+        "原文为专利说明书，未提供独立第三方重复性验证数据",
+        "表格部分数值存在光学字符识别(OCR)误差（如“S16”、“SO6”、“1O.S”），实际数值需核对原始文件",
+        "仅对比了两种基础弹性体体系，未涵盖填料用量、硫化体系或加工条件的全面参数扫描"
+      ],
+      "methods": [
+        {
+          "condition_en": "Uncured G': 0.83 Hz, 100°C, 5% strain; Cured G': 11 Hz, 40°C, 5.4% strain; tan delta: 11 Hz, 40°C, 1% strain; Stress-strain testing (tensile strength, elongation at break, moduli)",
+          "condition_zh": "未硫化G'：0.83 Hz, 100°C, 5%应变；硫化G'：11 Hz, 40°C, 5.4%应变；tan delta：11 Hz, 40°C, 1%应变；应力-应变测试（拉伸强度、断裂伸长率、模量）",
+          "evidence_ids": [
+            "M01",
+            "M02",
+            "M03"
+          ],
+          "name_en": "Rubber Process Analyzer (RPA2000) and Automated Testing System (ATS)",
+          "name_zh": "橡胶过程分析仪(RPA2000)与自动测试系统(ATS)"
+        }
+      ],
+      "results": [
+        {
+          "comparison_en": "Experimental Sample B higher than Control Sample A",
+          "comparison_zh": "实验样品B高于对照样品A",
+          "evidence_ids": [
+            "M01"
+          ],
+          "metric_en": "Tensile strength (MPa)",
+          "metric_zh": "拉伸强度 (MPa)",
+          "sample": "Control rubber Sample A / Experimental rubber Sample B",
+          "unit": "MPa",
+          "value": "15.6 / 18.1"
+        },
+        {
+          "comparison_en": "Values are similar (original text contains OCR artifacts)",
+          "comparison_zh": "两者数值相近（原文存在OCR识别符号）",
+          "evidence_ids": [
+            "M01"
+          ],
+          "metric_en": "Elongation at break (%)",
+          "metric_zh": "断裂伸长率 (%)",
+          "sample": "Control rubber Sample A / Experimental rubber Sample B",
+          "unit": "%",
+          "value": "S16 / SO6"
+        },
+        {
+          "comparison_en": "Experimental Sample B significantly decreased",
+          "comparison_zh": "实验样品B显著降低",
+          "evidence_ids": [
+            "M01"
+          ],
+          "metric_en": "Tan delta at -10°C",
+          "metric_zh": "-10°C下tan delta",
+          "sample": "Control rubber Sample A / Experimental rubber Sample B",
+          "unit": "-",
+          "value": "0.27 / 0.22"
+        },
+        {
+          "comparison_en": "Experimental Sample B slightly lower",
+          "comparison_zh": "实验样品B略低",
+          "evidence_ids": [
+            "M01"
+          ],
+          "metric_en": "Tan delta at 40°C (11 Hz, 1% strain)",
+          "metric_zh": "40°C下tan delta (11 Hz, 1%应变)",
+          "sample": "Control rubber Sample A / Experimental rubber Sample B",
+          "unit": "-",
+          "value": "0.1 / 0.08"
+        },
+        {
+          "comparison_en": "Experimental Sample B higher",
+          "comparison_zh": "实验样品B较高",
+          "evidence_ids": [
+            "M01"
+          ],
+          "metric_en": "300% modulus (MPa)",
+          "metric_zh": "300%定伸应力 (MPa)",
+          "sample": "Control rubber Sample A / Experimental rubber Sample B",
+          "unit": "MPa",
+          "value": "7.9 / 9.5"
+        }
+      ],
+      "summary_en": "This patent reports mechanical properties of rubber compositions containing in-chain functionalized polybutadiene. Experimental Sample B showed a significantly lower tan delta at -10°C (0.22 vs 0.27 for Control Sample A), indicating more uniform precipitated silica dispersion, which improves rebound at 23°C and reduces hysteresis and internal heat buildup. Tensile strength, elongation at break, and moduli were measured via ATS and RPA instruments.",
+      "summary_zh": "该专利报道了含链内官能化聚丁二烯的橡胶组合物力学性能。实验样品B相比对照样品A在-10°C下的tan delta显著降低（0.22对比0.27），表明沉淀法二氧化硅分散更均匀，进而提升23°C回弹值并降低滞后与生热。拉伸强度、断裂伸长率及模量等指标经ATS与RPA仪器测定。"
+    }
+  },
+  "received_at": "2026-07-28T09:21:18.194755+00:00",
+  "request_signature": "fd850af48aac6263fe671e9411a904a1e3dfe93d132f12ff01e6b303b8051cbc",
+  "schema_version": 1
+}

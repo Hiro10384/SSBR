@@ -1,0 +1,137 @@
+{
+  "input_signature": "fae48a46608e184bb631d46f89d16342c2539214edee081a053cad2fc66a3470",
+  "model": "qwen3.7-flash-2026-07-15",
+  "payload": {
+    "mechanical": {
+      "interpretations": [
+        {
+          "evidence_ids": [
+            "M01",
+            "M03",
+            "M04"
+          ],
+          "text_en": "Patent examples indicate that adjusting formulation components can tune dynamic rheological properties and static mechanical strength, with certain samples showing significantly improved tear strength.",
+          "text_zh": "专利实施例表明，通过调整配方组分可调控橡胶的动态流变特性与静态力学强度，部分样品撕裂强度显著提升。"
+        },
+        {
+          "evidence_ids": [
+            "M01",
+            "M02"
+          ],
+          "text_en": "The testing suite covers dynamic rheology (RPA), static tensile (Instron), and wear resistance (DIN), aligning with conventional tire rubber characterization logic.",
+          "text_zh": "测试体系覆盖动态流变(RPA)、静态拉伸(Instron)及耐磨损(DIN)，符合轮胎橡胶常规表征逻辑。"
+        }
+      ],
+      "limitations_en": [
+        "Original text table formatting causes ambiguity in sample-label-to-value mapping, preventing precise one-to-one correspondence.",
+        "Only discrete mechanical point data are provided, lacking complete stress-strain curves, fatigue life, or direct rolling resistance tests critical for tires.",
+        "Abrasion results are reported as relative to a control formulation, without absolute wear rates or specific driving condition parameters.",
+        "Patent claims cover a broad scope, while measured data are limited to specific examples, requiring caution in engineering extrapolation."
+      ],
+      "limitations_zh": [
+        "原始文本表格排版导致部分样品标签与数值对应关系模糊，无法精确一一对应。",
+        "仅提供离散力学点数据，缺乏完整应力-应变曲线、疲劳寿命或滚动阻力等轮胎核心性能的直接测试。",
+        "磨耗结果以相对控制配方报告，未提供绝对磨损率或具体行驶工况参数。",
+        "专利权利要求保护范围宽泛，实测数据仅限特定实施例，工程外推需谨慎。"
+      ],
+      "methods": [
+        {
+          "condition_en": "0.83 Hz, 100°C, 15% strain",
+          "condition_zh": "0.83 Hz, 100°C, 15%应变",
+          "evidence_ids": [
+            "M01"
+          ],
+          "name_en": "Rubber Process Analyzer (RPA) testing",
+          "name_zh": "橡胶加工分析仪(RPA)测试"
+        },
+        {
+          "condition_en": "Automated Testing System",
+          "condition_zh": "自动测试系统",
+          "evidence_ids": [
+            "M01",
+            "M02"
+          ],
+          "name_en": "Instron 4201 ring tensile test",
+          "name_zh": "Instron 4201环形拉伸测试"
+        },
+        {
+          "condition_en": "Zwick drum, 2.5 Newtons force",
+          "condition_zh": "Zwick滚筒, 2.5牛顿力",
+          "evidence_ids": [
+            "M02"
+          ],
+          "name_en": "DIN 53516 abrasion resistance test",
+          "name_zh": "DIN 53516磨耗测试"
+        }
+      ],
+      "results": [
+        {
+          "comparison_en": "Decreases across samples",
+          "comparison_zh": "随样品变化递减",
+          "evidence_ids": [
+            "M01"
+          ],
+          "metric_en": "RPA dynamic value (0.83 Hz, 100°C, 15% strain)",
+          "metric_zh": "RPA动态值(0.83 Hz, 100°C, 15%应变)",
+          "sample": "D, E, F, G",
+          "unit": "-",
+          "value": "274, 272, 255, 242"
+        },
+        {
+          "comparison_en": "Varies among samples",
+          "comparison_zh": "各样品间存在差异",
+          "evidence_ids": [
+            "M01"
+          ],
+          "metric_en": "RPA G', uncured",
+          "metric_zh": "RPA G'(未硫化)",
+          "sample": "D, E, F, G, H, -",
+          "unit": "kPa",
+          "value": "304, 0.107, 0.109, 0.120, 0.128, 0.131"
+        },
+        {
+          "comparison_en": "Decreases across samples",
+          "comparison_zh": "随样品变化递减",
+          "evidence_ids": [
+            "M01"
+          ],
+          "metric_en": "Modulus @ 300%",
+          "metric_zh": "300%定伸应力",
+          "sample": "D, E, F, G, H",
+          "unit": "MPa",
+          "value": "9.4, 8.7, 8.4, 7.9, 7.5"
+        },
+        {
+          "comparison_en": "Sample H is highest",
+          "comparison_zh": "H样品最高",
+          "evidence_ids": [
+            "M01"
+          ],
+          "metric_en": "Tear Strength",
+          "metric_zh": "撕裂强度",
+          "sample": "D, E, F, G, H",
+          "unit": "N",
+          "value": "66, 69, 79, 88, 104"
+        },
+        {
+          "comparison_en": "Multiple groups reported",
+          "comparison_zh": "多组数据并列报告",
+          "evidence_ids": [
+            "M03",
+            "M04"
+          ],
+          "metric_en": "Tear Strength (other groups)",
+          "metric_zh": "撕裂强度(其他组)",
+          "sample": "-",
+          "unit": "N",
+          "value": "82, 82, 79, 81, 64, 38; 63, 75, 75"
+        }
+      ],
+      "summary_en": "Patent examples evaluate mechanical properties of multiple rubber compositions via RPA, Instron tensile, and DIN abrasion testing. Data show significant variations in dynamic modulus, modulus at 300% elongation, and tear strength across samples, with certain formulations exhibiting improved tear resistance.",
+      "summary_zh": "该专利实施例通过RPA、Instron拉伸及DIN磨耗测试评估了多种橡胶配方的力学性能。数据显示不同样品的动态模量、定伸应力和撕裂强度存在显著差异，部分配方表现出更高的抗撕裂能力。"
+    }
+  },
+  "received_at": "2026-07-28T08:59:58.241448+00:00",
+  "request_signature": "d6cbf102e63cf643ac1b7d33b692d9070b02aa70094f2bcdf9d12ed496082783",
+  "schema_version": 1
+}

@@ -1,0 +1,73 @@
+[
+  {
+    "question": "请综合 Journal-029 的 BEP 与 Thesis-035 的 ESSBR 两种无 VOC 白炭黑界面改性路线。",
+    "answer": "## 证据约束回答\n\n- SYS-02:二氧化硅/ESSBR/SSBR/BR 纳米复合材料 | 拉伸强度 | 不同复合材料样品 | 最高达到 22.8 MPa (样品 g) | 与 TESPD 改性的二氧化硅/橡胶纳米复合材料相比,具有更好的性能 | PDF p.98,高（直接报告）,reported | | | 0 ℃ tanδ | 轮胎胎面应用条件 | 抗湿滑性能优秀 | 有利于绿色轮胎胎面用 SiO2/SSBR/BR 纳米复合材料获得更好的抗湿滑性能 | PDF p.110,中（经整理或换算）,reported | | - 潜在代价:高环氧度橡胶加工性变差,门尼粘度升高,混炼工艺难度增大 | - 不可外推范围:高环氧度丁苯橡胶不能作为基体胶,仅适合作为偶联剂使用环氧基团与硅羟基硅醇基的开环反应不产生挥发性有机化合物(PDF p.70,L4,reported)\n- 3. | tan δ @ 60 ℃ | 0.12 | 0.08 | -33% | | | tan δ @ 0 ℃ | 0.35 | 0.40 | +14%\n- 界面改性机制 - 环氧基开环与 SiO2 硅羟基反应 - 多硫键 (-Sx-) 参与硫化交联 - 形成填料-偶联剂-橡胶共价网络",
+    "contexts": [
+      "【journal::Journal-029 | 采用无VOC界面白炭黑偶联剂提升橡胶复合材料性能】\nJournal-029 来自 Ye 等人 (Composites Part B, 2020) 的研究,使用商业 SSBR (Buna VSL 5025-2HM) 与 SiO2 复合,研究新型无 VOC 界面偶联剂 BEP 的性能增强效果。\n3. | tan δ @ 60°C | 0.12 | 0.08 | -33% | | | tan δ @ 0°C | 0.35 | 0.40 | +14% |\n界面改性机制 - 环氧基开环与 SiO2 硅羟基反应 - 多硫键 (-Sx-) 参与硫化交联 - 形成填料-偶联剂-橡胶共价网络\n| 力学性能 | 100%定伸应力 | - | MPa | - |\n| 力学性能 | 300%定伸应力 | - | MPa | - |\n| 热学性能 | Tg | -28.0 | °C | - |\n- **应变范围**: 0-400%\n- **应力范围**: 0-18 MPa\n- **拉伸强度**: 18 MPa",
+      "【thesis::Thesis-035 | 环氧化溶聚丁苯橡胶/纳米填料复合材料的制备及性能研究】\nSYS-02:二氧化硅/ESSBR/SSBR/BR 纳米复合材料 | 拉伸强度 | 不同复合材料样品 | 最高达到 22.8 MPa (样品 g) | 与 TESPD 改性的二氧化硅/橡胶纳米复合材料相比,具有更好的性能 | PDF p.98,L1,reported | | | 0°C tanδ | 轮胎胎面应用条件 | 抗湿滑性能优秀 | 有利于绿色轮胎胎面用 SiO2/SSBR/BR 纳米复合材料获得更好的抗湿滑性能 | PDF p.110,L2,reported | | - **潜在代价**:高环氧度橡胶加工性变差,门尼粘度升高,混炼工艺难度增大 | - **不可外推范围**:高环氧度丁苯橡胶不能作为基体胶,仅适合作为偶联剂使用\n环氧基团与硅羟基硅醇基的开环反应不产生挥发性有机化合物(PDF p.70,L4,reported)\n环氧化溶聚丁苯橡胶可以制作绿色轮胎胎面胶,环氧度为 8% 时,橡胶的 0°C损耗因子较高且低于硅烷改性剂样品,说明环氧化改性的样品抗湿滑和低滚阻不亚于硅烷改性剂且无 VOC 排放。\n- **变量与对照**:环氧度(1%, 3%, 5%, 7% 等),反应时间,温度"
+    ],
+    "ground_truth": "BEP 是小分子环氧基多硫偶联剂：环氧基与硅羟基开环，多硫键参与硫化，不释放乙醇；Journal-029 给出 tan δ@60°C 0.08、tan δ@0°C 0.40。ESSBR 是大分子偶联剂，通过环氧基与硅羟基反应且无 VOC，Thesis-035 报告复合材料拉伸强度最高 22.8 MPa。两者均避免传统硅烷 VOC，但高环氧度 ESSBR 门尼黏度升高，只宜作为偶联剂。",
+    "ground_truth_context": [
+      "Journal-029：BEP 为环氧基多硫无 VOC 偶联剂，tan δ@60°C=0.08，tan δ@0°C=0.40。",
+      "Thesis-035：ESSBR 作为大分子偶联剂与白炭黑硅羟基反应，制造过程无 VOC，复合材料拉伸强度最高 22.8 MPa。",
+      "Thesis-035 同时指出高环氧度 ESSBR 门尼黏度上升、加工性变差，只适合作为偶联剂。"
+    ],
+    "expected_samples": [
+      "journal::Journal-029",
+      "thesis::Thesis-035"
+    ],
+    "expected_sources": [
+      "journal",
+      "thesis"
+    ],
+    "category": "journal_thesis",
+    "difficulty": "hard",
+    "retrieved_samples": [
+      "journal::Journal-029",
+      "thesis::Thesis-035",
+      "thesis::Thesis-035",
+      "journal::Journal-029",
+      "thesis::Thesis-035"
+    ],
+    "retrieved_sources": [
+      "journal",
+      "thesis"
+    ],
+    "response_time_ms": 73505,
+    "sample_count": 5,
+    "mode": "current",
+    "case_id": "CUR-007",
+    "language": "zh",
+    "task_type": "synthesize",
+    "context_provenance": "generation_evidence_packets",
+    "post_generation_validation": {
+      "valid": true,
+      "unsupported_numbers": [],
+      "packet_count": 2,
+      "claim_grounding": {
+        "valid": true,
+        "claim_count": 3,
+        "cited_claim_count": 3,
+        "citation_coverage": 1.0,
+        "valid_evidence_ids": [
+          "ev-summary-4c7b2e0503fb",
+          "ev-summary-a321d664563d"
+        ],
+        "used_evidence_ids": [
+          "ev-summary-4c7b2e0503fb",
+          "ev-summary-a321d664563d"
+        ],
+        "invalid_citations": [],
+        "uncited_claims": [],
+        "numeric_validation": {
+          "valid": true,
+          "unsupported_numbers": [],
+          "packet_count": 2
+        },
+        "used_evidence_excerpt_fallback": true
+      },
+      "grounding_repair_attempted": true,
+      "used_evidence_bounded_fallback": false
+    }
+  }
+]

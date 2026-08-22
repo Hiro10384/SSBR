@@ -1,0 +1,779 @@
+﻿{
+    "timestamp":  "2026-06-12T15:19:37.700180",
+    "config":  {
+                   "llm_model":  "qwen3.5-397b-a17b",
+                   "embedding_model":  "text-embedding-v4",
+                   "reranker":  "BAAI/bge-reranker-base",
+                   "search_runs":  3,
+                   "answer_runs":  1,
+                   "synthesis_runs":  1
+               },
+    "vectors":  {
+                    "journal":  850,
+                    "thesis":  783
+                },
+    "startup":  {
+                    "engine_init_ms":  1.2915000006614719,
+                    "warmup_ms":  30616.942699998617,
+                    "warmup_detail":  {
+                                          "search_engine":  0,
+                                          "quality_scorer":  0,
+                                          "reranker":  30615
+                                      }
+                },
+    "memory":  {
+                   "before_mb":  68.0546875,
+                   "peak_mb":  1674.41015625,
+                   "after_mb":  1709.7734375
+               },
+    "summaries":  {
+                      "raw_search":  {
+                                         "count":  27,
+                                         "mean_ms":  2053.0022888893586,
+                                         "median_ms":  1495.8371000029729,
+                                         "p95_ms":  1919.408470001872,
+                                         "min_ms":  1281.254199999239,
+                                         "max_ms":  15659.659400000237
+                                     },
+                      "reranked_search":  {
+                                              "count":  27,
+                                              "mean_ms":  19064.064307407534,
+                                              "median_ms":  18990.01760000101,
+                                              "p95_ms":  21005.97571000144,
+                                              "min_ms":  16606.833600002574,
+                                              "max_ms":  23399.83609999763
+                                          },
+                      "answer":  {
+                                     "count":  3,
+                                     "mean_ms":  103360.76543333304,
+                                     "median_ms":  99813.40329999875,
+                                     "p95_ms":  131673.85293999905,
+                                     "min_ms":  75054.9901000013,
+                                     "max_ms":  135213.90289999908
+                                 },
+                      "synthesis":  {
+                                        "count":  3,
+                                        "mean_ms":  90392.43483333364,
+                                        "median_ms":  93637.62940000015,
+                                        "p95_ms":  101943.62013999926,
+                                        "min_ms":  74673.16710000159,
+                                        "max_ms":  102866.50799999916
+                                    }
+                  },
+    "coverage":  {
+                     "search":  0.9444444444444444,
+                     "answer":  0.8333333333333334,
+                     "synthesis":  1.0
+                 },
+    "records":  [
+                    {
+                        "stage":  "raw_search",
+                        "category":  "thesis_pure",
+                        "query":  "POSS 双端基官能化 SSBR 的封端条件和效率",
+                        "elapsed_ms":  15659.659400000237,
+                        "source_coverage":  1.0,
+                        "sources":  [
+                                        "journal",
+                                        "thesis"
+                                    ],
+                        "status":  "PASS"
+                    },
+                    {
+                        "stage":  "reranked_search",
+                        "category":  "thesis_pure",
+                        "query":  "POSS 双端基官能化 SSBR 的封端条件和效率",
+                        "elapsed_ms":  20614.773799999966,
+                        "source_coverage":  1.0,
+                        "sources":  [
+                                        "journal",
+                                        "thesis"
+                                    ],
+                        "status":  "PASS"
+                    },
+                    {
+                        "stage":  "raw_search",
+                        "category":  "thesis_pure",
+                        "query":  "环氧化 SSBR 如何替代硅烷偶联剂并降低 VOC",
+                        "elapsed_ms":  1371.4196000000811,
+                        "source_coverage":  1.0,
+                        "sources":  [
+                                        "journal",
+                                        "thesis"
+                                    ],
+                        "status":  "PASS"
+                    },
+                    {
+                        "stage":  "reranked_search",
+                        "category":  "thesis_pure",
+                        "query":  "环氧化 SSBR 如何替代硅烷偶联剂并降低 VOC",
+                        "elapsed_ms":  19890.084799997567,
+                        "source_coverage":  1.0,
+                        "sources":  [
+                                        "journal",
+                                        "thesis"
+                                    ],
+                        "status":  "PASS"
+                    },
+                    {
+                        "stage":  "raw_search",
+                        "category":  "thesis_pure",
+                        "query":  "硅氧烷官能化聚合物改善白炭黑补强 SSBR",
+                        "elapsed_ms":  1914.2389000007825,
+                        "source_coverage":  1.0,
+                        "sources":  [
+                                        "journal",
+                                        "thesis"
+                                    ],
+                        "status":  "PASS"
+                    },
+                    {
+                        "stage":  "reranked_search",
+                        "category":  "thesis_pure",
+                        "query":  "硅氧烷官能化聚合物改善白炭黑补强 SSBR",
+                        "elapsed_ms":  18438.48540000181,
+                        "source_coverage":  1.0,
+                        "sources":  [
+                                        "thesis"
+                                    ],
+                        "status":  "PASS"
+                    },
+                    {
+                        "stage":  "raw_search",
+                        "category":  "journal_pure",
+                        "query":  "α,ω-双端氨基官能化 SSBR 的力学与动态性能",
+                        "elapsed_ms":  1407.090500000777,
+                        "source_coverage":  1.0,
+                        "sources":  [
+                                        "journal",
+                                        "thesis"
+                                    ],
+                        "status":  "PASS"
+                    },
+                    {
+                        "stage":  "reranked_search",
+                        "category":  "journal_pure",
+                        "query":  "α,ω-双端氨基官能化 SSBR 的力学与动态性能",
+                        "elapsed_ms":  19586.600899998302,
+                        "source_coverage":  1.0,
+                        "sources":  [
+                                        "journal",
+                                        "thesis"
+                                    ],
+                        "status":  "PASS"
+                    },
+                    {
+                        "stage":  "raw_search",
+                        "category":  "journal_pure",
+                        "query":  "BEP 无 VOC 偶联剂相对 Si-69 的优势",
+                        "elapsed_ms":  1593.7627000021166,
+                        "source_coverage":  1.0,
+                        "sources":  [
+                                        "journal",
+                                        "thesis"
+                                    ],
+                        "status":  "PASS"
+                    },
+                    {
+                        "stage":  "reranked_search",
+                        "category":  "journal_pure",
+                        "query":  "BEP 无 VOC 偶联剂相对 Si-69 的优势",
+                        "elapsed_ms":  19766.32900000186,
+                        "source_coverage":  1.0,
+                        "sources":  [
+                                        "journal",
+                                        "thesis"
+                                    ],
+                        "status":  "PASS"
+                    },
+                    {
+                        "stage":  "raw_search",
+                        "category":  "journal_pure",
+                        "query":  "高乙烯基星形 SSBR 共凝聚纳米复合材料",
+                        "elapsed_ms":  1677.5320999986434,
+                        "source_coverage":  1.0,
+                        "sources":  [
+                                        "journal",
+                                        "thesis"
+                                    ],
+                        "status":  "PASS"
+                    },
+                    {
+                        "stage":  "reranked_search",
+                        "category":  "journal_pure",
+                        "query":  "高乙烯基星形 SSBR 共凝聚纳米复合材料",
+                        "elapsed_ms":  18130.311199998687,
+                        "source_coverage":  1.0,
+                        "sources":  [
+                                        "journal",
+                                        "thesis"
+                                    ],
+                        "status":  "PASS"
+                    },
+                    {
+                        "stage":  "raw_search",
+                        "category":  "cross_kb",
+                        "query":  "比较 BEP 与环氧化 SSBR 两种无 VOC 界面改性路线",
+                        "elapsed_ms":  1385.6632999995782,
+                        "source_coverage":  1.0,
+                        "sources":  [
+                                        "journal",
+                                        "thesis"
+                                    ],
+                        "status":  "PASS"
+                    },
+                    {
+                        "stage":  "reranked_search",
+                        "category":  "cross_kb",
+                        "query":  "比较 BEP 与环氧化 SSBR 两种无 VOC 界面改性路线",
+                        "elapsed_ms":  17700.085399999807,
+                        "source_coverage":  1.0,
+                        "sources":  [
+                                        "journal",
+                                        "thesis"
+                                    ],
+                        "status":  "PASS"
+                    },
+                    {
+                        "stage":  "raw_search",
+                        "category":  "cross_kb",
+                        "query":  "综合硅氧烷和氨基官能化路线改善白炭黑分散",
+                        "elapsed_ms":  1587.7447999992,
+                        "source_coverage":  0.5,
+                        "sources":  [
+                                        "journal"
+                                    ],
+                        "status":  "SOURCE_MISS"
+                    },
+                    {
+                        "stage":  "reranked_search",
+                        "category":  "cross_kb",
+                        "query":  "综合硅氧烷和氨基官能化路线改善白炭黑分散",
+                        "elapsed_ms":  17266.49720000205,
+                        "source_coverage":  1.0,
+                        "sources":  [
+                                        "journal",
+                                        "thesis"
+                                    ],
+                        "status":  "PASS"
+                    },
+                    {
+                        "stage":  "raw_search",
+                        "category":  "cross_kb",
+                        "query":  "星形或双端改性 SSBR 如何兼顾高湿抓和低滚阻",
+                        "elapsed_ms":  1536.8111000025237,
+                        "source_coverage":  0.5,
+                        "sources":  [
+                                        "thesis"
+                                    ],
+                        "status":  "SOURCE_MISS"
+                    },
+                    {
+                        "stage":  "reranked_search",
+                        "category":  "cross_kb",
+                        "query":  "星形或双端改性 SSBR 如何兼顾高湿抓和低滚阻",
+                        "elapsed_ms":  18270.045099998242,
+                        "source_coverage":  1.0,
+                        "sources":  [
+                                        "journal",
+                                        "thesis"
+                                    ],
+                        "status":  "PASS"
+                    },
+                    {
+                        "stage":  "raw_search",
+                        "category":  "thesis_pure",
+                        "query":  "POSS 双端基官能化 SSBR 的封端条件和效率",
+                        "elapsed_ms":  1281.254199999239,
+                        "source_coverage":  1.0,
+                        "sources":  [
+                                        "journal",
+                                        "thesis"
+                                    ],
+                        "status":  "PASS"
+                    },
+                    {
+                        "stage":  "reranked_search",
+                        "category":  "thesis_pure",
+                        "query":  "POSS 双端基官能化 SSBR 的封端条件和效率",
+                        "elapsed_ms":  16606.833600002574,
+                        "source_coverage":  1.0,
+                        "sources":  [
+                                        "journal",
+                                        "thesis"
+                                    ],
+                        "status":  "PASS"
+                    },
+                    {
+                        "stage":  "raw_search",
+                        "category":  "thesis_pure",
+                        "query":  "环氧化 SSBR 如何替代硅烷偶联剂并降低 VOC",
+                        "elapsed_ms":  1396.7397000014898,
+                        "source_coverage":  1.0,
+                        "sources":  [
+                                        "journal",
+                                        "thesis"
+                                    ],
+                        "status":  "PASS"
+                    },
+                    {
+                        "stage":  "reranked_search",
+                        "category":  "thesis_pure",
+                        "query":  "环氧化 SSBR 如何替代硅烷偶联剂并降低 VOC",
+                        "elapsed_ms":  18145.944300002157,
+                        "source_coverage":  1.0,
+                        "sources":  [
+                                        "journal",
+                                        "thesis"
+                                    ],
+                        "status":  "PASS"
+                    },
+                    {
+                        "stage":  "raw_search",
+                        "category":  "thesis_pure",
+                        "query":  "硅氧烷官能化聚合物改善白炭黑补强 SSBR",
+                        "elapsed_ms":  1687.9841000009037,
+                        "source_coverage":  1.0,
+                        "sources":  [
+                                        "journal",
+                                        "thesis"
+                                    ],
+                        "status":  "PASS"
+                    },
+                    {
+                        "stage":  "reranked_search",
+                        "category":  "thesis_pure",
+                        "query":  "硅氧烷官能化聚合物改善白炭黑补强 SSBR",
+                        "elapsed_ms":  17360.528799999884,
+                        "source_coverage":  1.0,
+                        "sources":  [
+                                        "thesis"
+                                    ],
+                        "status":  "PASS"
+                    },
+                    {
+                        "stage":  "raw_search",
+                        "category":  "journal_pure",
+                        "query":  "α,ω-双端氨基官能化 SSBR 的力学与动态性能",
+                        "elapsed_ms":  1455.6113000035111,
+                        "source_coverage":  1.0,
+                        "sources":  [
+                                        "journal",
+                                        "thesis"
+                                    ],
+                        "status":  "PASS"
+                    },
+                    {
+                        "stage":  "reranked_search",
+                        "category":  "journal_pure",
+                        "query":  "α,ω-双端氨基官能化 SSBR 的力学与动态性能",
+                        "elapsed_ms":  17873.296699999628,
+                        "source_coverage":  1.0,
+                        "sources":  [
+                                        "journal",
+                                        "thesis"
+                                    ],
+                        "status":  "PASS"
+                    },
+                    {
+                        "stage":  "raw_search",
+                        "category":  "journal_pure",
+                        "query":  "BEP 无 VOC 偶联剂相对 Si-69 的优势",
+                        "elapsed_ms":  1328.7615000008373,
+                        "source_coverage":  1.0,
+                        "sources":  [
+                                        "journal",
+                                        "thesis"
+                                    ],
+                        "status":  "PASS"
+                    },
+                    {
+                        "stage":  "reranked_search",
+                        "category":  "journal_pure",
+                        "query":  "BEP 无 VOC 偶联剂相对 Si-69 的优势",
+                        "elapsed_ms":  20122.504499999195,
+                        "source_coverage":  1.0,
+                        "sources":  [
+                                        "journal",
+                                        "thesis"
+                                    ],
+                        "status":  "PASS"
+                    },
+                    {
+                        "stage":  "raw_search",
+                        "category":  "journal_pure",
+                        "query":  "高乙烯基星形 SSBR 共凝聚纳米复合材料",
+                        "elapsed_ms":  1440.0295999985246,
+                        "source_coverage":  1.0,
+                        "sources":  [
+                                        "journal",
+                                        "thesis"
+                                    ],
+                        "status":  "PASS"
+                    },
+                    {
+                        "stage":  "reranked_search",
+                        "category":  "journal_pure",
+                        "query":  "高乙烯基星形 SSBR 共凝聚纳米复合材料",
+                        "elapsed_ms":  18319.285800000216,
+                        "source_coverage":  1.0,
+                        "sources":  [
+                                        "journal",
+                                        "thesis"
+                                    ],
+                        "status":  "PASS"
+                    },
+                    {
+                        "stage":  "raw_search",
+                        "category":  "cross_kb",
+                        "query":  "比较 BEP 与环氧化 SSBR 两种无 VOC 界面改性路线",
+                        "elapsed_ms":  1495.8371000029729,
+                        "source_coverage":  1.0,
+                        "sources":  [
+                                        "journal",
+                                        "thesis"
+                                    ],
+                        "status":  "PASS"
+                    },
+                    {
+                        "stage":  "reranked_search",
+                        "category":  "cross_kb",
+                        "query":  "比较 BEP 与环氧化 SSBR 两种无 VOC 界面改性路线",
+                        "elapsed_ms":  21088.153600001533,
+                        "source_coverage":  1.0,
+                        "sources":  [
+                                        "journal",
+                                        "thesis"
+                                    ],
+                        "status":  "PASS"
+                    },
+                    {
+                        "stage":  "raw_search",
+                        "category":  "cross_kb",
+                        "query":  "综合硅氧烷和氨基官能化路线改善白炭黑分散",
+                        "elapsed_ms":  1330.3579000021273,
+                        "source_coverage":  0.5,
+                        "sources":  [
+                                        "journal"
+                                    ],
+                        "status":  "SOURCE_MISS"
+                    },
+                    {
+                        "stage":  "reranked_search",
+                        "category":  "cross_kb",
+                        "query":  "综合硅氧烷和氨基官能化路线改善白炭黑分散",
+                        "elapsed_ms":  23399.83609999763,
+                        "source_coverage":  1.0,
+                        "sources":  [
+                                        "journal",
+                                        "thesis"
+                                    ],
+                        "status":  "PASS"
+                    },
+                    {
+                        "stage":  "raw_search",
+                        "category":  "cross_kb",
+                        "query":  "星形或双端改性 SSBR 如何兼顾高湿抓和低滚阻",
+                        "elapsed_ms":  1921.624000002339,
+                        "source_coverage":  0.5,
+                        "sources":  [
+                                        "thesis"
+                                    ],
+                        "status":  "SOURCE_MISS"
+                    },
+                    {
+                        "stage":  "reranked_search",
+                        "category":  "cross_kb",
+                        "query":  "星形或双端改性 SSBR 如何兼顾高湿抓和低滚阻",
+                        "elapsed_ms":  19970.139299999573,
+                        "source_coverage":  1.0,
+                        "sources":  [
+                                        "journal",
+                                        "thesis"
+                                    ],
+                        "status":  "PASS"
+                    },
+                    {
+                        "stage":  "raw_search",
+                        "category":  "thesis_pure",
+                        "query":  "POSS 双端基官能化 SSBR 的封端条件和效率",
+                        "elapsed_ms":  1826.8591000014567,
+                        "source_coverage":  1.0,
+                        "sources":  [
+                                        "journal",
+                                        "thesis"
+                                    ],
+                        "status":  "PASS"
+                    },
+                    {
+                        "stage":  "reranked_search",
+                        "category":  "thesis_pure",
+                        "query":  "POSS 双端基官能化 SSBR 的封端条件和效率",
+                        "elapsed_ms":  20814.22730000122,
+                        "source_coverage":  1.0,
+                        "sources":  [
+                                        "journal",
+                                        "thesis"
+                                    ],
+                        "status":  "PASS"
+                    },
+                    {
+                        "stage":  "raw_search",
+                        "category":  "thesis_pure",
+                        "query":  "环氧化 SSBR 如何替代硅烷偶联剂并降低 VOC",
+                        "elapsed_ms":  1368.8275999993493,
+                        "source_coverage":  1.0,
+                        "sources":  [
+                                        "journal",
+                                        "thesis"
+                                    ],
+                        "status":  "PASS"
+                    },
+                    {
+                        "stage":  "reranked_search",
+                        "category":  "thesis_pure",
+                        "query":  "环氧化 SSBR 如何替代硅烷偶联剂并降低 VOC",
+                        "elapsed_ms":  17034.74239999923,
+                        "source_coverage":  1.0,
+                        "sources":  [
+                                        "journal",
+                                        "thesis"
+                                    ],
+                        "status":  "PASS"
+                    },
+                    {
+                        "stage":  "raw_search",
+                        "category":  "thesis_pure",
+                        "query":  "硅氧烷官能化聚合物改善白炭黑补强 SSBR",
+                        "elapsed_ms":  1618.9148999983445,
+                        "source_coverage":  1.0,
+                        "sources":  [
+                                        "journal",
+                                        "thesis"
+                                    ],
+                        "status":  "PASS"
+                    },
+                    {
+                        "stage":  "reranked_search",
+                        "category":  "thesis_pure",
+                        "query":  "硅氧烷官能化聚合物改善白炭黑补强 SSBR",
+                        "elapsed_ms":  19060.745200000383,
+                        "source_coverage":  1.0,
+                        "sources":  [
+                                        "thesis"
+                                    ],
+                        "status":  "PASS"
+                    },
+                    {
+                        "stage":  "raw_search",
+                        "category":  "journal_pure",
+                        "query":  "α,ω-双端氨基官能化 SSBR 的力学与动态性能",
+                        "elapsed_ms":  1364.8971000002348,
+                        "source_coverage":  1.0,
+                        "sources":  [
+                                        "journal",
+                                        "thesis"
+                                    ],
+                        "status":  "PASS"
+                    },
+                    {
+                        "stage":  "reranked_search",
+                        "category":  "journal_pure",
+                        "query":  "α,ω-双端氨基官能化 SSBR 的力学与动态性能",
+                        "elapsed_ms":  18505.658300000505,
+                        "source_coverage":  1.0,
+                        "sources":  [
+                                        "journal",
+                                        "thesis"
+                                    ],
+                        "status":  "PASS"
+                    },
+                    {
+                        "stage":  "raw_search",
+                        "category":  "journal_pure",
+                        "query":  "BEP 无 VOC 偶联剂相对 Si-69 的优势",
+                        "elapsed_ms":  1472.8226000006543,
+                        "source_coverage":  1.0,
+                        "sources":  [
+                                        "journal",
+                                        "thesis"
+                                    ],
+                        "status":  "PASS"
+                    },
+                    {
+                        "stage":  "reranked_search",
+                        "category":  "journal_pure",
+                        "query":  "BEP 无 VOC 偶联剂相对 Si-69 的优势",
+                        "elapsed_ms":  18990.01760000101,
+                        "source_coverage":  1.0,
+                        "sources":  [
+                                        "journal",
+                                        "thesis"
+                                    ],
+                        "status":  "PASS"
+                    },
+                    {
+                        "stage":  "raw_search",
+                        "category":  "journal_pure",
+                        "query":  "高乙烯基星形 SSBR 共凝聚纳米复合材料",
+                        "elapsed_ms":  1545.678599999519,
+                        "source_coverage":  1.0,
+                        "sources":  [
+                                        "journal",
+                                        "thesis"
+                                    ],
+                        "status":  "PASS"
+                    },
+                    {
+                        "stage":  "reranked_search",
+                        "category":  "journal_pure",
+                        "query":  "高乙烯基星形 SSBR 共凝聚纳米复合材料",
+                        "elapsed_ms":  19801.538300001994,
+                        "source_coverage":  1.0,
+                        "sources":  [
+                                        "journal",
+                                        "thesis"
+                                    ],
+                        "status":  "PASS"
+                    },
+                    {
+                        "stage":  "raw_search",
+                        "category":  "cross_kb",
+                        "query":  "比较 BEP 与环氧化 SSBR 两种无 VOC 界面改性路线",
+                        "elapsed_ms":  1654.8460999983945,
+                        "source_coverage":  1.0,
+                        "sources":  [
+                                        "journal",
+                                        "thesis"
+                                    ],
+                        "status":  "PASS"
+                    },
+                    {
+                        "stage":  "reranked_search",
+                        "category":  "cross_kb",
+                        "query":  "比较 BEP 与环氧化 SSBR 两种无 VOC 界面改性路线",
+                        "elapsed_ms":  19784.426899997925,
+                        "source_coverage":  1.0,
+                        "sources":  [
+                                        "journal",
+                                        "thesis"
+                                    ],
+                        "status":  "PASS"
+                    },
+                    {
+                        "stage":  "raw_search",
+                        "category":  "cross_kb",
+                        "query":  "综合硅氧烷和氨基官能化路线改善白炭黑分散",
+                        "elapsed_ms":  1381.7049999997835,
+                        "source_coverage":  0.5,
+                        "sources":  [
+                                        "journal"
+                                    ],
+                        "status":  "SOURCE_MISS"
+                    },
+                    {
+                        "stage":  "reranked_search",
+                        "category":  "cross_kb",
+                        "query":  "综合硅氧烷和氨基官能化路线改善白炭黑分散",
+                        "elapsed_ms":  18384.152700000413,
+                        "source_coverage":  1.0,
+                        "sources":  [
+                                        "journal",
+                                        "thesis"
+                                    ],
+                        "status":  "PASS"
+                    },
+                    {
+                        "stage":  "raw_search",
+                        "category":  "cross_kb",
+                        "query":  "星形或双端改性 SSBR 如何兼顾高湿抓和低滚阻",
+                        "elapsed_ms":  1724.3889999990643,
+                        "source_coverage":  0.5,
+                        "sources":  [
+                                        "thesis"
+                                    ],
+                        "status":  "SOURCE_MISS"
+                    },
+                    {
+                        "stage":  "reranked_search",
+                        "category":  "cross_kb",
+                        "query":  "星形或双端改性 SSBR 如何兼顾高湿抓和低滚阻",
+                        "elapsed_ms":  19804.49210000006,
+                        "source_coverage":  1.0,
+                        "sources":  [
+                                        "journal",
+                                        "thesis"
+                                    ],
+                        "status":  "PASS"
+                    },
+                    {
+                        "stage":  "answer",
+                        "category":  "thesis_pure",
+                        "query":  "POSS 双端基官能化 SSBR 的封端条件和效率",
+                        "elapsed_ms":  75054.9901000013,
+                        "source_coverage":  1.0,
+                        "sources":  [
+                                        "thesis"
+                                    ],
+                        "status":  "PASS"
+                    },
+                    {
+                        "stage":  "answer",
+                        "category":  "journal_pure",
+                        "query":  "α,ω-双端氨基官能化 SSBR 的力学与动态性能",
+                        "elapsed_ms":  135213.90289999908,
+                        "source_coverage":  1.0,
+                        "sources":  [
+                                        "journal",
+                                        "thesis"
+                                    ],
+                        "status":  "PASS"
+                    },
+                    {
+                        "stage":  "answer",
+                        "category":  "cross_kb",
+                        "query":  "比较 BEP 与环氧化 SSBR 两种无 VOC 界面改性路线",
+                        "elapsed_ms":  99813.40329999875,
+                        "source_coverage":  0.5,
+                        "sources":  [
+                                        "journal"
+                                    ],
+                        "status":  "SOURCE_MISS"
+                    },
+                    {
+                        "stage":  "synthesis",
+                        "category":  "thesis_pure",
+                        "query":  "环氧化 SSBR 如何替代硅烷偶联剂并降低 VOC",
+                        "elapsed_ms":  102866.50799999916,
+                        "source_coverage":  1.0,
+                        "sources":  [
+                                        "journal",
+                                        "thesis"
+                                    ],
+                        "status":  "PASS"
+                    },
+                    {
+                        "stage":  "synthesis",
+                        "category":  "journal_pure",
+                        "query":  "BEP 无 VOC 偶联剂相对 Si-69 的优势",
+                        "elapsed_ms":  93637.62940000015,
+                        "source_coverage":  1.0,
+                        "sources":  [
+                                        "journal",
+                                        "thesis"
+                                    ],
+                        "status":  "PASS"
+                    },
+                    {
+                        "stage":  "synthesis",
+                        "category":  "cross_kb",
+                        "query":  "综合硅氧烷和氨基官能化路线改善白炭黑分散",
+                        "elapsed_ms":  74673.16710000159,
+                        "source_coverage":  1.0,
+                        "sources":  [
+                                        "journal",
+                                        "thesis"
+                                    ],
+                        "status":  "PASS"
+                    }
+                ]
+}

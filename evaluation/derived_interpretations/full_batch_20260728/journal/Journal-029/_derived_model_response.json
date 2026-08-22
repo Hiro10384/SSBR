@@ -1,0 +1,343 @@
+{
+  "input_signature": "51fcbc23518917b9f236580a9ba03a1b3cca34d31bfef27a3598899fa5ff3948",
+  "model": "qwen3.7-flash-2026-07-15",
+  "payload": {
+    "mechanical": {
+      "interpretations": [
+        {
+          "evidence_ids": [
+            "M09"
+          ],
+          "text_en": "Higher torque difference reflects higher crosslink density, beneficial for achieving excellent mechanical properties; increasing BEP quantity enhances crosslink density",
+          "text_zh": "较高扭矩差值反映更高交联密度，有利于获得优异力学性能；BEP用量增加可提升交联密度"
+        },
+        {
+          "evidence_ids": [
+            "M09"
+          ],
+          "text_en": "Synergistic effect of BEP and TESPT improves silica dispersion, thereby enhancing static mechanical performances",
+          "text_zh": "BEP与TESPT协同作用改善二氧化硅分散，进而提升静态力学性能"
+        },
+        {
+          "evidence_ids": [
+            "M09"
+          ],
+          "text_en": "High modulus is a critical requirement in the tire industry, which modified composites satisfy",
+          "text_zh": "轮胎工业中高模量是重要指标，改性复合材料满足该需求"
+        },
+        {
+          "evidence_ids": [
+            "M10"
+          ],
+          "text_en": "NC-SSBR without coupling agent exhibits highest tan δ due to strong mutual friction between silica nanoparticles; coupling agents effectively suppress this phenomenon",
+          "text_zh": "无偶联剂的NC-SSBR因填料间强烈摩擦导致tan δ最高，偶联剂有效抑制此现象"
+        }
+      ],
+      "limitations_en": [
+        "NC-SSBR exhibits similar hardness to T7-SSBR despite poorer filler dispersion, attributed to lower crosslink density, indicating a complex coupling between dispersion quality and crosslink network effects on hardness."
+      ],
+      "limitations_zh": [
+        "NC-SSBR硬度与T7-SSBR相近，尽管其填料分散较差，但归因于交联密度较低，说明分散性与交联网络对硬度的影响存在复杂耦合"
+      ],
+      "methods": [
+        {
+          "condition_en": "CMT4104 tensile machine, ISO 37:2005 specimen geometry",
+          "condition_zh": "CMT4104拉力机，ISO 37:2005标准样条",
+          "evidence_ids": [
+            "M04",
+            "M08",
+            "M12"
+          ],
+          "name_en": "Static tensile testing",
+          "name_zh": "静态拉伸测试"
+        },
+        {
+          "condition_en": "HPE-II shore A hardness tester",
+          "condition_zh": "HPE-II邵氏硬度计",
+          "evidence_ids": [
+            "M08",
+            "M12"
+          ],
+          "name_en": "Shore A hardness testing",
+          "name_zh": "邵氏A硬度测试"
+        },
+        {
+          "condition_en": "RPA 2000 sinusoidal shear mode, 60°C; G' strain 0.28%-100% at 1 Hz; tan δ strain 0.28%-42% at 10 Hz",
+          "condition_zh": "RPA 2000正弦剪切模式，60°C；G'应变0.28%-100%频率1Hz；tan δ应变0.28%-42%频率10Hz",
+          "evidence_ids": [
+            "M03",
+            "M12"
+          ],
+          "name_en": "Dynamic mechanical analysis (G' and tan δ)",
+          "name_zh": "动态力学分析（G'与tan δ）"
+        },
+        {
+          "condition_en": "RH-2000 Goodrich flexometer, 25 kg load, 55°C, 30 Hz",
+          "condition_zh": "RH-2000 Goodrich挠曲仪，25 kg载荷，55°C，30 Hz",
+          "evidence_ids": [
+            "M07"
+          ],
+          "name_en": "Heat build-up testing",
+          "name_zh": "生热测试"
+        },
+        {
+          "condition_en": "Vulcameter measuring tc,90 (time to reach 90% of torque difference MH−ML)",
+          "condition_zh": "硫化仪测定tc,90（扭矩差MH−ML的90%所需时间）",
+          "evidence_ids": [
+            "M09"
+          ],
+          "name_en": "Vulcanization characteristics testing",
+          "name_zh": "硫化特性测试"
+        }
+      ],
+      "results": [
+        {
+          "comparison_en": "-",
+          "comparison_zh": "-",
+          "evidence_ids": [
+            "M01"
+          ],
+          "metric_en": "Shore A hardness",
+          "metric_zh": "邵氏A硬度",
+          "sample": "NC-SSBR, T7-SSBR, B2T5-SSBR, B3T4-SSBR, B4T3-SSBR, B5T2-SSBR, B7-SSBR",
+          "unit": "-",
+          "value": "65 ± 3, 64 ± 2, 60 ± 1, 59 ± 1, 60 ± 2, 60 ± 2, 64 ± 3"
+        },
+        {
+          "comparison_en": "-",
+          "comparison_zh": "-",
+          "evidence_ids": [
+            "M01"
+          ],
+          "metric_en": "Elongation at break",
+          "metric_zh": "断裂伸长率",
+          "sample": "NC-SSBR, T7-SSBR, B2T5-SSBR, B3T4-SSBR, B4T3-SSBR, B5T2-SSBR, B7-SSBR",
+          "unit": "%",
+          "value": "560 ± 30, 422 ± 27, 410 ± 25, 394 ± 31, 358 ± 27, 356 ± 29, 334 ± 19"
+        },
+        {
+          "comparison_en": "-",
+          "comparison_zh": "-",
+          "evidence_ids": [
+            "M01"
+          ],
+          "metric_en": "Modulus at 100%",
+          "metric_zh": "100%定伸应力",
+          "sample": "NC-SSBR, T7-SSBR, B2T5-SSBR, B3T4-SSBR, B4T3-SSBR, B5T2-SSBR, B7-SSBR",
+          "unit": "MPa",
+          "value": "1.7 ± 0.2, 2.4 ± 0.1, 2.4 ± 0.1, 2.4 ± 0.1, 2.6 ± 0.1, 2.5 ± 0.2, 2.6 ± 0.1"
+        },
+        {
+          "comparison_en": "B4T3-SSBR highest among all",
+          "comparison_zh": "B4T3-SSBR最高",
+          "evidence_ids": [
+            "M01",
+            "M11"
+          ],
+          "metric_en": "Modulus at 300%",
+          "metric_zh": "300%定伸应力",
+          "sample": "NC-SSBR, T7-SSBR, B2T5-SSBR, B3T4-SSBR, B4T3-SSBR, B5T2-SSBR, B7-SSBR",
+          "unit": "MPa",
+          "value": "5.1 ± 0.2, 11.4 ± 0.2, 12.8 ± 0.2, 13.2 ± 0.1, 14.4 ± 0.1, 13.3 ± 0.2, 13.2 ± 0.2"
+        },
+        {
+          "comparison_en": "B3T4-SSBR and B4T3-SSBR highest",
+          "comparison_zh": "B3T4-SSBR与B4T3-SSBR最高",
+          "evidence_ids": [
+            "M01",
+            "M11"
+          ],
+          "metric_en": "Reinforcement index",
+          "metric_zh": "补强指数",
+          "sample": "NC-SSBR, T7-SSBR, B2T5-SSBR, B3T4-SSBR, B4T3-SSBR, B5T2-SSBR, B7-SSBR",
+          "unit": "-",
+          "value": "3 ± 0.2, 4.8 ± 0.2, 5.3 ± 0.1, 5.5 ± 0.2, 5.5 ± 0.1, 5.3 ± 0.3, 5.1 ± 0.1"
+        },
+        {
+          "comparison_en": "B2T5-SSBR and B3T4-SSBR largest",
+          "comparison_zh": "B2T5-SSBR与B3T4-SSBR最大",
+          "evidence_ids": [
+            "M01",
+            "M11"
+          ],
+          "metric_en": "Tensile strength",
+          "metric_zh": "拉伸强度",
+          "sample": "NC-SSBR, T7-SSBR, B2T5-SSBR, B3T4-SSBR, B4T3-SSBR, B5T2-SSBR, B7-SSBR",
+          "unit": "MPa",
+          "value": "12.2 ± 2.1, 17.8 ± 1.7, 19.8 ± 0.9, 19.8 ± 2.3, 18.8 ± 1.5, 17.4 ± 1.1, 15.6 ± 1.0"
+        },
+        {
+          "comparison_en": "Coupling agent modification reduces tan δ significantly",
+          "comparison_zh": "偶联剂改性大幅降低tan δ",
+          "evidence_ids": [
+            "M10"
+          ],
+          "metric_en": "tan δ at 7% strain",
+          "metric_zh": "7%应变下tan δ",
+          "sample": "NC-SSBR vs modified composites",
+          "unit": "-",
+          "value": "NC-SSBR最高，改性复合材料显著降低"
+        }
+      ],
+      "summary_en": "This study systematically evaluated the static and dynamic mechanical properties of seven silica/SSBR composites with varying ratios (NC-SSBR, T7-SSBR, B2T5-SSBR to B7-SSBR). Results indicate that introducing coupling agents, particularly BEP/TESPT blends, significantly enhanced tensile strength, modulus, and reinforcement index while reducing tan δ at elevated temperatures, implying lower rolling resistance. BEP effectively improved filler dispersion and promoted crosslink density, demonstrating potential as a traditional coupling agent alternative.",
+      "summary_zh": "本文系统评估了七种不同配比的二氧化硅/SSBR复合材料（NC-SSBR、T7-SSBR、B2T5-SSBR至B7-SSBR）的静态与动态力学性能。结果表明，引入偶联剂（尤其是BEP与TESPT复配）显著提升了复合材料的拉伸强度、模量及补强指数，同时降低了高温下的tan δ值，表明滚动阻力降低。BEP有效改善了填料分散并促进交联密度提升，展现出替代传统偶联剂的潜力。"
+    },
+    "nmr": {
+      "interpretations": [
+        {
+          "evidence_ids": [
+            "N02",
+            "N04"
+          ],
+          "text_en": "Absence of CH2Cl proton signal at δ 3.74 ppm in NMR spectra confirms complete conversion of epichlorohydrin to BEP, supporting its foundation as a low-VOC emission material",
+          "text_zh": "NMR谱图缺失δ 3.74 ppm处的CH2Cl质子信号，确证环氧氯丙烷已完全转化为BEP，支持其作为低VOC释放材料的基础"
+        },
+        {
+          "evidence_ids": [
+            "N07",
+            "N08"
+          ],
+          "text_en": "NMR identification of ethanol clarifies the chemical pathway of VOC generation from TESPT hydrolysis/pyrolysis, highlighting the advantage of BEP molecular design in avoiding harmful volatiles",
+          "text_zh": "乙醇的NMR鉴定明确了TESPT水解/热解产生VOC的化学路径，凸显BEP分子设计在规避有害挥发物方面的优势"
+        }
+      ],
+      "limitations_en": [
+        "NMR testing targeted isolated BEP monomers and condensate liquids rather than directly probing chemical bonding states at the cured silica/SSBR interface in situ."
+      ],
+      "limitations_zh": [
+        "NMR测试针对分离的BEP单体及冷凝液进行，未直接原位表征固化后二氧化硅/SSBR界面处的化学键合状态"
+      ],
+      "methods": [
+        {
+          "condition_en": "Bruker AV400 spectrometer, DMSO-d6 solvent, for BEP structural verification",
+          "condition_zh": "Bruker AV400谱仪，DMSO-d6溶剂，用于BEP结构确证",
+          "evidence_ids": [
+            "N01",
+            "N06"
+          ],
+          "name_en": "1H and 13C NMR spectroscopy",
+          "name_zh": "1H与13C NMR波谱分析"
+        },
+        {
+          "condition_en": "1H NMR measurements to identify liquid condensate composition",
+          "condition_zh": "1H NMR测量以鉴定液体冷凝物组成",
+          "evidence_ids": [
+            "N07",
+            "N08"
+          ],
+          "name_en": "VOC collection analysis",
+          "name_zh": "VOC冷凝液分析"
+        }
+      ],
+      "results": [
+        {
+          "comparison_en": "Confirms complete transformation of epichlorohydrin",
+          "comparison_zh": "确证环氧氯丙烷已完全转化",
+          "evidence_ids": [
+            "N02"
+          ],
+          "metric_en": "1H NMR chemical shift",
+          "metric_zh": "1H NMR化学位移",
+          "sample": "BEP",
+          "unit": "ppm",
+          "value": "Absence of CH2Cl signal at δ 3.74 ppm"
+        },
+        {
+          "comparison_en": "Characteristic signals for synthesized BEP",
+          "comparison_zh": "合成BEP的特征信号",
+          "evidence_ids": [
+            "N02"
+          ],
+          "metric_en": "13C NMR chemical shifts",
+          "metric_zh": "13C NMR化学位移",
+          "sample": "BEP",
+          "unit": "ppm",
+          "value": "δ 50.26 ppm, δ 46.61 ppm, δ 40.66 ppm"
+        },
+        {
+          "comparison_en": "Contrasts with VOC-free design goal of BEP",
+          "comparison_zh": "与传统硅烷设计目标形成对比",
+          "evidence_ids": [
+            "N07",
+            "N08"
+          ],
+          "metric_en": "VOC main component",
+          "metric_zh": "VOC主要成分",
+          "sample": "Collected liquid from TESPT reaction",
+          "unit": "-",
+          "value": "Ethanol"
+        }
+      ],
+      "summary_en": "Proton and carbon-13 NMR characterized the chemical structure of the novel epoxy-type coupling agent BEP and volatile organic compounds (VOCs) generated from TESPT decomposition. NMR confirmed complete BEP synthesis without residual epichlorohydrin signals, while VOC collection liquid was primarily ethanol. These findings validate BEP as a viable VOC-free coupling agent precursor and elucidate the chemical nature of traditional silane hydrolysis byproducts.",
+      "summary_zh": "采用1H和13C NMR表征了新型环氧型偶联剂BEP的化学结构及TESPT分解产生的挥发性有机物（VOC）。NMR证实BEP合成完全且无残留环氧氯丙烷特征峰，而VOC收集液主要成分为乙醇。该结果验证了BEP作为无VOC排放偶联剂前驱体的可行性，并揭示了传统硅烷水解副产物的化学本质。"
+    },
+    "tem": {
+      "interpretations": [
+        {
+          "evidence_ids": [
+            "T06"
+          ],
+          "text_en": "Dark regions in TEM clearly trace the spatial distribution of nano-silica in the rubber matrix, visually verifying the dispersion-promoting effect of BEP",
+          "text_zh": "TEM暗区清晰示踪了纳米二氧化硅在橡胶基体中的空间分布，直观验证了BEP的分散促进作用"
+        },
+        {
+          "evidence_ids": [
+            "T04",
+            "T05"
+          ],
+          "text_en": "Improvement in filler dispersion state directly correlates with enhanced interfacial bridging effects, thereby supporting leaps in macroscopic mechanical performance",
+          "text_zh": "填料分散状态的改善直接关联到界面桥接效应的增强，从而支撑宏观力学性能的跃升"
+        }
+      ],
+      "limitations_en": [
+        "TEM provides only two-dimensional cross-sectional snapshots, limiting comprehensive quantification of three-dimensional bulk network topology; cryo-ultramicrotomy may introduce minor compression artifacts."
+      ],
+      "limitations_zh": [
+        "TEM仅提供二维截面快照，难以全面量化三维本体网络拓扑结构；低温超薄切片可能引入轻微压缩伪影"
+      ],
+      "methods": [
+        {
+          "condition_en": "Tecnai G2 20 microscope at 200 kV, ultramicrotomy preparation at −100 °C",
+          "condition_zh": "Tecnai G2 20电镜，200 kV加速电压，−100 °C低温超薄切片制样",
+          "evidence_ids": [
+            "T01",
+            "T02"
+          ],
+          "name_en": "TEM imaging",
+          "name_zh": "TEM成像"
+        },
+        {
+          "condition_en": "Visual evaluation of silica particle distribution within SSBR matrix",
+          "condition_zh": "直观评估SSBR基体内二氧化硅颗粒的空间分布",
+          "evidence_ids": [
+            "T03",
+            "T06"
+          ],
+          "name_en": "Dispersion assessment",
+          "name_zh": "分散性评估"
+        }
+      ],
+      "results": [
+        {
+          "comparison_en": "BEP significantly improves dispersion",
+          "comparison_zh": "BEP显著改善分散性",
+          "evidence_ids": [
+            "T04",
+            "T05",
+            "T06"
+          ],
+          "metric_en": "Silica dispersion morphology",
+          "metric_zh": "二氧化硅分散形貌",
+          "sample": "Various silica/SSBR composites",
+          "unit": "-",
+          "value": "Dark areas represent silica particles in rubber matrix"
+        }
+      ],
+      "summary_en": "Transmission electron microscopy (TEM) at 200 kV observed the dispersion morphology of silica in the SSBR matrix under different coupling agent ratios. Results showed dark regions representing filled silica particles, with BEP introduction significantly improving dispersion uniformity. Enhanced dispersion correlates strongly with strengthened interfacial interactions and superior mechanical performance.",
+      "summary_zh": "利用透射电子显微镜（TEM）在200 kV下观察了不同偶联剂配比下二氧化硅在SSBR基体中的分散形貌。结果显示深色区域代表填充的二氧化硅颗粒，BEP的引入显著改善了填料的分散均匀性。良好的分散状态与增强的界面相互作用及优异的力学性能密切相关。"
+    }
+  },
+  "received_at": "2026-07-28T07:20:05.984513+00:00",
+  "request_signature": "7589742c4c8ed56e6fa998689bc477c31b41a835ed02f2e5fd6b3355cab8e573",
+  "schema_version": 1
+}

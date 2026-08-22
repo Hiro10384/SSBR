@@ -1,0 +1,54 @@
+{
+  "availability": {
+    "dsc": "insufficient_evidence",
+    "mechanical": "available",
+    "nmr": "not_reported",
+    "tem": "available"
+  },
+  "candidate_counts": {
+    "dsc": 1,
+    "mechanical": 12,
+    "nmr": 0,
+    "tem": 7
+  },
+  "evidence_hashes": [
+    "05c6c5084c79940d3b22b64f5a55ce09cfc122716c5ec71c25b649a10d8b6076",
+    "0bcbda7e02a20b615f3da3c381201e9eb4fa264d56bd52c9ee1eca27b9fcb504",
+    "2a0e236986f76f3ae26a67007dc9f4785b5984af65e70528010b812482d10b4b",
+    "3c0fd92e23d7b8842e6525cfc67c785c5891b67ef0649eaba64ad1ae09ceb872",
+    "3e071f288d0b67932d114e95d76f71a41e8e0099c522b95b4d5fe7ecbec10473",
+    "41855f9b92c721ed4f32540e0f5253338a635b553743d67e28336938e920ada1",
+    "4538dace6d01afda3de3f069ffcb47631ea660c0e62e20eb31e841d9e0cae266",
+    "5ac4038b83e43f48cfdfc3ed361315d57e9ad3102bd76d7ef58dd00e5a1cdd4e",
+    "5bfb3346859a2123a4dea500e0d19d5d765383721499efac496b0c5131578081",
+    "5e7c8be714eb378dab19a705fc2901d7ee9dce76f62f252324a77a5b423ea2e9",
+    "5f0f6e5547ed6d19f4a2a7ec0de2e6becafe318b24e5d78652ac440603029bed",
+    "7c5ee51c2266fca240f93df4cec4d1cdcebbf807636d542159e015364bf6241a",
+    "c32c39074e05b29d6e9612cb7eceb9630c00f954194846df9a7db910417498e1",
+    "c82ef726dfdc6242fbb790fda1dbe7af679bf1b056d5ac6d9ff021a2c1c01408",
+    "ced0204fd218e8dd9fe0b96b50405c5187ff6feb35d2e15b20ca0fc67c8be70c",
+    "d1b5080b15dbb8e22b58d7a643e800907c6c0d76ef74e9c3424a53b1a426f1a4",
+    "daa2a89df7edbed1afa385968ac2ba874ff0e09713f9c3a68025fbc711abf4ba",
+    "e30b7eddcb002f17d54f885a0be331ceb1bd0cf5e9e24c1e4c47ad64193a1957",
+    "f8cb11b3252390350726aeed0786808db3fa10e7d555655847d0a33517308c03"
+  ],
+  "generated_at": "2026-07-28T09:25:44.479774+00:00",
+  "implementation_signature": "4e2dcced9e17a0b148d02a62666c6249c5f50a0657d3991c6c2fde673baa3a81",
+  "input_signature": "a170407c2b1b3b3450de97718535ed0d87dd8e883ea2ca8e02034f60ba79b239",
+  "internal_id": "b7281400-7c29-5581-989a-4061557875c4",
+  "library": "journal",
+  "mode": "model",
+  "model": "qwen3.7-flash-2026-07-15",
+  "model_payload_sha256": "04a232de112bcca40814d91f2db1e7c0cda6e0140f7dfb40aff59ea2e18b5cf9",
+  "pipeline_version": "ssbr-derived-v1.1",
+  "schema_version": 1,
+  "skill_version": "1.0.1",
+  "validation": {
+    "available_documents": 6,
+    "file_count": 12,
+    "ok": true,
+    "page_locator_count": 156,
+    "placeholder_documents": 6
+  },
+  "visible_id": "Journal-070"
+}

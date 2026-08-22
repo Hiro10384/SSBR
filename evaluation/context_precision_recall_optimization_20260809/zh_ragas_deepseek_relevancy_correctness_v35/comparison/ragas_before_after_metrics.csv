@@ -1,0 +1,6 @@
+﻿metric,V34,V35,delta
+Faithfulness,0.941,0.979,+0.038
+Answer Relevancy,0.999,0.999,-0.000
+Context Precision,0.900,0.900,+0.000
+Context Recall,0.967,0.967,+0.000
+Answer Correctness,0.863,0.867,+0.004

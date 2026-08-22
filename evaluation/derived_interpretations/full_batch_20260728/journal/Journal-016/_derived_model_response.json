@@ -1,0 +1,251 @@
+{
+  "input_signature": "65c4dfc622d0b303f7f572b00d133a1a887f940608eb8c51ec67067918445419",
+  "model": "qwen3.7-flash-2026-07-15",
+  "payload": {
+    "mechanical": {
+      "interpretations": [
+        {
+          "evidence_ids": [
+            "M01",
+            "M04"
+          ],
+          "text_en": "Higher polarity degree of rubber leads to stronger interaction between rubber and silica, resulting in higher bound rubber content.",
+          "text_zh": "橡胶极性程度越高，橡胶与二氧化硅相互作用越强，结合胶含量越高。"
+        },
+        {
+          "evidence_ids": [
+            "M05",
+            "M06"
+          ],
+          "text_en": "Strong interactions between rubber and filler increase the intensity of Tg relaxation; better filler dispersion corresponds to higher tan δmax values.",
+          "text_zh": "强相互作用使Tg弛豫强度增加，填料分散越好，tan δmax值越高。"
+        }
+      ],
+      "limitations_en": [
+        "When 3-mercaptopropionic acid loading exceeds 0.8 phr, high gel content causes poor silica dispersion, reducing bound rubber content.",
+        "Bound rubber determination relies on toluene solvent extraction, which may not fully distinguish strongly adsorbed from weakly adsorbed chains."
+      ],
+      "limitations_zh": [
+        "当3-巯基丙酸负载量超过0.8 phr时，高凝胶含量导致二氧化硅分散变差，反而降低结合胶含量。",
+        "结合胶测定依赖甲苯溶剂萃取，可能无法完全区分强吸附与弱吸附链。"
+      ],
+      "methods": [
+        {
+          "condition_en": "Extraction of unbound materials using toluene solvent",
+          "condition_zh": "甲苯溶剂萃取未结合材料",
+          "evidence_ids": [
+            "M07"
+          ],
+          "name_en": "Bound rubber content determination",
+          "name_zh": "结合胶含量测定"
+        },
+        {
+          "condition_en": "Measurement of tan δ curves, Tg defined as temperature of maximum tan δ",
+          "condition_zh": "测量tan δ曲线，Tg取tan δ最大值对应温度",
+          "evidence_ids": [
+            "M03",
+            "M05",
+            "M06"
+          ],
+          "name_en": "Dynamic mechanical analysis (DMA)",
+          "name_zh": "动态力学分析(DMA)"
+        }
+      ],
+      "results": [
+        {
+          "comparison_en": "Increased compared to unmodified sample (Sample 1)",
+          "comparison_zh": "较未改性样品(Sample 1)增加",
+          "evidence_ids": [
+            "M01",
+            "M04"
+          ],
+          "metric_en": "Bound rubber content change",
+          "metric_zh": "结合胶含量变化",
+          "sample": "Sample 4 vs Sample 1",
+          "unit": "%",
+          "value": "27.6"
+        },
+        {
+          "comparison_en": "Gradually increased with increasing 3-mercaptopropionic acid loading (0.2–0.8 phr)",
+          "comparison_zh": "随3-巯基丙酸负载量(0.2–0.8 phr)增加而逐渐升高",
+          "evidence_ids": [
+            "M02",
+            "M11"
+          ],
+          "metric_en": "Bound rubber content trend",
+          "metric_zh": "结合胶含量趋势",
+          "sample": "Samples 1–4",
+          "unit": "-",
+          "value": "-"
+        },
+        {
+          "comparison_en": "Dropped when loading exceeded 0.8 phr due to high gel content and poor dispersion",
+          "comparison_zh": "负载量>0.8 phr时因高凝胶含量和分散变差而下降",
+          "evidence_ids": [
+            "M01",
+            "M12"
+          ],
+          "metric_en": "Bound rubber content decrease",
+          "metric_zh": "结合胶含量下降",
+          "sample": "Sample 5",
+          "unit": "-",
+          "value": "-"
+        },
+        {
+          "comparison_en": "Increased with increasing loading of the modification agent",
+          "comparison_zh": "随改性剂负载量增加而增强",
+          "evidence_ids": [
+            "M05",
+            "M06"
+          ],
+          "metric_en": "Tg relaxation intensity",
+          "metric_zh": "Tg弛豫强度",
+          "sample": "-",
+          "unit": "-",
+          "value": "-"
+        }
+      ],
+      "summary_en": "In situ grafting of 3-mercaptopropionic acid onto solution polymerized SSBR in the solid melting state enhances rubber-silica interaction and bound rubber content. Dynamic mechanical analysis indicates that bound rubber content increases gradually with modifier loading up to 0.8 phr, accompanied by increased Tg relaxation intensity. Excessive loading (>0.8 phr) raises gel content, degrades dispersion, and reduces bound rubber.",
+      "summary_zh": "通过固体熔融态原位接枝3-巯基丙酸改性SSBR，极性增强提高了橡胶与二氧化硅的相互作用及结合胶含量。动态力学分析显示，随着改性剂用量增加（至0.8 phr），结合胶含量逐步上升，Tg弛豫强度增加；过量添加导致凝胶含量升高、分散变差，结合胶含量下降。"
+    },
+    "nmr": {
+      "interpretations": [
+        {
+          "evidence_ids": [
+            "N02",
+            "N03",
+            "N07",
+            "N09",
+            "N10"
+          ],
+          "text_en": "Grafting reaction occurred between vinyl groups of 1,2-polybutadiene and 3-mercaptopropionic acid; detection of characteristic peaks after extraction verifies the feasibility of solid-phase grafting in situ.",
+          "text_zh": "1,2-聚丁二烯乙烯基与3-巯基丙酸发生接枝反应，且经提取后仍能检测到特征峰，证实固相接枝可行性。"
+        }
+      ],
+      "limitations_en": [
+        "Supplied evidence lacks specific numerical calculation processes or absolute molar ratios for quantitative grafting rates.",
+        "NMR analysis targets extracted samples, reflecting only covalently grafted portions without assessing unreacted monomer residuals."
+      ],
+      "limitations_zh": [
+        "提供的证据未包含定量接枝率的具体数值计算过程或绝对摩尔比例。",
+        "NMR分析针对提取后的样品，仅反映共价接枝部分，未评估未反应单体残留。"
+      ],
+      "methods": [
+        {
+          "condition_en": "Bruker AV 400 MHz spectrometer, 9.40 tesla magnetic field, tetramethylsilane internal reference, 400.13 MHz frequency, 8012.882 Hz spectral width, 32 K data points, 16 sampling times",
+          "condition_zh": "Bruker AV 400 MHz仪器，9.40特斯拉磁场，四甲基硅烷内标，400.13 MHz频率，8012.882 Hz谱宽，32 K数据点，16次扫描",
+          "evidence_ids": [
+            "N01"
+          ],
+          "name_en": "1H-NMR spectroscopy",
+          "name_zh": "1H-NMR波谱分析"
+        }
+      ],
+      "results": [
+        {
+          "comparison_en": "Attributed to ASCH2A group of 3-mercaptopropionic acid",
+          "comparison_zh": "归属于3-巯基丙酸的ASCH2A基团",
+          "evidence_ids": [
+            "N02"
+          ],
+          "metric_en": "Characteristic chemical shift",
+          "metric_zh": "特征化学位移",
+          "sample": "MSSBR (0.8 phr)",
+          "unit": "ppm",
+          "value": "2.75"
+        },
+        {
+          "comparison_en": "Decreased with increasing loading of modification agents",
+          "comparison_zh": "随改性剂负载量增加而降低",
+          "evidence_ids": [
+            "N03"
+          ],
+          "metric_en": "Molar content of 1,2-polybutadiene units",
+          "metric_zh": "1,2-聚丁二烯单元摩尔含量",
+          "sample": "MSSBR series",
+          "unit": "-",
+          "value": "-"
+        },
+        {
+          "comparison_en": "Increased with increasing loading of modification agents",
+          "comparison_zh": "随改性剂负载量增加而升高",
+          "evidence_ids": [
+            "N03"
+          ],
+          "metric_en": "Molar grafting ratio",
+          "metric_zh": "接枝比",
+          "sample": "MSSBR series",
+          "unit": "-",
+          "value": "-"
+        }
+      ],
+      "summary_en": "1H-NMR spectroscopy confirmed the in situ grafting of 3-mercaptopropionic acid onto vinyl groups of 1,2-polybutadiene in SSBR under solid-state conditions. A characteristic peak appeared at 2.75 ppm, with molar content of 1,2-units decreasing and grafting ratio increasing alongside modifier loading.",
+      "summary_zh": "采用1H-NMR光谱证实了3-巯基丙酸在固态下与SSBR中1,2-聚丁二烯乙烯基的原位接枝反应。特征峰出现在2.75 ppm处，1,2-单元摩尔含量随改性剂用量增加而降低，接枝比随之上升。"
+    },
+    "tem": {
+      "interpretations": [
+        {
+          "evidence_ids": [
+            "T04",
+            "T05",
+            "T06"
+          ],
+          "text_en": "Enhanced polarity promotes silica dispersion and reduces aggregate size, thereby improving rubber-filler interaction and reinforcing efficiency.",
+          "text_zh": "极性增强促进二氧化硅分散并减小团聚体尺寸，进而改善橡胶-填料相互作用和补强效率。"
+        }
+      ],
+      "limitations_en": [
+        "Images are qualitative micrographs without quantitative particle size distribution or average aggregate dimension data.",
+        "Section preparation temperature annotation contains a text recognition anomaly (2100 8C), potentially affecting precise replication of sample preparation conditions."
+      ],
+      "limitations_zh": [
+        "图像为定性显微形貌，未提供定量粒径分布或平均团聚体尺寸数据。",
+        "切片制备温度标注存在文本识别异常(2100 8C)，可能影响对制样条件的精确复现。"
+      ],
+      "methods": [
+        {
+          "condition_en": "Ultrathin sections prepared using Leica Ultracut-R ultra-microtome (2100 8C), F30 TEM instrument, accelerating voltage 300 kV, magnification 12,000x",
+          "condition_zh": "Leica Ultracut-R超微切片机制备超薄切片(2100 8C)，F30 TEM仪器，加速电压300 kV，放大倍数12,000x",
+          "evidence_ids": [
+            "T02",
+            "T07"
+          ],
+          "name_en": "Transmission electron microscopy (TEM) observation",
+          "name_zh": "透射电子显微镜(TEM)观察"
+        }
+      ],
+      "results": [
+        {
+          "comparison_en": "Modified sample presents good dispersion compared to unmodified sample",
+          "comparison_zh": "改性样品呈现良好分散，未改性样品分散较差",
+          "evidence_ids": [
+            "T03"
+          ],
+          "metric_en": "Silica dispersion state",
+          "metric_zh": "二氧化硅分散状态",
+          "sample": "MSSBR/silica (0.8 phr) vs SSBR/silica",
+          "unit": "-",
+          "value": "-"
+        },
+        {
+          "comparison_en": "Significantly reduced compared to unmodified compounds",
+          "comparison_zh": "相比未改性化合物显著减小",
+          "evidence_ids": [
+            "T01",
+            "T06"
+          ],
+          "metric_en": "Aggregate size",
+          "metric_zh": "团聚体尺寸",
+          "sample": "Polarized SSBR/silica compounds",
+          "unit": "-",
+          "value": "-"
+        }
+      ],
+      "summary_en": "Transmission electron microscopy observations indicate that in situ grafting modification significantly improves silica dispersion in SSBR and reduces aggregate size. The 0.8 phr modified sample exhibits good dispersion, confirming that polarity enhancement aids filler dispersion and rubber-filler interaction.",
+      "summary_zh": "透射电子显微镜观察表明，原位接枝改性显著改善了二氧化硅在SSBR中的分散性并减小了团聚体尺寸。0.8 phr改性样品呈现良好的分散状态，证实极性修饰有助于提升填料分散与橡胶-填料相互作用。"
+    }
+  },
+  "received_at": "2026-07-28T06:34:39.298967+00:00",
+  "request_signature": "721df4367dd1726a12a3f35257a750175f55ed0bfc341b49779b9dd20003ee3e",
+  "schema_version": 1
+}

@@ -1,0 +1,342 @@
+{
+  "input_signature": "77c6da8dbffd8a4793dff058ec8277afe98ebc75c7caf547c4f28021424dd47c",
+  "model": "qwen3.7-flash-2026-07-15",
+  "payload": {
+    "mechanical": {
+      "interpretations": [
+        {
+          "evidence_ids": [
+            "M01"
+          ],
+          "text_en": "Improved silica dispersion reduces rubber chain entrapment within filler clusters, enabling more chains to participate in relaxation processes and increasing the tan δ peak.",
+          "text_zh": "二氧化硅分散性改善减少了橡胶链在填料团聚体中的包埋，使更多链参与松弛过程，从而提升tan δ峰值。"
+        },
+        {
+          "evidence_ids": [
+            "M06"
+          ],
+          "text_en": "Increased TES molar percentage suppresses silica flocculation, raising bound rubber content and crosslinking density to strengthen filler-rubber networks.",
+          "text_zh": "TES摩尔百分比增加抑制了二氧化硅絮凝，提高了结合胶含量与交联密度，强化了填料-橡胶网络。"
+        },
+        {
+          "evidence_ids": [
+            "M03",
+            "M05"
+          ],
+          "text_en": "tan δ at 7% strain serves as a proxy for rolling resistance; its reduction indicates diminished filler-filler/filler-rubber internal friction, aiding lower fuel consumption and CO2 emissions.",
+          "text_zh": "7%应变下的tan δ作为滚动阻力的代理指标，其降低表明填料-填料/填料-橡胶内摩擦减小，有助于降低油耗与CO2排放。"
+        }
+      ],
+      "limitations_en": [
+        "tan δ serves only as a proxy for wet-skid resistance and rolling resistance without direct tire test validation",
+        "Table 1 column headers are not fully specified, requiring inference for some parameter mappings",
+        "Cure parameters beyond t10 and modulus derivatives are not detailed"
+      ],
+      "limitations_zh": [
+        "tan δ仅作为湿地抓地力和滚动阻力的代理指标，未提供直接轮胎测试数据",
+        "表1列标题未完全明确，部分参数对应关系需结合上下文推断",
+        "硫化参数除t10和模量导数外未详细报告"
+      ],
+      "methods": [
+        {
+          "condition_en": "tan δ measurement at 0°C",
+          "condition_zh": "0°C下测定tan δ",
+          "evidence_ids": [
+            "M01"
+          ],
+          "name_en": "Dynamic Mechanical Thermal Analysis",
+          "name_zh": "动态机械热分析"
+        },
+        {
+          "condition_en": "Strain-dependent tan δ (7% strain), Payne effect (ΔG′) quantification",
+          "condition_zh": "应变依赖性tan δ（7%应变）、Payne效应（ΔG′）量化",
+          "evidence_ids": [
+            "M03",
+            "M05",
+            "M07"
+          ],
+          "name_en": "Rubber Processing Analyzer Test",
+          "name_zh": "橡胶加工分析仪测试"
+        },
+        {
+          "condition_en": "First derivative of storage modulus, scorch time t10",
+          "condition_zh": "储能模量一阶导数、焦烧时间t10",
+          "evidence_ids": [
+            "M04"
+          ],
+          "name_en": "Cure Property Analysis",
+          "name_zh": "硫化性能测试"
+        },
+        {
+          "condition_en": "Comparative performance evaluation",
+          "condition_zh": "对比性能评估",
+          "evidence_ids": [
+            "M06"
+          ],
+          "name_en": "Heat Build-Up and Akron Abrasion Testing",
+          "name_zh": "生热与阿克隆磨耗测试"
+        }
+      ],
+      "results": [
+        {
+          "comparison_en": "FSSBR10/silica shows an 88% increase compared to SSBR/silica",
+          "comparison_zh": "FSSBR10/silica较SSBR/silica增加88%",
+          "evidence_ids": [
+            "M01"
+          ],
+          "metric_en": "tan δ at 0°C",
+          "metric_zh": "0°C下的tan δ",
+          "sample": "FSSBR10/silica vs SSBR/silica",
+          "unit": "%",
+          "value": "88%"
+        },
+        {
+          "comparison_en": "FSSBR10/silica demonstrates a 30.6% reduction compared to SSBR/silica",
+          "comparison_zh": "FSSBR10/silica较SSBR/silica降低30.6%",
+          "evidence_ids": [
+            "M05"
+          ],
+          "metric_en": "tan δ at 7% strain",
+          "metric_zh": "7%应变下的tan δ",
+          "sample": "FSSBR10/silica vs SSBR/silica",
+          "unit": "%",
+          "value": "30.6%"
+        },
+        {
+          "comparison_en": "Increases with higher TES molar percentage",
+          "comparison_zh": "随TES摩尔百分比增加而上升",
+          "evidence_ids": [
+            "M02"
+          ],
+          "metric_en": "Bound Rubber Content (BRC)",
+          "metric_zh": "结合胶含量 (BRC)",
+          "sample": "SSBR/silica, FSSBR5/silica, FSSBR7.5/silica, FSSBR10/silica",
+          "unit": "-",
+          "value": "2.0, 1.9, 1.8, 1.6"
+        },
+        {
+          "comparison_en": "Increases with higher TES molar percentage",
+          "comparison_zh": "随TES摩尔百分比增加而上升",
+          "evidence_ids": [
+            "M02"
+          ],
+          "metric_en": "Crosslinking Density",
+          "metric_zh": "交联密度",
+          "sample": "SSBR/silica, FSSBR5/silica, FSSBR7.5/silica, FSSBR10/silica",
+          "unit": "-",
+          "value": "35.7, 37.7, 38.2, 40.9"
+        },
+        {
+          "comparison_en": "Highest initial modulus increase rate over 2 min results in the shortest t10",
+          "comparison_zh": "初始2分钟内模量增长率最高，导致t10最短",
+          "evidence_ids": [
+            "M04"
+          ],
+          "metric_en": "Scorch Time (t10)",
+          "metric_zh": "焦烧时间 (t10)",
+          "sample": "SSBR/silica",
+          "unit": "-",
+          "value": "最短"
+        },
+        {
+          "comparison_en": "FSSBR10/silica shows a 38.0% decrease compared to SSBR/silica",
+          "comparison_zh": "FSSBR10/silica较SSBR/silica降低38.0%",
+          "evidence_ids": [
+            "M06"
+          ],
+          "metric_en": "Heat Build-Up",
+          "metric_zh": "生热量",
+          "sample": "FSSBR10/silica vs SSBR/silica",
+          "unit": "%",
+          "value": "38.0%"
+        },
+        {
+          "comparison_en": "FSSBR10/silica demonstrates a 35.6% reduction compared to SSBR/silica",
+          "comparison_zh": "FSSBR10/silica较SSBR/silica减少35.6%",
+          "evidence_ids": [
+            "M06"
+          ],
+          "metric_en": "Akron Abrasion",
+          "metric_zh": "阿克隆磨耗",
+          "sample": "FSSBR10/silica vs SSBR/silica",
+          "unit": "%",
+          "value": "35.6%"
+        },
+        {
+          "comparison_en": "Quantifies filler network breakdown magnitude",
+          "comparison_zh": "量化填料网络破坏程度",
+          "evidence_ids": [
+            "M07"
+          ],
+          "metric_en": "Payne Effect (ΔG′)",
+          "metric_zh": "Payne效应 (ΔG′)",
+          "sample": "纳米复合材料",
+          "unit": "-",
+          "value": "最小应变下G′0与最大应变下G′的差值"
+        }
+      ],
+      "summary_en": "Triethoxysilane functionalized SSBR (FSSBR) significantly improves silica dispersion and filler-rubber interfacial interactions, yielding superior wet-skid resistance, rolling resistance, heat buildup, and abrasion performance in FSSBR10/silica nanocomposites compared to unfunctionalized SSBR/silica systems.",
+      "summary_zh": "三乙氧基硅烷功能化SSBR（FSSBR）显著改善了二氧化硅分散性与填料-橡胶界面相互作用，使FSSBR10/二氧化硅纳米复合材料在湿地抓地力、滚动阻力、生热及耐磨性方面均优于未功能化的SSBR/二氧化硅体系。"
+    },
+    "nmr": {
+      "interpretations": [
+        {
+          "evidence_ids": [
+            "N01"
+          ],
+          "text_en": "1H-NMR spectra confirm the base polymer microstructure through distinct benzene ring and 1,4-butadiene proton assignments, providing a structural baseline for subsequent functionalization.",
+          "text_zh": "1H-NMR谱图通过明确的苯环与1,4-丁二烯质子位移确认了基础聚合物微观结构，为后续功能化改性提供结构基准。"
+        },
+        {
+          "evidence_ids": [
+            "N02"
+          ],
+          "text_en": "Bound rubber metrics quantify interfacial adsorption extent, directly influencing composite reinforcement and dynamic mechanical response.",
+          "text_zh": "结合胶指标量化了界面吸附程度，直接影响复合材料的增强效果与动态力学响应。"
+        }
+      ],
+      "limitations_en": [
+        "NMR data focuses solely on structural verification of the SSBR/FSSBR backbone and side groups, lacking quantitative values for grafting ratios or hydrosilylation reaction efficiency"
+      ],
+      "limitations_zh": [
+        "NMR数据仅聚焦于SSBR/FSSBR主链与侧基的结构验证，未提供官能团接枝率或氢硅化反应效率的定量数值"
+      ],
+      "methods": [
+        {
+          "condition_en": "Chemical structure characterization",
+          "condition_zh": "化学结构表征",
+          "evidence_ids": [
+            "N01"
+          ],
+          "name_en": "1H-NMR Spectroscopy",
+          "name_zh": "1H-NMR波谱分析"
+        },
+        {
+          "condition_en": "Quantification of solvent-insoluble chains",
+          "condition_zh": "溶剂不溶链定量",
+          "evidence_ids": [
+            "N02"
+          ],
+          "name_en": "Bound Rubber Content Determination",
+          "name_zh": "结合胶含量测定"
+        }
+      ],
+      "results": [
+        {
+          "comparison_en": "Assigned to benzene ring protons (a, b, c)",
+          "comparison_zh": "归属于苯环质子(a, b, c)",
+          "evidence_ids": [
+            "N01"
+          ],
+          "metric_en": "Aromatic Proton Signal Range",
+          "metric_zh": "芳香质子信号范围",
+          "sample": "SSBR",
+          "unit": "ppm",
+          "value": "7.30–6.75"
+        },
+        {
+          "comparison_en": "Corresponds to 1,4-butadiene",
+          "comparison_zh": "归属于1,4-丁二烯",
+          "evidence_ids": [
+            "N01"
+          ],
+          "metric_en": "Olefinic Proton Signal",
+          "metric_zh": "烯烃质子信号",
+          "sample": "SSBR",
+          "unit": "ppm",
+          "value": "5.33"
+        },
+        {
+          "comparison_en": "Rubber chains adsorbed onto filler surfaces via chemical or physical interactions and insoluble in good solvents",
+          "comparison_zh": "通过化学或物理作用吸附于填料表面且在良溶剂中不溶的橡胶链",
+          "evidence_ids": [
+            "N02"
+          ],
+          "metric_en": "Bound Rubber Definition",
+          "metric_zh": "结合胶定义",
+          "sample": "-",
+          "unit": "-",
+          "value": "-"
+        }
+      ],
+      "summary_en": "1H-NMR spectroscopy validates the chemical structure of SSBR, assigning characteristic signals to benzene ring aromatic protons and 1,4-butadiene olefinic protons; bound rubber content analysis evaluates filler-rubber interfacial adsorption.",
+      "summary_zh": "通过1H-NMR光谱验证了SSBR的化学结构，明确了苯环芳香质子与1,4-丁二烯烯烃质子的特征信号归属；结合胶含量分析用于评估填料-橡胶界面吸附作用。"
+    },
+    "tem": {
+      "interpretations": [
+        {
+          "evidence_ids": [
+            "T01",
+            "T02"
+          ],
+          "text_en": "Functionalization promotes uniform silica distribution, reducing large agglomerates and facilitating effective stress transfer within the rubber matrix.",
+          "text_zh": "功能化修饰促进了二氧化硅的均匀分散，减少了大尺寸团聚体，有利于应力在橡胶基体中的有效传递。"
+        }
+      ],
+      "limitations_en": [
+        "TEM provides qualitative morphological assessment rather than quantitative statistical particle size distribution",
+        "Observed nanoparticle sizes are not numerically specified in the provided evidence"
+      ],
+      "limitations_zh": [
+        "TEM仅提供定性形貌评估，未提供定量统计粒径分布数据",
+        "观察到的纳米颗粒尺寸未在提供的证据中以数值形式明确给出"
+      ],
+      "methods": [
+        {
+          "condition_en": "Nanocomposite morphology observation",
+          "condition_zh": "纳米复合材料形貌观察",
+          "evidence_ids": [
+            "T01",
+            "T02"
+          ],
+          "name_en": "Transmission Electron Microscopy Imaging",
+          "name_zh": "透射电子显微镜成像"
+        }
+      ],
+      "results": [
+        {
+          "comparison_en": "Exhibits pronounced agglomerates",
+          "comparison_zh": "存在明显团聚体",
+          "evidence_ids": [
+            "T01"
+          ],
+          "metric_en": "Dispersion Morphology",
+          "metric_zh": "分散形貌",
+          "sample": "SSBR/silica",
+          "unit": "-",
+          "value": "Poor dispersion with significant aggregation"
+        },
+        {
+          "comparison_en": "Flocculation suppressed with isolated particle distribution",
+          "comparison_zh": "团聚被抑制，颗粒孤立分布",
+          "evidence_ids": [
+            "T01",
+            "T02"
+          ],
+          "metric_en": "Dispersion Morphology",
+          "metric_zh": "分散形貌",
+          "sample": "FSSBR5/silica, FSSBR7.5/silica, FSSBR10/silica",
+          "unit": "-",
+          "value": "Improved dispersion with isolated silica nanoparticles"
+        },
+        {
+          "comparison_en": "Bright regions correspond to rubber matrix, dark regions indicate silica particles",
+          "comparison_zh": "明区对应橡胶基体，暗区对应二氧化硅",
+          "evidence_ids": [
+            "T01"
+          ],
+          "metric_en": "Phase Contrast Characteristics",
+          "metric_zh": "相衬特征",
+          "sample": "All nanocomposites",
+          "unit": "-",
+          "value": "Bright regions = rubber matrix, Dark regions = silica particles"
+        }
+      ],
+      "summary_en": "Transmission electron microscopy reveals that functionalized SSBR significantly improves silica dispersion morphology in nanocomposites, transitioning from severe aggregation in unfunctionalized systems to uniform distribution of isolated nanoparticles in functionalized counterparts.",
+      "summary_zh": "透射电子显微镜观察显示，功能化SSBR显著改善了二氧化硅在纳米复合材料中的分散形态，未功能化体系呈现严重团聚，而功能化体系实现了孤立纳米颗粒的均匀分布。"
+    }
+  },
+  "received_at": "2026-07-28T07:44:41.016755+00:00",
+  "request_signature": "d147682bf9aaee3ba16f292f700a97874a05258530c1cb9e1c5ec7540b09d981",
+  "schema_version": 1
+}

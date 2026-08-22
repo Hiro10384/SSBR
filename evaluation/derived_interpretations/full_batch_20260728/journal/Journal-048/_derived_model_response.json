@@ -1,0 +1,94 @@
+{
+  "input_signature": "0405551eb0afffe07fcdad944d7f361efb1771525b3a726cfbd959e2f61d9ca8",
+  "model": "qwen3.7-flash-2026-07-15",
+  "payload": {
+    "nmr": {
+      "interpretations": [
+        {
+          "evidence_ids": [
+            "N04",
+            "N07"
+          ],
+          "text_en": "TPS preferentially undergoes hydrosilylation with 1,2-butadiene units to form Si–C bonds, while 1,4-butadiene units remain largely unreactive, consistent with the Chalk-Harrod mechanism characteristic of Si–H bond addition to carbon‑carbon double bonds.",
+          "text_zh": "TPS优先与1,2-丁二烯单元发生氢化硅烷化反应生成Si–C键，而1,4-丁二烯单元难以反应，符合Chalk-Harrod机理中Si–H键对碳碳双键加成的特征。"
+        }
+      ],
+      "limitations_en": [
+        "Relies solely on relative peak area trends to assess reaction selectivity without providing absolute grafting yield quantification",
+        "Does not report NMR relaxation-derived Mc or molecular weight distribution parameters"
+      ],
+      "limitations_zh": [
+        "仅依赖相对峰面积趋势评估反应选择性，未提供绝对接枝率定量数据",
+        "未报告核磁共振弛豫法测定的Mc或分子量分布参数"
+      ],
+      "methods": [
+        {
+          "condition_en": "400 MHz Bruker Advanced III spectrometer, CDCl3 solvent (δ=7.26 ppm), reaction temperature 50 °C, duration 0.5–5 h, molar ratio 1,2-butadiene:TPS:catalyst=1:1:1‰",
+          "condition_zh": "400 MHz Bruker Advanced III光谱仪，CDCl3溶剂(δ=7.26 ppm)，反应温度50 °C，时间0.5–5 h，摩尔比1,2-丁二烯:TPS:催化剂=1:1:1‰",
+          "evidence_ids": [
+            "N02",
+            "N03"
+          ],
+          "name_en": "1H NMR Spectroscopy",
+          "name_zh": "1H NMR波谱分析"
+        }
+      ],
+      "results": [
+        {
+          "comparison_en": "relative to initial SSBR",
+          "comparison_zh": "相对于初始SSBR",
+          "evidence_ids": [
+            "N04"
+          ],
+          "metric_en": "Signal area change at 4.93 ppm",
+          "metric_zh": "4.93 ppm信号面积变化",
+          "sample": "FSSBR",
+          "unit": "-",
+          "value": "明显下降"
+        },
+        {
+          "comparison_en": "across reaction times 0.5–5 h",
+          "comparison_zh": "随反应时间延长(0.5–5 h)",
+          "evidence_ids": [
+            "N03",
+            "N04"
+          ],
+          "metric_en": "Signal area change at 5.33 ppm",
+          "metric_zh": "5.33 ppm信号面积变化",
+          "sample": "FSSBR",
+          "unit": "-",
+          "value": "几乎不变"
+        },
+        {
+          "comparison_en": "attributed to SSBR benzene ring (a,b,c)",
+          "comparison_zh": "归属于SSBR苯环(a,b,c)",
+          "evidence_ids": [
+            "N05"
+          ],
+          "metric_en": "Chemical shift range for benzene ring protons",
+          "metric_zh": "苯环质子化学位移范围",
+          "sample": "SSBR",
+          "unit": "ppm",
+          "value": "7.30–6.75"
+        },
+        {
+          "comparison_en": "ratio of area decrease at 4.93 ppm to 5.53 ppm",
+          "comparison_zh": "4.93 ppm与5.53 ppm面积下降比值",
+          "evidence_ids": [
+            "N04"
+          ],
+          "metric_en": "Post-reaction peak area decrease ratio",
+          "metric_zh": "反应后峰面积下降比例",
+          "sample": "FSSBR",
+          "unit": "ratio",
+          "value": "1:2"
+        }
+      ],
+      "summary_en": "Solution-polymerized SSBR was characterized via 1H NMR following hydrosilylation with triphenylsilane (TPS) at 50 °C and a 1,2-butadiene:TPS:catalyst molar ratio of 1:1:1‰ over 0.5–5 hours. The spectra show a marked decrease in the 4.93 ppm signal area (1,2-butadiene units) while the 5.33 ppm signal (1,4-butadiene units) remains stable, indicating preferential TPS addition to 1,2-butadiene double bonds. Signals at 7.30–6.75 ppm are assigned to SSBR benzene ring protons.",
+      "summary_zh": "采用1H NMR对溶液聚合SSBR与三苯基硅烷(TPS)的氢化硅烷化反应进行表征。在50 °C及1,2-丁二烯:TPS:催化剂=1:1:1‰摩尔比条件下反应0.5–5小时。谱图显示4.93 ppm处(1,2-丁二烯单元)信号面积显著下降，而5.33 ppm处(1,4-丁二烯单元)基本不变，表明TPS优先加成至1,2-丁二烯双键。7.30–6.75 ppm归属为SSBR苯环质子信号。"
+    }
+  },
+  "received_at": "2026-07-28T07:41:03.380046+00:00",
+  "request_signature": "08683e3df820a39557b7340c4e3e5d934130b1cf56ad8f05691fe64a959ce0a9",
+  "schema_version": 1
+}

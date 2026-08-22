@@ -1,0 +1,114 @@
+{
+  "input_signature": "5600331c211ce9ba6b393c652ba726cdcb3119500a19b5d4737146a04e2ebdb2",
+  "model": "qwen3.7-flash-2026-07-15",
+  "payload": {
+    "mechanical": {
+      "interpretations": [
+        {
+          "evidence_ids": [
+            "M01",
+            "M09"
+          ],
+          "text_en": "Amine-silica interactions in BF-SBR are stronger and visible in uncured storage modulus, but not prominent in cured Payne effect because these interactions are relatively weak and overshadowed by dominant curing reactions.",
+          "text_zh": "BF-SBR中胺基与二氧化硅的相互作用较强，在未硫化胶储能模量中可见，但在硫化胶Payne效应中不明显，因为该相互作用较弱且被其他主导反应掩盖。"
+        },
+        {
+          "evidence_ids": [
+            "M01"
+          ],
+          "text_en": "Increased amine groups enhance filler-polymer interactions (lowering tanδ) but hinder silica dispersion during mixing (raising Payne effect), resulting in a compensatory balance that keeps tanδ relatively constant across arm numbers.",
+          "text_zh": "胺基增多虽增强填料-聚合物相互作用从而降低tanδ，但也会阻碍混炼时二氧化硅分散导致Payne效应升高，两者抵消使tanδ保持相对稳定。"
+        },
+        {
+          "evidence_ids": [
+            "M07"
+          ],
+          "text_en": "A 150 °C mixing temperature is sufficient to achieve a high degree of silanization, effectively reducing filler-filler interactions, with no additional benefit at 160 °C.",
+          "text_zh": "150 °C混炼温度已足够实现高程度硅烷化，有效降低填料-填料相互作用，进一步升温至160 °C无额外改善。"
+        }
+      ],
+      "limitations_en": [
+        "tanδ measurements have a ±5% error margin, limiting the ability to detect minor differences in arm numbers.",
+        "Amine-silica interactions are relatively weak and cannot be isolated from other dominant chemical reactions during vulcanization.",
+        "Elongation at break did not reach 300%, necessitating the use of modulus at 200% strain (M200) instead of the standard M300.",
+        "Payne effect and tanδ trends are inconsistent (BF-SBR shows higher Payne effect but lower tanδ), indicating these are indirect proxy metrics without direct tire road testing validation."
+      ],
+      "limitations_zh": [
+        "tanδ测量存在±5%误差，限制了检测臂数微小差异的能力。",
+        "胺基与二氧化硅的相互作用较弱，无法从硫化过程中的其他主导化学反应中分离评估。",
+        "试样断裂伸长率未达到300%，因此使用200%定伸应力(M200)替代标准的M300。",
+        "Payne效应与tanδ趋势不一致（BF-SBR Payne效应更高但tanδ更低），表明这些均为间接代理指标，未进行直接轮胎路试验证。"
+      ],
+      "methods": [
+        {
+          "condition_en": "Uncured: 100 °C, 0.5 Hz, strain 0.56–100%; Cured: 100 °C, 0.5 Hz, strain 0.56–100%, mixing temperatures 140/150/160 °C",
+          "condition_zh": "未硫化胶：100 °C, 0.5 Hz, 应变0.56–100%；硫化胶：100 °C, 0.5 Hz, 应变0.56–100%，混炼温度140/150/160 °C",
+          "evidence_ids": [
+            "M02",
+            "M04"
+          ],
+          "name_en": "Dynamic storage modulus and Payne effect testing",
+          "name_zh": "动态储能模量与Payne效应测试"
+        }
+      ],
+      "results": [
+        {
+          "comparison_en": "Entanglement density increases with arm number; amine-silica interactions enhance filler-polymer bonding",
+          "comparison_zh": "随臂数增加缠结密度上升；胺基与二氧化硅相互作用增强填料-聚合物结合",
+          "evidence_ids": [
+            "M06"
+          ],
+          "metric_en": "Factors influencing storage modulus at 100% strain (G')",
+          "metric_zh": "100%应变下储能模量(G')影响因素",
+          "sample": "-",
+          "unit": "-",
+          "value": "-"
+        },
+        {
+          "comparison_en": "Decreases from 140 to 150 °C, plateaus at 160 °C; BF-SBR shows higher values than F-SBR at 150 and 160 °C",
+          "comparison_zh": "混炼温度140→150 °C时下降，160 °C时持平；BF-SBR在150/160 °C时高于F-SBR",
+          "evidence_ids": [
+            "M07",
+            "M11"
+          ],
+          "metric_en": "Payne effect trend",
+          "metric_zh": "Payne效应变化趋势",
+          "sample": "F-SBR/BF-SBR",
+          "unit": "-",
+          "value": "-"
+        },
+        {
+          "comparison_en": "Higher amine content in branched structures decreases tanδ; arm number variation has no significant effect within ±5% measurement error",
+          "comparison_zh": "支化胺基含量增加可降低tanδ；±5%误差内臂数变化不改变tanδ",
+          "evidence_ids": [
+            "M01",
+            "M08"
+          ],
+          "metric_en": "tanδ at 60 °C",
+          "metric_zh": "60°C tanδ",
+          "sample": "F-SBR/BF-SBR",
+          "unit": "-",
+          "value": "-"
+        },
+        {
+          "comparison_en": "At 150/160 °C mixing, BF-SBR TB consistently exceeds corresponding F-SBR; EB is generally lower",
+          "comparison_zh": "150/160 °C混炼时BF-SBR的TB均高于对应F-SBR；EB普遍低于F-SBR",
+          "evidence_ids": [
+            "M05",
+            "M09"
+          ],
+          "metric_en": "Tensile properties (M200/TB/EB)",
+          "metric_zh": "拉伸性能(M200/TB/EB)",
+          "sample": "F4/BF4/F6/BF6/F8/BF8",
+          "unit": "MPa / %",
+          "value": "M200: 10.0-11.4; TB: 13.3-16.4; EB: 247-291"
+        }
+      ],
+      "summary_en": "Investigated the influence of end-chain amine-functionalized arm numbers in star-shaped SBR on cured rubber mechanical properties, Payne effect, and tanδ. Increasing amine content enhances filler-polymer interactions and tensile strength but increases the Payne effect due to reduced silica dispersion during mixing. Within a ±5% measurement error, arm number does not significantly affect tanδ at 60 °C. A 150 °C mixing temperature achieves sufficient silanization to reduce filler-filler interactions.",
+      "summary_zh": "研究了星形支化SBR末端胺官能化臂数对硫化胶力学性能、Payne效应及tanδ的影响。结果表明，增加胺基数量可提高填料-聚合物相互作用和拉伸强度，但会因混合时分散性下降而增大Payne效应。在±5%测量误差范围内，臂数对60°C下的tanδ无显著影响。150°C混炼温度足以实现高硅烷化程度并降低填料网络相互作用。"
+    }
+  },
+  "received_at": "2026-07-28T07:52:59.056714+00:00",
+  "request_signature": "302a46620d15ffb95f1ef1df6af801817c05f98ad3ada2fe3811066a05097dbc",
+  "schema_version": 1
+}

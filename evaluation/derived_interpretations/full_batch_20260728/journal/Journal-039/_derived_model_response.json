@@ -1,0 +1,347 @@
+{
+  "input_signature": "9a13d73ba01292f534efb1628c316b7ecc30f45a76482773ff8a4fc4da9fcab5",
+  "model": "qwen3.7-flash-2026-07-15",
+  "payload": {
+    "mechanical": {
+      "interpretations": [
+        {
+          "evidence_ids": [
+            "M02"
+          ],
+          "text_en": "Epoxy groups on ENR undergo ring-opening reactions with silanol groups on silica surfaces, strengthening the rubber-filler interface and forming a denser crosslinking network. This increases strength, modulus, and hardness but restricts molecular chain migration, reducing elongation at break.",
+          "text_zh": "ENR的环氧基团与二氧化硅表面硅羟基发生开环反应，增强橡胶-填料界面结合，形成更致密的交联网络，从而提高强度、模量和硬度，但限制分子链迁移导致断裂伸长率下降。"
+        },
+        {
+          "evidence_ids": [
+            "M09"
+          ],
+          "text_en": "ENR50's high epoxy degree induces stronger polarity and phase separation from NR, while forming strong chemical bonds with silica, imparting high rigidity at low strains. ENR33 improves silica dispersion and weakens the filler-filler network structure.",
+          "text_zh": "ENR50因高环氧度产生较强极性，与NR发生相分离，同时与二氧化硅形成强化学键，赋予复合材料低应变下的高刚性；ENR33则有助于改善白炭黑分散并减弱填料网络结构。"
+        },
+        {
+          "evidence_ids": [
+            "M03",
+            "M04"
+          ],
+          "text_en": "Tan δ at 0 °C (anti-wet skid proxy) generally exceeds NR/TESPT, indicating improved wet skid performance. Tan δ at 60 °C (rolling resistance proxy) decreases with ENR addition, approaching NR/TESPT levels, suggesting rolling resistance does not significantly worsen.",
+          "text_zh": "0 ℃ tan δ（抗湿滑代理）普遍高于NR/TESPT，表明ENR改性可提升抗湿滑性能；60 ℃ tan δ（滚动阻力代理）随ENR加入有所下降，接近NR/TESPT水平，显示滚动阻力未显著恶化。"
+        },
+        {
+          "evidence_ids": [
+            "M05",
+            "M06",
+            "M07",
+            "M10"
+          ],
+          "text_en": "Bound rubber content increases significantly upon ENR incorporation, confirming that chemical bonding between epoxy groups and silica promotes filler dispersion and interfacial interaction.",
+          "text_zh": "结合胶含量随ENR引入显著提高，证实环氧基团与二氧化硅的化学结合促进了填料分散和界面相互作用。"
+        }
+      ],
+      "limitations_en": [
+        "Tan δ is used solely as a proxy for tire anti-wet skid and rolling resistance; no direct tire testing data is provided.",
+        "The high polarity of ENR50 may induce phase separation from NR, potentially compromising material homogeneity.",
+        "No quantitative particle size distribution or direct filler size measurements are reported.",
+        "Crosslinking density is indirectly calculated via swelling methods; NMR relaxation-derived Mc is not measured."
+      ],
+      "limitations_zh": [
+        "tan δ仅作为轮胎抗湿滑和滚动阻力的代理指标，未提供直接轮胎测试数据。",
+        "ENR50的高极性可能导致与NR的相分离，影响材料均一性。",
+        "未提供定量粒径分布或填料尺寸的直接测量对比。",
+        "交联密度通过溶胀法间接计算，未结合核磁共振弛豫时间直接测定。"
+      ],
+      "methods": [
+        {
+          "condition_en": "Measure tensile strength, elongation at break, modulus at 100% and 300%, Shore A hardness, and crosslinking density",
+          "condition_zh": "测定拉伸强度、断裂伸长率、100%和300%定伸应力、邵氏A硬度及交联密度",
+          "evidence_ids": [
+            "M01"
+          ],
+          "name_en": "Tensile and Hardness Testing",
+          "name_zh": "拉伸测试与硬度测试"
+        },
+        {
+          "condition_en": "Measure tan δ values at 0 °C and 60 °C (used as proxies for anti-wet skid and rolling resistance)",
+          "condition_zh": "测定0 ℃和60 ℃下的tan δ值（分别作为抗湿滑和滚动阻力代理指标）",
+          "evidence_ids": [
+            "M03",
+            "M04"
+          ],
+          "name_en": "Dynamic Mechanical Thermal Analysis (DMTA)",
+          "name_zh": "动态热机械分析（DMTA）"
+        },
+        {
+          "condition_en": "Determine bound rubber percentage via solvent extraction method",
+          "condition_zh": "通过溶剂萃取法测定复合材料中的结合胶百分比",
+          "evidence_ids": [
+            "M05",
+            "M06",
+            "M07"
+          ],
+          "name_en": "Bound Rubber Content Determination",
+          "name_zh": "结合胶含量测定"
+        }
+      ],
+      "results": [
+        {
+          "comparison_en": "ENR50/NR=20/80 increased by 63.1% vs NR but lower than NR/TESPT; higher ENR ratio or ENR33 reduces strength",
+          "comparison_zh": "ENR50/NR=20/80较NR提升63.1%，低于NR/TESPT；ENR比例增加或改用ENR33均降低强度",
+          "evidence_ids": [
+            "M01",
+            "M02"
+          ],
+          "metric_en": "Tensile Strength",
+          "metric_zh": "拉伸强度",
+          "sample": "-",
+          "unit": "MPa",
+          "value": "NR:11.1; NR/TESPT:21.8; ENR50/NR=20/80:18.1; ENR50/NR=40/60:17.5; ENR33/NR=20/80:13.3; ENR33/NR=40/60:15.1"
+        },
+        {
+          "comparison_en": "Decreases with ENR addition and higher ratios",
+          "comparison_zh": "随ENR加入及比例升高呈下降趋势",
+          "evidence_ids": [
+            "M01"
+          ],
+          "metric_en": "Elongation at Break",
+          "metric_zh": "断裂伸长率",
+          "sample": "-",
+          "unit": "%",
+          "value": "NR:460; NR/TESPT:537; ENR50/NR=20/80:472; ENR50/NR=40/60:383; ENR33/NR=20/80:387; ENR33/NR=40/60:381"
+        },
+        {
+          "comparison_en": "ENR significantly higher than NR and NR/TESPT; ENR50/NR=40/60 is highest",
+          "comparison_zh": "ENR显著高于NR与NR/TESPT，ENR50/NR=40/60最高",
+          "evidence_ids": [
+            "M01"
+          ],
+          "metric_en": "Modulus at 100%",
+          "metric_zh": "100%定伸应力",
+          "sample": "-",
+          "unit": "MPa",
+          "value": "NR:0.9; NR/TESPT:1.8; ENR50/NR=20/80:3.2; ENR50/NR=40/60:4.1; ENR33/NR=20/80:2.6; ENR33/NR=40/60:2.9"
+        },
+        {
+          "comparison_en": "ENR samples generally exceed NR/TESPT; ENR50/NR=40/60 is highest",
+          "comparison_zh": "ENR样品普遍高于NR/TESPT，ENR50/NR=40/60最高",
+          "evidence_ids": [
+            "M01"
+          ],
+          "metric_en": "Modulus at 300%",
+          "metric_zh": "300%定伸应力",
+          "sample": "-",
+          "unit": "MPa",
+          "value": "NR:4.9; NR/TESPT:9.1; ENR50/NR=20/80:10.4; ENR50/NR=40/60:13.9; ENR33/NR=20/80:9.6; ENR33/NR=40/60:11.6"
+        },
+        {
+          "comparison_en": "ENR50 increases hardness; ENR33 approaches NR/TESPT levels",
+          "comparison_zh": "ENR50提升硬度，ENR33接近NR/TESPT水平",
+          "evidence_ids": [
+            "M01"
+          ],
+          "metric_en": "Shore A Hardness",
+          "metric_zh": "邵氏A硬度",
+          "sample": "-",
+          "unit": "-",
+          "value": "NR:41; NR/TESPT:61; ENR50/NR=20/80:67; ENR50/NR=40/60:72; ENR33/NR=20/80:61; ENR33/NR=40/60:61"
+        },
+        {
+          "comparison_en": "ENR significantly increases crosslinking density; ENR50/NR=40/60 peaks",
+          "comparison_zh": "ENR显著提高交联密度，ENR50/NR=40/60达峰值",
+          "evidence_ids": [
+            "M01"
+          ],
+          "metric_en": "Crosslinking Density",
+          "metric_zh": "交联密度",
+          "sample": "-",
+          "unit": "10-5 mol/cm3",
+          "value": "NR:1.9; NR/TESPT:6.8; ENR50/NR=20/80:7.8; ENR50/NR=40/60:9.1; ENR33/NR=20/80:6.4; ENR33/NR=40/60:6.5"
+        },
+        {
+          "comparison_en": "Bound rubber content rises significantly upon ENR introduction, confirming enhanced interfacial chemical bonding",
+          "comparison_zh": "ENR引入后结合胶含量显著上升，证实界面化学结合增强",
+          "evidence_ids": [
+            "M07"
+          ],
+          "metric_en": "Bound Rubber Content",
+          "metric_zh": "结合胶含量",
+          "sample": "-",
+          "unit": "%",
+          "value": "NR:42.3; NR/TESPT:67.1; ENR50/NR=20/80:59.3; ENR50/NR=40/60:66.0; ENR33/NR=20/80:53.7; ENR33/NR=40/60:58.4"
+        },
+        {
+          "comparison_en": "All ENR samples significantly exceed NR/TESPT, indicating improved anti-wet skid proxy performance",
+          "comparison_zh": "所有ENR样品均显著高于NR/TESPT，表明抗湿滑代理性能提升",
+          "evidence_ids": [
+            "M04"
+          ],
+          "metric_en": "Tan δ at 0 °C (Anti-wet Skid Proxy)",
+          "metric_zh": "0 ℃ tan δ（抗湿滑代理）",
+          "sample": "-",
+          "unit": "-",
+          "value": "NR:0.167; NR/TESPT:0.139; ENR50/NR=20/80:0.339; ENR50/NR=40/60:0.528; ENR33/NR=20/80:0.294; ENR33/NR=40/60:0.393"
+        },
+        {
+          "comparison_en": "ENR samples are lower than NR and approach NR/TESPT, indicating rolling resistance does not significantly worsen",
+          "comparison_zh": "ENR样品值低于NR且接近NR/TESPT，滚动阻力未显著恶化",
+          "evidence_ids": [
+            "M04"
+          ],
+          "metric_en": "Tan δ at 60 °C (Rolling Resistance Proxy)",
+          "metric_zh": "60 ℃ tan δ（滚动阻力代理）",
+          "sample": "-",
+          "unit": "-",
+          "value": "NR:0.193; NR/TESPT:0.119; ENR50/NR=20/80:0.192; ENR50/NR=40/60:0.186; ENR33/NR=20/80:0.172; ENR33/NR=40/60:0.156"
+        }
+      ],
+      "summary_en": "This study systematically evaluates the mechanical properties, crosslinking density, and dynamic mechanical behavior of silica-reinforced natural rubber composites modified with epoxidized natural rubber (ENR). Results indicate that ENR incorporation significantly enhances tensile strength, modulus, hardness, and crosslinking density while reducing elongation at break. The ENR50/NR=20/80 formulation exhibits optimal overall performance, showing superior anti-wet skid proxy (Tanδ at 0 °C) compared to the TESPT control and comparable rolling resistance proxy (Tanδ at 60 °C). Bound rubber content increases with ENR, confirming ring-opening reactions between epoxy groups and silica silanols that strengthen the rubber-filler interface.",
+      "summary_zh": "本文系统评估了氧化天然橡胶（ENR）与白炭黑补强天然橡胶复合材料的力学性能、交联密度及动态力学行为。结果表明，添加ENR可显著提升拉伸强度、模量、硬度和交联密度，但降低断裂伸长率。ENR50/NR=20/80配比综合性能最优，其抗湿滑性能（0℃ Tanδ）优于TESPT对照，滚动阻力（60℃ Tanδ）与NR/TESPT相当。结合态橡胶含量随ENR引入而增加，证实环氧基团与二氧化硅表面硅羟基发生开环反应，增强了橡胶-填料界面结合。"
+    },
+    "nmr": {
+      "interpretations": [
+        {
+          "evidence_ids": [
+            "N01",
+            "N02"
+          ],
+          "text_en": "The appearance of the new peak at 2.7 ppm in the 1H NMR spectrum clearly indicates successful grafting of epoxy groups onto the natural rubber backbone. Retention of the 5.1 ppm peak confirms incomplete double bond consumption, consistent with in-situ epoxidation characteristics.",
+          "text_zh": "1H NMR谱图中2.7 ppm新峰的出现明确指示环氧基团已成功接枝到天然橡胶主链上，5.1 ppm峰的保留证明双键未完全消耗，符合原位环氧化反应特征。"
+        }
+      ],
+      "limitations_en": [
+        "Only 1H NMR data is provided; no 13C NMR or relaxation time (Mc) data is reported.",
+        "Molecular weight distributions or GPC-derived parameters are not reported.",
+        "Potential peak overlap in CDCl3 solvent exists; specific epoxy degree numerical values are not listed in the evidence."
+      ],
+      "limitations_zh": [
+        "仅提供1H NMR数据，未提供13C NMR或弛豫时间（Mc）数据。",
+        "未报告分子量分布或GPC衍生参数。",
+        "溶剂CDCl3中可能存在峰重叠，具体环氧度数值未在证据中列出。"
+      ],
+      "methods": [
+        {
+          "condition_en": "Samples dissolved in CDCl3 (0.2 mg/ml), measured on a Bruker AV400 spectrometer",
+          "condition_zh": "样品溶于CDCl3（浓度0.2 mg/ml），使用Bruker AV400光谱仪测定",
+          "evidence_ids": [
+            "N03"
+          ],
+          "name_en": "1H NMR Spectroscopy",
+          "name_zh": "1H NMR波谱分析"
+        },
+        {
+          "condition_en": "Calculated using literature Equation (1) based on 1H NMR peak area ratios",
+          "condition_zh": "基于1H NMR峰面积比，使用文献公式(1)计算",
+          "evidence_ids": [
+            "N02"
+          ],
+          "name_en": "Epoxy Degree Calculation",
+          "name_zh": "环氧度计算"
+        }
+      ],
+      "results": [
+        {
+          "comparison_en": "Baseline control",
+          "comparison_zh": "基准对照",
+          "evidence_ids": [
+            "N01",
+            "N04"
+          ],
+          "metric_en": "NR Olefinic Proton Peak Position",
+          "metric_zh": "NR烯烃质子峰位",
+          "sample": "NR",
+          "unit": "ppm",
+          "value": "5.1"
+        },
+        {
+          "comparison_en": "Baseline control",
+          "comparison_zh": "基准对照",
+          "evidence_ids": [
+            "N01"
+          ],
+          "metric_en": "NR Methylene Proton Peak Position",
+          "metric_zh": "NR亚甲基质子峰位",
+          "sample": "NR",
+          "unit": "ppm",
+          "value": "2.1"
+        },
+        {
+          "comparison_en": "Retains NR characteristic",
+          "comparison_zh": "保留NR特征",
+          "evidence_ids": [
+            "N01"
+          ],
+          "metric_en": "ENR Unreacted NR Olefinic Proton Peak Position",
+          "metric_zh": "ENR未反应NR烯烃质子峰位",
+          "sample": "ENR",
+          "unit": "ppm",
+          "value": "5.1"
+        },
+        {
+          "comparison_en": "New characteristic peak",
+          "comparison_zh": "新增特征峰",
+          "evidence_ids": [
+            "N01"
+          ],
+          "metric_en": "ENR Proton Attached to Epoxy Ring Peak Position",
+          "metric_zh": "ENR环氧环连接质子峰位",
+          "sample": "ENR",
+          "unit": "ppm",
+          "value": "2.7"
+        }
+      ],
+      "summary_en": "1H NMR spectroscopy was employed to characterize the molecular chain structure and epoxy degree of epoxidized natural rubber (ENR). Spectra reveal characteristic NR peaks at 5.1 ppm (olefinic protons) and 2.1 ppm (methylene protons). ENR retains the 5.1 ppm peak and exhibits a new peak at 2.7 ppm, assigned to protons attached to the epoxy ring. This confirms successful epoxidation of NR, with epoxy degree calculable via the specified equation.",
+      "summary_zh": "采用1H NMR波谱技术对氧化天然橡胶（ENR）的分子链结构及环氧度进行表征。谱图显示NR特征峰位于5.1 ppm（烯烃质子）和2.1 ppm（亚甲基质子），而ENR在保留5.1 ppm峰的同时，于2.7 ppm处出现新峰，归属于环氧环上的质子。该结果证实NR成功环氧化，且环氧度可通过指定方程计算。"
+    },
+    "tem": {
+      "interpretations": [
+        {
+          "evidence_ids": [
+            "T03",
+            "T05"
+          ],
+          "text_en": "TEM images visually demonstrate the distribution of silica particles (dark) within the rubber matrix (bright). ENR addition alters filler dispersion uniformity. Different epoxy degrees (ENR33 vs ENR50) and ratios cause distinct phase differences, corroborating the influence of interfacial interactions on dispersion mechanisms.",
+          "text_zh": "TEM图像直观展示了二氧化硅颗粒（深色）在橡胶基体（浅色）中的分布情况。ENR的加入改变了填料的分散均匀性，不同环氧度（ENR33 vs ENR50）和配比导致明显的相差异，印证了界面相互作用对分散机制的影响。"
+        }
+      ],
+      "limitations_en": [
+        "Only qualitative 2D morphological observations are provided; no quantitative particle size statistics are available.",
+        "No comparison data between nominal silica size and observed size is presented.",
+        "Imaging conditions are fixed at 200 kV, which may be affected by sample section thickness."
+      ],
+      "limitations_zh": [
+        "仅提供二维形貌的定性观察，缺乏定量粒径统计。",
+        "未提供二氧化硅标称尺寸与观测尺寸的对比数据。",
+        "成像条件固定为200 kV，可能受制样切片厚度影响。"
+      ],
+      "methods": [
+        {
+          "condition_en": "Using Hitachi HT7700 equipment, accelerating voltage 200 kV",
+          "condition_zh": "使用Hitachi HT7700设备，加速电压200 kV",
+          "evidence_ids": [
+            "T02"
+          ],
+          "name_en": "Transmission Electron Microscopy Observation",
+          "name_zh": "透射电子显微镜观察"
+        }
+      ],
+      "results": [
+        {
+          "comparison_en": "ENR modification alters dispersion uniformity and phase distribution",
+          "comparison_zh": "ENR改性改变分散均匀性与相分布",
+          "evidence_ids": [
+            "T01",
+            "T05"
+          ],
+          "metric_en": "Silica Dispersion Morphology (Qualitative)",
+          "metric_zh": "二氧化硅分散形态（定性）",
+          "sample": "-",
+          "unit": "-",
+          "value": "NR; NR/TESPT; ENR50/NR=20/80; ENR50/NR=40/60; ENR33/NR=20/80; ENR33/NR=40/60"
+        }
+      ],
+      "summary_en": "Transmission electron microscopy (TEM) was used to observe the dispersion morphology of silica in ENR/NR/silica composites with varying epoxy degrees and additive ratios. Images show dark regions as silica particles and bright regions as the rubber matrix. Results indicate that ENR incorporation alters silica dispersion within the rubber matrix, revealing phase differences in filler dispersion and underlying action mechanisms.",
+      "summary_zh": "利用透射电子显微镜（TEM）观察不同环氧度及添加比例的ENR/NR/白炭黑复合材料中二氧化硅的分散形态。图像显示深色区域为二氧化硅颗粒，浅色区域为橡胶基体。结果表明ENR的引入改变了二氧化硅在橡胶基体中的分散状态，揭示了填料分散的相差异及其作用机制。"
+    }
+  },
+  "received_at": "2026-07-28T07:36:42.780132+00:00",
+  "request_signature": "84ab8e0e4648b160a0532ef670e74f23916fd47b45d64b2a2fcb60375b29355c",
+  "schema_version": 1
+}

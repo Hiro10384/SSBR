@@ -1,0 +1,4 @@
+﻿case_id,language,dataset_version,task_type,question,mode,category,difficulty,sample_count,response_time_ms,faithfulness,answer_relevancy,context_precision,context_recall,answer_correctness,citation_accuracy,recommendation_completeness,expected_sample_recall,source_coverage,retrieved_sources,retrieved_samples,answer_preview
+CUR-007,zh,2026-08-06.current-three-library.v1,synthesize,请综合 Journal-029 的 BEP 与 Thesis-035 的 ESSBR 两种无 VOC 白炭黑界面改性路线。,current,journal_thesis,hard,5,34451,1.000,0.582,0.833,1.000,0.319,1.000,1.000,1.000,1.000,journal|thesis,journal::Journal-029|thesis::Thesis-035|thesis::Thesis-035|journal::Journal-029|thesis::Thesis-035,"## 证据约束回答
+
+- SYS-01:环氧化溶聚丁苯橡胶(ESSBR)制备 | Payne 效应 (G') | 环氧化后 | G′明显减小 | 白炭黑在环氧化溶聚丁苯橡胶中通常不会出现聚集的情况,填"

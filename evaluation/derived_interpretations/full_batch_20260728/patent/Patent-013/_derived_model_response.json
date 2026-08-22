@@ -1,0 +1,287 @@
+{
+  "input_signature": "cabe3ecb243bc5a23fcfeb4e18c35dd644e43447e41609f4f45a4b58e509d116",
+  "model": "qwen3.7-flash-2026-07-15",
+  "payload": {
+    "dsc": {
+      "interpretations": [
+        {
+          "evidence_ids": [
+            "D02"
+          ],
+          "text_en": "Blending two functionalized SBRs both with Tg below -50°C provides comparable or superior predictive low-temperature snow performance relative to formulations containing a high Tg SBR, without sacrificing wet traction or rolling resistance.",
+          "text_zh": "混合两种Tg均低于-50°C的官能化SBR可在不牺牲湿地牵引力与滚动阻力的前提下，提供优于或等同于含高Tg SBR配方的低温雪地预测性能。"
+        },
+        {
+          "evidence_ids": [
+            "D07",
+            "D08",
+            "D09",
+            "D10",
+            "D12"
+          ],
+          "text_en": "Patent claims define a compositional window requiring Tg1 between -70°C and -50°C and Tg2 between -110°C and -70°C, with a minimum separation of 10°C, to balance compound low-temperature flexibility, processability, and overall road performance.",
+          "text_zh": "专利权利要求划定Tg1 (-70至-50°C)与Tg2 (-110至-70°C)区间且要求温差≥10°C，旨在平衡化合物低温柔韧性、加工性与综合道路性能。"
+        }
+      ],
+      "limitations_en": [
+        "The evidence only contains formulation tables and patent claim Tg range statements, lacking measured DSC curves, actual Tg values for specific samples, or comparisons in the cured state."
+      ],
+      "limitations_zh": [
+        "证据仅包含配方表与专利权利要求中的Tg范围声明，未提供实测DSC曲线、具体样品的Tg测量值或硫化态的对比数据。"
+      ],
+      "methods": [
+        {
+          "condition_en": "Peak midpoint method, heating rate 10°C/min, according to ASTM D7426 or equivalent",
+          "condition_zh": "峰值中点法，升温速率10°C/min，依据ASTM D7426或等效标准",
+          "evidence_ids": [
+            "D03",
+            "D07"
+          ],
+          "name_en": "DSC Tg Determination",
+          "name_zh": "差示扫描量热法 (DSC) Tg测定"
+        }
+      ],
+      "results": [
+        {
+          "comparison_en": "High Tg reference polymer",
+          "comparison_zh": "高Tg参考聚合物",
+          "evidence_ids": [
+            "D01",
+            "D04"
+          ],
+          "metric_en": "Tg of SBR1",
+          "metric_zh": "SBR1 Tg",
+          "sample": "SBR1",
+          "unit": "°C",
+          "value": "-23"
+        },
+        {
+          "comparison_en": "Low Tg functionalized polymer",
+          "comparison_zh": "低Tg官能化聚合物",
+          "evidence_ids": [
+            "D01",
+            "D04"
+          ],
+          "metric_en": "Tg of SBR2",
+          "metric_zh": "SBR2 Tg",
+          "sample": "SBR2",
+          "unit": "°C",
+          "value": "-73"
+        },
+        {
+          "comparison_en": "Functionalized polymer",
+          "comparison_zh": "官能化聚合物",
+          "evidence_ids": [
+            "D01",
+            "D04"
+          ],
+          "metric_en": "Tg of SBR3",
+          "metric_zh": "SBR3 Tg",
+          "sample": "SBR3",
+          "unit": "°C",
+          "value": "-60"
+        },
+        {
+          "comparison_en": "Functionalized polymer",
+          "comparison_zh": "官能化聚合物",
+          "evidence_ids": [
+            "D01",
+            "D04"
+          ],
+          "metric_en": "Tg of SBR4",
+          "metric_zh": "SBR4 Tg",
+          "sample": "SBR4",
+          "unit": "°C",
+          "value": "-60"
+        },
+        {
+          "comparison_en": "Functionalized polymer",
+          "comparison_zh": "官能化聚合物",
+          "evidence_ids": [
+            "D01",
+            "D04"
+          ],
+          "metric_en": "Tg of SBR5",
+          "metric_zh": "SBR5 Tg",
+          "sample": "SBR5",
+          "unit": "°C",
+          "value": "-80"
+        },
+        {
+          "comparison_en": "Functionalized polymer",
+          "comparison_zh": "官能化聚合物",
+          "evidence_ids": [
+            "D01",
+            "D04"
+          ],
+          "metric_en": "Tg of SBR6",
+          "metric_zh": "SBR6 Tg",
+          "sample": "SBR6",
+          "unit": "°C",
+          "value": "-55"
+        },
+        {
+          "comparison_en": "Comparable or better compared to C-1 to C-4",
+          "comparison_zh": "与C-1至C-4相比相当或更优",
+          "evidence_ids": [
+            "D02"
+          ],
+          "metric_en": "Predictive tire performance (Wet/RR/Snow)",
+          "metric_zh": "预测轮胎性能 (湿地/滚动阻力/雪地)",
+          "sample": "I-1, I-2",
+          "unit": "-",
+          "value": "-"
+        },
+        {
+          "comparison_en": "Claimed range for first functionalized SBR",
+          "comparison_zh": "第一官能化SBR的声明范围",
+          "evidence_ids": [
+            "D09",
+            "D10",
+            "D12"
+          ],
+          "metric_en": "Patent claim Tg1 range",
+          "metric_zh": "专利权利要求 Tg1 范围",
+          "sample": "-",
+          "unit": "°C",
+          "value": "-70 to -50"
+        },
+        {
+          "comparison_en": "Claimed range for second functionalized SBR",
+          "comparison_zh": "第二官能化SBR的声明范围",
+          "evidence_ids": [
+            "D08",
+            "D09",
+            "D10",
+            "D12"
+          ],
+          "metric_en": "Patent claim Tg2 range",
+          "metric_zh": "专利权利要求 Tg2 范围",
+          "sample": "-",
+          "unit": "°C",
+          "value": "-110 to -70"
+        },
+        {
+          "comparison_en": "Minimum temperature difference required by patent",
+          "comparison_zh": "专利要求的最低温差",
+          "evidence_ids": [
+            "D07",
+            "D08",
+            "D09",
+            "D12"
+          ],
+          "metric_en": "Patent claim Tg2 - Tg1 difference",
+          "metric_zh": "专利权利要求 Tg2 - Tg1 差值",
+          "sample": "-",
+          "unit": "°C",
+          "value": ">= 10"
+        }
+      ],
+      "summary_en": "Differential scanning calorimetry (DSC) was used to determine the glass transition temperature (Tg) as a peak midpoint at a heating rate of 10°C/min per ASTM D7426. Formulation tables list various functionalized SBRs with Tgs ranging from -23°C to -80°C. Comparative examples blend high/low Tg SBRs or a single low Tg SBR, whereas inventive examples blend two low Tg SBRs, yielding comparable or superior predicted wet, rolling resistance, and snow performance. Patent claims specify Tg1 from -70 to -50°C and Tg2 from -110 to -70°C, with a minimum temperature difference of 10°C.",
+      "summary_zh": "采用差示扫描量热法(DSC)以10°C/min升温速率及峰值中点法测定玻璃化转变温度(Tg)。配方表列出了多种官能化SBR的Tg范围(-23°C至-80°C)。对比示例混合高/低Tg SBR或单一低Tg SBR，而发明示例混合两种低Tg SBR，后者在预测湿地、滚动阻力与雪地性能上表现相当或更优。专利权利要求限定Tg1为-70至-50°C，Tg2为-110至-70°C，且温差至少10°C。"
+    },
+    "mechanical": {
+      "interpretations": [
+        {
+          "evidence_ids": [
+            "M02",
+            "M03"
+          ],
+          "text_en": "Reducing cured stiffness (G' at -20°C) is a key challenge for winter tread compounds, requiring improved low-temperature snow performance while maintaining wet traction.",
+          "text_zh": "降低硫化后-20°C的刚度(G')是冬季胎面胶的关键挑战，需在维持湿地牵引力的同时改善低温雪地表现。"
+        },
+        {
+          "evidence_ids": [
+            "M01"
+          ],
+          "text_en": "tan delta and G' measured via DMA are used to indirectly evaluate actual tire road performance metrics such as wet grip and rolling resistance.",
+          "text_zh": "tan delta与G'通过DMA测定，用于间接评估轮胎实际道路性能（如湿地抓地力与滚动阻力）。"
+        }
+      ],
+      "limitations_en": [
+        "The supplied evidence lacks specific numerical mechanical property values or sample labels, describing only test conditions and performance targets."
+      ],
+      "limitations_zh": [
+        "提供的证据未包含具体的机械性能数值或样品标签，仅描述了测试条件与性能目标。"
+      ],
+      "methods": [
+        {
+          "condition_en": "ARES analyzer, ~3% sinusoidal strain, 10 Hz frequency, temperature sweep",
+          "condition_zh": "ARES分析仪，约3%正弦应变，10 Hz频率，温度变化扫描",
+          "evidence_ids": [
+            "M01"
+          ],
+          "name_en": "Dynamic Mechanical Analysis (DMA)",
+          "name_zh": "动态力学分析 (DMA)"
+        },
+        {
+          "condition_en": "Instron Automated Testing System, dumbbell-shaped specimens, tensile failure at room temperature, method similar to ISO 6721",
+          "condition_zh": "Instron自动测试系统，哑铃型试样，室温拉伸至断裂，方法类似ISO 6721",
+          "evidence_ids": [
+            "M04",
+            "M05"
+          ],
+          "name_en": "Tensile Testing",
+          "name_zh": "拉伸测试"
+        }
+      ],
+      "results": [
+        {
+          "comparison_en": "Target reduced to optimize winter snow driving performance",
+          "comparison_zh": "目标降低以优化冬季雪地驾驶性能",
+          "evidence_ids": [
+            "M02",
+            "M03"
+          ],
+          "metric_en": "Storage modulus G' (-20°C)",
+          "metric_zh": "储能模量 G' (-20°C)",
+          "sample": "-",
+          "unit": "-",
+          "value": "-"
+        },
+        {
+          "comparison_en": "Higher rebound correlates with lower rolling resistance",
+          "comparison_zh": "较高回弹对应较低滚动阻力",
+          "evidence_ids": [
+            "M01"
+          ],
+          "metric_en": "Rebound at 100°C",
+          "metric_zh": "100°C回弹率",
+          "sample": "-",
+          "unit": "-",
+          "value": "-"
+        },
+        {
+          "comparison_en": "Serves as a proxy for wet traction and rolling resistance",
+          "comparison_zh": "作为湿地牵引力与滚动阻力的代理指标",
+          "evidence_ids": [
+            "M01"
+          ],
+          "metric_en": "tan delta",
+          "metric_zh": "tan delta",
+          "sample": "-",
+          "unit": "-",
+          "value": "-"
+        },
+        {
+          "comparison_en": "Measured via Instron system",
+          "comparison_zh": "通过Instron系统测定",
+          "evidence_ids": [
+            "M04",
+            "M05"
+          ],
+          "metric_en": "Tensile properties",
+          "metric_zh": "拉伸性能",
+          "sample": "-",
+          "unit": "-",
+          "value": "-"
+        }
+      ],
+      "summary_en": "Rubber compounds were evaluated via dynamic mechanical analysis (DMA) and tensile testing to assess low-temperature stiffness, rolling resistance, and traction proxy metrics. The objective is to reduce the storage modulus G' at -20°C to optimize winter snow performance while maintaining wet traction and low rolling resistance. tan delta serves as a proxy indicator for tire performance.",
+      "summary_zh": "通过动态力学分析(DMA)与拉伸测试评估橡胶组合物的低温刚度、滚动阻力与牵引力代理指标。测试旨在降低-20°C下的储能模量G'以优化冬季雪地性能，同时保持湿地牵引力与低滚动阻力。tan delta作为轮胎性能的代理指标进行表征。"
+    }
+  },
+  "received_at": "2026-07-28T09:01:39.874772+00:00",
+  "request_signature": "870d7b78012eaf96e1d11e9a1d618019502b984fd9dbb1cec9d55555f8988223",
+  "schema_version": 1
+}

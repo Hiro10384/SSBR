@@ -1,0 +1,69 @@
+{
+  "timestamp": "2026-06-12T15:22:09.800201",
+  "config": {
+    "llm_model": "qwen3.5-397b-a17b",
+    "embedding_model": "text-embedding-v4",
+    "reranker": "BAAI/bge-reranker-base",
+    "search_runs": 0,
+    "answer_runs": 0,
+    "synthesis_runs": 0
+  },
+  "vectors": {
+    "journal": 850,
+    "thesis": 783
+  },
+  "startup": {
+    "engine_init_ms": 0.6212000007508323,
+    "warmup_ms": 15619.355899998482,
+    "warmup_detail": {
+      "search_engine": 0,
+      "quality_scorer": 0,
+      "reranker": 15618
+    }
+  },
+  "memory": {
+    "before_mb": 68.0546875,
+    "peak_mb": 1674.41015625,
+    "after_mb": 1709.7734375
+  },
+  "summaries": {
+    "raw_search": {
+      "count": 0,
+      "mean_ms": 0.0,
+      "median_ms": 0.0,
+      "p95_ms": 0.0,
+      "min_ms": 0.0,
+      "max_ms": 0.0
+    },
+    "reranked_search": {
+      "count": 0,
+      "mean_ms": 0.0,
+      "median_ms": 0.0,
+      "p95_ms": 0.0,
+      "min_ms": 0.0,
+      "max_ms": 0.0
+    },
+    "answer": {
+      "count": 0,
+      "mean_ms": 0.0,
+      "median_ms": 0.0,
+      "p95_ms": 0.0,
+      "min_ms": 0.0,
+      "max_ms": 0.0
+    },
+    "synthesis": {
+      "count": 0,
+      "mean_ms": 0.0,
+      "median_ms": 0.0,
+      "p95_ms": 0.0,
+      "min_ms": 0.0,
+      "max_ms": 0.0
+    }
+  },
+  "coverage": {
+    "search": 0.0,
+    "answer": 0.0,
+    "synthesis": 0.0
+  },
+  "records": []
+}

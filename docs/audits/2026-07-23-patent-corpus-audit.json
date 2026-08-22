@@ -1,0 +1,575 @@
+{
+  "schema_version": 1,
+  "source_dir": "E:\\桌面\\专利",
+  "work_root": "E:\\桌面\\SSBR\\tmp\\patent_corpus_v1",
+  "batch_root": "E:\\桌面\\SSBR\\knowledge_base\\.staging\\20260723_unified_three_library_v1",
+  "expected_document_count": 26,
+  "document_count": 26,
+  "language_counts": {
+    "en": 18,
+    "zh": 8
+  },
+  "ocr_document_count": 16,
+  "ocr_page_count": 157,
+  "page_count": 390,
+  "failed_documents": [],
+  "corpus_errors": [],
+  "documents": [
+    {
+      "visible_id": "Patent-001",
+      "publication_number": "CN101319064A",
+      "source_language": "zh",
+      "page_count": 15,
+      "ocr_page_count": 15,
+      "citation_page_count": 13,
+      "independent_claim_count": 1,
+      "example_count": 6,
+      "key_result_count": 9,
+      "metadata": {
+        "application_number": true,
+        "applicants": true,
+        "inventors": true,
+        "classifications": true
+      },
+      "source_sha256": "b4156ce9d8dc1abd7eb0c9be3ed5d1f425f162abc662dadaf7e8927b88f01c65",
+      "ok": true,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "visible_id": "Patent-002",
+      "publication_number": "CN104448060A",
+      "source_language": "zh",
+      "page_count": 5,
+      "ocr_page_count": 5,
+      "citation_page_count": 5,
+      "independent_claim_count": 1,
+      "example_count": 4,
+      "key_result_count": 4,
+      "metadata": {
+        "application_number": true,
+        "applicants": true,
+        "inventors": true,
+        "classifications": true
+      },
+      "source_sha256": "69bc9c3703d1b3dffb1cef4dd3e3069357aa55ec6d2129cf714a270573bf0226",
+      "ok": true,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "visible_id": "Patent-003",
+      "publication_number": "CN108864434B",
+      "source_language": "zh",
+      "page_count": 16,
+      "ocr_page_count": 2,
+      "citation_page_count": 9,
+      "independent_claim_count": 3,
+      "example_count": 10,
+      "key_result_count": 5,
+      "metadata": {
+        "application_number": true,
+        "applicants": true,
+        "inventors": true,
+        "classifications": true
+      },
+      "source_sha256": "49a9ce2abf9265cc30ca576d5d7cfde0a766cd8948dd636a53e77a4fae2e6393",
+      "ok": true,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "visible_id": "Patent-004",
+      "publication_number": "CN110387071A",
+      "source_language": "zh",
+      "page_count": 10,
+      "ocr_page_count": 1,
+      "citation_page_count": 7,
+      "independent_claim_count": 2,
+      "example_count": 10,
+      "key_result_count": 7,
+      "metadata": {
+        "application_number": true,
+        "applicants": true,
+        "inventors": true,
+        "classifications": true
+      },
+      "source_sha256": "6da7ec400e4f54c8037ebcd82348eb5081a09f690fb7499b8ccc36030ec8a4cd",
+      "ok": true,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "visible_id": "Patent-005",
+      "publication_number": "CN110387073B",
+      "source_language": "zh",
+      "page_count": 10,
+      "ocr_page_count": 1,
+      "citation_page_count": 6,
+      "independent_claim_count": 2,
+      "example_count": 10,
+      "key_result_count": 9,
+      "metadata": {
+        "application_number": true,
+        "applicants": true,
+        "inventors": true,
+        "classifications": true
+      },
+      "source_sha256": "eff6e6eeb64f20004693d5d9052d2bc2c54d2184c9886ed0ffae21db53a7adbd",
+      "ok": true,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "visible_id": "Patent-006",
+      "publication_number": "CN112707994B",
+      "source_language": "zh",
+      "page_count": 7,
+      "ocr_page_count": 2,
+      "citation_page_count": 5,
+      "independent_claim_count": 2,
+      "example_count": 5,
+      "key_result_count": 9,
+      "metadata": {
+        "application_number": true,
+        "applicants": true,
+        "inventors": true,
+        "classifications": true
+      },
+      "source_sha256": "c9ebb53418a41ba0e16b94c49b542c353be9f3a2e9b5afdaa1da6a29ef02e604",
+      "ok": true,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "visible_id": "Patent-007",
+      "publication_number": "CN116925287A",
+      "source_language": "zh",
+      "page_count": 10,
+      "ocr_page_count": 0,
+      "citation_page_count": 8,
+      "independent_claim_count": 2,
+      "example_count": 14,
+      "key_result_count": 3,
+      "metadata": {
+        "application_number": true,
+        "applicants": true,
+        "inventors": true,
+        "classifications": true
+      },
+      "source_sha256": "50526aa52bec683119a5f63f102ceb671ef44edb0c6b9029a5d8d7c1d55f12b8",
+      "ok": true,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "visible_id": "Patent-008",
+      "publication_number": "CN120040848A",
+      "source_language": "zh",
+      "page_count": 13,
+      "ocr_page_count": 0,
+      "citation_page_count": 10,
+      "independent_claim_count": 3,
+      "example_count": 11,
+      "key_result_count": 6,
+      "metadata": {
+        "application_number": true,
+        "applicants": true,
+        "inventors": true,
+        "classifications": true
+      },
+      "source_sha256": "5cd8861ceccd653471b64784ebe4f5198cde59a7824ff40b9dd7f30946d52c5f",
+      "ok": true,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "visible_id": "Patent-009",
+      "publication_number": "EP2213687A1",
+      "source_language": "en",
+      "page_count": 17,
+      "ocr_page_count": 2,
+      "citation_page_count": 6,
+      "independent_claim_count": 1,
+      "example_count": 2,
+      "key_result_count": 5,
+      "metadata": {
+        "application_number": true,
+        "applicants": true,
+        "inventors": true,
+        "classifications": true
+      },
+      "source_sha256": "db39ddf5600bed85ab8b35ae9f97d95f45743044ce35aed66c960b4453ec381e",
+      "ok": true,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "visible_id": "Patent-010",
+      "publication_number": "EP3620307A1",
+      "source_language": "en",
+      "page_count": 13,
+      "ocr_page_count": 2,
+      "citation_page_count": 3,
+      "independent_claim_count": 1,
+      "example_count": 0,
+      "key_result_count": 0,
+      "metadata": {
+        "application_number": true,
+        "applicants": true,
+        "inventors": true,
+        "classifications": true
+      },
+      "source_sha256": "04b8ad442a4aeb88967437edeca35f62bef32c1688c786c4509d4bd7312b88bf",
+      "ok": true,
+      "errors": [],
+      "warnings": [
+        "no_examples_extracted",
+        "no_quantified_results_extracted"
+      ]
+    },
+    {
+      "visible_id": "Patent-011",
+      "publication_number": "EP3623171A1",
+      "source_language": "en",
+      "page_count": 17,
+      "ocr_page_count": 2,
+      "citation_page_count": 4,
+      "independent_claim_count": 1,
+      "example_count": 3,
+      "key_result_count": 1,
+      "metadata": {
+        "application_number": true,
+        "applicants": true,
+        "inventors": true,
+        "classifications": true
+      },
+      "source_sha256": "06833a37910bcc47d98075048a8c6ff653f7025ae911bd7d409fd651bfef4acb",
+      "ok": true,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "visible_id": "Patent-012",
+      "publication_number": "EP3792077A1",
+      "source_language": "en",
+      "page_count": 14,
+      "ocr_page_count": 2,
+      "citation_page_count": 5,
+      "independent_claim_count": 1,
+      "example_count": 0,
+      "key_result_count": 0,
+      "metadata": {
+        "application_number": true,
+        "applicants": true,
+        "inventors": true,
+        "classifications": true
+      },
+      "source_sha256": "489636abbb985198ad90402c2658a12f621987b3271292824f4df757291aa5c4",
+      "ok": true,
+      "errors": [],
+      "warnings": [
+        "no_examples_extracted",
+        "no_quantified_results_extracted"
+      ]
+    },
+    {
+      "visible_id": "Patent-013",
+      "publication_number": "EP3838983A1",
+      "source_language": "en",
+      "page_count": 11,
+      "ocr_page_count": 2,
+      "citation_page_count": 4,
+      "independent_claim_count": 3,
+      "example_count": 0,
+      "key_result_count": 0,
+      "metadata": {
+        "application_number": true,
+        "applicants": true,
+        "inventors": true,
+        "classifications": true
+      },
+      "source_sha256": "b4ef775d1f60fe9a2989dcd21e73698a4a3d0d88e54490344bb9151115ee0903",
+      "ok": true,
+      "errors": [],
+      "warnings": [
+        "no_examples_extracted",
+        "no_quantified_results_extracted"
+      ]
+    },
+    {
+      "visible_id": "Patent-014",
+      "publication_number": "EP4122981A2",
+      "source_language": "en",
+      "page_count": 12,
+      "ocr_page_count": 0,
+      "citation_page_count": 4,
+      "independent_claim_count": 1,
+      "example_count": 4,
+      "key_result_count": 4,
+      "metadata": {
+        "application_number": true,
+        "applicants": true,
+        "inventors": true,
+        "classifications": true
+      },
+      "source_sha256": "d931a507569535ca9e982d7d9b65ec491da4b65dd07ef00b53d105ed167b3c67",
+      "ok": true,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "visible_id": "Patent-015",
+      "publication_number": "EP4438327A1",
+      "source_language": "en",
+      "page_count": 11,
+      "ocr_page_count": 2,
+      "citation_page_count": 6,
+      "independent_claim_count": 4,
+      "example_count": 4,
+      "key_result_count": 4,
+      "metadata": {
+        "application_number": true,
+        "applicants": true,
+        "inventors": true,
+        "classifications": true
+      },
+      "source_sha256": "68d8ea0ccf27d33099de3a2fc8f356e2e821d19c89f79e4a0e086df2215d3cb2",
+      "ok": true,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "visible_id": "Patent-016",
+      "publication_number": "US20050171267A1",
+      "source_language": "en",
+      "page_count": 10,
+      "ocr_page_count": 0,
+      "citation_page_count": 4,
+      "independent_claim_count": 1,
+      "example_count": 3,
+      "key_result_count": 5,
+      "metadata": {
+        "application_number": true,
+        "applicants": true,
+        "inventors": true,
+        "classifications": true
+      },
+      "source_sha256": "4900ef0982ed6d8b40f576468a5f41d16890c20e741c59bf5c306d58db3099c6",
+      "ok": true,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "visible_id": "Patent-017",
+      "publication_number": "US20130165578A1",
+      "source_language": "en",
+      "page_count": 10,
+      "ocr_page_count": 0,
+      "citation_page_count": 2,
+      "independent_claim_count": 1,
+      "example_count": 4,
+      "key_result_count": 5,
+      "metadata": {
+        "application_number": true,
+        "applicants": true,
+        "inventors": true,
+        "classifications": true
+      },
+      "source_sha256": "30408aa0974f136bcdec3371a8bb21c56d7ec3ed013b0cbd88246ecc94dc8f23",
+      "ok": true,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "visible_id": "Patent-018",
+      "publication_number": "US20130165596A1",
+      "source_language": "en",
+      "page_count": 19,
+      "ocr_page_count": 0,
+      "citation_page_count": 4,
+      "independent_claim_count": 2,
+      "example_count": 1,
+      "key_result_count": 1,
+      "metadata": {
+        "application_number": true,
+        "applicants": false,
+        "inventors": true,
+        "classifications": true
+      },
+      "source_sha256": "40c0835f0e741f93d35f2cc0fd5a73584d3d71bb991f8d1a8a8a3308e1ace5c8",
+      "ok": true,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "visible_id": "Patent-019",
+      "publication_number": "US20150183914A1",
+      "source_language": "en",
+      "page_count": 27,
+      "ocr_page_count": 0,
+      "citation_page_count": 7,
+      "independent_claim_count": 7,
+      "example_count": 2,
+      "key_result_count": 6,
+      "metadata": {
+        "application_number": true,
+        "applicants": true,
+        "inventors": true,
+        "classifications": true
+      },
+      "source_sha256": "d84b46ee93bea6de08242f7d9c82e508dfe8f1a14aea692703a2361d664f463f",
+      "ok": true,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "visible_id": "Patent-020",
+      "publication_number": "US20160060438A1",
+      "source_language": "en",
+      "page_count": 6,
+      "ocr_page_count": 0,
+      "citation_page_count": 4,
+      "independent_claim_count": 2,
+      "example_count": 1,
+      "key_result_count": 4,
+      "metadata": {
+        "application_number": true,
+        "applicants": true,
+        "inventors": true,
+        "classifications": true
+      },
+      "source_sha256": "d9feb1807a01dd2effa5dfba00f0ca9e12f1f9f42a9a2c498d3cb3e66cecc1e2",
+      "ok": true,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "visible_id": "Patent-021",
+      "publication_number": "US20200095403A1",
+      "source_language": "en",
+      "page_count": 8,
+      "ocr_page_count": 0,
+      "citation_page_count": 6,
+      "independent_claim_count": 2,
+      "example_count": 2,
+      "key_result_count": 5,
+      "metadata": {
+        "application_number": true,
+        "applicants": true,
+        "inventors": true,
+        "classifications": true
+      },
+      "source_sha256": "9f31fd588b64f78719a6c950108e2bc8a317bfa7fb840f9c0bf172cc7583e4b1",
+      "ok": true,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "visible_id": "Patent-022",
+      "publication_number": "US20200369085A1",
+      "source_language": "en",
+      "page_count": 10,
+      "ocr_page_count": 0,
+      "citation_page_count": 5,
+      "independent_claim_count": 2,
+      "example_count": 5,
+      "key_result_count": 6,
+      "metadata": {
+        "application_number": true,
+        "applicants": true,
+        "inventors": true,
+        "classifications": true
+      },
+      "source_sha256": "6c59fe0f93ccda5558a18d59d000f1314d4440f44b80e1627aaa354606ba7b49",
+      "ok": true,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "visible_id": "Patent-023",
+      "publication_number": "US20230038987A1",
+      "source_language": "en",
+      "page_count": 21,
+      "ocr_page_count": 21,
+      "citation_page_count": 4,
+      "independent_claim_count": 2,
+      "example_count": 4,
+      "key_result_count": 5,
+      "metadata": {
+        "application_number": true,
+        "applicants": true,
+        "inventors": true,
+        "classifications": true
+      },
+      "source_sha256": "1ab2136bc385ffeb722249e421f323c264fcd7241a5dc101a04fab9d9cfc4660",
+      "ok": true,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "visible_id": "Patent-024",
+      "publication_number": "US20230082511A1",
+      "source_language": "en",
+      "page_count": 9,
+      "ocr_page_count": 9,
+      "citation_page_count": 4,
+      "independent_claim_count": 1,
+      "example_count": 3,
+      "key_result_count": 6,
+      "metadata": {
+        "application_number": true,
+        "applicants": true,
+        "inventors": true,
+        "classifications": true
+      },
+      "source_sha256": "cd5540aeb61f37b75a2069a5fcf3bc3010f4a57db01221be405049b53fbefdc6",
+      "ok": true,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "visible_id": "Patent-025",
+      "publication_number": "WO2009052148A1",
+      "source_language": "en",
+      "page_count": 66,
+      "ocr_page_count": 66,
+      "citation_page_count": 6,
+      "independent_claim_count": 1,
+      "example_count": 3,
+      "key_result_count": 3,
+      "metadata": {
+        "application_number": true,
+        "applicants": true,
+        "inventors": true,
+        "classifications": true
+      },
+      "source_sha256": "828bc431aee00a8c6bb2dc7580158a42dcfb7f3726fdc22cb88b81941ac68a30",
+      "ok": true,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "visible_id": "Patent-026",
+      "publication_number": "WO2020068128A1",
+      "source_language": "en",
+      "page_count": 23,
+      "ocr_page_count": 23,
+      "citation_page_count": 5,
+      "independent_claim_count": 1,
+      "example_count": 5,
+      "key_result_count": 3,
+      "metadata": {
+        "application_number": true,
+        "applicants": true,
+        "inventors": true,
+        "classifications": true
+      },
+      "source_sha256": "62e8ad09e64980cf5b3d2af2d7ad0cbbe105107ba244f7ee947126a17cee0817",
+      "ok": true,
+      "errors": [],
+      "warnings": []
+    }
+  ],
+  "ok": true
+}

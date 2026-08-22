@@ -1,0 +1,35 @@
+﻿question,mode,category,difficulty,sample_count,response_time_ms,faithfulness,answer_relevancy,context_precision,context_recall,answer_correctness,citation_accuracy,recommendation_completeness,expected_sample_recall,source_coverage,retrieved_sources,retrieved_samples,answer_preview
+硅烷官能化 SSBR 的拉伸强度是多少？,single,力学性能,easy,3,11444,1.0,0.876,1.0,0.667,0.713,1.0,0.25,0.6666666666666666,1.0,journal,journal::SSBR-004|journal::SSBR-003|journal::SSBR-002,"根据检索到的样本数据，硅烷官能化SSBR（使用3-巯基丙基三乙氧基硅烷，MPTES）的拉伸强度在**12.8 MPa至18.2 MPa**之间。具体数值取决于MPTES的接枝量。
+
+具体数据如下：
+1"
+哪种官能化方案的 tan δ(0°C) 最高，适合高湿地抓地力应用？,single,动态性能,easy,3,7630,0.5,0.852,0.0,0.5,0.644,1.0,0.25,0.0,1.0,journal,journal::SSBR-021|journal::SSBR-040|journal::SSBR-041,"氨基官能化（DPE-NMe₂, 4.8 wt%）方案的 tan δ(0°C) 最高，达到 **0.42**，最适合高湿地抓地力应用。
+
+具体比较如下：
+- **氨基官能化（DPE-NMe₂, 4.8 "
+羟基官能化 SSBR 的断裂伸长率是多少？延展性如何？,single,力学性能,easy,3,6935,0.9,0.855,0.0,0.5,0.271,1.0,0.25,0.5,1.0,journal,journal::SSBR-058|journal::SSBR-038|journal::SSBR-002,"羟基官能化 SSBR（采用 2-巯基乙醇通过巯基-烯点击化学官能化，官能化程度 7.8 mol%）的断裂伸长率为 **530.0%**，展现出**优秀的延展性**。
+
+这个高断裂伸长率表明材料在断裂前"
+如何提高 SSBR 与白炭黑的相容性？,single,相容性,easy,3,10321,0.64,0.996,0.0,0.0,0.261,1.0,0.25,0.0,1.0,journal,journal::SSBR-069|journal::SSBR-116|journal::SSBR-018,提高 SSBR 与白炭黑的相容性，核心在于通过官能化改性引入能与白炭黑表面硅羟基（Si-OH）产生强相互作用的极性基团。检索到的样本提供了三条有效路径：**链端氨基官能化、环氧基官能化（作为界面相容剂
+氨基官能化 SSBR 的主要优势是什么？,single,动态性能,easy,3,6127,0.857,0.928,1.0,1.0,0.395,1.0,0.5,1.0,1.0,journal,journal::SSBR-018|journal::SSBR-048|journal::SSBR-002,"氨基官能化 SSBR 的主要优势在于**显著改善白炭黑的分散性，并实现轮胎“魔三角”（高抓地力、低滚阻、高力学强度）性能的最佳平衡**。
+
+* **白炭黑分散性最优**：根据数据，链端氨基官能化 SS"
+环氧基官能化 SSBR 的官能化程度一般是多少？,single,官能化程度,easy,3,6504,0.733,0.0,0.0,0.0,0.363,1.0,0.25,0.0,1.0,journal,journal::SSBR-084|journal::SSBR-095|journal::SSBR-002,"知识库中暂无直接的环氧基官能化 SSBR 官能化程度数据。但根据相近官能化类型的样本可推断，其官能化程度通常具有可调范围。
+
+根据检索到的样本，不同类型的 SSBR 官能化程度范围如下：
+- **离子"
+羧基官能化 SSBR 的 Payne 效应相关数据是多少？,single,Payne效应,medium,3,6066,0.643,0.0,0.0,0.0,0.801,1.0,0.25,0.0,1.0,journal,journal::SSBR-018|journal::SSBR-031|journal::SSBR-084,"根据检索到的样本信息，**知识库中未直接给出羧基官能化 SSBR 的 Payne 效应（ΔG'）具体数值**。但可以基于相近官能化类型的数据进行推断：
+
+### 1. 直接相关但无具体数值的样本
+- "
+星型支化 SSBR 使用什么偶联剂合成？,single,合成方法,easy,3,9796,0.474,0.984,0.0,0.0,0.872,1.0,0.75,0.0,1.0,journal,journal::SSBR-052|journal::SSBR-071|journal::SSBR-048,"根据检索到的样本信息，星型支化 SSBR 使用的偶联剂是 **[[3-(2-氨基乙基)氨基丙基]三甲氧基硅烷**。
+
+具体说明如下：
+
+1. **核心方案**：该方案 是一种 **星形、氨基官能化 S"
+低滚动阻力轮胎需要 tan δ(60°C) 达到什么水平？,single,动态性能,easy,3,5733,0.308,0.981,0.0,0.0,0.425,1.0,0.25,0.0,1.0,journal,journal::SSBR-025|journal::SSBR-040|journal::SSBR-046,"低滚动阻力轮胎通常要求 tan δ(60°C) **低于 0.10**，**较好水平在 0.08 以下**。根据检索到的官能化 SSBR 样本数据：
+
+* **硅烷/氨基官能化 SSBR**（DMPA"
+活性阴离子聚合法合成的 SSBR 分子量分布如何？,single,合成方法,easy,3,7407,0.471,0.962,0.0,0.0,0.694,1.0,0.0,0.0,1.0,journal,journal::SSBR-052|journal::SSBR-104|journal::SSBR-042,活性阴离子聚合法合成的 SSBR 分子量分布较窄，其 PDI 通常在 1.5 左右。根据检索到的星形 SSBR（YK-1，由多官能锂引发剂合成）的结构参数，其数均分子量 Mn 为 25.8×10⁴ g
+羧基官能化 SSBR 的拉伸强度一般是多少？,single,力学性能,easy,3,4450,0.8,0.899,1.0,0.5,0.531,1.0,0.25,1.0,1.0,journal,journal::SSBR-002|journal::SSBR-038|journal::SSBR-001,羧基官能化 SSBR 的拉伸强度可达 **26.0 MPa**。此数据来源于采用 **11-巯基十一烷酸（MUA）** 进行官能化的样本（官能化程度为 **8.7 wt%**），相比空白 SSBR 的
+SSBR 的乙烯基含量对性能有什么影响？,single,微观结构,easy,3,10378,0.824,0.916,0.5,0.333,0.404,1.0,0.5,0.5,1.0,journal,journal::SSBR-044|journal::SSBR-043|journal::SSBR-042,基于检索到的样本信息，SSBR 的乙烯基含量对性能有显著影响。**高乙烯基含量（46.0 mol%）的星形 SSBR 兼具最优的综合力学性能和最佳的湿地抓地力，而低乙烯基含量（34.7 mol%）的 

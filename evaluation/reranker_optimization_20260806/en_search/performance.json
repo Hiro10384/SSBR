@@ -1,0 +1,465 @@
+{
+  "timestamp": "2026-08-06T19:06:15.979379",
+  "dataset": {
+    "version": "2026-08-06.current-three-library.v1",
+    "case_count": 10
+  },
+  "corpus": {
+    "batch_id": "20260723_unified_three_library_v1",
+    "index_generation_id": "gen-20260726111150-90f3bc92",
+    "batch_root": "E:\\桌面\\SSBR\\knowledge_base\\.staging\\20260723_unified_three_library_v1",
+    "document_counts": {
+      "journal": 76,
+      "thesis": 77,
+      "patent": 26
+    },
+    "document_count": 179,
+    "chunk_counts": {
+      "journal": 1562,
+      "patent": 488,
+      "thesis": 10614
+    },
+    "chunk_count": 12664,
+    "missing_expected_samples": []
+  },
+  "config": {
+    "language": "en",
+    "llm_model": "qwen3.7-flash-2026-07-15",
+    "embedding_model": "text-embedding-v4",
+    "reranker": "BAAI/bge-reranker-base",
+    "search_runs": 1,
+    "answer_runs": 0,
+    "synthesis_runs": 0
+  },
+  "vectors": {
+    "journal": 1562,
+    "thesis": 10614,
+    "patent": 488
+  },
+  "startup": {
+    "engine_init_ms": 6.532900035381317,
+    "warmup_ms": 15958.779399981722,
+    "warmup_detail": {
+      "search_engine": 7,
+      "quality_scorer": 0,
+      "reranker": 15951
+    }
+  },
+  "memory": {
+    "before_mb": 71.92578125,
+    "peak_mb": 3038.4921875,
+    "after_mb": 3038.49609375
+  },
+  "summaries": {
+    "raw_search": {
+      "count": 10,
+      "mean_ms": 737.9071299917996,
+      "median_ms": 496.0812999634072,
+      "p95_ms": 2005.736994999459,
+      "min_ms": 211.30089997313917,
+      "max_ms": 2710.1988999638706
+    },
+    "reranked_search": {
+      "count": 10,
+      "mean_ms": 84976.21685999911,
+      "median_ms": 21510.415200027637,
+      "p95_ms": 237103.09496009722,
+      "min_ms": 15260.776899987832,
+      "max_ms": 237510.8549001161
+    },
+    "answer": {
+      "count": 0,
+      "mean_ms": 0.0,
+      "median_ms": 0.0,
+      "p95_ms": 0.0,
+      "min_ms": 0.0,
+      "max_ms": 0.0
+    },
+    "synthesis": {
+      "count": 0,
+      "mean_ms": 0.0,
+      "median_ms": 0.0,
+      "p95_ms": 0.0,
+      "min_ms": 0.0,
+      "max_ms": 0.0
+    }
+  },
+  "coverage": {
+    "source": {
+      "search": 1.0,
+      "answer": 0.0,
+      "synthesis": 0.0
+    },
+    "expected_sample_recall": {
+      "search": 1.0,
+      "answer": 0.0,
+      "synthesis": 0.0
+    }
+  },
+  "records": [
+    {
+      "stage": "raw_search",
+      "case_id": "CUR-001",
+      "category": "journal_pure",
+      "query": "How does amino functionalization in Journal-071 change silica dispersion and tire dynamic performance?",
+      "elapsed_ms": 713.2131000980735,
+      "source_coverage": 1.0,
+      "expected_sample_recall": 1.0,
+      "sources": [
+        "journal"
+      ],
+      "samples": [
+        "journal::Journal-061",
+        "journal::Journal-071",
+        "journal::Journal-073",
+        "journal::Journal-076"
+      ],
+      "status": "PASS"
+    },
+    {
+      "stage": "reranked_search",
+      "case_id": "CUR-001",
+      "category": "journal_pure",
+      "query": "How does amino functionalization in Journal-071 change silica dispersion and tire dynamic performance?",
+      "elapsed_ms": 22135.152800008655,
+      "source_coverage": 1.0,
+      "expected_sample_recall": 1.0,
+      "sources": [
+        "journal"
+      ],
+      "samples": [
+        "journal::Journal-071"
+      ],
+      "status": "PASS"
+    },
+    {
+      "stage": "raw_search",
+      "case_id": "CUR-002",
+      "category": "journal_pure",
+      "query": "What mechanism and dynamic-performance advantages does the VOC-free BEP coupling agent in Journal-029 have over Si-69?",
+      "elapsed_ms": 211.30089997313917,
+      "source_coverage": 1.0,
+      "expected_sample_recall": 1.0,
+      "sources": [
+        "journal"
+      ],
+      "samples": [
+        "journal::Journal-029",
+        "journal::Journal-032",
+        "journal::Journal-054",
+        "journal::Journal-070",
+        "journal::Journal-074"
+      ],
+      "status": "PASS"
+    },
+    {
+      "stage": "reranked_search",
+      "case_id": "CUR-002",
+      "category": "journal_pure",
+      "query": "What mechanism and dynamic-performance advantages does the VOC-free BEP coupling agent in Journal-029 have over Si-69?",
+      "elapsed_ms": 19977.660299977288,
+      "source_coverage": 1.0,
+      "expected_sample_recall": 1.0,
+      "sources": [
+        "journal"
+      ],
+      "samples": [
+        "journal::Journal-029"
+      ],
+      "status": "PASS"
+    },
+    {
+      "stage": "raw_search",
+      "case_id": "CUR-003",
+      "category": "thesis_pure",
+      "query": "What end-capping conditions and efficiencies are recommended for POSS dual-end functionalized SSBR in Thesis-014?",
+      "elapsed_ms": 1144.72800004296,
+      "source_coverage": 1.0,
+      "expected_sample_recall": 1.0,
+      "sources": [
+        "thesis"
+      ],
+      "samples": [
+        "thesis::Thesis-014",
+        "thesis::Thesis-019",
+        "thesis::Thesis-038",
+        "thesis::Thesis-073",
+        "thesis::Thesis-074"
+      ],
+      "status": "PASS"
+    },
+    {
+      "stage": "reranked_search",
+      "case_id": "CUR-003",
+      "category": "thesis_pure",
+      "query": "What end-capping conditions and efficiencies are recommended for POSS dual-end functionalized SSBR in Thesis-014?",
+      "elapsed_ms": 234960.99549997598,
+      "source_coverage": 1.0,
+      "expected_sample_recall": 1.0,
+      "sources": [
+        "thesis"
+      ],
+      "samples": [
+        "thesis::Thesis-014"
+      ],
+      "status": "PASS"
+    },
+    {
+      "stage": "raw_search",
+      "case_id": "CUR-004",
+      "category": "thesis_pure",
+      "query": "How does Thesis-035 assess the benefits and limitations of ESSBR as a VOC-free macromolecular coupling agent?",
+      "elapsed_ms": 689.2764999065548,
+      "source_coverage": 1.0,
+      "expected_sample_recall": 1.0,
+      "sources": [
+        "thesis"
+      ],
+      "samples": [
+        "thesis::Thesis-013",
+        "thesis::Thesis-018",
+        "thesis::Thesis-035",
+        "thesis::Thesis-036"
+      ],
+      "status": "PASS"
+    },
+    {
+      "stage": "reranked_search",
+      "case_id": "CUR-004",
+      "category": "thesis_pure",
+      "query": "How does Thesis-035 assess the benefits and limitations of ESSBR as a VOC-free macromolecular coupling agent?",
+      "elapsed_ms": 237510.8549001161,
+      "source_coverage": 1.0,
+      "expected_sample_recall": 1.0,
+      "sources": [
+        "thesis"
+      ],
+      "samples": [
+        "thesis::Thesis-035"
+      ],
+      "status": "PASS"
+    },
+    {
+      "stage": "raw_search",
+      "case_id": "CUR-005",
+      "category": "patent_pure",
+      "query": "Which key process windows does Patent-001 claim for an end-functionalized SSBR/silica composite, and what dynamic performance is reported for Example 1?",
+      "elapsed_ms": 254.13680006749928,
+      "source_coverage": 1.0,
+      "expected_sample_recall": 1.0,
+      "sources": [
+        "patent"
+      ],
+      "samples": [
+        "patent::Patent-001",
+        "patent::Patent-003",
+        "patent::Patent-006",
+        "patent::Patent-009"
+      ],
+      "status": "PASS"
+    },
+    {
+      "stage": "reranked_search",
+      "case_id": "CUR-005",
+      "category": "patent_pure",
+      "query": "Which key process windows does Patent-001 claim for an end-functionalized SSBR/silica composite, and what dynamic performance is reported for Example 1?",
+      "elapsed_ms": 236604.72170007415,
+      "source_coverage": 1.0,
+      "expected_sample_recall": 1.0,
+      "sources": [
+        "patent"
+      ],
+      "samples": [
+        "patent::Patent-001"
+      ],
+      "status": "PASS"
+    },
+    {
+      "stage": "raw_search",
+      "case_id": "CUR-006",
+      "category": "patent_pure",
+      "query": "What are the formulation boundaries of the low-Tg functionalized SBR tread in Patent-026, and does Example W1 improve the braking/rolling-resistance balance?",
+      "elapsed_ms": 2710.1988999638706,
+      "source_coverage": 1.0,
+      "expected_sample_recall": 1.0,
+      "sources": [
+        "patent"
+      ],
+      "samples": [
+        "patent::Patent-010",
+        "patent::Patent-013",
+        "patent::Patent-014",
+        "patent::Patent-017",
+        "patent::Patent-020",
+        "patent::Patent-021",
+        "patent::Patent-022",
+        "patent::Patent-026"
+      ],
+      "status": "PASS"
+    },
+    {
+      "stage": "reranked_search",
+      "case_id": "CUR-006",
+      "category": "patent_pure",
+      "query": "What are the formulation boundaries of the low-Tg functionalized SBR tread in Patent-026, and does Example W1 improve the braking/rolling-resistance balance?",
+      "elapsed_ms": 23791.48199991323,
+      "source_coverage": 1.0,
+      "expected_sample_recall": 1.0,
+      "sources": [
+        "patent"
+      ],
+      "samples": [
+        "patent::Patent-026"
+      ],
+      "status": "PASS"
+    },
+    {
+      "stage": "raw_search",
+      "case_id": "CUR-007",
+      "category": "journal_thesis",
+      "query": "Synthesize the Journal-029 BEP route and the Thesis-035 ESSBR route for VOC-free silica interface modification.",
+      "elapsed_ms": 385.1962999906391,
+      "source_coverage": 1.0,
+      "expected_sample_recall": 1.0,
+      "sources": [
+        "journal",
+        "thesis"
+      ],
+      "samples": [
+        "journal::Journal-029",
+        "thesis::Thesis-035"
+      ],
+      "status": "PASS"
+    },
+    {
+      "stage": "reranked_search",
+      "case_id": "CUR-007",
+      "category": "journal_thesis",
+      "query": "Synthesize the Journal-029 BEP route and the Thesis-035 ESSBR route for VOC-free silica interface modification.",
+      "elapsed_ms": 20347.386499866843,
+      "source_coverage": 1.0,
+      "expected_sample_recall": 1.0,
+      "sources": [
+        "journal",
+        "thesis"
+      ],
+      "samples": [
+        "journal::Journal-029",
+        "thesis::Thesis-035"
+      ],
+      "status": "PASS"
+    },
+    {
+      "stage": "raw_search",
+      "case_id": "CUR-008",
+      "category": "journal_patent",
+      "query": "Synthesize the amino-functional routes in Journal-071 and Patent-026: how do they act in silica systems, and what evidence does each provide?",
+      "elapsed_ms": 336.1043999902904,
+      "source_coverage": 1.0,
+      "expected_sample_recall": 1.0,
+      "sources": [
+        "journal",
+        "patent"
+      ],
+      "samples": [
+        "journal::Journal-071",
+        "patent::Patent-026"
+      ],
+      "status": "PASS"
+    },
+    {
+      "stage": "reranked_search",
+      "case_id": "CUR-008",
+      "category": "journal_patent",
+      "query": "Synthesize the amino-functional routes in Journal-071 and Patent-026: how do they act in silica systems, and what evidence does each provide?",
+      "elapsed_ms": 20885.67760004662,
+      "source_coverage": 1.0,
+      "expected_sample_recall": 1.0,
+      "sources": [
+        "journal",
+        "patent"
+      ],
+      "samples": [
+        "journal::Journal-071",
+        "patent::Patent-026"
+      ],
+      "status": "PASS"
+    },
+    {
+      "stage": "raw_search",
+      "case_id": "CUR-009",
+      "category": "thesis_patent",
+      "query": "How does the ESSBR preparation evidence in Patent-002 complement the composite-application evidence in Thesis-035?",
+      "elapsed_ms": 327.95009994879365,
+      "source_coverage": 1.0,
+      "expected_sample_recall": 1.0,
+      "sources": [
+        "patent",
+        "thesis"
+      ],
+      "samples": [
+        "patent::Patent-002",
+        "thesis::Thesis-035"
+      ],
+      "status": "PASS"
+    },
+    {
+      "stage": "reranked_search",
+      "case_id": "CUR-009",
+      "category": "thesis_patent",
+      "query": "How does the ESSBR preparation evidence in Patent-002 complement the composite-application evidence in Thesis-035?",
+      "elapsed_ms": 15260.776899987832,
+      "source_coverage": 1.0,
+      "expected_sample_recall": 1.0,
+      "sources": [
+        "patent",
+        "thesis"
+      ],
+      "samples": [
+        "patent::Patent-002",
+        "thesis::Thesis-035"
+      ],
+      "status": "PASS"
+    },
+    {
+      "stage": "raw_search",
+      "case_id": "CUR-010",
+      "category": "three_library",
+      "query": "Synthesize evidence from Journal-071, Thesis-038, and Patent-001 on the mechanisms and quantitative effects of amino functionalization, siloxane additives, and halosilane end-capping for improving the SSBR/silica interface.",
+      "elapsed_ms": 606.9662999361753,
+      "source_coverage": 1.0,
+      "expected_sample_recall": 1.0,
+      "sources": [
+        "journal",
+        "patent",
+        "thesis"
+      ],
+      "samples": [
+        "journal::Journal-071",
+        "patent::Patent-001",
+        "thesis::Thesis-038"
+      ],
+      "status": "PASS"
+    },
+    {
+      "stage": "reranked_search",
+      "case_id": "CUR-010",
+      "category": "three_library",
+      "query": "Synthesize evidence from Journal-071, Thesis-038, and Patent-001 on the mechanisms and quantitative effects of amino functionalization, siloxane additives, and halosilane end-capping for improving the SSBR/silica interface.",
+      "elapsed_ms": 18287.46040002443,
+      "source_coverage": 1.0,
+      "expected_sample_recall": 1.0,
+      "sources": [
+        "journal",
+        "patent",
+        "thesis"
+      ],
+      "samples": [
+        "journal::Journal-071",
+        "patent::Patent-001",
+        "thesis::Thesis-038"
+      ],
+      "status": "PASS"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "batch_id": "20260713_three_library_v2",
+  "generated_at": "2026-07-13T15:18:43.493784+00:00",
+  "snapshot_path": "E:\\桌面\\SSBR\\.cache\\migration_snapshots\\20260713_212913_three_library_pre_migration",
+  "inventory_path": "E:\\桌面\\SSBR\\evaluation\\library_migration\\20260713_initial\\pre_migration_inventory.csv",
+  "staging_root": "E:\\桌面\\SSBR\\knowledge_base\\.staging\\20260713_three_library_v2",
+  "evaluation_dir": "E:\\桌面\\SSBR\\evaluation\\library_migration\\20260713_three_library_v2",
+  "old_record_count": 197,
+  "canonical_record_count": 143,
+  "accepted_record_count": 141,
+  "quarantined_record_count": 2,
+  "accepted_library_counts": {
+    "cn_thesis": 53,
+    "en_thesis": 24,
+    "journal": 64
+  },
+  "mapping_row_count": 197,
+  "manifest_file_count": 2654,
+  "manifest_total_bytes": 1820693691,
+  "artifacts": {
+    "mapping": "E:\\桌面\\SSBR\\evaluation\\library_migration\\20260713_three_library_v2\\document_migration_mapping.csv",
+    "quality": "E:\\桌面\\SSBR\\evaluation\\library_migration\\20260713_three_library_v2\\document_quality_report.csv",
+    "quarantine": "E:\\桌面\\SSBR\\evaluation\\library_migration\\20260713_three_library_v2\\rejected_or_quarantined_documents.csv",
+    "canonical_records": "E:\\桌面\\SSBR\\evaluation\\library_migration\\20260713_three_library_v2\\canonical_records.jsonl",
+    "manifest": "E:\\桌面\\SSBR\\knowledge_base\\.staging\\20260713_three_library_v2\\manifest.json"
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "availability": {
+    "dsc": "insufficient_evidence",
+    "mechanical": "available",
+    "nmr": "not_reported",
+    "tem": "not_reported"
+  },
+  "candidate_counts": {
+    "dsc": 2,
+    "mechanical": 12,
+    "nmr": 0,
+    "tem": 0
+  },
+  "evidence_hashes": [
+    "02255fad06a6204d90f143cbc49feb2ee1653be23424603c55292a75e15ff68d",
+    "0698d1a6bc0c6fe0b792f397b0142eb7844d1d19546437bc8f93c36dcdc145cb",
+    "604d3ffa190cf8888540146c5627fe53e216e18117b232e49fb6f87ddf2a2497",
+    "6b6bf051dcafa76660274f5bb0f642accf543d9c137d0c72eee6d05c5d3926c9",
+    "72d2f9f1246fe2a6395dd33f8bb36d158fa8310ccd0e3e741619aa536e8153cf",
+    "7576439b306f1a11afb0fb6c8548066fadcf027ceaf491d9b9ccc1f87469ce1f",
+    "93a39489d0134bcbd3604299d5b6bb6e36e9b8844419367d88e237901a190699",
+    "952f19e25acc2f23f8996b0d0f928710d5d06e7e6e0b8a11850aa5faf05433d6",
+    "9c4c6ed3ab0a4196fbca50fac59bbeb5a75492da79c0bc335a00630ccac9a94e",
+    "a4487f0c3a956be3fdd6645ca49e2157f0138095ac031913b9d5cfa676bfec16",
+    "c57944d791f95474a27907b7e25b5abc0b75c91a552ec16e9046118758711d3d",
+    "c827e7c4ddb955b437e9c29096a43480944ff2ab83e3defd0cc2e72016441b6e",
+    "cb7b2d2c11cc4886bf08b76ab7c13b9425f847709c0f18832bf171220bf990a5",
+    "f796fe9a2b82022c6a7b90ef5f56046f7d3d97df1a7e96ff280918152cad6533"
+  ],
+  "generated_at": "2026-07-28T09:25:25.431276+00:00",
+  "implementation_signature": "4e2dcced9e17a0b148d02a62666c6249c5f50a0657d3991c6c2fde673baa3a81",
+  "input_signature": "1ff96d926759b384d922cb0660897a3ffb66e09549342459cb5262265c12a074",
+  "internal_id": "8be1b1df-4c8b-5302-8301-fcd10a1becd1",
+  "library": "journal",
+  "mode": "model",
+  "model": "qwen3.7-flash-2026-07-15",
+  "model_payload_sha256": "3962827a5ee264f92d6a7877de7d33c6a80a4fec40dd374acbd9f3d3456b6b98",
+  "pipeline_version": "ssbr-derived-v1.1",
+  "schema_version": 1,
+  "skill_version": "1.0.1",
+  "validation": {
+    "available_documents": 3,
+    "file_count": 12,
+    "ok": true,
+    "page_locator_count": 156,
+    "placeholder_documents": 9
+  },
+  "visible_id": "Journal-051"
+}

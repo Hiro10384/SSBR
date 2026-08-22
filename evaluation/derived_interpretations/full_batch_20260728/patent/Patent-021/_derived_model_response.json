@@ -1,0 +1,169 @@
+{
+  "input_signature": "3b07c6dd8f9ab4994285ccaa743abb736e670d956cb364cf2817cbb7c1c793b2",
+  "model": "qwen3.7-flash-2026-07-15",
+  "payload": {
+    "mechanical": {
+      "interpretations": [
+        {
+          "evidence_ids": [
+            "M01",
+            "M04"
+          ],
+          "text_en": "Introduction of end-chain multi-functional group functionalized elastomers reduced tan delta and altered rebound and modulus responses, indicating effective modulation of silica filler network and polymer matrix interfacial interactions.",
+          "text_zh": "引入端基多官能团官能化弹性体降低了 tan delta 并改变了回弹与模量响应，表明该化学结构有效调控了二氧化硅填料网络与聚合物基体的界面相互作用。"
+        }
+      ],
+      "limitations_en": [
+        "Patent examples lack statistical significance testing or repeated measurement error ranges",
+        "Some rebound values (e.g., 582% and 379% at 23 °C) exceed typical physical bounds, suggesting potential transcription or extraction anomalies",
+        "No correlation reported between DMA tan delta and direct tire rolling resistance tests"
+      ],
+      "limitations_zh": [
+        "专利实施例数据未提供统计显著性检验或重复测量误差范围",
+        "部分回弹率数值（如 23 °C 条件下的 582% 与 379%）超出常规物理合理范围，可能为排版或提取异常",
+        "未报告 DMA 损耗因子与直接轮胎滚动阻力测试的关联"
+      ],
+      "methods": [
+        {
+          "condition_en": "Strain 10%, frequency 1 Hz, temperature 60 °C; cure approx. 14 min at 160 °C",
+          "condition_zh": "应变 10%，频率 1 Hz，温度 60 °C；硫化条件约 14 分钟 / 160 °C",
+          "evidence_ids": [
+            "M01",
+            "M02",
+            "M04",
+            "M05"
+          ],
+          "name_en": "Rubber Process Analyzer dynamic mechanical testing",
+          "name_zh": "橡胶工艺分析仪动态力学测试"
+        }
+      ],
+      "results": [
+        {
+          "comparison_en": "Experimental Sample B higher than Control Sample A",
+          "comparison_zh": "实验样品 B 高于控制样品 A",
+          "evidence_ids": [
+            "M01"
+          ],
+          "metric_en": "Storage modulus G'",
+          "metric_zh": "储能模量 G'",
+          "sample": "Control Sample A / Experimental Sample B",
+          "unit": "kPa",
+          "value": "3258 / 3483"
+        },
+        {
+          "comparison_en": "Experimental Sample B lower than Control Sample A",
+          "comparison_zh": "实验样品 B 低于控制样品 A",
+          "evidence_ids": [
+            "M01"
+          ],
+          "metric_en": "Loss factor tan delta",
+          "metric_zh": "损耗因子 tan delta",
+          "sample": "Control Sample A / Experimental Sample B",
+          "unit": "-",
+          "value": "0.139 / 0.122"
+        },
+        {
+          "comparison_en": "Experimental Sample B lower than Control Sample A",
+          "comparison_zh": "实验样品 B 低于控制样品 A",
+          "evidence_ids": [
+            "M01"
+          ],
+          "metric_en": "Rebound resilience (100 °C)",
+          "metric_zh": "回弹率 (100 °C)",
+          "sample": "Control Sample A / Experimental Sample B",
+          "unit": "%",
+          "value": "62.8 / 51.4"
+        },
+        {
+          "comparison_en": "Experimental Sample B lower than Control Sample A",
+          "comparison_zh": "实验样品 B 低于控制样品 A",
+          "evidence_ids": [
+            "M01"
+          ],
+          "metric_en": "Rebound resilience (0 °C)",
+          "metric_zh": "回弹率 (0 °C)",
+          "sample": "Control Sample A / Experimental Sample B",
+          "unit": "%",
+          "value": "66.9 / 54.1"
+        },
+        {
+          "comparison_en": "Experimental Sample B significantly higher than Control Sample A",
+          "comparison_zh": "实验样品 B 显著高于控制样品 A",
+          "evidence_ids": [
+            "M01"
+          ],
+          "metric_en": "Elongation at break",
+          "metric_zh": "断裂伸长率",
+          "sample": "Control Sample A / Experimental Sample B",
+          "unit": "%",
+          "value": "39 / 574"
+        },
+        {
+          "comparison_en": "Values essentially equivalent",
+          "comparison_zh": "两者基本相当",
+          "evidence_ids": [
+            "M01"
+          ],
+          "metric_en": "Modulus at 300%",
+          "metric_zh": "300% 定伸应力",
+          "sample": "Control Sample A / Experimental Sample B",
+          "unit": "MPa",
+          "value": "6.9 / 6.8"
+        },
+        {
+          "comparison_en": "Experimental Sample D slightly lower than Control Sample C",
+          "comparison_zh": "实验样品 D 略低于控制样品 C",
+          "evidence_ids": [
+            "M03"
+          ],
+          "metric_en": "Storage modulus G'",
+          "metric_zh": "储能模量 G'",
+          "sample": "Control Sample C / Experimental Sample D",
+          "unit": "kPa",
+          "value": "1998 / 1958"
+        },
+        {
+          "comparison_en": "Experimental Sample D lower than Control Sample C",
+          "comparison_zh": "实验样品 D 低于控制样品 C",
+          "evidence_ids": [
+            "M04"
+          ],
+          "metric_en": "Loss factor tan delta",
+          "metric_zh": "损耗因子 tan delta",
+          "sample": "Control Sample C / Experimental Sample D",
+          "unit": "-",
+          "value": "0.106 / 0.089"
+        },
+        {
+          "comparison_en": "Experimental Sample D lower than Control Sample C",
+          "comparison_zh": "实验样品 D 低于控制样品 C",
+          "evidence_ids": [
+            "M04"
+          ],
+          "metric_en": "Rebound resilience (100 °C)",
+          "metric_zh": "回弹率 (100 °C)",
+          "sample": "Control Sample C / Experimental Sample D",
+          "unit": "%",
+          "value": "71.7 / 48.8"
+        },
+        {
+          "comparison_en": "Experimental Sample D lower than Control Sample C",
+          "comparison_zh": "实验样品 D 低于控制样品 C",
+          "evidence_ids": [
+            "M04"
+          ],
+          "metric_en": "Elongation at break",
+          "metric_zh": "断裂伸长率",
+          "sample": "Control Sample C / Experimental Sample D",
+          "unit": "%",
+          "value": "11.3 / 9.3"
+        }
+      ],
+      "summary_en": "The patent discloses silica-reinforced rubber compositions containing end-chain multi-functional group functionalized elastomers. Dynamic mechanical properties, rebound resilience, elongation at break, and modulus were evaluated via rubber process analyzer, demonstrating tunable filler network and hysteresis characteristics.",
+      "summary_zh": "专利公开了含端基多官能团官能化弹性体的二氧化硅增强橡胶组合物。通过橡胶工艺分析仪评估了不同配方样品的动态力学性能、回弹率、断裂伸长率及定伸应力，结果表明官能化弹性体可调节填料网络与滞后特性。"
+    }
+  },
+  "received_at": "2026-07-28T09:06:56.092509+00:00",
+  "request_signature": "5b9d42b8fa9950cd9ee15712e25c7ebc8b817dd1355544bdd99c3b090ef371f6",
+  "schema_version": 1
+}

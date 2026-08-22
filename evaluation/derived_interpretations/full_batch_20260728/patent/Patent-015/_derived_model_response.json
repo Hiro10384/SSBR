@@ -1,0 +1,210 @@
+{
+  "input_signature": "cf7b1e76cbaec412915c68b5493921fbd8dea0719a591b9e106623f5ea149bda",
+  "model": "qwen3.7-flash-2026-07-15",
+  "payload": {
+    "mechanical": {
+      "interpretations": [
+        {
+          "evidence_ids": [
+            "M02",
+            "M04"
+          ],
+          "text_en": "The tan delta value at 70°C and rebound data at 70°C collectively serve as proxy indicators for material hysteresis loss and rolling resistance.",
+          "text_zh": "tan delta在70°C的值与70°C回弹数据共同作为橡胶材料滞后损失与滚动阻力的代理指标。"
+        },
+        {
+          "evidence_ids": [
+            "M02",
+            "M04"
+          ],
+          "text_en": "Rebound at 23°C and G\" at 0°C are correlated to evaluate wet grip performance.",
+          "text_zh": "23°C回弹与G\"(0°C)被关联用于评估湿抓地性能。"
+        },
+        {
+          "evidence_ids": [
+            "M01",
+            "M04"
+          ],
+          "text_en": "M300% modulus directly reflects the static stiffness characteristics of the cross-linked rubber composition.",
+          "text_zh": "M300%模量直接反映交联橡胶组合物的静态刚度特性。"
+        },
+        {
+          "evidence_ids": [
+            "M02",
+            "M03",
+            "M04"
+          ],
+          "text_en": "The patent text distinguishes between broad claimed performance ranges and specific experimental measurements, indicating that listed ranges represent design targets rather than comprehensive statistical validation.",
+          "text_zh": "专利文本区分了宽泛的权利要求性能区间与具体的实验测量值，表明所列范围为设计目标而非全部实测统计。"
+        }
+      ],
+      "limitations_en": [
+        "Shore A hardness testing protocols are detailed, but no numerical results are provided in the supplied excerpt.",
+        "DMA conditions (double shear, 6% strain, 10 Hz) differ from standard ISO 4662 rebound test parameters, limiting direct comparability.",
+        "Tan delta and rebound metrics are indirect proxies for tire-level wet grip and rolling resistance; direct tire testing or bench results are not reported.",
+        "The patent document separates claimed performance ranges from specific experimental examples, restricting comprehensive comparative validation across all formulations."
+      ],
+      "limitations_zh": [
+        "邵氏A硬度测试规程已详细说明，但提供的摘录中未包含任何具体数值结果。",
+        "DMA测试采用双剪切模式、6%应变与10 Hz频率，与ISO 4662回弹测试的标准条件不同，限制了数据的直接可比性。",
+        "tan delta与回弹指标仅为轮胎级湿抓地与滚动阻力的间接代理参数，文中未报告直接轮胎路试或台架测试结果。",
+        "专利文件将权利要求范围与实施例数据分开呈现，缺乏完整配方体系的全面对比数据。"
+      ],
+      "methods": [
+        {
+          "condition_en": "Zwick 3150 Shore A Hardness Tester, DIN 53505 standard, 23°C, 5 determinations spaced ≥6.0 mm apart and ≥12 mm from edges",
+          "condition_zh": "Zwick 3150硬度计，DIN 53505标准，23°C，5次测定间距≥6.0 mm且距边缘≥12 mm",
+          "evidence_ids": [
+            "M01"
+          ],
+          "name_en": "Shore A Hardness Test",
+          "name_zh": "邵氏A硬度测试"
+        },
+        {
+          "condition_en": "Zwick Z005 apparatus, speed 500 mm/min, cured at 160°C for 20 minutes, ISO 37 standard specimens",
+          "condition_zh": "Zwick Z005仪器，拉伸速率500 mm/min，硫化条件160°C/20分钟，ISO 37标准样条",
+          "evidence_ids": [
+            "M01"
+          ],
+          "name_en": "Tensile Strength Test",
+          "name_zh": "拉伸强度测试"
+        },
+        {
+          "condition_en": "Zwick/Roell 5109 Rebound Resilience Tester, ISO 4662 standard, 23°C and 70°C",
+          "condition_zh": "Zwick/Roell 5109测试仪，ISO 4662标准，23°C与70°C",
+          "evidence_ids": [
+            "M01"
+          ],
+          "name_en": "Rebound Resilience Test",
+          "name_zh": "回弹测试"
+        },
+        {
+          "condition_en": "Metravib DMA+450 double shear mode, cured at 170°C for 10 minutes, cylinders 8 mm diameter × 2 mm thickness, temperature sweep 25°C to 80°C, constant frequency 10 Hz, 6% strain",
+          "condition_zh": "Metravib DMA+450双剪切模式，硫化170°C/10分钟，圆柱体8 mm直径×2 mm厚度，温度扫描25-80°C，频率10 Hz，应变6%",
+          "evidence_ids": [
+            "M01"
+          ],
+          "name_en": "Dynamic Mechanical Analysis (DMA)",
+          "name_zh": "动态力学分析（DMA）"
+        }
+      ],
+      "results": [
+        {
+          "comparison_en": "-",
+          "comparison_zh": "-",
+          "evidence_ids": [
+            "M01",
+            "M04"
+          ],
+          "metric_en": "Shore A Hardness",
+          "metric_zh": "邵氏A硬度",
+          "sample": "Ref 1, Ref 2, Exp 1, Exp 2",
+          "unit": "-",
+          "value": "-"
+        },
+        {
+          "comparison_en": "-",
+          "comparison_zh": "-",
+          "evidence_ids": [
+            "M04"
+          ],
+          "metric_en": "M300% Modulus (Static Stiffness)",
+          "metric_zh": "M300%模量（静态刚度）",
+          "sample": "Ref 1",
+          "unit": "MPa",
+          "value": "12.3"
+        },
+        {
+          "comparison_en": "-",
+          "comparison_zh": "-",
+          "evidence_ids": [
+            "M04"
+          ],
+          "metric_en": "M300% Modulus (Static Stiffness)",
+          "metric_zh": "M300%模量（静态刚度）",
+          "sample": "Ref 2",
+          "unit": "MPa",
+          "value": "16.6"
+        },
+        {
+          "comparison_en": "-",
+          "comparison_zh": "-",
+          "evidence_ids": [
+            "M04"
+          ],
+          "metric_en": "M300% Modulus (Static Stiffness)",
+          "metric_zh": "M300%模量（静态刚度）",
+          "sample": "Exp 1",
+          "unit": "MPa",
+          "value": "17.1"
+        },
+        {
+          "comparison_en": "-",
+          "comparison_zh": "-",
+          "evidence_ids": [
+            "M04"
+          ],
+          "metric_en": "M300% Modulus (Static Stiffness)",
+          "metric_zh": "M300%模量（静态刚度）",
+          "sample": "Exp 2",
+          "unit": "MPa",
+          "value": "15.6"
+        },
+        {
+          "comparison_en": "-",
+          "comparison_zh": "-",
+          "evidence_ids": [
+            "M02",
+            "M03"
+          ],
+          "metric_en": "tan delta (70°C)",
+          "metric_zh": "tan delta (70°C)",
+          "sample": "Claimed Embodiment",
+          "unit": "-",
+          "value": "≥0.06 to ≤0.09"
+        },
+        {
+          "comparison_en": "-",
+          "comparison_zh": "-",
+          "evidence_ids": [
+            "M02"
+          ],
+          "metric_en": "Rebound (23°C)",
+          "metric_zh": "回弹 (23°C)",
+          "sample": "Claimed Embodiment",
+          "unit": "%",
+          "value": "≥15% to ≤25%"
+        },
+        {
+          "comparison_en": "-",
+          "comparison_zh": "-",
+          "evidence_ids": [
+            "M02"
+          ],
+          "metric_en": "Rebound (70°C)",
+          "metric_zh": "回弹 (70°C)",
+          "sample": "Claimed Embodiment",
+          "unit": "%",
+          "value": "≥65% to ≤80%"
+        },
+        {
+          "comparison_en": "-",
+          "comparison_zh": "-",
+          "evidence_ids": [
+            "M04"
+          ],
+          "metric_en": "G\" (0°C)",
+          "metric_zh": "G\" (0°C)",
+          "sample": "-",
+          "unit": "MPa",
+          "value": "-"
+        }
+      ],
+      "summary_en": "This patent document outlines mechanical testing protocols and target performance ranges for a cross-linked rubber composition used in tyre treads. Methods include Shore A hardness, tensile strength, rebound resilience, and dynamic mechanical analysis (DMA). Quantitative results provided comprise discrete M300% modulus values for reference and experimental examples, alongside claimed ranges for tan delta at 70°C and rebound at 23°C and 70°C. Tan delta and rebound serve as proxies for rolling resistance/hysteresis and wet grip, respectively. Shore A hardness testing procedures are detailed but numerical outcomes are absent from the excerpt.",
+      "summary_zh": "该专利文献描述了用于轮胎胎面的交联橡胶组合物的机械性能测试方法与目标范围。方法涵盖邵氏A硬度、拉伸强度、回弹及动态力学分析（DMA）。提供的定量结果包括M300%模量在参考例与实施例中的具体测量值，以及权利要求中规定的tan delta（70°C）和回弹（23°C/70°C）性能区间。tan delta与回弹指标被用作滚动阻力/滞后与湿抓地力的代理参数，而邵氏A硬度虽详述了测试规程但未见具体数值。"
+    }
+  },
+  "received_at": "2026-07-28T09:03:04.991698+00:00",
+  "request_signature": "4c4d139b8f13f5f413b65fa2bdac08e32f2dfadb63f23f67c11366be109444c5",
+  "schema_version": 1
+}

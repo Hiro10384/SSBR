@@ -1,0 +1,9 @@
+﻿case_id,language,dataset_version,task_type,question,mode,category,difficulty,sample_count,response_time_ms,faithfulness,answer_relevancy,context_precision,context_recall,answer_correctness,citation_accuracy,recommendation_completeness,expected_sample_recall,source_coverage,retrieved_sources,retrieved_samples,answer_preview
+CUR-003,zh,2026-08-06.current-three-library.v1,answer,Thesis-014 中 POSS 双端基官能化 SSBR 的推荐封端条件和封端效率是多少？,current,thesis_pure,medium,3,48636,1.000,0.561,1.000,1.000,0.813,1.000,1.000,1.000,1.000,thesis,thesis::Thesis-014|thesis::Thesis-014|thesis::Thesis-014,"- 推荐封端条件：THF/Li 摩尔比大于 5，POSS/Li 摩尔比等于 1.1，反应温度 60°C，反应时间 50 min，封端剂不用稀释直接以粉末加入聚合液中。
+- 封端前打入 DPE（DPE/"
+CUR-007,zh,2026-08-06.current-three-library.v1,synthesize,请综合 Journal-029 的 BEP 与 Thesis-035 的 ESSBR 两种无 VOC 白炭黑界面改性路线。,current,journal_thesis,hard,5,63761,0.900,0.866,1.000,1.000,0.547,1.000,1.000,1.000,1.000,journal|thesis,journal::Journal-029|thesis::Thesis-035|thesis::Thesis-035|journal::Journal-029|thesis::Thesis-035,"## 直接回答
+
+Journal-029 的 BEP 偶联剂与 的 ESSBR 环氧化改性分别通过小分子偶联剂和环氧化橡胶本体两条无 VOC 路线实现白炭黑界面改性，二者均以环氧基与 SiO₂ 硅羟基"
+CUR-010,zh,2026-08-06.current-three-library.v1,synthesize,综合 Journal-071、Thesis-038 和 Patent-001 的证据，说明氨基官能化、硅氧烷添加剂和卤代硅烷端封路线改善 SSBR/白炭黑界面的机理与量化效果。,current,three_library,hard,5,44479,0.889,0.714,0.804,1.000,0.420,1.000,1.000,1.000,1.000,thesis|journal|patent,thesis::Thesis-038|journal::Journal-071|journal::Journal-071|thesis::Thesis-038|patent::Patent-001,"## 直接回答
+
+三种官能化路线均通过不同的化学作用强化 SSBR 与白炭黑界面：氨基官能团靠氢键作用改善分散，硅氧烷基团通过与硅羟基反应增强界面结合，卤代硅烷端封则通过分子末端与填料的牢固键接提升界"

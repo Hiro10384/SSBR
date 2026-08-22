@@ -1,0 +1,6 @@
+﻿metric,V4 baseline,V16 optimized,delta
+Faithfulness,0.888,0.964,+0.077
+Answer Relevancy,0.696,0.708,+0.012
+Context Precision,0.800,0.900,+0.100
+Context Recall,0.967,0.892,-0.075
+Answer Correctness,0.615,0.737,+0.122

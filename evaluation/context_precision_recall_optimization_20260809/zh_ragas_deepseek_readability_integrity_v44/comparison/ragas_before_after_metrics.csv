@@ -1,0 +1,6 @@
+﻿metric,ZH V35,ZH V44,delta
+Faithfulness,0.979,0.958,-0.021
+Answer Relevancy,0.999,0.953,-0.046
+Context Precision,0.900,1.000,+0.100
+Context Recall,0.967,0.883,-0.083
+Answer Correctness,0.867,0.875,+0.008

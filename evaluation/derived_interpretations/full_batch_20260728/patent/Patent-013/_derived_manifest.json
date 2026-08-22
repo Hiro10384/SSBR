@@ -1,0 +1,52 @@
+{
+  "availability": {
+    "dsc": "available",
+    "mechanical": "available",
+    "nmr": "not_reported",
+    "tem": "not_reported"
+  },
+  "candidate_counts": {
+    "dsc": 12,
+    "mechanical": 5,
+    "nmr": 0,
+    "tem": 0
+  },
+  "evidence_hashes": [
+    "051de9f615dd46b6e4459bef76b118d5bc94c0506420b97b9a73c76ef388c20b",
+    "1d7b1b749e588bafe666bd3d3ab859c5f4c65fb965cf943019bdbe0e4817eeb5",
+    "1eba129c4e0b1bb696638d125bf995d6a81f164b61f42e1a01c3bbcc310a1bfc",
+    "1f8559db6264ee27721ca15f5b5ac1e41799cc1d585d0fa5120461fe55146b8b",
+    "309d0a872451ab5fb374358c717ac9e7a2a2980ac6b1638a133132fad4bdcad5",
+    "35efaa0c54cb25f65c8ac80d54cd659c487864e3630198b95b99af9d4751e61f",
+    "3c39ecabed2f1baa5f0ebd72ef04dbdc849f071e06cc4e03a61a0f2173915354",
+    "732d0b20cd9f247323493ac5b8f29d479611c854f40d7fc85f05563d26d004e4",
+    "916a9860403d73ae5f7fb79f628d565c349fa297ce0b98287ea1225ac253cfa7",
+    "a24b779810c3e1ae12c30637c9c78b961f901ec70da010d5b19cf458c4ed1cb5",
+    "b809e1015fdc7570754e185b26e6a7a133314645eb0f34e59dd2f516488d425b",
+    "d434d465a2d0b2071c101f469d86dd5ecbf861a6101d8d5e6b23cc17ef018cce",
+    "dfb4884b99f236d3c4614e4484366511823e0a0e155fefa573f1db2241493a16",
+    "eaaa43272029b85ba4286da5b9616d9aa737d6e576aa0a301ebdec010fdc0aed",
+    "ed465efacda21844548f1ace0707f5086ff2c6092ca8b63f8e04fa57e0e3ede9",
+    "f627b04c9a77876593cc10d83f96131076e37ef5b998422211315906e8d05d1b",
+    "fc572c13da4f8e4ff8413635ec1fdd5222a34b6d69463b7d47a9a0db1d5d8d20"
+  ],
+  "generated_at": "2026-07-28T09:29:51.136375+00:00",
+  "implementation_signature": "4e2dcced9e17a0b148d02a62666c6249c5f50a0657d3991c6c2fde673baa3a81",
+  "input_signature": "38e6b534c34b61329b5f229ecde569e82188e296b67f7180cf0ae56f5585c4fa",
+  "internal_id": "f4ebd9bc-3611-5015-9c07-c6fe130c0858",
+  "library": "patent",
+  "mode": "model",
+  "model": "qwen3.7-flash-2026-07-15",
+  "model_payload_sha256": "ba979ca2188943f3d5d0d23d5169f5605a19c28e38fd75b3c36792c4e6447851",
+  "pipeline_version": "ssbr-derived-v1.1",
+  "schema_version": 1,
+  "skill_version": "1.0.1",
+  "validation": {
+    "available_documents": 6,
+    "file_count": 12,
+    "ok": true,
+    "page_locator_count": 186,
+    "placeholder_documents": 6
+  },
+  "visible_id": "Patent-013"
+}

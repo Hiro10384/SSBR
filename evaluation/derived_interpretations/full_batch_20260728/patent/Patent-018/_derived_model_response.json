@@ -1,0 +1,106 @@
+{
+  "input_signature": "723fc67be052cc6d324c5e81d1fd1d3f8d8acd1e498eb543befd1469fbfcd0ce",
+  "model": "qwen3.7-flash-2026-07-15",
+  "payload": {
+    "nmr": {
+      "interpretations": [
+        {
+          "evidence_ids": [
+            "N01",
+            "N02",
+            "N12"
+          ],
+          "text_en": "The simultaneous decrease in vinyl group resonances and increase in aromatic proton signals in the 1H-NMR spectrum directly confirms the successful polymer-analogous thiol-ene functionalization of the SBR backbone. Model compound NMR data verifies the initial structure of the thiol reagents to ensure raw material purity prior to grafting.",
+          "text_zh": "氢谱中乙烯基质子信号的同步减弱与芳香族质子信号的增强，直接证实了SBR主链上发生了成功的硫醇-烯聚合类似官能化反应。模型化合物的氢谱数据用于验证硫醇试剂的初始结构，确保接枝反应前的原料纯度。"
+        }
+      ],
+      "limitations_en": [
+        "The patent relies solely on qualitative signal intensity changes without providing quantitative integration or exact degrees of substitution",
+        "No molecular weight distribution, number-average/weight-average molecular weight, or polydispersity index derived from NMR is reported",
+        "Small-molecule model compound spectra cannot directly reflect steric hindrance or actual grafting efficiency on the high-molecular-weight polymer"
+      ],
+      "limitations_zh": [
+        "专利仅依赖定性信号强弱变化，未提供定量积分或确切的取代度数值",
+        "未报告通过NMR测定的分子量分布、数均/重均分子量或多分散指数",
+        "小分子模型化合物的谱图无法直接反映高分子量聚合物上的空间位阻或实际接枝效率"
+      ],
+      "methods": [
+        {
+          "condition_en": "CDCl3 solvent, 300 MHz frequency; thiol-ene reactions initiated with AIBN or Lucirin; model thiols characterized prior to polymer modification",
+          "condition_zh": "CDCl3溶剂，300 MHz频率；使用AIBN或Lucirin引发剂进行硫醇-烯反应；先对模型硫醇进行表征",
+          "evidence_ids": [
+            "N01",
+            "N02",
+            "N03",
+            "N04",
+            "N05",
+            "N06",
+            "N07",
+            "N08",
+            "N09",
+            "N10",
+            "N11",
+            "N12"
+          ],
+          "name_en": "1H-NMR Spectroscopy",
+          "name_zh": "1H-NMR Spectroscopy"
+        }
+      ],
+      "results": [
+        {
+          "comparison_en": "Post-reaction vs. pre-reaction",
+          "comparison_zh": "反应后对比反应前",
+          "evidence_ids": [
+            "N12"
+          ],
+          "metric_en": "Vinyl group signal change",
+          "metric_zh": "乙烯基质子信号变化",
+          "sample": "SBR弹性体",
+          "unit": "-",
+          "value": "-"
+        },
+        {
+          "comparison_en": "Post-reaction vs. pre-reaction",
+          "comparison_zh": "反应后对比反应前",
+          "evidence_ids": [
+            "N12"
+          ],
+          "metric_en": "Aromatic proton signal change",
+          "metric_zh": "芳香族质子信号变化",
+          "sample": "SBR弹性体",
+          "unit": "-",
+          "value": "-"
+        },
+        {
+          "comparison_en": "-",
+          "comparison_zh": "-",
+          "evidence_ids": [
+            "N02"
+          ],
+          "metric_en": "Model compound 1H-NMR chemical shifts (example)",
+          "metric_zh": "模型化合物氢谱化学位移(示例)",
+          "sample": "2-巯基萘加合物",
+          "unit": "ppm",
+          "value": "8.56-8.65 (m, 4H)"
+        },
+        {
+          "comparison_en": "-",
+          "comparison_zh": "-",
+          "evidence_ids": [
+            "N03"
+          ],
+          "metric_en": "Model compound 1H-NMR chemical shifts (example)",
+          "metric_zh": "模型化合物氢谱化学位移(示例)",
+          "sample": "联吡啶硫醇加合物",
+          "unit": "ppm",
+          "value": "4.55 (s, 2H); 7.33-7.38 (m, 2H)"
+        }
+      ],
+      "summary_en": "This patent utilizes 1H-NMR spectroscopy to monitor the thiol-ene polymer-analogous functionalization of styrene-butadiene rubber (SBR). Comparative analysis of pre- and post-reaction spectra reveals decreased vinyl group signals and increased aromatic proton signals, confirming successful thiol grafting onto the polymer backbone. Additionally, various sulfur-containing ligands and intermediates were structurally characterized using 1H-NMR in CDCl3 at 300 MHz.",
+      "summary_zh": "本专利利用1H-NMR波谱监测丁苯橡胶（SBR）的硫醇-烯聚合类似官能化反应。通过对比反应前后谱图，观察到乙烯基质子信号减弱与芳香族质子信号增强，证实了硫醇试剂成功接枝至聚合物主链。同时，多种含硫配体及中间体的模型化合物亦经CDCl3溶剂在300 MHz下完成结构表征。"
+    }
+  },
+  "received_at": "2026-07-28T09:03:55.055759+00:00",
+  "request_signature": "f6ebb8d142764c571b563181f50781a6dc1a2436594985a8286e15c2b4c5ab48",
+  "schema_version": 1
+}

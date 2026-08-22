@@ -1,0 +1,387 @@
+{
+  "input_signature": "022dec98dae9732b33c9b433d9b5c0d3cf3b9c5011fc430afbf43185b4ec75c1",
+  "model": "qwen3.7-flash-2026-07-15",
+  "payload": {
+    "dsc": {
+      "interpretations": [
+        {
+          "evidence_ids": [
+            "D02"
+          ],
+          "text_en": "Tg elevation correlates directly with enlarged polarity of SSBR chains caused by epoxidation.",
+          "text_zh": "Tg升高与SSBR链极性因环氧化而增大直接相关。"
+        },
+        {
+          "evidence_ids": [
+            "D04"
+          ],
+          "text_en": "The widening Tg discrepancy confirms that compatibility between SSBR and ESSBR-x deteriorates with higher epoxy levels.",
+          "text_zh": "Tg差异随环氧水平增加而扩大，证实SSBR与ESSBR-x的相容性逐渐变差。"
+        }
+      ],
+      "limitations_en": [
+        "A single heating rate (10°C/min) may limit resolution of overlapping thermal transitions, preventing full distinction between interfacial constrained layers and bulk phase relaxations.",
+        "DSC reflects only macroscopic bulk thermal behavior and does not quantify interfacial layer thickness or local segmental dynamics near silica.",
+        "The source reports only relative trends and extreme discrepancy values, without tabulating absolute Tg values for individual components within the blends."
+      ],
+      "limitations_zh": [
+        "单一升温速率（10°C/min）可能限制对重叠热转变的分辨率，无法完全区分界面受限层与本体相的独立松弛。",
+        "DSC仅反映宏观体相热行为，未定量表征二氧化硅-聚合物界面的厚度或局部链段动力学。",
+        "文中仅报告了相对趋势与温差极值，未提供各组分在共混物中的绝对Tg数值表。"
+      ],
+      "methods": [
+        {
+          "condition_en": "NETZSCH DSC204F1 instrument, nitrogen atmosphere, temperature range -90 to 40°C, heating rate 10°C/min",
+          "condition_zh": "NETZSCH DSC204F1仪器，氮气气氛，温度范围-90至40°C，升温速率10°C/min",
+          "evidence_ids": [
+            "D01"
+          ],
+          "name_en": "Differential Scanning Calorimetry (DSC)",
+          "name_zh": "差示扫描量热法 (DSC)"
+        }
+      ],
+      "results": [
+        {
+          "comparison_en": "Glass transition temperature consistently elevated",
+          "comparison_zh": "玻璃化转变温度一致升高",
+          "evidence_ids": [
+            "D02"
+          ],
+          "metric_en": "Tg trend with increasing epoxy ratio",
+          "metric_zh": "Tg随环氧比例的变化趋势",
+          "sample": "ESSBR-x blends",
+          "unit": "-",
+          "value": "-"
+        },
+        {
+          "comparison_en": "Discrepancy is 22.8°C for SS/ES-15 and widens to 48.6°C for SS/ES-30",
+          "comparison_zh": "SS/ES-15温差22.8°C，SS/ES-30温差扩大至48.6°C",
+          "evidence_ids": [
+            "D04"
+          ],
+          "metric_en": "Discrepancy between dual Tg peaks",
+          "metric_zh": "双Tg峰温差",
+          "sample": "SS/ES-15 / SS/ES-30",
+          "unit": "°C",
+          "value": "22.8°C / 48.6°C"
+        }
+      ],
+      "summary_en": "DSC measurements show that the glass transition temperature (Tg) of the composite system consistently elevates with increasing epoxy ratio, reflecting enlarged chain polarity. At higher epoxy levels, two distinct Tg peaks emerge with widening discrepancies (22.8°C for SS/ES-15 up to 48.6°C for SS/ES-30), indicating deteriorating compatibility between SSBR and ESSBR-x as epoxidation increases.",
+      "summary_zh": "DSC测量显示，随着环氧比例增加，复合体系的玻璃化转变温度（Tg）持续升高，反映链极性增大。当环氧水平较高时，体系出现两个Tg峰且温差扩大（SS/ES-15为22.8°C，SS/ES-30达48.6°C），表明SSBR与ESSBR-x的相容性随环氧度上升而恶化。"
+    },
+    "mechanical": {
+      "interpretations": [
+        {
+          "evidence_ids": [
+            "M09",
+            "M10"
+          ],
+          "text_en": "Enhanced modulus and hardness are associated with increased crosslinking density from reactions between silica silanol and ESSBR-x epoxy groups, forming giant crosslinks.",
+          "text_zh": "模量与硬度提升归因于二氧化硅硅醇与ESSBR-x环氧基反应形成巨型交联点，增加了交联密度。"
+        },
+        {
+          "evidence_ids": [
+            "M10"
+          ],
+          "text_en": "Increasing epoxidation constrains and rigidifies the network structure, resulting in a monotonically decreased breaking strain.",
+          "text_zh": "随着环氧度增加，网络结构更受限且刚性更强，导致断裂应变单调下降。"
+        },
+        {
+          "evidence_ids": [
+            "M03",
+            "M04"
+          ],
+          "text_en": "tan δ at 60°C serves as a proxy for rolling resistance; its reduction primarily stems from decreased hysteresis loss due to suppressed breakdown and reformation of the filler network under dynamic strain.",
+          "text_zh": "60°C下的tan δ是滚动阻力的代理指标，其降低主要源于动态应变下填料网络破裂与重建的滞后损失减少。"
+        },
+        {
+          "evidence_ids": [
+            "M05"
+          ],
+          "text_en": "tan δ at 0°C acts as a proxy for wet grip and safety; its substantial increase indicates remarkable improvement in anti-wet-slip performance.",
+          "text_zh": "0°C下的tan δ是湿地抓地力与安全性的代理指标，其升高表明抗湿滑性能显著改善。"
+        },
+        {
+          "evidence_ids": [
+            "M08"
+          ],
+          "text_en": "The tan δ peak for SS at around -41°C corresponds to bulk segmental relaxation of SSBR; single peaks for SS/ES-5 and SS/ES-10 relate to the glass transition temperature.",
+          "text_zh": "SS在约-41°C处的tan δ峰对应SSBR本体链段松弛；SS/ES-5和SS/ES-10显示单峰，反映玻璃化转变温度。"
+        }
+      ],
+      "limitations_en": [
+        "tan δ values serve only as rheological proxies for tire rolling resistance and wet grip; no direct road or tire drum test data are provided.",
+        "Improvements in modulus, hardness, and tear strength come at the cost of monotonically decreasing elongation at break, indicating a mechanical trade-off.",
+        "High epoxidation levels (e.g., SS/ES-30) exacerbate phase separation, potentially limiting further interfacial modification benefits from adding ESSBR-x."
+      ],
+      "limitations_zh": [
+        "tan δ值仅为轮胎滚动阻力与湿地抓地力的流变学代理指标，未提供直接道路或轮胎台架测试结果。",
+        "模量、硬度与撕裂强度的提升以断裂伸长率的单调下降为代价，存在力学性能权衡。",
+        "高环氧水平（如SS/ES-30）导致相分离加剧，可能限制进一步添加ESSBR-x的界面改性效益。"
+      ],
+      "methods": [
+        {
+          "condition_en": "TA DMA Q800 instrument, tensile mode, dynamic strain 0.1%, scan range -80 to 80°C, heating rate 3°C/min, frequency 10 Hz",
+          "condition_zh": "TA DMA Q800仪器，拉伸模式，动态应变0.1%，扫描范围-80至80°C，升温速率3°C/min，频率10 Hz",
+          "evidence_ids": [
+            "M02"
+          ],
+          "name_en": "Dynamic Mechanical Analysis (DMA)",
+          "name_zh": "动态力学分析 (DMA)"
+        },
+        {
+          "condition_en": "Zwick Roell Z005 electronic tension testing machine, ambient temperature, extension speed 500 mm/min, standard GB/T 528-2009",
+          "condition_zh": "Zwick Roell Z005电子拉力机，室温，拉伸速度500 mm/min，标准GB/T 528-2009",
+          "evidence_ids": [
+            "M07"
+          ],
+          "name_en": "Tensile Test",
+          "name_zh": "拉伸测试"
+        },
+        {
+          "condition_en": "RB 3000 type rebound machine, standard GB/T 1681-2009",
+          "condition_zh": "RB 3000型回弹仪，标准GB/T 1681-2009",
+          "evidence_ids": [
+            "M07"
+          ],
+          "name_en": "Resilience Measurement",
+          "name_zh": "回弹性测试"
+        }
+      ],
+      "results": [
+        {
+          "comparison_en": "-",
+          "comparison_zh": "-",
+          "evidence_ids": [
+            "M06",
+            "M09"
+          ],
+          "metric_en": "SS baseline tensile properties",
+          "metric_zh": "SS基准拉伸性能",
+          "sample": "SS",
+          "unit": "MPa / %",
+          "value": "22.7 MPa / 899%"
+        },
+        {
+          "comparison_en": "Modulus at 300% increased by 128%, ultimate stress by 25%, tear strength by 21%",
+          "comparison_zh": "300%模量提升128%，极限应力提升25%，撕裂强度提升21%",
+          "evidence_ids": [
+            "M01"
+          ],
+          "metric_en": "Enhancement of SS/ES-5 relative to SS",
+          "metric_zh": "SS/ES-5相对SS的增强幅度",
+          "sample": "SS/ES-5",
+          "unit": "%",
+          "value": "128% / 25% / 21%"
+        },
+        {
+          "comparison_en": "Tensile strength nearly same as SS, modulus consistently improved with increasing epoxidation",
+          "comparison_zh": "拉伸强度与SS基本相同，模量随环氧度增加持续改善",
+          "evidence_ids": [
+            "M01",
+            "M10"
+          ],
+          "metric_en": "Tensile strength and modulus trend of SS/ES-15 relative to SS",
+          "metric_zh": "SS/ES-15相对SS的拉伸强度与模量趋势",
+          "sample": "SS/ES-15",
+          "unit": "-",
+          "value": "-"
+        },
+        {
+          "comparison_en": "Significantly lower for SS/ES-x than SS; SS/ES-15 decreased by about 21% relative to SS",
+          "comparison_zh": "SS/ES-x显著低于SS；SS/ES-15较SS降低约21%",
+          "evidence_ids": [
+            "M03",
+            "M04"
+          ],
+          "metric_en": "Change in tan δ at 60°C",
+          "metric_zh": "60°C下tan δ变化",
+          "sample": "SS/ES-x",
+          "unit": "%",
+          "value": "-21%"
+        },
+        {
+          "comparison_en": "Substantially increased compared to SS",
+          "comparison_zh": "SS/ES-x substantially increased compared to SS",
+          "evidence_ids": [
+            "M05"
+          ],
+          "metric_en": "Change in tan δ at 0°C",
+          "metric_zh": "0°C下tan δ变化",
+          "sample": "SS/ES-x",
+          "unit": "-",
+          "value": "-"
+        },
+        {
+          "comparison_en": "Wet grip improved by 40%, DIN abrasion reduced by 38%, rolling resistance reduced by 21%",
+          "comparison_zh": "湿地抓地力提升40%，DIN磨耗降低38%，滚动阻力降低21%",
+          "evidence_ids": [
+            "M11"
+          ],
+          "metric_en": "Comprehensive property improvement with 20 phr ESSBR-15",
+          "metric_zh": "20 phr ESSBR-15综合性能改善",
+          "sample": "SS/ES-15",
+          "unit": "%",
+          "value": "+40% / -38% / -21%"
+        },
+        {
+          "comparison_en": "t10 and t90 prolonged compared to SS; ML and MH depend on rubber/filler networks and interactions",
+          "comparison_zh": "t10和t90较SS延长；ML和MH受橡胶/填料网络及界面相互作用影响",
+          "evidence_ids": [
+            "M12"
+          ],
+          "metric_en": "Cure characteristic changes",
+          "metric_zh": "硫化特性变化",
+          "sample": "SS/ES-x",
+          "unit": "-",
+          "value": "-"
+        }
+      ],
+      "summary_en": "Incorporating epoxidized SSBR (ESSBR-x) as an interfacial compatibilizer significantly improves the modulus, hardness, and tear strength of SS/silica composites. It reduces tan δ at 60°C (proxy for rolling resistance) by suppressing dynamic filler network breakdown, while increasing tan δ at 0°C (proxy for wet grip). Higher epoxidation levels enhance crosslinking density and network rigidity but prolong cure times and monotonically reduce elongation at break.",
+      "summary_zh": "添加环氧化的SSBR（ESSBR-x）作为相容剂可显著提升SS/二氧化硅复合材料的模量、硬度和撕裂强度，同时通过抑制填料网络动态破坏降低60°C下的tan δ（滚动阻力代理），并提高0°C下的tan δ（湿地抓地力代理）。高环氧水平增加交联密度与网络刚性，但会延长硫化时间并单调降低断裂伸长率。"
+    },
+    "nmr": {
+      "interpretations": [
+        {
+          "evidence_ids": [
+            "N05",
+            "N06"
+          ],
+          "text_en": "Epoxidation with mCPBA is regioselective, preferentially targeting trans-1,4 and cis-1,4 double bonds while leaving 1,2-vinyl bonds largely unreacted.",
+          "text_zh": "mCPBA环氧化具有区域选择性，优先攻击trans-1,4和cis-1,4双键，而1,2-乙烯基双键几乎不被环氧化。"
+        },
+        {
+          "evidence_ids": [
+            "N02",
+            "N04",
+            "N05"
+          ],
+          "text_en": "The disappearance of specific olefinic signals alongside the clear emergence of epoxy-specific proton resonances collectively confirms the successful synthesis and structural transformation of ESSBR-x.",
+          "text_zh": "特定质子信号的消长与环氧特征峰的明确出现，共同证实了ESSBR-x的成功合成与结构转化。"
+        }
+      ],
+      "limitations_en": [
+        "Solution-state 1H NMR measured in chloroform-d assesses only the chemical structure of dissolved polymer chains and cannot probe solid-state filler-polymer interfaces or bound rubber fractions.",
+        "Integration-based epoxy percentage calculations rely on accurate baseline assignment and assume uniform solubility and signal response across all chain segments.",
+        "This NMR methodology does not provide molecular weight distribution, number-average/molecular-weight averages, or polydispersity index data."
+      ],
+      "limitations_zh": [
+        "溶液态1H NMR在氘代氯仿中测定，仅能评估溶解聚合物的化学结构，无法探测固态填料-聚合物界面或结合橡胶分数。",
+        "基于峰面积积分的环氧百分比计算依赖准确的基线分配，并假设所有链段具有均匀的溶解性与信号响应。",
+        "该NMR方法不提供分子量分布、数均/重均分子量或多分散指数数据。"
+      ],
+      "methods": [
+        {
+          "condition_en": "Bruker AVANCE NEO 400 spectrometer, 400 MHz, Chloroform-d solvent",
+          "condition_zh": "Bruker AVANCE NEO 400谱仪，400 MHz，氘代氯仿溶剂",
+          "evidence_ids": [
+            "N01",
+            "N02",
+            "N03",
+            "N07"
+          ],
+          "name_en": "Proton Nuclear Magnetic Resonance (1H NMR)",
+          "name_zh": "核磁共振氢谱 (1H NMR)"
+        }
+      ],
+      "results": [
+        {
+          "comparison_en": "-",
+          "comparison_zh": "-",
+          "evidence_ids": [
+            "N01",
+            "N03"
+          ],
+          "metric_en": "Characteristic chemical shifts for SSBR",
+          "metric_zh": "SSBR特征化学位移",
+          "sample": "SSBR",
+          "unit": "ppm",
+          "value": "δ 7.12 [s, 5H], 5.55 [s, 1H], 5.38 [s, 17H], 4.97 [s, 2H], 2.55 [s, 1H], 2.38–1.45 [m, 42H]"
+        },
+        {
+          "comparison_en": "-",
+          "comparison_zh": "-",
+          "evidence_ids": [
+            "N01"
+          ],
+          "metric_en": "Characteristic chemical shifts for ESSBR-5",
+          "metric_zh": "ESSBR-5特征化学位移",
+          "sample": "ESSBR-5",
+          "unit": "ppm",
+          "value": "δ 7.12 [s, 5H], 5.56 [s, 1H], 5.38 [s, 16H], 4.97 [s, 2H], 2.92 [s, 1H], 2.68 [s, 1H], 2.55 [s, 1H], 2.38–1.45 [m, 42H]"
+        },
+        {
+          "comparison_en": "-",
+          "comparison_zh": "-",
+          "evidence_ids": [
+            "N01"
+          ],
+          "metric_en": "Characteristic chemical shifts for ESSBR-10",
+          "metric_zh": "ESSBR-10特征化学位移",
+          "sample": "ESSBR-10",
+          "unit": "ppm",
+          "value": "δ 7.12 [s, 5H], 5.56 [s, 1H], 5.37 [s, 15H], 4.96 [s, 2H], 2.92 [s, 1H], 2.68 [s, 1H], 2.55 [s, 1H], 2.38–1.45 [m, 42H]"
+        },
+        {
+          "comparison_en": "New resonances assigned to CH protons in epoxy appear compared to SSBR",
+          "comparison_zh": "相较于SSBR出现归属于环氧CH质子的新共振",
+          "evidence_ids": [
+            "N02",
+            "N04",
+            "N05"
+          ],
+          "metric_en": "New epoxy proton resonances for ESSBR-30",
+          "metric_zh": "ESSBR-30新增环氧质子共振",
+          "sample": "ESSBR-30",
+          "unit": "ppm",
+          "value": "2.92 ppm / 2.68 ppm"
+        },
+        {
+          "comparison_en": "Corresponds to methylene protons formed due to epoxy ring-opening",
+          "comparison_zh": "对应环氧开环产生的亚基质子",
+          "evidence_ids": [
+            "N02",
+            "N04"
+          ],
+          "metric_en": "Methylene signal from epoxy ring-opening",
+          "metric_zh": "环氧开环亚甲基信号",
+          "sample": "ESSBR-x",
+          "unit": "ppm",
+          "value": "~3.72 ppm"
+        },
+        {
+          "comparison_en": "Peak intensity of 1,2-vinyl remains invariant; trans-1,4 and cis-1,4 intensities continuously decline with epoxidation degree",
+          "comparison_zh": "1,2-乙烯基峰强不变；trans-1,4与cis-1,4峰强随环氧化程度持续下降",
+          "evidence_ids": [
+            "N05",
+            "N06"
+          ],
+          "metric_en": "Response changes of double bond types",
+          "metric_zh": "双键类型响应变化",
+          "sample": "ESSBR-x series",
+          "unit": "-",
+          "value": "-"
+        },
+        {
+          "comparison_en": "Calculated based on integration of peak areas and tabulated in supplementary table",
+          "comparison_zh": "基于峰面积积分计算并列入附表",
+          "evidence_ids": [
+            "N02",
+            "N04",
+            "N05"
+          ],
+          "metric_en": "Epoxy percentage calculation method",
+          "metric_zh": "环氧百分比计算方法",
+          "sample": "ESSBR-x",
+          "unit": "%",
+          "value": "-"
+        }
+      ],
+      "summary_en": "400 MHz 1H NMR spectra confirm that mCPBA selectively epoxidizes trans-1,4 and cis-1,4 double bonds in SSBR while largely preserving 1,2-vinyl double bonds. Post-epoxidation, new resonances appear at 2.92 and 2.68 ppm assigned to epoxy CH protons, and a signal at ~3.72 ppm corresponds to methylene protons from ring-opening. Epoxy percentages are calculated via peak area integration, confirming successful synthesis of ESSBR-x.",
+      "summary_zh": "400 MHz 1H NMR谱图证实mCPBA选择性环氧化SSBR的trans-1,4与cis-1,4双键，而1,2-乙烯基双键基本保留。环氧化后在2.92和2.68 ppm处出现环氧CH质子新共振，~3.72 ppm处出现开环亚甲基信号。通过峰面积积分计算环氧百分比，确认ESSBR-x成功合成。"
+    }
+  },
+  "received_at": "2026-07-28T07:38:07.029458+00:00",
+  "request_signature": "4ad43f64ef2b06ed0b3b48d3b77276a7727bec23d413f2fbdd06961a58970933",
+  "schema_version": 1
+}

@@ -1,0 +1,28 @@
+{
+  "sample_id": "SSBR-V2-E2E-QU2014-SQLASCII",
+  "source_pdf": "E:\\桌面\\SSBR\\.cache\\kb_uploads\\20260709151311-cdf8055e\\source.pdf",
+  "source_filename": "source.pdf",
+  "sha256": "e855fefe34e0b7c5f7a0976cec1a190330afc5fe49ef4889a313f631b1ef22d2",
+  "file_size_bytes": 1620997,
+  "pdf_pages": 10,
+  "extractor": "pymupdf",
+  "quality_status": "good",
+  "quality_notes": [],
+  "pdf_metadata": {
+    "format": "PDF 1.6",
+    "title": "Contribution of silica–rubber interactions on the viscoelastic behaviors of modified solution polymerized styrene butadiene rubbers (M-S-SBRs) filled with silica",
+    "author": "Liangliang Qu",
+    "subject": "RSC Advances (2014), 4, 64354-64363, doi:10.1039/C4RA09492A",
+    "keywords": "",
+    "creator": "Arbortext Advanced Print Publisher 9.1.510/W Unicode",
+    "producer": "Acrobat Distiller 8.1.0 (Windows); modified using iTextSharp™ 5.5.11 ©2000-2017 iText Group NV (AGPL-version)",
+    "creationDate": "D:20141125170900+05'30'",
+    "modDate": "D:20251017115804+01'00'",
+    "trapped": "",
+    "encryption": null
+  },
+  "extracted_at": "2026-07-09",
+  "total_text_chars": 59479,
+  "average_chars_per_page": 5947.9,
+  "low_text_pages": []
+}

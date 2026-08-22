@@ -1,0 +1,277 @@
+{
+  "input_signature": "4b080637a2bad9397974cbbcd10733ff170aa29346fc7cd9fc4707bbdcc58af3",
+  "model": "qwen3.7-flash-2026-07-15",
+  "payload": {
+    "mechanical": {
+      "interpretations": [
+        {
+          "evidence_ids": [
+            "M07"
+          ],
+          "text_en": "Strong interfacial interactions restrict molecular chain motion, shifting the glass transition toward higher temperatures and increasing the tan δ value at 0°C, serving as a proxy for improved wet skid resistance.",
+          "text_zh": "强界面相互作用限制分子链运动，使玻璃化转变向高温移动，提高0°C下的tan δ值，作为湿抓地力改善的代理指标。"
+        },
+        {
+          "evidence_ids": [
+            "M06",
+            "M07",
+            "M08",
+            "M11"
+          ],
+          "text_en": "Improved filler dispersion and a weaker filler-filler network reduce stress concentration regions and dynamic hysteresis loss at 60°C, thereby enhancing rolling resistance performance and lowering heat build-up.",
+          "text_zh": "填料分散性改善及较弱的填料网络减少了应力集中区，降低了60°C下的动态滞后损失和生热量，从而提升抗滚动阻力性能。"
+        },
+        {
+          "evidence_ids": [
+            "M03",
+            "M04",
+            "M10"
+          ],
+          "text_en": "Enhanced reinforcing efficiency and static mechanical properties stem from increased filler-polymer interactional area and optimized filler loading at 1.5%.",
+          "text_zh": "增强的增强效率和静态力学性能源于填料-聚合物相互作用面积的增加以及优化的填料用量（1.5%）。"
+        }
+      ],
+      "limitations_en": [
+        "tan δ values are used as proxies for wet skid resistance and rolling resistance rather than direct tire performance tests.",
+        "Specific quantitative data for Ebinding, FFV, and RPA measurements are referenced in supplementary materials but not explicitly provided in the main text.",
+        "Molecular dynamics (MSD) simulation predictions are cited to support experimental observations but lack detailed numerical correlation in the provided evidence."
+      ],
+      "limitations_zh": [
+        "tan δ值仅作为湿地抓地力和滚动阻力的代理指标，未进行直接轮胎性能测试。",
+        "结合能(Ebinding)、自由体积分数(FFV)和橡胶加工分析仪(RPA)的具体定量数据引用自补充材料，正文中未明确列出。",
+        "引用分子动力学(MSD)模拟预测来支持实验观察，但提供的证据中缺乏详细的数值相关性。"
+      ],
+      "methods": [
+        {
+          "condition_en": "Temperature sweep (glassy to rubbery region)",
+          "condition_zh": "温度扫描（玻璃态至高弹态）",
+          "evidence_ids": [
+            "M05",
+            "M07"
+          ],
+          "name_en": "Dynamic Mechanical Thermal Analysis (DMTA)",
+          "name_zh": "动态热机械分析(DMTA)"
+        },
+        {
+          "condition_en": "Measure tensile strength and elongation at break",
+          "condition_zh": "测定拉伸强度与断裂伸长率",
+          "evidence_ids": [
+            "M03",
+            "M04",
+            "M12"
+          ],
+          "name_en": "Uniaxial Tensile Testing",
+          "name_zh": "单轴拉伸测试"
+        },
+        {
+          "condition_en": "Strain sweep to evaluate Payne effect and elasticity modulus (G0)",
+          "condition_zh": "应变扫描评估Payne效应与弹性模量(G0)",
+          "evidence_ids": [
+            "M09"
+          ],
+          "name_en": "Dynamic Rheological Testing",
+          "name_zh": "动态流变学测试"
+        },
+        {
+          "condition_en": "Cyclic deformation to measure heat generation",
+          "condition_zh": "循环变形测量热量生成",
+          "evidence_ids": [
+            "M08"
+          ],
+          "name_en": "Heat Build-up Experiment",
+          "name_zh": "生热实验"
+        },
+        {
+          "condition_en": "Characterize filler-filler network structure",
+          "condition_zh": "表征填料网络结构",
+          "evidence_ids": [
+            "M06"
+          ],
+          "name_en": "Rubber Process Analyzer (RPA)",
+          "name_zh": "橡胶加工分析仪(RPA)"
+        }
+      ],
+      "results": [
+        {
+          "comparison_en": "Compared with rGO/SiO2/SSBR and rGO-T/SiO2-K/SSBR",
+          "comparison_zh": "对比rGO/SiO2/SSBR与rGO-T/SiO2-K/SSBR",
+          "evidence_ids": [
+            "M01",
+            "M07"
+          ],
+          "metric_en": "Loss factor (tan δ) change at 0°C",
+          "metric_zh": "0°C损耗因子变化",
+          "sample": "1.5%-rGO-g-SiO2/SSBR",
+          "unit": "%",
+          "value": "+119.7% / +118.2%"
+        },
+        {
+          "comparison_en": "Compared with rGO/SiO2/SSBR and rGO-T/SiO2-K/SSBR",
+          "comparison_zh": "对比rGO/SiO2/SSBR与rGO-T/SiO2-K/SSBR",
+          "evidence_ids": [
+            "M01",
+            "M07"
+          ],
+          "metric_en": "Loss factor (tan δ) change at 60°C",
+          "metric_zh": "60°C损耗因子变化",
+          "sample": "1.5%-rGO-g-SiO2/SSBR",
+          "unit": "%",
+          "value": "-21.9% / -20.0%"
+        },
+        {
+          "comparison_en": "Compared with rGO/SiO2/SSBR and rGO-T/SiO2-K/SSBR",
+          "comparison_zh": "对比rGO/SiO2/SSBR与rGO-T/SiO2-K/SSBR",
+          "evidence_ids": [
+            "M02",
+            "M04"
+          ],
+          "metric_en": "Reinforcing Index (RI) change",
+          "metric_zh": "增强指数(RI)变化",
+          "sample": "1.5%-rGO-g-SiO2/SSBR",
+          "unit": "%",
+          "value": "+168.7% / +138.4%"
+        },
+        {
+          "comparison_en": "Compared with rGO/SiO2/SSBR and rGO-T/SiO2-K/SSBR",
+          "comparison_zh": "对比rGO/SiO2/SSBR与rGO-T/SiO2-K/SSBR",
+          "evidence_ids": [
+            "M03",
+            "M06"
+          ],
+          "metric_en": "Tensile strength change",
+          "metric_zh": "拉伸强度变化",
+          "sample": "1.5%-rGO-g-SiO2/SSBR",
+          "unit": "%",
+          "value": "+150.4% / +133.9%"
+        },
+        {
+          "comparison_en": "Higher than rGO/SiO2/SSBR and rGO-T/SiO2-K/SSBR",
+          "comparison_zh": "高于rGO/SiO2/SSBR与rGO-T/SiO2-K/SSBR",
+          "evidence_ids": [
+            "M05"
+          ],
+          "metric_en": "Storage modulus (E0) in glassy region",
+          "metric_zh": "玻璃态储能模量(E0)",
+          "sample": "1.5%-rGO-g-SiO2/SSBR",
+          "unit": "-",
+          "value": "Highest"
+        },
+        {
+          "comparison_en": "Compared with rGO/SiO2/SSBR and rGO-T/SiO2-K/SSBR",
+          "comparison_zh": "对比rGO/SiO2/SSBR与rGO-T/SiO2-K/SSBR",
+          "evidence_ids": [
+            "M08"
+          ],
+          "metric_en": "Heat build-up change",
+          "metric_zh": "生热量变化",
+          "sample": "1.5%-rGO-g-SiO2/SSBR",
+          "unit": "%",
+          "value": "-28.9% / -19.7%"
+        },
+        {
+          "comparison_en": "Decreases at critical strain (Payne effect)",
+          "comparison_zh": "达到临界应变时下降(Payne效应)",
+          "evidence_ids": [
+            "M09"
+          ],
+          "metric_en": "Elasticity modulus (G0) trend",
+          "metric_zh": "弹性模量(G0)趋势",
+          "sample": "Various SSBR composites",
+          "unit": "-",
+          "value": "Decreases significantly"
+        }
+      ],
+      "summary_en": "Dynamic mechanical thermal analysis, tensile testing, dynamic rheology, and heat build-up experiments evaluated the mechanical and dynamic properties of rGO-g-SiO2/SSBR composites. The composite with 1.5% filler loading exhibited optimal comprehensive static and dynamic mechanical characteristics, showing significantly enhanced tensile strength, reinforcing index, and glassy storage modulus, alongside increased loss factor at 0°C and decreased loss factor at 60°C with reduced heat build-up. Strong interfacial interactions and optimized filler dispersion weakened the filler network, restricting molecular chain motion and lowering dynamic hysteresis loss.",
+      "summary_zh": "通过动态热机械分析、拉伸测试、动态流变学与生热实验评估了rGO-g-SiO2/SSBR复合材料的力学与动态性能。1.5%填料掺量的样品表现出最优的综合静态与动态力学特性，其拉伸强度、增强指数及玻璃态储能模量显著提升，同时0°C损耗因子升高而60°C损耗因子降低，生热量减少。强界面相互作用与优化的填料分散削弱了填料网络，限制了分子链运动并降低了动态滞后损失。"
+    },
+    "nmr": {
+      "interpretations": [
+        {
+          "evidence_ids": [
+            "N02",
+            "N03",
+            "N04"
+          ],
+          "text_en": "Disappearance of the 6.00 ppm vinyl peak and retention of the 4.71 ppm silane peak confirm the successful hydrosilylation reaction between VTEOS and TMDS to form TTED.",
+          "text_zh": "6.00 ppm乙烯峰消失且4.71 ppm硅氢峰保留，证实VTEOS与TMDS通过氢硅化反应成功生成TTED。"
+        },
+        {
+          "evidence_ids": [
+            "N03",
+            "N04"
+          ],
+          "text_en": "Appearance of new peaks at 3.82 ppm and 1.24 ppm verifies the incorporation of triethoxysilyl groups, corroborating FT-IR structural findings.",
+          "text_zh": "3.82 ppm和1.24 ppm新峰的出现证实了三乙氧基硅烷基团的引入，与FT-IR结构结果相互印证。"
+        }
+      ],
+      "limitations_en": [
+        "Analysis is restricted to low-molecular-weight precursors and intermediates (VTEOS, TMDS, TTED), providing no direct insight into the final SSBR copolymer microstructure or grafting density.",
+        "Spectral data are presented qualitatively without integration values, limiting the assessment of reaction conversion or product purity."
+      ],
+      "limitations_zh": [
+        "分析仅限于低分子量前驱体和中间体(VTEOS、TMDS、TTED)，无法直接揭示最终SSBR共聚物的微观结构或接枝密度。",
+        "光谱数据仅为定性展示，缺乏积分值，限制了反应转化率或产物纯度的评估。"
+      ],
+      "methods": [
+        {
+          "condition_en": "Solution-state NMR for structural verification of VTEOS, TMDS, and TTED",
+          "condition_zh": "溶液态NMR用于VTEOS、TMDS和TTED的结构确证",
+          "evidence_ids": [
+            "N01",
+            "N02",
+            "N03",
+            "N04"
+          ],
+          "name_en": "1H NMR Spectroscopy",
+          "name_zh": "氢核磁共振波谱(1H NMR)"
+        }
+      ],
+      "results": [
+        {
+          "comparison_en": "Present in VTEOS, absent in TTED",
+          "comparison_zh": "在VTEOS中存在，在TTED中消失",
+          "evidence_ids": [
+            "N02",
+            "N03"
+          ],
+          "metric_en": "Vinyl proton signal (CH=CH) in VTEOS",
+          "metric_zh": "VTEOS乙烯基质子信号(CH=CH)",
+          "sample": "VTEOS",
+          "unit": "ppm",
+          "value": "6.00 ppm"
+        },
+        {
+          "comparison_en": "Present in both TMDS and TTED",
+          "comparison_zh": "在TMDS和TTED中均存在",
+          "evidence_ids": [
+            "N02",
+            "N03"
+          ],
+          "metric_en": "Silane proton signal (-Si-H) in TMDS",
+          "metric_zh": "TMDS硅氢质子信号(-Si-H)",
+          "sample": "TMDS",
+          "unit": "ppm",
+          "value": "4.71 ppm"
+        },
+        {
+          "comparison_en": "New peaks appearing in TTED spectrum",
+          "comparison_zh": "TTED谱图中出现的新峰",
+          "evidence_ids": [
+            "N03",
+            "N04"
+          ],
+          "metric_en": "Ethoxy proton signals (O-CH2-CH3) in TTED",
+          "metric_zh": "TTED乙氧基质子信号(O-CH2-CH3)",
+          "sample": "TTED",
+          "unit": "ppm",
+          "value": "3.82 ppm, 1.24 ppm"
+        }
+      ],
+      "summary_en": "1H NMR spectroscopy was used for qualitative structural verification of VTEOS, TMDS, and the intermediate TTED. The vinyl proton signal of VTEOS disappeared after reaction, the silane proton signal of TMDS persisted, and new ethoxy proton signals appeared in TTED, confirming the successful hydrosilylation reaction and incorporation of triethoxysilyl groups.",
+      "summary_zh": "采用氢核磁共振波谱对VTEOS、TMDS及中间体TTED的结构进行定性验证。反应后VTEOS的乙烯基质子信号消失，TMDS的硅氢质子信号保留，TTED中出现新的乙氧基质子信号，证实了氢硅化反应的成功进行及三乙氧基硅烷基团的引入。"
+    }
+  },
+  "received_at": "2026-07-28T07:29:32.989281+00:00",
+  "request_signature": "c0aa1c8e130fad1f696b57ff90aeb5cd5d8738dbc10ce886778db2bcd41caead",
+  "schema_version": 1
+}

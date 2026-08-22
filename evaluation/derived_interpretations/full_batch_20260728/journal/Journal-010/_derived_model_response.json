@@ -1,0 +1,328 @@
+{
+  "input_signature": "b8856402881f14a8e6ddfcb1fa1de2e42056ccc6236d488aa57391a4ead33d73",
+  "model": "qwen3.7-flash-2026-07-15",
+  "payload": {
+    "dsc": {
+      "interpretations": [
+        {
+          "evidence_ids": [
+            "D01",
+            "D02"
+          ],
+          "text_en": "Tg exhibits a peak-valley trend with modifier content, peaking at the g4 system. Star-shaped structures show higher Tg than unmodified linear structures, and DSC experimental results align with simulation trends.",
+          "text_zh": "Tg随改性剂含量变化呈先升后降趋势，g4体系达到峰值，星形结构Tg高于非改性线性结构，DSC实测结果与模拟趋势吻合。"
+        }
+      ],
+      "limitations_en": [
+        "DSC data references prior literature; original DSC curves or heating rates are not provided in this document",
+        "MD simulated Tg is calculated based on density change definition rather than direct calorimetric measurement",
+        "Only partial modified samples (M0-M3) report DSC numerical values"
+      ],
+      "limitations_zh": [
+        "DSC数据引用自前作文献，本文件未提供原始DSC曲线或具体升温速率",
+        "MD模拟Tg基于密度突变定义计算，非直接量热法测定",
+        "仅报告了部分改性样品(M0-M3)的DSC数值"
+      ],
+      "methods": [
+        {
+          "condition_en": "cooling to glassy state",
+          "condition_zh": "冷却至玻璃态",
+          "evidence_ids": [
+            "D01",
+            "D02"
+          ],
+          "name_en": "Differential Scanning Calorimetry (DSC)",
+          "name_zh": "差示扫描量热法(DSC)"
+        },
+        {
+          "condition_en": "calculate Tg from linear fits of density versus temperature",
+          "condition_zh": "基于密度随温度变化的线性拟合计算Tg",
+          "evidence_ids": [
+            "D01",
+            "D02",
+            "D05"
+          ],
+          "name_en": "Molecular Dynamics (MD) Simulation",
+          "name_zh": "分子动力学模拟(MD)"
+        }
+      ],
+      "results": [
+        {
+          "comparison_en": "-",
+          "comparison_zh": "-",
+          "evidence_ids": [
+            "D01"
+          ],
+          "metric_en": "DSC Measured Tg",
+          "metric_zh": "DSC测得Tg",
+          "sample": "Silica/M0",
+          "unit": "K",
+          "value": "246.0"
+        },
+        {
+          "comparison_en": "-",
+          "comparison_zh": "-",
+          "evidence_ids": [
+            "D01"
+          ],
+          "metric_en": "DSC Measured Tg",
+          "metric_zh": "DSC测得Tg",
+          "sample": "Silica/M1",
+          "unit": "K",
+          "value": "246.5"
+        },
+        {
+          "comparison_en": "-",
+          "comparison_zh": "-",
+          "evidence_ids": [
+            "D01"
+          ],
+          "metric_en": "DSC Measured Tg",
+          "metric_zh": "DSC测得Tg",
+          "sample": "Silica/M2",
+          "unit": "K",
+          "value": "247.8"
+        },
+        {
+          "comparison_en": "-",
+          "comparison_zh": "-",
+          "evidence_ids": [
+            "D01"
+          ],
+          "metric_en": "DSC Measured Tg",
+          "metric_zh": "DSC测得Tg",
+          "sample": "Silica/M3",
+          "unit": "K",
+          "value": "249.3"
+        },
+        {
+          "comparison_en": "-",
+          "comparison_zh": "-",
+          "evidence_ids": [
+            "D01"
+          ],
+          "metric_en": "MD Simulated Tg",
+          "metric_zh": "MD模拟Tg",
+          "sample": "Silica/g0",
+          "unit": "K",
+          "value": "241"
+        },
+        {
+          "comparison_en": "-",
+          "comparison_zh": "-",
+          "evidence_ids": [
+            "D01"
+          ],
+          "metric_en": "MD Simulated Tg",
+          "metric_zh": "MD模拟Tg",
+          "sample": "Silica/g1",
+          "unit": "K",
+          "value": "245"
+        },
+        {
+          "comparison_en": "-",
+          "comparison_zh": "-",
+          "evidence_ids": [
+            "D01"
+          ],
+          "metric_en": "MD Simulated Tg",
+          "metric_zh": "MD模拟Tg",
+          "sample": "Silica/g2",
+          "unit": "K",
+          "value": "248"
+        },
+        {
+          "comparison_en": "-",
+          "comparison_zh": "-",
+          "evidence_ids": [
+            "D01"
+          ],
+          "metric_en": "MD Simulated Tg",
+          "metric_zh": "MD模拟Tg",
+          "sample": "Silica/g3",
+          "unit": "K",
+          "value": "253"
+        },
+        {
+          "comparison_en": "-",
+          "comparison_zh": "-",
+          "evidence_ids": [
+            "D01"
+          ],
+          "metric_en": "MD Simulated Tg",
+          "metric_zh": "MD模拟Tg",
+          "sample": "Silica/g4",
+          "unit": "K",
+          "value": "256"
+        },
+        {
+          "comparison_en": "-",
+          "comparison_zh": "-",
+          "evidence_ids": [
+            "D01"
+          ],
+          "metric_en": "MD Simulated Tg",
+          "metric_zh": "MD模拟Tg",
+          "sample": "Silica/g5",
+          "unit": "K",
+          "value": "249"
+        },
+        {
+          "comparison_en": "-",
+          "comparison_zh": "-",
+          "evidence_ids": [
+            "D01"
+          ],
+          "metric_en": "MD Simulated Tg",
+          "metric_zh": "MD模拟Tg",
+          "sample": "Silica/g6",
+          "unit": "K",
+          "value": "247"
+        },
+        {
+          "comparison_en": "-",
+          "comparison_zh": "-",
+          "evidence_ids": [
+            "D01"
+          ],
+          "metric_en": "MD Simulated Tg",
+          "metric_zh": "MD模拟Tg",
+          "sample": "Silica/star-shaped SSBR",
+          "unit": "K",
+          "value": "251"
+        }
+      ],
+      "summary_en": "Comparison of DSC measurements and MD simulations shows that the Tg of silica/SSBR composites first increases then decreases with modifier content. The g4 system exhibits the highest simulated Tg (256 K), star-shaped structures show higher Tg than unmodified linear ones, and DSC measured values (M0-M3) follow the same trend.",
+      "summary_zh": "通过DSC测量与MD模拟对比，二氧化硅/SSBR复合材料的Tg随改性剂含量变化呈现先升后降趋势，其中g4体系模拟Tg最高(256 K)，星形结构Tg高于非改性线性结构，DSC实测值(M0-M3)与模拟趋势一致。"
+    },
+    "mechanical": {
+      "interpretations": [
+        {
+          "evidence_ids": [
+            "M01"
+          ],
+          "text_en": "The tan δ maximum serves as a proxy for viscoelastic loss; its increase suggests enhanced filler-rubber interactions or restricted chain segment mobility.",
+          "text_zh": "tan δ最大值作为黏弹性损耗的代理指标，其升高表明填料-橡胶相互作用增强或链段运动受限。"
+        }
+      ],
+      "limitations_en": [
+        "Specific numerical values for Ea, tan dmax, and Tg are not provided in this document, only trends are described",
+        "Data references prior experimental analyses rather than direct measurements in this publication"
+      ],
+      "limitations_zh": [
+        "本文未提供Ea、tan dmax和Tg的具体数值，仅描述趋势",
+        "数据引用自前作实验分析而非本文件直接测量"
+      ],
+      "methods": [
+        {
+          "condition_en": "modifier content 0 to 9.5 wt%",
+          "condition_zh": "改性剂含量0至9.5 wt%",
+          "evidence_ids": [
+            "M01"
+          ],
+          "name_en": "Dynamic Mechanical Analysis (DMA)",
+          "name_zh": "动态机械分析(DMA)"
+        },
+        {
+          "condition_en": "measure activation energy for chain mobilization",
+          "condition_zh": "测定链段运动活化能",
+          "evidence_ids": [
+            "M01"
+          ],
+          "name_en": "Rubber Process Analyzer (RPA)",
+          "name_zh": "橡胶加工分析仪(RPA)"
+        }
+      ],
+      "results": [
+        {
+          "comparison_en": "increases with modifier content (0 to 9.5 wt%)",
+          "comparison_zh": "随改性剂含量(0至9.5 wt%)增加而升高",
+          "evidence_ids": [
+            "M01"
+          ],
+          "metric_en": "Activation Energy (Ea)",
+          "metric_zh": "活化能(Ea)",
+          "sample": "silica/SSBR composites",
+          "unit": "-",
+          "value": "-"
+        },
+        {
+          "comparison_en": "increases with modifier content (0 to 9.5 wt%)",
+          "comparison_zh": "随改性剂含量(0至9.5 wt%)增加而升高",
+          "evidence_ids": [
+            "M01"
+          ],
+          "metric_en": "tan δ Maximum (tan dmax)",
+          "metric_zh": "tan δ最大值(tan dmax)",
+          "sample": "silica/SSBR composites",
+          "unit": "-",
+          "value": "-"
+        },
+        {
+          "comparison_en": "increases with modifier content (0 to 9.5 wt%)",
+          "comparison_zh": "随改性剂含量(0至9.5 wt%)增加而升高",
+          "evidence_ids": [
+            "M01"
+          ],
+          "metric_en": "Glass Transition Temperature (Tg)",
+          "metric_zh": "玻璃化转变温度(Tg)",
+          "sample": "silica/SSBR composites",
+          "unit": "-",
+          "value": "-"
+        }
+      ],
+      "summary_en": "Based on DMA and RPA tests, the activation energy, tan δ maximum, and glass transition temperature of SSBR/silica composites increase with modifier content (0 to 9.5 wt%), indicating that chemical structure significantly influences dynamic mechanical properties.",
+      "summary_zh": "基于DMA和RPA测试，SSBR/二氧化硅复合材料的活化能、tan δ最大值及玻璃化转变温度随改性剂含量（0至9.5 wt%）增加而上升，表明化学结构对动态力学性能有显著影响。"
+    },
+    "tem": {
+      "interpretations": [
+        {
+          "evidence_ids": [
+            "T02"
+          ],
+          "text_en": "Increased modifier content enhances filler-rubber interactions, thereby promoting uniform silica dispersion within the matrix.",
+          "text_zh": "改性剂含量的提升增强了填料-橡胶相互作用，从而促进二氧化硅在基体中的均匀分散。"
+        }
+      ],
+      "limitations_en": [
+        "TEM data references prior literature; original TEM images or particle size statistics are not provided in this document",
+        "Only qualitative dispersion trends are described without quantitative dispersion metrics"
+      ],
+      "limitations_zh": [
+        "TEM数据引用自前作文献，本文件未提供原始TEM图像或粒径统计",
+        "仅定性描述分散趋势，缺乏定量分散度指标"
+      ],
+      "methods": [
+        {
+          "condition_en": "observe silica dispersion state",
+          "condition_zh": "观察二氧化硅分散状态",
+          "evidence_ids": [
+            "T01",
+            "T02"
+          ],
+          "name_en": "Transmission Electron Microscopy (TEM)",
+          "name_zh": "透射电子显微镜(TEM)"
+        }
+      ],
+      "results": [
+        {
+          "comparison_en": "higher modifier content yields more homogeneous dispersion",
+          "comparison_zh": "改性剂含量越高，分散越均匀",
+          "evidence_ids": [
+            "T02"
+          ],
+          "metric_en": "Silica Dispersion Homogeneity",
+          "metric_zh": "二氧化硅分散均匀性",
+          "sample": "silica/SSBR composites",
+          "unit": "-",
+          "value": "-"
+        }
+      ],
+      "summary_en": "TEM observations combined with other characterizations indicate that increasing modifier content improves the homogeneity of silica dispersion in the SSBR matrix, optimizing filler distribution.",
+      "summary_zh": "TEM观测结合其他表征表明，提高改性剂含量可改善二氧化硅在SSBR基体中的分散均匀性，优化填料分布。"
+    }
+  },
+  "received_at": "2026-07-28T06:29:25.411788+00:00",
+  "request_signature": "42d17cc332911bfb534eea1bb391d17d860b1bbc49aaa952ef1dab79b557041d",
+  "schema_version": 1
+}

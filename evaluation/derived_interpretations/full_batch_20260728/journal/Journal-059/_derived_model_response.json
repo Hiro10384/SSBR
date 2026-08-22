@@ -1,0 +1,324 @@
+{
+  "input_signature": "3de4870cc7defd98c8fe8336470c4b0c302ade859c54f1b1f5c90a4a0fd64625",
+  "model": "qwen3.7-flash-2026-07-15",
+  "payload": {
+    "dsc": {
+      "interpretations": [
+        {
+          "evidence_ids": [
+            "D04",
+            "D05",
+            "D10"
+          ],
+          "text_en": "The low Tg characteristic of LqBR significantly lowered the overall compound Tg, thereby improving low-temperature flexibility and snow traction.",
+          "text_zh": "LqBR的低Tg特性显著降低了复合材料的整体Tg，从而提高了低温柔韧性和雪地牵引力。"
+        },
+        {
+          "evidence_ids": [
+            "D04"
+          ],
+          "text_en": "The Tg reduction is attributed to the inherently lower glass transition temperature of LqBR and its blending effect within the matrix.",
+          "text_zh": "Tg的降低归因于LqBR本身较低的玻璃化转变温度及其在基体中的混合效应。"
+        }
+      ],
+      "limitations_en": [
+        "Evidence does not provide specific DSC experimental conditions (e.g., heating rate, cooling cycles)",
+        "Only compound Tg values were reported; pure LqBR polymer DSC Tg was not measured separately"
+      ],
+      "limitations_zh": [
+        "证据未提供DSC测试的具体实验条件（如升温速率、冷却循环）",
+        "仅报告了硫化胶化合物的Tg，未单独测定纯LqBR聚合物的DSC Tg"
+      ],
+      "methods": [
+        {
+          "condition_en": "Specific heating protocol and sample mass not provided",
+          "condition_zh": "未提供具体升温程序与样品质量",
+          "evidence_ids": [
+            "D11"
+          ],
+          "name_en": "Differential Scanning Calorimetry (DSC)",
+          "name_zh": "差示扫描量热法"
+        }
+      ],
+      "results": [
+        {
+          "comparison_en": "All LqBR compounds show significantly lower Tg than TDAE",
+          "comparison_zh": "所有LqBR化合物Tg均显著低于TDAE",
+          "evidence_ids": [
+            "M01",
+            "D02"
+          ],
+          "metric_en": "Glass Transition Temperature (Tg)",
+          "metric_zh": "玻璃化转变温度 (Tg)",
+          "sample": "TDAE, N1, N2, N3, N4, N5, C1, C2, C3, C4, C5",
+          "unit": "°C",
+          "value": "-34.8, -44.9, -44.0, -43.2, -41.9, -42.4, -42.1, -42.8, -43.1, -42.6, -42.9"
+        }
+      ],
+      "summary_en": "Differential scanning calorimetry (DSC) was used to measure the glass transition temperature (Tg) of SSBR/silica compounds containing LqBR processing aids. All LqBR compounds exhibited significantly lower Tg values compared to the TDAE oil compound.",
+      "summary_zh": "通过差示扫描量热法（DSC）测定了含LqBR加工助剂的SSBR/二氧化硅复合材料的玻璃化转变温度（Tg）。所有LqBR化合物均显示出比TDAE油化合物更低的Tg，降幅显著。"
+    },
+    "mechanical": {
+      "interpretations": [
+        {
+          "evidence_ids": [
+            "M02",
+            "M12"
+          ],
+          "text_en": "LqBR improved filler dispersion and reduced the Payne effect without deteriorating mechanical properties; C-LqBR exhibited lower Payne effect and Mooney viscosity due to ethoxy-silica surface reactions and crosslinking.",
+          "text_zh": "LqBR改善了填料分散性并降低Payne效应，未恶化力学性能；C-LqBR因乙氧基与二氧化硅表面反应及交联反应，表现出更低的Payne效应和Mooney粘度。"
+        },
+        {
+          "evidence_ids": [
+            "M02",
+            "M06"
+          ],
+          "text_en": "Modulus increased and toughness decreased with higher LqBR molecular weight; abrasion resistance peaked in N-2 and C-2 compounds, influenced by both crosslink density and toughness.",
+          "text_zh": "随LqBR分子量增加，模量升高、韧性下降；耐磨性在N-2和C-2化合物中达最优，受交联密度和韧性共同影响。"
+        },
+        {
+          "evidence_ids": [
+            "M08",
+            "M10"
+          ],
+          "text_en": "tan δ at 60 °C acts as a proxy for rolling resistance; decreased beyond N-3/C-3 due to fewer free chain ends; C-LqBR showed lower values due to coupling reactions and improved dispersion.",
+          "text_zh": "60°C tan δ作为滚动阻力代理指标，在N-3/C-3之后因自由链端减少而下降；C-LqBR因偶联反应和分散改善具有更低值。"
+        },
+        {
+          "evidence_ids": [
+            "M09",
+            "M10",
+            "D09"
+          ],
+          "text_en": "G″ at 0 °C indicates wet grip performance; LqBR compounds were lower than TDAE due to significant Tg reduction; C-LqBR was lower than N-LqBR due to reduced effective filler volume fraction.",
+          "text_zh": "0°C G″反映湿抓地力，LqBR化合物因Tg显著降低而低于TDAE；C-LqBR因有效填料体积分数减小而低于N-LqBR。"
+        }
+      ],
+      "limitations_en": [
+        "Mechanical properties data based solely on laboratory-standard vulcanizate tests without direct tire road test validation",
+        "tan δ at 60 °C is a proxy for rolling resistance, not a direct tire rolling resistance measurement",
+        "Specific crosslink density values were not reported"
+      ],
+      "limitations_zh": [
+        "机械性能数据仅基于实验室标准硫化胶测试，未提供直接轮胎道路试验验证",
+        "60°C tan δ仅为滚动阻力代理指标，非直接轮胎滚动阻力测量值",
+        "未报告具体的交联密度数值"
+      ],
+      "methods": [
+        {
+          "condition_en": "ASTM D412 dumbbell-shaped specimen, speed 500 mm/min",
+          "condition_zh": "ASTM D412哑铃型试样，拉伸速度500 mm/min",
+          "evidence_ids": [
+            "M11"
+          ],
+          "name_en": "Universal Testing Machine (UTM) tensile testing",
+          "name_zh": "万能材料试验机拉伸测试"
+        },
+        {
+          "condition_en": "Strain amplitude 0.28%–40.04%, measuring storage modulus change ΔG′",
+          "condition_zh": "应变振幅0.28%–40.04%，测量储能模量变化ΔG′",
+          "evidence_ids": [
+            "M3",
+            "M4"
+          ],
+          "name_en": "Dynamic mechanical analysis / Payne effect measurement",
+          "name_zh": "动态力学分析/Payne效应测试"
+        }
+      ],
+      "results": [
+        {
+          "comparison_en": "Decreased trend with increasing LqBR molecular weight",
+          "comparison_zh": "随LqBR分子量增加呈下降趋势",
+          "evidence_ids": [
+            "M01"
+          ],
+          "metric_en": "Elongation at Break",
+          "metric_zh": "断裂伸长率",
+          "sample": "TDAE, N1, N2, N3, N4, N5, C1, C2, C3, C4, C5",
+          "unit": "%",
+          "value": "527, 515, 465, 442, 423, 390, 529, 502, 436, 389, 352"
+        },
+        {
+          "comparison_en": "Remained within 200-226 kgf/cm2 range without significant deterioration",
+          "comparison_zh": "总体保持在200-226 kgf/cm2范围内，未显著恶化",
+          "evidence_ids": [
+            "M01"
+          ],
+          "metric_en": "Tensile Strength",
+          "metric_zh": "拉伸强度",
+          "sample": "TDAE, N1, N2, N3, N4, N5, C1, C2, C3, C4, C5",
+          "unit": "kgf/cm2",
+          "value": "226, 205, 214, 213, 216, 204, 212, 220, 226, 213, 200"
+        },
+        {
+          "comparison_en": "Increased with increasing LqBR molecular weight",
+          "comparison_zh": "随LqBR分子量增加而升高",
+          "evidence_ids": [
+            "M01"
+          ],
+          "metric_en": "Modulus at 100% strain (M100)",
+          "metric_zh": "100%定伸应力 (M100)",
+          "sample": "TDAE, N1, N2, N3, N4, N5, C1, C2, C3, C4, C5",
+          "unit": "kgf/cm2",
+          "value": "27.5, 25.0, 28.1, 29.2, 29.9, 33.4, 28, 30.1, 33.8, 35.7, 39.5"
+        },
+        {
+          "comparison_en": "Increased with increasing LqBR molecular weight",
+          "comparison_zh": "随LqBR分子量增加而升高",
+          "evidence_ids": [
+            "M01"
+          ],
+          "metric_en": "Modulus at 300% strain (M300)",
+          "metric_zh": "300%定伸应力 (M300)",
+          "sample": "TDAE, N1, N2, N3, N4, N5, C1, C2, C3, C4, C5",
+          "unit": "kgf/cm2",
+          "value": "112, 103, 120, 127, 139, 146, 107, 118, 139, 152, 163"
+        },
+        {
+          "comparison_en": "Optimal performance (lowest values) observed in N-2 and C-2 compounds",
+          "comparison_zh": "N-2和C-2化合物表现最优（最低值）",
+          "evidence_ids": [
+            "M01"
+          ],
+          "metric_en": "DIN Abrasion Loss",
+          "metric_zh": "DIN磨耗损失",
+          "sample": "TDAE, N1, N2, N3, N4, N5, C1, C2, C3, C4, C5",
+          "unit": "mg",
+          "value": "100, 63, 57, 65, 76, 83, 72, 65, 71, 77, 83"
+        },
+        {
+          "comparison_en": "All LqBR compounds lower than TDAE; C-LqBR lower than N-LqBR of similar molecular weight",
+          "comparison_zh": "所有LqBR化合物均低于TDAE；C-LqBR低于同分子量N-LqBR",
+          "evidence_ids": [
+            "M04"
+          ],
+          "metric_en": "Payne Effect (ΔG′)",
+          "metric_zh": "Payne效应 (ΔG′)",
+          "sample": "TDAE, N1, N2, N3, N4, N5, C1, C2, C3, C4, C5",
+          "unit": "MPa",
+          "value": "2.34, 1.07, 1.17, 1.32, 1.73, 1.81, 0.8, 0.92, 1.1, 1.43, 1.74"
+        },
+        {
+          "comparison_en": "LqBR compounds lower than TDAE; C-LqBR lower than N-LqBR",
+          "comparison_zh": "LqBR化合物均低于TDAE；C-LqBR低于N-LqBR",
+          "evidence_ids": [
+            "M02"
+          ],
+          "metric_en": "Loss Modulus at 0 °C (G″)",
+          "metric_zh": "0°C损耗模量 (G″)",
+          "sample": "TDAE, N1, N2, N3, N4, N5, C1, C2, C3, C4, C5",
+          "unit": "MPa",
+          "value": "140, 75, 77, 76, 80, 86, 63, 66, 67, 64, 72"
+        },
+        {
+          "comparison_en": "Serves as a proxy for rolling resistance; decreased beyond N-3/C-3; generally lower for C-LqBR",
+          "comparison_zh": "作为滚动阻力代理指标，N-3/C-3后下降；C-LqBR整体较低",
+          "evidence_ids": [
+            "M02"
+          ],
+          "metric_en": "tan δ at 60 °C",
+          "metric_zh": "60°C tan δ",
+          "sample": "TDAE, N1, N2, N3, N4, N5, C1, C2, C3, C4, C5",
+          "unit": "-",
+          "value": "0.120, 0.129, 0.150, 0.164, 0.153, 0.130, 0.125, 0.132, 0.144, 0.138, 0.120"
+        }
+      ],
+      "summary_en": "This study investigated the effects of molecular weight and functionalization of liquid butadiene rubber (LqBR) processing aids on the mechanical properties, Payne effect, and dynamic viscoelasticity of SSBR/silica compounds. LqBR improved filler dispersion and reduced the Payne effect without deteriorating mechanical properties. Modulus increased and toughness decreased with higher LqBR molecular weight, while abrasion resistance peaked in N-2 and C-2 compounds. C-LqBR exhibited lower Payne effect, Mooney viscosity, and tan δ at 60 °C due to ethoxy-silica surface reactions and crosslinking.",
+      "summary_zh": "本文研究了不同分子量和官能化的液态丁二烯橡胶（LqBR）作为加工助剂对SSBR/二氧化硅复合材料力学性能、Payne效应及动态粘弹性的影响。结果表明，LqBR改善了填料分散性并降低了Payne效应，未恶化力学性能。随着分子量增加，模量上升而韧性下降，耐磨性在N-2和C-2处达到最优。C-LqBR因乙氧基与二氧化硅表面反应及交联反应，表现出更低的Payne效应、Mooney粘度及60°C下的tan δ值。"
+    },
+    "nmr": {
+      "interpretations": [
+        {
+          "evidence_ids": [
+            "N01"
+          ],
+          "text_en": "1H NMR confirmed that the microstructures (vinyl, 1,4-cis, 1,4-trans) of all LqBRs were successfully controlled and uniformly distributed.",
+          "text_zh": "1H NMR证实所有LqBR的微观结构（乙烯基、1,4-顺式、1,4-反式）均被成功控制且分布均匀。"
+        },
+        {
+          "evidence_ids": [
+            "N01"
+          ],
+          "text_en": "The displacement pattern of alkoxy silane resonance peaks verified the extent of TEOS coupling reactions in C-LqBR and the variation in the number of alkoxy groups bonded to silicon atoms.",
+          "text_zh": "烷氧基硅烷共振峰的位移规律验证了C-LqBR中TEOS偶联反应的程度及硅原子上连接的烷氧基数目变化。"
+        }
+      ],
+      "limitations_en": [
+        "Evidence does not provide relaxation NMR or Mc data",
+        "GPC-derived molecular weights and polydispersity indices were excluded as instructed",
+        "Specific molar ratios of microstructures were not quantitatively calculated"
+      ],
+      "limitations_zh": [
+        "证据未提供弛豫NMR或Mc数据",
+        "GPC衍生的分子量和多分散指数已按要求排除",
+        "未定量计算各微结构的具体摩尔比例"
+      ],
+      "methods": [
+        {
+          "condition_en": "Varian Unity Plus 300 spectrometer, CDCl3 solvent, concentration 15 mg/mL",
+          "condition_zh": "Varian Unity Plus 300光谱仪，CDCl3溶剂，浓度15 mg/mL",
+          "evidence_ids": [
+            "N03"
+          ],
+          "name_en": "Proton Nuclear Magnetic Resonance Spectroscopy (1H NMR)",
+          "name_zh": "质子核磁共振波谱法"
+        }
+      ],
+      "results": [
+        {
+          "comparison_en": "Similarly controlled across all LqBRs",
+          "comparison_zh": "所有LqBR结构相似控制",
+          "evidence_ids": [
+            "N01"
+          ],
+          "metric_en": "Vinyl Content",
+          "metric_zh": "乙烯基含量",
+          "sample": "All LqBRs",
+          "unit": "wt%",
+          "value": "13–15"
+        },
+        {
+          "comparison_en": "Similarly controlled across all LqBRs",
+          "comparison_zh": "所有LqBR结构相似控制",
+          "evidence_ids": [
+            "N01"
+          ],
+          "metric_en": "1,4-cis Content",
+          "metric_zh": "1,4-顺式含量",
+          "sample": "All LqBRs",
+          "unit": "wt%",
+          "value": "45–47"
+        },
+        {
+          "comparison_en": "Similarly controlled across all LqBRs",
+          "comparison_zh": "所有LqBR结构相似控制",
+          "evidence_ids": [
+            "N01"
+          ],
+          "metric_en": "1,4-trans Content",
+          "metric_zh": "1,4-反式含量",
+          "sample": "All LqBRs",
+          "unit": "wt%",
+          "value": "38–42"
+        },
+        {
+          "comparison_en": "Shifts upfield as the number of bonded alkoxy groups on silicon decreases",
+          "comparison_zh": "随硅原子结合的烷氧基数减少而上移",
+          "evidence_ids": [
+            "N01"
+          ],
+          "metric_en": "Alkoxy Silane Resonance Shift",
+          "metric_zh": "烷氧基硅烷共振位移",
+          "sample": "C-LqBR",
+          "unit": "-",
+          "value": "SiO-CH2-峰向高场移动"
+        }
+      ],
+      "summary_en": "Proton nuclear magnetic resonance (1H NMR) was employed to analyze the microstructure and chemical state of non-functionalized (N-LqBR) and center-functionalized (C-LqBR) liquid butadiene rubbers. Results confirmed controlled vinyl content, cis/trans-1,4 structure ratios, and characteristic peak shifts indicating alkoxy silane structures after TEOS coupling.",
+      "summary_zh": "采用质子核磁共振（1H NMR）分析了非官能化（N-LqBR）和中心官能化（C-LqBR）液态丁二烯橡胶的微观结构和化学状态。结果证实了乙烯基含量、顺式/反式1,4结构比例的控制，以及TEOS偶联后烷氧基硅烷结构的特征峰位移。"
+    }
+  },
+  "received_at": "2026-07-28T07:54:45.363666+00:00",
+  "request_signature": "bdf2a1b3f0877c8b44bacd1b905de8f5dc7038201f93d84488f2ae9fe6512df0",
+  "schema_version": 1
+}

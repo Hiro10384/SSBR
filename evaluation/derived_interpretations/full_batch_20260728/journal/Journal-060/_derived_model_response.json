@@ -1,0 +1,367 @@
+{
+  "input_signature": "9f15a1c0f620ed6e9d20f3bc189aabff710c770e0e6a63b4f9b783a2f513ee24",
+  "model": "qwen3.7-flash-2026-07-15",
+  "payload": {
+    "dsc": {
+      "interpretations": [
+        {
+          "evidence_ids": [
+            "D02"
+          ],
+          "text_en": "LqBR inherently possesses a lower Tg than TDAE oil; its addition effectively lowers the overall compound Tg, increasing flexibility at low temperatures.",
+          "text_zh": "LqBR本身具有比TDAE油更低的Tg，其加入有效拉低了整体化合物的Tg，从而在低温下增加柔韧性。"
+        },
+        {
+          "evidence_ids": [
+            "D08"
+          ],
+          "text_en": "The Tg of LqBR, alongside enhanced filler-rubber interaction, constitutes a primary factor influencing abrasion resistance.",
+          "text_zh": "LqBR的Tg与填料-橡胶相互作用的增强共同构成影响耐磨性的主要因素。"
+        }
+      ],
+      "limitations_en": [
+        "Supplied evidence lacks specific DSC heating rates, cooling cycles, or Tg cutoff definition parameters.",
+        "Tg values cited in the mechanical properties section are not explicitly labeled as independent DSC measurements and may overlap with DMA dynamic Tg reporting."
+      ],
+      "limitations_zh": [
+        "提供的证据未包含DSC的具体升温速率、冷却循环或Tg判定截断点定义。",
+        "机械性能章节引用的Tg数值未明确标注为DSC独立测量结果，可能与DMA动态Tg混用。"
+      ],
+      "methods": [
+        {
+          "condition_en": "Standard DSC protocol",
+          "condition_zh": "标准DSC程序",
+          "evidence_ids": [
+            "D12"
+          ],
+          "name_en": "Differential scanning calorimetry",
+          "name_zh": "差示扫描量热法"
+        }
+      ],
+      "results": [
+        {
+          "comparison_en": "All LqBR lower than TDAE reference",
+          "comparison_zh": "所有LqBR均低于TDAE基准",
+          "evidence_ids": [
+            "D01"
+          ],
+          "metric_en": "Compound Tg",
+          "metric_zh": "化合物Tg",
+          "sample": "TDAE, NF-LqBR, OF-LqBR, CF-LqBR, DF-LqBR",
+          "unit": "°C",
+          "value": "-40.0, -43.2, -43.5, -43.1, -42.3"
+        }
+      ],
+      "summary_en": "Differential scanning calorimetry (DSC) was used to determine the glass transition temperature (Tg) of silica-filled rubber compounds containing LqBR processing aids. Results show that LqBR incorporation significantly lowers compound Tg, a low-temperature characteristic critical for improving snow traction and closely linked to enhanced abrasion resistance.",
+      "summary_zh": "差示扫描量热法（DSC）用于测定含LqBR加工助剂的二氧化硅填充橡胶化合物的玻璃化转变温度（Tg）。结果显示，LqBR的引入显著降低了复合物的Tg，该低温特性是改善雪地牵引力的关键因素，并与耐磨性提升密切相关。"
+    },
+    "mechanical": {
+      "interpretations": [
+        {
+          "evidence_ids": [
+            "M03"
+          ],
+          "text_en": "LqBR acts as a lubricant in the matrix, consuming sulfur and reducing crosslink density, thereby lowering modulus.",
+          "text_zh": "LqBR在基体中起润滑作用，消耗硫磺导致交联密度下降，从而降低定伸应力。"
+        },
+        {
+          "evidence_ids": [
+            "M04"
+          ],
+          "text_en": "All LqBR compounds show lower G′ at −30 °C than TDAE, indicating improved low-temperature flexibility beneficial for snow traction.",
+          "text_zh": "所有LqBR化合物在-30 °C下的G′值均低于TDAE，表明低温柔韧性提升，有利于雪地牵引力。"
+        },
+        {
+          "evidence_ids": [
+            "M07"
+          ],
+          "text_en": "Functionalized LqBRs with coupling reactions enhance filler-rubber interaction, improving abrasion resistance compared to NF-LqBR.",
+          "text_zh": "具有偶联反应的F-LqBR增强了填料-橡胶相互作用，相比NF-LqBR提高了耐磨性。"
+        },
+        {
+          "evidence_ids": [
+            "M09"
+          ],
+          "text_en": "Free chain end count dominates tan δ at 60 °C; reducing free chain ends decreases hysteresis loss.",
+          "text_zh": "自由链端数量主导60 °C下的tan δ值；减少自由链端可降低滞后损失。"
+        }
+      ],
+      "limitations_en": [
+        "Tan δ at 60 °C serves only as a proxy for rolling resistance/hysteresis, not direct tire road test data.",
+        "Tg values listed in mechanical tables lack explicit distinction between DSC and DMA origins, creating definitional overlap.",
+        "No TEM morphological data is provided to directly validate microscopic filler dispersion structures."
+      ],
+      "limitations_zh": [
+        "tan δ在60 °C的值仅作为滚动阻力/滞后损失的代理指标，非直接轮胎路试数据。",
+        "文中机械表格列出的Tg未明确区分源自DSC还是DMA测试，存在定义交叉。",
+        "未提供TEM形貌表征数据以直接验证填料分散微观结构。"
+      ],
+      "methods": [
+        {
+          "condition_en": "Uncured compound, strain amplitude 0.28–40.04%",
+          "condition_zh": "未硫化胶，应变振幅0.28–40.04%",
+          "evidence_ids": [
+            "M01"
+          ],
+          "name_en": "Payne effect measurement",
+          "name_zh": "Payne效应测试"
+        },
+        {
+          "condition_en": "DMA, temperature range -30 to 60 °C",
+          "condition_zh": "DMA，温度范围-30至60 °C",
+          "evidence_ids": [
+            "M02"
+          ],
+          "name_en": "Dynamic viscoelastic analysis",
+          "name_zh": "动态粘弹性分析"
+        },
+        {
+          "condition_en": "ASTM D 412, dumbbell specimen, crosshead speed 500 mm/min",
+          "condition_zh": "ASTM D 412，哑铃型试样，拉伸速率500 mm/min",
+          "evidence_ids": [
+            "M12"
+          ],
+          "name_en": "Tensile testing",
+          "name_zh": "拉伸测试"
+        },
+        {
+          "condition_en": "Equilibrium swelling calculation",
+          "condition_zh": "平衡溶胀法计算",
+          "evidence_ids": [
+            "M08"
+          ],
+          "name_en": "Solvent extraction & crosslink density determination",
+          "name_zh": "溶剂萃取与交联密度测定"
+        }
+      ],
+      "results": [
+        {
+          "comparison_en": "NF/OF/CF higher than reference, DF lower than reference",
+          "comparison_zh": "NF/OF/CF高于基准，DF低于基准",
+          "evidence_ids": [
+            "M01"
+          ],
+          "metric_en": "Peak torque",
+          "metric_zh": "峰值扭矩",
+          "sample": "TDAE, NF-LqBR, OF-LqBR, CF-LqBR, DF-LqBR",
+          "unit": "N·m",
+          "value": "28.1, 30.6, 29, 28.9, 25.8"
+        },
+        {
+          "comparison_en": "All LqBR lower than reference, DF lowest",
+          "comparison_zh": "所有LqBR均低于基准，DF最低",
+          "evidence_ids": [
+            "M01"
+          ],
+          "metric_en": "Change in storage modulus (ΔG′)",
+          "metric_zh": "储能模量变化量(ΔG′)",
+          "sample": "TDAE, NF-LqBR, OF-LqBR, CF-LqBR, DF-LqBR",
+          "unit": "MPa",
+          "value": "6.54, 5.47, 5.2, 5.04, 4.23"
+        },
+        {
+          "comparison_en": "NF/OF/CF lower than reference, DF highest",
+          "comparison_zh": "NF/OF/CF低于基准，DF最高",
+          "evidence_ids": [
+            "M07"
+          ],
+          "metric_en": "Tensile strength",
+          "metric_zh": "拉伸强度",
+          "sample": "TDAE, NF-LqBR, OF-LqBR, CF-LqBR, DF-LqBR",
+          "unit": "kgf/cm²",
+          "value": "184, 171, 176, 172, 188"
+        },
+        {
+          "comparison_en": "All LqBR lower than reference, DF lowest",
+          "comparison_zh": "所有LqBR均低于基准，DF最低",
+          "evidence_ids": [
+            "M07"
+          ],
+          "metric_en": "Elongation at break",
+          "metric_zh": "断裂伸长率",
+          "sample": "TDAE, NF-LqBR, OF-LqBR, CF-LqBR, DF-LqBR",
+          "unit": "%",
+          "value": "334, 325, 321, 318, 316"
+        },
+        {
+          "comparison_en": "All LqBR lower than reference, CF lowest",
+          "comparison_zh": "所有LqBR均低于基准，CF最低",
+          "evidence_ids": [
+            "M07"
+          ],
+          "metric_en": "DIN abrasion loss",
+          "metric_zh": "DIN磨耗损失",
+          "sample": "TDAE, NF-LqBR, OF-LqBR, CF-LqBR, DF-LqBR",
+          "unit": "mg",
+          "value": "121, 102, 99, 93, 100"
+        },
+        {
+          "comparison_en": "NF/OF/CF lower than reference, DF highest",
+          "comparison_zh": "NF/OF/CF低于基准，DF最高",
+          "evidence_ids": [
+            "M08"
+          ],
+          "metric_en": "Crosslink density",
+          "metric_zh": "交联密度",
+          "sample": "TDAE, NF-LqBR, OF-LqBR, CF-LqBR, DF-LqBR",
+          "unit": "10⁻⁴ mol/g",
+          "value": "1.65, 1.50, 1.58, 1.54, 1.76"
+        },
+        {
+          "comparison_en": "All LqBR lower than reference, DF lowest",
+          "comparison_zh": "所有LqBR均低于基准，DF最低",
+          "evidence_ids": [
+            "M04"
+          ],
+          "metric_en": "Storage modulus at −30 °C",
+          "metric_zh": "-30 °C下储能模量",
+          "sample": "TDAE, NF-LqBR, OF-LqBR, CF-LqBR, DF-LqBR",
+          "unit": "MPa",
+          "value": "172, 154, 155, 148, 147"
+        },
+        {
+          "comparison_en": "All LqBR lower than reference, DF lowest",
+          "comparison_zh": "所有LqBR均低于基准，DF最低",
+          "evidence_ids": [
+            "M04"
+          ],
+          "metric_en": "Loss modulus at 0 °C",
+          "metric_zh": "0 °C下损耗模量",
+          "sample": "TDAE, NF-LqBR, OF-LqBR, CF-LqBR, DF-LqBR",
+          "unit": "MPa",
+          "value": "12.0, 11.5, 11.3, 11.1, 10.7"
+        },
+        {
+          "comparison_en": "NF higher than reference, DF lower than reference and lowest",
+          "comparison_zh": "NF高于基准，DF低于基准且最低",
+          "evidence_ids": [
+            "M04"
+          ],
+          "metric_en": "Tangent delta at 60 °C",
+          "metric_zh": "60 °C下损耗因子",
+          "sample": "TDAE, NF-LqBR, OF-LqBR, CF-LqBR, DF-LqBR",
+          "unit": "-",
+          "value": "0.145, 0.158, 0.151, 0.156, 0.142"
+        },
+        {
+          "comparison_en": "All LqBR lower than reference, DF lowest",
+          "comparison_zh": "所有LqBR均低于基准，DF最低",
+          "evidence_ids": [
+            "M08"
+          ],
+          "metric_en": "Weight loss after extraction",
+          "metric_zh": "萃取后失重",
+          "sample": "TDAE, NF-LqBR, OF-LqBR, CF-LqBR, DF-LqBR",
+          "unit": "wt%",
+          "value": "16.2, 14.2, 13.7, 13.6, 12.8"
+        },
+        {
+          "comparison_en": "NF lower than reference, DF highest",
+          "comparison_zh": "NF低于基准，DF最高",
+          "evidence_ids": [
+            "M07"
+          ],
+          "metric_en": "Modulus at 300% elongation",
+          "metric_zh": "300%定伸应力",
+          "sample": "TDAE, NF-LqBR, OF-LqBR, CF-LqBR, DF-LqBR",
+          "unit": "kgf/cm²",
+          "value": "164, 156, 164, 161, 178"
+        },
+        {
+          "comparison_en": "NF/CF equal or slightly lower than reference, OF/DF higher than reference",
+          "comparison_zh": "NF/CF等于或略低于基准，OF/DF高于基准",
+          "evidence_ids": [
+            "M07"
+          ],
+          "metric_en": "Modulus at 100% elongation",
+          "metric_zh": "100%定伸应力",
+          "sample": "TDAE, NF-LqBR, OF-LqBR, CF-LqBR, DF-LqBR",
+          "unit": "kgf/cm²",
+          "value": "46, 45, 49, 45, 49"
+        }
+      ],
+      "summary_en": "This study evaluates liquid butadiene rubber (LqBR) processing aids with varying functional group positions on the mechanical properties, dynamic viscoelasticity, and abrasion resistance of silica-filled rubber compounds. LqBRs significantly enhance low-temperature traction and abrasion resistance by lowering the glass transition temperature (Tg) and improving filler dispersion. Macroscopic mechanical properties correlate strongly with crosslink density, while free chain end count dominates the tan δ at 60 °C.",
+      "summary_zh": "本文评估了不同官能团位置的液态丁苯橡胶（LqBR）作为加工助剂对二氧化硅填充橡胶化合物的力学性能、动态粘弹性和耐磨性的影响。LqBR通过降低玻璃化转变温度（Tg）和改善填料分散性，显著提升了低温牵引力与耐磨性。交联密度与宏观力学性能高度相关，而自由链端数量主导了60 °C下的tan δ值。"
+    },
+    "nmr": {
+      "interpretations": [
+        {
+          "evidence_ids": [
+            "N08"
+          ],
+          "text_en": "Based on proton integration principles, the ratio of vinyl proton area to alkoxysilyl proton area is used to precisely calculate LqBR chain functionality.",
+          "text_zh": "基于质子积分原理，乙烯基质子面积与烷氧基硅基质子面积的比值被用于精确计算LqBR链的功能度。"
+        },
+        {
+          "evidence_ids": [
+            "N04"
+          ],
+          "text_en": "Resonance peaks at 5.37–5.50 ppm (1,4-addition) and 5.50–5.60/4.79–4.99 ppm (1,2-addition) confirm the microstructural composition of LqBR.",
+          "text_zh": "共振峰位于5.37–5.50 ppm（1,4-加成）及5.50–5.60/4.79–4.99 ppm（1,2-加成）证实了LqBR的微观结构组成。"
+        }
+      ],
+      "limitations_en": [
+        "GPC-derived molecular weights (Mn, Mw) and polydispersity indices in adjacent tables are excluded per constraints and omitted from this domain report.",
+        "Relaxation NMR data is absent from the supplied evidence, preventing calculation of the average molecular weight between crosslinks (Mc)."
+      ],
+      "limitations_zh": [
+        "相邻表格中的GPC衍生分子量（Mn, Mw）及多分散指数已按约束排除，不纳入本域报告。",
+        "提供的证据中未包含弛豫NMR数据，无法计算交联点间平均分子量（Mc）。"
+      ],
+      "methods": [
+        {
+          "condition_en": "Varian Unity Plus 300, CDCl₃ solvent, concentration 15 mg/mL",
+          "condition_zh": "Varian Unity Plus 300，CDCl₃溶剂，浓度15 mg/mL",
+          "evidence_ids": [
+            "N06"
+          ],
+          "name_en": "Proton nuclear magnetic resonance spectroscopy",
+          "name_zh": "质子核磁共振波谱"
+        }
+      ],
+      "results": [
+        {
+          "comparison_en": "Corresponds to Si-CH2, SiO-CH2-CH3, NH-CH2, CO-CH2 structures",
+          "comparison_zh": "对应Si-CH2, SiO-CH2-CH3, NH-CH2, CO-CH2等结构",
+          "evidence_ids": [
+            "N01"
+          ],
+          "metric_en": "Initiator characteristic peak shifts",
+          "metric_zh": "引发剂特征峰位移",
+          "sample": "Difunctional initiator",
+          "unit": "ppm",
+          "value": "δ 0.64(t,4H), 1.23(t,18H), 1.62(q,4H), 1.70(s,6H), 2.16-2.52(m,8H), 3.52(m,4H), 3.84(q,12H), 6.10(s,1H)"
+        },
+        {
+          "comparison_en": "DF-LqBR significantly higher than anionic NF/OF/CF-LqBR",
+          "comparison_zh": "DF-LqBR显著高于阴离子聚合的NF/OF/CF-LqBR",
+          "evidence_ids": [
+            "N04"
+          ],
+          "metric_en": "Vinyl content",
+          "metric_zh": "乙烯基含量",
+          "sample": "NF-LqBR, OF-LqBR, CF-LqBR, DF-LqBR",
+          "unit": "% in BD",
+          "value": "10, 8, 10, 19"
+        },
+        {
+          "comparison_en": "DF-LqBR highest functionality, approaching bifunctional grafting",
+          "comparison_zh": "DF-LqBR功能度最高，接近双端接枝",
+          "evidence_ids": [
+            "N04"
+          ],
+          "metric_en": "Functionality (Si/chain)",
+          "metric_zh": "功能度(Si/链)",
+          "sample": "OF-LqBR, CF-LqBR, DF-LqBR",
+          "unit": "-",
+          "value": "0.98, 1.07, 2.22"
+        }
+      ],
+      "summary_en": "Proton nuclear magnetic resonance spectroscopy (¹H NMR) characterizes the difunctional initiator structure and the microstructure/functionality of liquid butadiene rubber (LqBR). Functionality is calculated by integrating vinyl protons relative to alkoxysilyl protons, confirming ethoxysilyl group grafting. Radically polymerized DF-LqBR exhibits a broader distribution and higher vinyl content.",
+      "summary_zh": "质子核磁共振波谱（¹H NMR）用于表征双官能引发剂结构及液态丁苯橡胶（LqBR）的微结构与官能度。通过积分乙烯基质子与烷氧基硅基质子的比例计算功能度，证实了乙氧基硅烷基团的接枝情况。自由基聚合制备的DF-LqBR表现出较宽的分布和较高的乙烯含量。"
+    }
+  },
+  "received_at": "2026-07-28T09:20:56.908925+00:00",
+  "request_signature": "244dea569a1df86f90ed7d32c23e040d9acc202f7beffb8374f4942a78c7d53a",
+  "schema_version": 1
+}

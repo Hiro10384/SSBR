@@ -1,0 +1,52 @@
+{
+  "availability": {
+    "dsc": "not_reported",
+    "mechanical": "available",
+    "nmr": "not_reported",
+    "tem": "available"
+  },
+  "candidate_counts": {
+    "dsc": 0,
+    "mechanical": 12,
+    "nmr": 0,
+    "tem": 5
+  },
+  "evidence_hashes": [
+    "0759c39770514bb91572a9e7a3e80b0e9db7bd8a7a1afa529e4bab88fb4a8c04",
+    "0ba1afbf1f31e3125f25ec12eb52e9bf2c111b7ce8829f445c9e116c72688b0e",
+    "0c0f1be0fd36bfc43a4e86a4086dbebfaf3aecf3d0d1bb8644a07928ba8f666c",
+    "107a2e756ceeb2ad5bf521175cfa82a8db1a9b22c2bea25f0b343df9b275396e",
+    "28ce13fc179ecb844d890fae5a41c7de6f26925d0df8d65dd4ba8e9283aff827",
+    "3dceea634ab39f7dfcd667ea1672fe0034446bc76e8d87aa768fce5accb68988",
+    "40d9f51d1f0294bc68f739cc387c03e749d90a25d26815a80ff724459d079945",
+    "5df463fd75749e27701c86f0bf11283bb31b44c7d64d7aeefc57e56ab841cb43",
+    "6afe6c325693b095a98e1eb1a42a181803ea220890599f1ad65d0a16bef0b52b",
+    "71437433655f955bad57d808dff4b3044a0adb9d38f43060f6b4921c7080e3a4",
+    "724b9699e52a2c4eda8e2d70389a15b895c24da36b3bde2b726b5e8f80d274af",
+    "7ce236d6a9c517e3950265b938d114c636a8b28d06f154f299913b839325045c",
+    "a24ce47082391fba8de33433560c5395becc136a9d9f2ad103cc030e7773813f",
+    "d8320aafc35d6f9ae13f3fc08df3a90c8fce5f17f75405f768b108a26d2f13c1",
+    "e0c9d12c084845ee98db9a99393b86b7ceed63d250a1e671497e3e981f8343b7",
+    "e4e01133d4fb26f0ef71ef13bbf50951fdf23ad4f5d5cd47c7cc6d896d640679",
+    "e737817ce321c7c69351077d3b756e8bc2d23140491feefb165699e230480419"
+  ],
+  "generated_at": "2026-07-28T09:24:49.937881+00:00",
+  "implementation_signature": "4e2dcced9e17a0b148d02a62666c6249c5f50a0657d3991c6c2fde673baa3a81",
+  "input_signature": "84ab89304e9049ebe45fa8e9ce91955d975dc7307c05704f26d134be0c5f82ec",
+  "internal_id": "f4eb1c3a-a924-5b5b-af1c-1af776b25a42",
+  "library": "journal",
+  "mode": "model",
+  "model": "qwen3.7-flash-2026-07-15",
+  "model_payload_sha256": "2119abf938247bd3e131d5981e1b2ca846f6d54eb0b6a6abd81a4e4bd7f1d07f",
+  "pipeline_version": "ssbr-derived-v1.1",
+  "schema_version": 1,
+  "skill_version": "1.0.1",
+  "validation": {
+    "available_documents": 6,
+    "file_count": 12,
+    "ok": true,
+    "page_locator_count": 126,
+    "placeholder_documents": 6
+  },
+  "visible_id": "Journal-004"
+}

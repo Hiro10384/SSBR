@@ -1,0 +1,73 @@
+[
+  {
+    "question": "请综合 Journal-071 与 Patent-026 的含氨基官能化路线：它们如何作用于白炭黑体系，又分别提供了什么证据？",
+    "answer": "## 证据约束回答\n\n- 通过活性阴离子聚合将含氨基的1,1-二苯基乙烯(DPE)衍生物引入SSBR链中或链端,利用氨基与白炭黑表面羟基的氢键作用显著改善白炭黑分散并提升轮胎胎面胶的综合性能 / [1.] 引入氨基后,白炭黑聚集体尺寸从约200 nm显著降低至90-125 nm,三维TXM和SEM均证实分散性大幅提升 / [5.] α-SSBR在0°C下tan δ较高,抗湿滑性更好 / [5.] F-SSBR复合材料在60°C下的tan δ降低,表明滚动阻力减小\n- [对比例C1] 该组合物的MA100@23°C为1.4 MPa,60°C下的剪切模量G*为1.0 MPa,23°C下的最大Tan Delta为0.325,Tg为-20.0 ℃ [PDF p.17]。\n- α,ω-SSBR/白炭黑复合材料的紧密结合橡胶层厚度最大(25.6 nm),界面相互作用最强。\n- ## 保护范围边界与局限实施例W1的湿制动指数为100(归一化基准),优于对比例C1的88.1和对比例C3的90.0,表明使用链内胺官能化SBR和高Tg树脂改善了湿抓地力 [PDF p.17]。",
+    "contexts": [
+      "【journal::Journal-071 | 通过引入氨基官能团改善溶聚丁苯橡胶中白炭黑的分散性】\n通过活性阴离子聚合将含氨基的1,1-二苯基乙烯(DPE)衍生物引入SSBR链中或链端,利用氨基与白炭黑表面羟基的氢键作用显著改善白炭黑分散并提升轮胎胎面胶的综合性能 / [1.] 引入氨基后,白炭黑聚集体尺寸从约200 nm显著降低至90-125 nm,三维TXM和SEM均证实分散性大幅提升 / [5.] α-SSBR在0°C下tan δ较高,抗湿滑性更好 / [5.] F-SSBR复合材料在60°C下的tan δ降低,表明滚动阻力减小\n- α,ω-SSBR/白炭黑复合材料的紧密结合橡胶层厚度最大(25.6 nm),界面相互作用最强。\n[3.] Payne效应增强 评价:良好",
+      "【patent::Patent-026 | 具有低Tg官能化SBR的轮胎胎面】\n[实施例W1] 在轮胎测试中(相对于对照C1归一化为100),湿制动指数为100,干制动指数为100,滚动阻力指数为100 [PDF p.17] / 每100重量份橡胶(phr)包含大于80 phr的改性苯乙烯-丁二烯橡胶(SBR)组分,该组分在其聚合物链内具有带有胺官能团的烷氧基硅烷部分[PDF p.19] / 包含0至20 phr的额外高不饱和二烯弹性体[PDF p.19] / 增塑系统的有效量使橡胶组合物在60°C下测得的剪切模量G*介于0.7 MPa和1.1 MPa之间[PDF p.19] / 包含80 phr至150 phr的无机增强填料[PDF p.19]\n[对比例C1] 该组合物的MA100@23°C为1.4 MPa,60°C下的剪切模量G*为1.0 MPa,23°C下的最大Tan Delta为0.325,Tg为-20.0°C [PDF p.17]。\n[实施例W1] 该组合物的MA100@23°C为1.58 MPa,60°C下的剪切模量G*为0.87 MPa,23°C下的最大Tan Delta为0.385,Tg为-19.9°C [PDF p.17]。\n## 保护范围边界与局限\n实施例W1的湿制动指数为100(归一化基准),优于对比例C1的88.1和对比例C3的90.0,表明使用链内胺官能化SBR和高Tg树脂改善了湿抓地力 [PDF p.17]。"
+    ],
+    "ground_truth": "Journal-071 采用含氨基 DPE 衍生物做链中或链端官能化，氢键使白炭黑聚集体由约 200 nm 降至 90–125 nm，并给出 0°C/60°C tan δ 的趋势证据。Patent-026 则限定链内含胺官能团的烷氧基硅烷改性 SBR 及 80–150 phr 无机填料的胎面配方，实施例 W1 给出 G*@60°C=0.87 MPa 和制动/滚阻指数。前者提供微观分散机理，后者提供配方权利要求与轮胎级性能边界。",
+    "ground_truth_context": [
+      "Journal-071：DPE 氨基链中/链端官能化通过氢键使白炭黑聚集体由约 200 nm 降至 90–125 nm。",
+      "Patent-026：改性 SBR 链内含胺官能团烷氧基硅烷部分，胎面含 80–150 phr 无机填料。",
+      "Patent-026 的 W1 在 60°C 的 G* 为 0.87 MPa，湿制动、干制动和滚动阻力指数均为 100。"
+    ],
+    "expected_samples": [
+      "journal::Journal-071",
+      "patent::Patent-026"
+    ],
+    "expected_sources": [
+      "journal",
+      "patent"
+    ],
+    "category": "journal_patent",
+    "difficulty": "hard",
+    "retrieved_samples": [
+      "journal::Journal-071",
+      "journal::Journal-071",
+      "patent::Patent-026",
+      "journal::Journal-071",
+      "journal::Journal-071"
+    ],
+    "retrieved_sources": [
+      "journal",
+      "patent"
+    ],
+    "response_time_ms": 54294,
+    "sample_count": 5,
+    "mode": "current",
+    "case_id": "CUR-008",
+    "language": "zh",
+    "task_type": "synthesize",
+    "context_provenance": "generation_evidence_packets",
+    "post_generation_validation": {
+      "valid": true,
+      "unsupported_numbers": [],
+      "packet_count": 2,
+      "claim_grounding": {
+        "valid": true,
+        "claim_count": 4,
+        "cited_claim_count": 4,
+        "citation_coverage": 1.0,
+        "valid_evidence_ids": [
+          "ev-summary-215eff8f612c",
+          "ev-summary-61d936e6dc19"
+        ],
+        "used_evidence_ids": [
+          "ev-summary-215eff8f612c",
+          "ev-summary-61d936e6dc19"
+        ],
+        "invalid_citations": [],
+        "uncited_claims": [],
+        "numeric_validation": {
+          "valid": true,
+          "unsupported_numbers": [],
+          "packet_count": 2
+        },
+        "used_evidence_excerpt_fallback": true
+      },
+      "grounding_repair_attempted": true,
+      "used_evidence_bounded_fallback": false
+    }
+  }
+]

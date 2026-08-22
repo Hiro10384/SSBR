@@ -1,0 +1,244 @@
+{
+  "input_signature": "11e84ce274a492f7e8c672b0ac2fadbbe33bd00f0f0b4a21effe37d5c84209a4",
+  "model": "qwen3.7-flash-2026-07-15",
+  "payload": {
+    "mechanical": {
+      "interpretations": [
+        {
+          "evidence_ids": [
+            "M08"
+          ],
+          "text_en": "HMDS-capped nano-silica improves dispersion and compatibility within the rubber matrix, thereby significantly enhancing the static and dynamic mechanical properties of the composites.",
+          "text_zh": "HMDS封端纳米二氧化硅改善了在橡胶基体中的分散性与相容性，从而显著提升复合材料的静态与动态力学性能。"
+        },
+        {
+          "evidence_ids": [
+            "M10",
+            "M12"
+          ],
+          "text_en": "The thickening tight bound rubber (TBR) layer exhibits glassy-like characteristics, increasing the energy required to open silica agglomerates and transforming the dominant Payne effect mechanism from nano-particle agglomeration/de-agglomeration to molecular chain entanglement/de-entanglement between silica particles covered with rubber chains.",
+          "text_zh": "紧密结合橡胶（TBR）层增厚并呈现类玻璃态特征，增加了打开二氧化硅团聚体所需的能量，使Payne效应的主导机制从纳米颗粒团聚/解团聚转变为由包覆橡胶分子链的颗粒间分子链缠结/解缠结主导。"
+        },
+        {
+          "evidence_ids": [
+            "M01",
+            "M03"
+          ],
+          "text_en": "High tan δ at 0 ◦C combined with low tan δ at 60 ◦C indicates that the SSBR/BR-HB220 composite achieves the optimal balance between wet skid resistance and rolling resistance, which is meaningful for developing high-performance tire composites.",
+          "text_zh": "0 ◦C高tan δ与60 ◦C低tan δ共同表明SSBR/BR-HB220复合材料在湿抓地力与滚动阻力之间取得了最佳平衡，对高性能轮胎复合材料开发具有意义。"
+        }
+      ],
+      "limitations_en": [
+        "Direct tire road tests were not conducted; tan δ is used solely as a proxy for wet skid resistance and rolling resistance.",
+        "Excessive HMDS dosage (e.g., 40%) leads to a slowdown in bound rubber accumulation, intensified Payne effect, and reduced modulus, indicating complex coupling limitations arising from changes in crosslinking density and filler network structure."
+      ],
+      "limitations_zh": [
+        "未进行直接轮胎路试，仅使用tan δ作为湿抓地力与滚动阻力的代理指标。",
+        "HMDS用量过高（如40%）会导致结合橡胶含量增速放缓、Payne效应增强及模量下降，表明存在交联密度与填料网络结构变化的复杂耦合限制。"
+      ],
+      "methods": [
+        {
+          "condition_en": "Strain range 0.01%–100%, angular frequency 10 rad/s, axial force 15 N, temperature range −70–100 ◦C, heating rate 3 ◦C/min",
+          "condition_zh": "应变范围0.01%–100%，角频率10 rad/s，轴向力15 N，温度范围−70–100 ◦C，升温速率3 ◦C/min",
+          "evidence_ids": [
+            "M05"
+          ],
+          "name_en": "Dynamic mechanical property testing",
+          "name_zh": "动态力学性能测试"
+        },
+        {
+          "condition_en": "Universal testing machine GOTECH TCS-2000, crosshead speed 500 mm/min, per ASTM D412 and ASTM D624 standards",
+          "condition_zh": "万能试验机GOTECH TCS-2000，拉伸速度500 mm/min，依据ASTM D412与D624标准",
+          "evidence_ids": [
+            "M06"
+          ],
+          "name_en": "Static mechanical property testing",
+          "name_zh": "静态力学性能测试"
+        },
+        {
+          "condition_en": "Hybrid rheometer TA DHR-2, shear oscillation mode, temperature 60 ◦C",
+          "condition_zh": "混合流变仪TA DHR-2，剪切振荡模式，温度60 ◦C",
+          "evidence_ids": [
+            "M06"
+          ],
+          "name_en": "Dynamic rheological behavior evaluation",
+          "name_zh": "动态流变行为评估"
+        }
+      ],
+      "results": [
+        {
+          "comparison_en": "Baseline sample",
+          "comparison_zh": "基准样品",
+          "evidence_ids": [
+            "M02",
+            "M11"
+          ],
+          "metric_en": "Bound rubber content",
+          "metric_zh": "结合橡胶含量",
+          "sample": "SSBR/BR-HB200",
+          "unit": "%",
+          "value": "58.2"
+        },
+        {
+          "comparison_en": "Highest HMDS grafting dosage group",
+          "comparison_zh": "HMDS接枝量最高组",
+          "evidence_ids": [
+            "M02"
+          ],
+          "metric_en": "Bound rubber content",
+          "metric_zh": "结合橡胶含量",
+          "sample": "SSBR/BR-HB240",
+          "unit": "%",
+          "value": "77.8"
+        },
+        {
+          "comparison_en": "Increased by 12.0% compared to SSBR/BR-HB200, highest among all tested samples",
+          "comparison_zh": "较SSBR/BR-HB200增加12.0%，为所有测试样品中最高",
+          "evidence_ids": [
+            "M01",
+            "M03"
+          ],
+          "metric_en": "tan δ at 0 ◦C",
+          "metric_zh": "0 ◦C下tan δ",
+          "sample": "SSBR/BR-HB220",
+          "unit": "-",
+          "value": "-"
+        },
+        {
+          "comparison_en": "Lowest among all tested composites",
+          "comparison_zh": "所有测试复合材料中最低",
+          "evidence_ids": [
+            "M01",
+            "M03"
+          ],
+          "metric_en": "tan δ at 60 ◦C",
+          "metric_zh": "60 ◦C下tan δ",
+          "sample": "SSBR/BR-HB220",
+          "unit": "-",
+          "value": "-"
+        },
+        {
+          "comparison_en": "Initially increase then decrease with modifier dosage, peaking at 20% or 30%",
+          "comparison_zh": "随HMDS用量先增后减，在20%或30%时达最大",
+          "evidence_ids": [
+            "M09"
+          ],
+          "metric_en": "Tensile strength, tear strength, and elongation at break",
+          "metric_zh": "拉伸强度、撕裂强度与断裂伸长率",
+          "sample": "-",
+          "unit": "-",
+          "value": "-"
+        },
+        {
+          "comparison_en": "Gradually decreases with increasing HMDS dosage",
+          "comparison_zh": "随HMDS用量增加而逐渐下降",
+          "evidence_ids": [
+            "M09"
+          ],
+          "metric_en": "Modulus at 100% and 200% strain",
+          "metric_zh": "100%与200%应变下的模量",
+          "sample": "-",
+          "unit": "-",
+          "value": "-"
+        },
+        {
+          "comparison_en": "Weakens up to 20% and 30% dosage, but intensifies to some extent at 40%",
+          "comparison_zh": "HMDS用量至20%和30%时减弱，达40%时部分增强",
+          "evidence_ids": [
+            "M10",
+            "M12"
+          ],
+          "metric_en": "Payne effect",
+          "metric_zh": "Payne效应",
+          "sample": "-",
+          "unit": "-",
+          "value": "-"
+        }
+      ],
+      "summary_en": "HMDS-functionalized nano-silica significantly enhances the static and dynamic mechanical properties of SSBR/BR composites by improving dispersion and matrix compatibility. While bound rubber content increases with HMDS dosage, excessive modification intensifies the Payne effect and reduces modulus. The HB220 formulation exhibits optimal tan δ values at 0 °C and 60 °C, indicating the best balance between wet skid resistance and rolling resistance.",
+      "summary_zh": "HMDS改性纳米二氧化硅通过改善分散性和相容性显著提升了SSBR/BR复合材料的静态与动态力学性能。结合橡胶含量随HMDS用量增加而上升，但过量会导致Payne效应增强及模量下降。HB220配方在0°C和60°C下的tan δ表现最优，表明其湿抓地力与滚动阻力平衡最佳。"
+    },
+    "tem": {
+      "interpretations": [
+        {
+          "evidence_ids": [
+            "T04",
+            "T05"
+          ],
+          "text_en": "TEM images intuitively demonstrate the dispersion evolution of nano-fillers across different mixing stages (non-production mixing, pre-vulcanization, post-vulcanization) and varying HMDS modification levels (HB200 to HB240).",
+          "text_zh": "TEM图像直观展示了不同混炼阶段（非生产混炼、硫化前、硫化后）及不同HMDS改性程度（HB200至HB240）下纳米填料的分散演变过程。"
+        },
+        {
+          "evidence_ids": [
+            "T01",
+            "T02"
+          ],
+          "text_en": "Although initial macroscopic aggregates are large and minimally affected by HMDS capping, liquid-phase in-situ surface chemical modification combined with compounding effectively controls filler size and achieves uniform dispersion within the composite.",
+          "text_zh": "尽管初始宏观聚集体尺寸较大且受HMDS封端影响小，但液相原位表面化学修饰结合混炼工艺有效实现了复合材料内部填料粒径的控制与均匀分散。"
+        }
+      ],
+      "limitations_en": [
+        "TEM observations reflect the actual dispersion size after composite processing, not the nominal filler size.",
+        "Quantitative dispersion metrics rely on supplementary data (Table S2), with complete statistical details absent from the main text."
+      ],
+      "limitations_zh": [
+        "TEM观测反映的是复合材料加工后的实际分散尺寸，而非原始填料的标称粒径。",
+        "定量分散度数据依赖补充材料（Table S2），正文未提供完整统计细节。"
+      ],
+      "methods": [
+        {
+          "condition_en": "Transmission electron microscope (TEM; Electronics Company Limited, Japan)",
+          "condition_zh": "透射电子显微镜（TEM；日本Electronics Company Limited）",
+          "evidence_ids": [
+            "T03"
+          ],
+          "name_en": "Microscopic morphology observation",
+          "name_zh": "微观形貌观察"
+        }
+      ],
+      "results": [
+        {
+          "comparison_en": "Few effects from HMDS surface capping on aggregate size",
+          "comparison_zh": "HMDS表面封端对其尺寸影响甚微",
+          "evidence_ids": [
+            "T02"
+          ],
+          "metric_en": "Macroscopic aggregate diameter of nano-silica",
+          "metric_zh": "纳米二氧化硅宏观聚集体直径",
+          "sample": "-",
+          "unit": "μm",
+          "value": "200–400"
+        },
+        {
+          "comparison_en": "Significantly refined after compounding",
+          "comparison_zh": "混炼后显著细化",
+          "evidence_ids": [
+            "T01"
+          ],
+          "metric_en": "Average dispersion diameter of HB240 in composite",
+          "metric_zh": "复合材料中HB240平均分散粒径",
+          "sample": "HB240",
+          "unit": "μm",
+          "value": "1.89"
+        },
+        {
+          "comparison_en": "High dispersion state",
+          "comparison_zh": "高分散状态",
+          "evidence_ids": [
+            "T01"
+          ],
+          "metric_en": "Dispersion degree of HB240 in composite",
+          "metric_zh": "复合材料中HB240分散度",
+          "sample": "HB240",
+          "unit": "%",
+          "value": "93.28"
+        }
+      ],
+      "summary_en": "Transmission electron microscopy reveals the macroscopic morphology of HMDS-modified nano-silica and its dispersion state in SSBR/BR composites across different mixing stages. Initial nano-silica aggregates measure 200–400 μm in diameter with minimal impact from HMDS surface capping; however, after in-situ modification and compounding in the composite, the HB240 sample exhibits a reduced average dispersion diameter of 1.89 μm and a dispersion degree of 93.28%.",
+      "summary_zh": "透射电子显微镜观察揭示了HMDS改性纳米二氧化硅的宏观形貌及其在SSBR/BR复合材料不同混炼阶段的分散状态。初始纳米二氧化硅聚集体直径为200–400 μm，HMDS表面封端对其影响有限；但在复合材料中，经原位修饰与混炼后，HB240样品的平均分散粒径降至1.89 μm，分散度达93.28%。"
+    }
+  },
+  "received_at": "2026-07-28T07:26:50.707464+00:00",
+  "request_signature": "538e8ba501315df672dc6f718a0940818cc96e67cbe1419ce39b129e739e8786",
+  "schema_version": 1
+}

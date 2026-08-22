@@ -1,0 +1,4 @@
+interface:
+  display_name: "SSBR 中文学位论文归纳"
+  short_description: "提取并归纳中文学位论文，生成独立且可溯源的知识库档案"
+  default_prompt: "Use $ssbr-chinese-thesis-synthesis to extract a Chinese SSBR thesis PDF and create a traceable thesis knowledge-base summary."

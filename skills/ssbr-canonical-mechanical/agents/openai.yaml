@@ -1,0 +1,4 @@
+interface:
+  display_name: "Canonical SSBR Mechanical"
+  short_description: "Analyze canonical SSBR mechanical evidence."
+  default_prompt: "Use $ssbr-canonical-mechanical to extract and interpret mechanical, tensile, DMA, and Payne evidence from this canonical SSBR package."

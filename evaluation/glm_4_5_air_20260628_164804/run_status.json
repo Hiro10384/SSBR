@@ -1,0 +1,45 @@
+{
+  "generated_at": "2026-06-28T17:05:00+08:00",
+  "model": "glm-4.5-air",
+  "provider_base_url": "https://dashscope.aliyuncs.com/compatible-mode/v1",
+  "streaming_enabled": true,
+  "completed": {
+    "doctor_initial": "PASS",
+    "smoke_test": "PASS",
+    "retrieval_pipeline_benchmark": "PASS"
+  },
+  "blocked": {
+    "dual_kb_performance": "DashScope compatible API returned Arrearage during embedding/LLM calls",
+    "ragas_dual": "QA generation calls returned Arrearage; no valid RAGAS scores exported"
+  },
+  "retrieval_summary": {
+    "5": {
+      "hit_rate": 1.0,
+      "avg_precision": 0.27999999999999997,
+      "mrr": 0.8333333333333333,
+      "expected_sample_recall": 1.0,
+      "map": 0.8366666666666666,
+      "ndcg": 0.8817476923621108,
+      "source_coverage": 1.0
+    },
+    "10": {
+      "hit_rate": 1.0,
+      "avg_precision": 0.13999999999999999,
+      "mrr": 0.8333333333333333,
+      "expected_sample_recall": 1.0,
+      "map": 0.8366666666666666,
+      "ndcg": 0.8817476923621108,
+      "source_coverage": 1.0
+    }
+  },
+  "latency": {
+    "avg_ms": 528.11,
+    "p50_ms": 253.1,
+    "p95_ms": 3090.88
+  },
+  "warm_latency_excluding_first": {
+    "avg_ms": 243.36,
+    "p50_ms": 251.82,
+    "p95_ms": 322.71
+  }
+}

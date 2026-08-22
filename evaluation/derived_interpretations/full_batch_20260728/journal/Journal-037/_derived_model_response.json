@@ -1,0 +1,202 @@
+{
+  "input_signature": "fcc2ec3980e40114bbfeb8128173daacfc884bd446c9357b59336852b22d2603",
+  "model": "qwen3.7-flash-2026-07-15",
+  "payload": {
+    "mechanical": {
+      "interpretations": [
+        {
+          "evidence_ids": [
+            "M01",
+            "M02"
+          ],
+          "text_en": "Synergistic effects at optimal loadings promote uniform dispersion. Weak filler networks inhibit stress concentration, and C3N4 sheet orientation accelerates stress dispersion, collectively enhancing mechanical properties.",
+          "text_zh": "适量C3N4/SiO2协同作用促进均匀分散，弱填料网络抑制应力集中，C3N4片层取向加速应力分散，从而提升力学性能。"
+        },
+        {
+          "evidence_ids": [
+            "M04",
+            "M05"
+          ],
+          "text_en": "Changes in tan δ at 0°C and 60°C indicate simultaneous improvement in wet skid resistance and reduction in rolling resistance, attributed to strong filler-rubber interfacial interactions and Tg shift to higher temperatures.",
+          "text_zh": "tan δ在0°C和60°C的变化表明该体系能同时改善湿抓地力与降低滚动阻力，归因于填料-橡胶强界面相互作用及Tg向高温偏移。"
+        },
+        {
+          "evidence_ids": [
+            "M01",
+            "M06",
+            "M07"
+          ],
+          "text_en": "Exceeding 5% C3N4 leads to stacking into strong filler networks, reducing effective rubber volume and causing declines in tensile strength and elongation at break.",
+          "text_zh": "C3N4含量超过5%后易堆叠形成强填料网络，减少有效橡胶体积，导致拉伸强度与断裂伸长率下降。"
+        }
+      ],
+      "limitations_en": [
+        "tan δ serves only as a proxy for tire performance without direct tire test data",
+        "Only a limited range of C3N4 loadings was evaluated, leaving higher concentrations uncharacterized",
+        "Quantitative crosslinking density data explaining the elongation at break decline is not provided"
+      ],
+      "limitations_zh": [
+        "tan δ仅作为轮胎性能的代理指标，未提供直接轮胎测试数据",
+        "仅评估了有限范围的C3N4添加量，更高含量行为未知",
+        "断裂伸长率随C3N4增加而下降的具体交联密度定量数据未提供"
+      ],
+      "methods": [
+        {
+          "condition_en": "Strain sweep from 0.5% to 100%",
+          "condition_zh": "应变扫描0.5%至100%",
+          "evidence_ids": [
+            "M03"
+          ],
+          "name_en": "Dynamic rheological testing",
+          "name_zh": "动态流变测试"
+        },
+        {
+          "condition_en": "Various C3N4 contents (3% to 7%)",
+          "condition_zh": "不同C3N4含量(3%至7%)",
+          "evidence_ids": [
+            "M02",
+            "M07"
+          ],
+          "name_en": "Uniaxial tensile testing",
+          "name_zh": "单轴拉伸测试"
+        }
+      ],
+      "results": [
+        {
+          "comparison_en": "Improved 1580% compared to pristine SSBR/BR",
+          "comparison_zh": "较纯SSBR/BR提升1580%",
+          "evidence_ids": [
+            "M01",
+            "M07",
+            "M10"
+          ],
+          "metric_en": "Tensile strength",
+          "metric_zh": "拉伸强度",
+          "sample": "5% C3N4/SiO2-SSBR/BR",
+          "unit": "MPa",
+          "value": "20.53"
+        },
+        {
+          "comparison_en": "Reached minimum value, indicating weakest filler network",
+          "comparison_zh": "达到最小值，表明填料网络最弱",
+          "evidence_ids": [
+            "M06"
+          ],
+          "metric_en": "Storage modulus change ΔG0",
+          "metric_zh": "储能模量变化量ΔG0",
+          "sample": "5% C3N4/SiO2-SSBR/BR",
+          "unit": "-",
+          "value": "-"
+        },
+        {
+          "comparison_en": "Increased compared to SiO2-SSBR/BR",
+          "comparison_zh": "较SiO2-SSBR/BR增加",
+          "evidence_ids": [
+            "M04",
+            "M09"
+          ],
+          "metric_en": "tan δ (0°C)",
+          "metric_zh": "tan δ (0°C)",
+          "sample": "5% C3N4/SiO2-SSBR/BR",
+          "unit": "%",
+          "value": "+10.8%"
+        },
+        {
+          "comparison_en": "Decreased compared to SiO2-SSBR/BR",
+          "comparison_zh": "较SiO2-SSBR/BR降低",
+          "evidence_ids": [
+            "M04",
+            "M09"
+          ],
+          "metric_en": "tan δ (60°C)",
+          "metric_zh": "tan δ (60°C)",
+          "sample": "5% C3N4/SiO2-SSBR/BR",
+          "unit": "%",
+          "value": "-50.5%"
+        }
+      ],
+      "summary_en": "Incorporating C3N4/SiO2 nanohybrids significantly enhanced the mechanical and dynamic properties of SSBR/BR composites. Tensile strength peaked at 20.53 MPa with 5 wt% C3N4, representing a 1580% improvement over pristine SSBR/BR. Dynamic mechanical analysis indicated a 10.8% increase in wet skid resistance (tan δ at 0°C) and a 50.5% reduction in rolling resistance (tan δ at 60°C). Optimal dispersion and weak filler networks at low loadings improved reinforcement, while excessive C3N4 caused stacking and property degradation.",
+      "summary_zh": "添加C3N4/SiO2纳米杂化填料显著改善了SSBR/BR复合材料的力学与动态性能。5% C3N4含量时拉伸强度达峰值20.53 MPa，较纯胶提升1580%；动态力学测试显示湿抓地力（tan δ 0°C）提升10.8%，滚动阻力（tan δ 60°C）降低50.5%。低含量下填料分散均匀且网络较弱，过量则导致堆叠聚集，性能下降。"
+    },
+    "tem": {
+      "interpretations": [
+        {
+          "evidence_ids": [
+            "T03"
+          ],
+          "text_en": "Ultrasonic treatment exfoliates and thins C3N4 layers, increasing specific surface area, which facilitates in-situ SiO2 loading and hybrid formation.",
+          "text_zh": "超声处理使C3N4层剥离变薄，增大比表面积，有利于SiO2的原位负载与杂化体构建。"
+        },
+        {
+          "evidence_ids": [
+            "T02",
+            "M06"
+          ],
+          "text_en": "Filler dispersion in C3N4/SiO2-SSBR/BR composites can be visually assessed via micrographs, aligning with dispersion conclusions drawn from mechanical performance.",
+          "text_zh": "C3N4/SiO2-SSBR/BR复合材料中填料的分散状态可通过显微图像直观评估，与力学性能中的分散性结论一致。"
+        }
+      ],
+      "limitations_en": [
+        "Provides only qualitative morphological descriptions without reporting specific particle size distributions or quantitative dispersion parameters",
+        "Does not provide numerical measurements for the original C3N4 layer thickness"
+      ],
+      "limitations_zh": [
+        "仅提供定性形貌描述，未报告具体的粒径分布或分散度定量参数",
+        "未提供C3N4原始层厚度的数值测量结果"
+      ],
+      "methods": [
+        {
+          "condition_en": "Characterization of C3N4 and C3N4/SiO2 nanohybrids",
+          "condition_zh": "C3N4与C3N4/SiO2纳米杂化体表征",
+          "evidence_ids": [
+            "T01",
+            "T02"
+          ],
+          "name_en": "Transmission electron microscopy",
+          "name_zh": "透射电子显微镜"
+        },
+        {
+          "condition_en": "Cross-sectional morphology of C3N4/SiO2 and SSBR/BR composites",
+          "condition_zh": "C3N4/SiO2及SSBR/BR复合材料截面形貌",
+          "evidence_ids": [
+            "T02"
+          ],
+          "name_en": "Scanning electron microscopy",
+          "name_zh": "扫描电子显微镜"
+        }
+      ],
+      "results": [
+        {
+          "comparison_en": "Exhibits a layered structure",
+          "comparison_zh": "呈现层状结构",
+          "evidence_ids": [
+            "T01",
+            "T03"
+          ],
+          "metric_en": "C3N4 morphology",
+          "metric_zh": "C3N4形貌",
+          "sample": "C3N4",
+          "unit": "-",
+          "value": "-"
+        },
+        {
+          "comparison_en": "Maintains flake structure with more transparent layers, indicating ultrasonic promotion of exfoliation and thinning",
+          "comparison_zh": "保持片状结构，层更透明，表明超声促进剥离变薄",
+          "evidence_ids": [
+            "T03"
+          ],
+          "metric_en": "C3N4/SiO2 morphology",
+          "metric_zh": "C3N4/SiO2形貌",
+          "sample": "C3N4/SiO2",
+          "unit": "-",
+          "value": "-"
+        }
+      ],
+      "summary_en": "TEM and SEM observations reveal that C3N4 exhibits a layered structure. After in-situ SiO2 assembly, the flake morphology is retained. Ultrasonic treatment promotes C3N4 exfoliation and thinning, exposing a larger contact area conducive to SiO2 loading. Filler dispersion within the composites is visually confirmed.",
+      "summary_zh": "TEM与SEM观察表明，C3N4呈现层状结构。原位组装SiO2后仍保持片状形貌，超声处理促使C3N4层剥离变薄，暴露更大接触面积以利于SiO2负载。复合材料中填料分散状态直观可见。"
+    }
+  },
+  "received_at": "2026-07-28T07:29:08.745224+00:00",
+  "request_signature": "3cd5051e67960af57abf19b6bb91fb62d4f28a20ad4eeb780b0f165fc9593115",
+  "schema_version": 1
+}

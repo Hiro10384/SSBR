@@ -1,0 +1,41 @@
+﻿case_id,language,dataset_version,task_type,question,mode,category,difficulty,sample_count,response_time_ms,faithfulness,answer_relevancy,context_precision,context_recall,answer_correctness,citation_accuracy,recommendation_completeness,expected_sample_recall,source_coverage,retrieved_sources,retrieved_samples,answer_preview
+CUR-001,en,2026-08-06.current-three-library.v1,answer,How does amino functionalization in Journal-071 change silica dispersion and tire dynamic performance?,current,journal_pure,medium,3,78625,1.000,0.713,1.000,1.000,0.712,1.000,1.000,1.000,1.000,journal,journal::Journal-071|journal::Journal-071|journal::Journal-071,"## Evidence-bound answer
+
+### Journal-071
+- Mechanism / Dispersion: Amino-containing 1,1-diphenyleth"
+CUR-002,en,2026-08-06.current-three-library.v1,answer,What mechanism and dynamic-performance advantages does the VOC-free BEP coupling agent in Journal-029 have over Si-69?,current,journal_pure,easy,3,8947,1.000,0.731,1.000,1.000,0.742,1.000,1.000,1.000,1.000,journal,journal::Journal-029|journal::Journal-029|journal::Journal-029,"## Evidence-bound answer
+
+### Journal-029
+- Mechanism: [2.] Interfacial Modification Mechanism - Epo"
+CUR-003,en,2026-08-06.current-three-library.v1,answer,What end-capping conditions and efficiencies are recommended for POSS dual-end functionalized SSBR in Thesis-014?,current,thesis_pure,medium,3,19360,0.875,0.846,1.000,0.000,0.394,1.000,0.000,1.000,0.000,journal,journal::Thesis-014|journal::Thesis-014|journal::Thesis-014,"## Evidence-bound answer
+
+###
+- Process conditions: (2)考察了结构调节剂用量 、 POSS用量 、 PS分子量 、 封端温度和封端反应 (Sour"
+CUR-004,en,2026-08-06.current-three-library.v1,answer,How does Thesis-035 assess the benefits and limitations of ESSBR as a VOC-free macromolecular coupling agent?,current,thesis_pure,medium,3,18851,0.875,0.551,1.000,0.250,0.465,1.000,1.000,1.000,0.000,journal,journal::Thesis-035|journal::Thesis-035|journal::Thesis-035,"## Evidence-bound answer
+
+###
+- With the help of the reaction between epoxy groups and silicon hydro"
+CUR-005,en,2026-08-06.current-three-library.v1,answer,"Which key process windows does Patent-001 claim for an end-functionalized SSBR/silica composite, and what dynamic performance is reported for Example 1?",current,patent_pure,hard,3,28312,0.920,0.708,1.000,0.333,0.285,1.000,1.000,1.000,0.000,journal,journal::Patent-001|journal::Patent-001|journal::Patent-001,"## Evidence-bound answer
+
+### Patent-001
+- Process conditions: 表1 编号 0'°C tans 60°C tan8 白炭黑/the cit"
+CUR-006,en,2026-08-06.current-three-library.v1,answer,"What are the formulation boundaries of the low-Tg functionalized SBR tread in Patent-026, and does Example W1 improve the braking/rolling-resistance balance?",current,patent_pure,hard,3,78604,0.929,0.557,1.000,0.000,0.566,1.000,1.000,1.000,0.000,journal,journal::Patent-026|journal::Patent-026|journal::Patent-026,"## Evidence-bound answer
+
+### Patent-026
+- Dynamic performance: The shear modulus G* at 60° C was ca"
+CUR-007,en,2026-08-06.current-three-library.v1,synthesize,Synthesize the Journal-029 BEP route and the Thesis-035 ESSBR route for VOC-free silica interface modification.,current,journal_thesis,hard,5,57450,0.882,0.538,1.000,0.250,0.518,1.000,1.000,1.000,0.500,journal,journal::Thesis-035|journal::Journal-029|journal::Journal-029|journal::Journal-029|journal::Journal-029,"## Evidence-bound answer
+
+### Journal-029
+- Mechanism / Quantitative effect: [DMA tan δ-Temperature "
+CUR-008,en,2026-08-06.current-three-library.v1,synthesize,"Synthesize the amino-functional routes in Journal-071 and Patent-026: how do they act in silica systems, and what evidence does each provide?",current,journal_patent,hard,5,99929,0.941,0.576,1.000,0.000,0.442,1.000,1.000,1.000,0.500,journal,journal::Journal-071|journal::Journal-071|journal::Journal-071|journal::Journal-071|journal::Patent-026,"## Evidence-bound answer
+
+### Journal-071
+- Mechanism / Quantitative effect: Hydrogen bonds formed b"
+CUR-009,en,2026-08-06.current-three-library.v1,synthesize,How does the ESSBR preparation evidence in Patent-002 complement the composite-application evidence in Thesis-035?,current,thesis_patent,hard,5,128494,0.944,0.607,1.000,0.250,0.330,1.000,1.000,1.000,0.000,journal,journal::Thesis-035|journal::Thesis-035|journal::Patent-002|journal::Thesis-035|journal::Thesis-035,"## Evidence-bound answer
+
+###
+- Application / Quantitative effect: 表4-3 不同silica/SSBR/BR 复合材料的60°CTa"
+CUR-010,en,2026-08-06.current-three-library.v1,synthesize,"Synthesize evidence from Journal-071, Thesis-038, and Patent-001 on the mechanisms and quantitative effects of amino functionalization, siloxane additives, and halosilane end-capping for improving the SSBR/silica interface.",current,three_library,hard,5,62275,0.926,0.755,1.000,0.000,0.695,1.000,1.000,1.000,0.333,journal,journal::Thesis-038|journal::Thesis-038|journal::Journal-071|journal::Thesis-038|journal::Patent-001,"## Evidence-bound answer
+
+### Journal-071
+- Mechanism / Quantitative effect: Hydrogen bonds formed b"

@@ -1,0 +1,78 @@
+# SSBR Project - Unified Dependencies
+# Created: 2026-03-08
+# Python Version: 3.10+
+
+# =============================================================================
+# Core Dependencies (RAG System & Data Processing)
+# =============================================================================
+
+# Excel 读写
+openpyxl>=3.1.0
+
+# YAML 解析
+pyyaml>=6.0
+
+# PDF text extraction for direct English literature ingestion
+pypdf>=6.0.0
+pymupdf>=1.27.2
+cryptography>=49.0.0
+
+# OpenAI Embedding API
+openai>=1.0.0
+
+# Anthropic Claude API (可选，用于生成回答，优先于 OpenAI)
+anthropic>=0.18.0
+
+# 数值计算 (余弦相似度等)
+numpy>=1.24.0
+
+# 进度条显示
+tqdm>=4.65.0
+
+# 剪贴板操作 (import_metadata.py --clipboard)
+pyperclip>=1.8.0
+
+# =============================================================================
+# Demo Application Dependencies
+# =============================================================================
+
+# Web UI 界面 (Gradio Demo)
+gradio>=4.0.0
+fastapi>=0.110.0
+uvicorn>=0.29.0
+
+# =============================================================================
+# RAG QA Enhancement Dependencies (003-rag-qa-enhancement)
+# =============================================================================
+
+# 交叉编码器重排 (bge-reranker-base)
+# 注意: 必须使用以下版本组合，否则模型加载会失败
+sentence-transformers==2.7.0
+transformers==4.40.0
+huggingface-hub>=0.19.3,<1.0
+sentencepiece>=0.2.0
+sacremoses>=0.1.1
+
+# ChromaDB 向量数据库 (替代 JSON 缓存)
+chromadb>=0.4.0
+
+# =============================================================================
+# RAGAS Evaluation Dependencies (004-multi-literature-synthesis)
+# =============================================================================
+
+# RAGAS - RAG 评估框架
+ragas>=0.1.0
+
+# HuggingFace Datasets (RAGAS 依赖)
+datasets>=2.14.0
+
+# 可视化 (RAGAS 评测报告图表)
+matplotlib>=3.7.0
+python-dotenv>=1.0.0
+
+# =============================================================================
+# Development / Verification Dependencies
+# =============================================================================
+
+pytest>=8.0.0
+ruff>=0.6.0

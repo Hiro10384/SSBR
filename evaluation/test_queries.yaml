@@ -1,0 +1,72 @@
+test_cases:
+  - id: Q001
+    category: dispersion
+    query: "How can functionalization improve silica dispersion in SSBR compounds?"
+    relevant: ["SSBR-005", "SSBR-018", "SSBR-021", "SSBR-062"]
+    acceptable: ["SSBR-001", "SSBR-002", "SSBR-003", "SSBR-004"]
+
+  - id: Q002
+    category: functionalization_degree
+    query: "What trade-off is observed as MPTES functionalization increases in the SSBR-003 to SSBR-005 series?"
+    relevant: ["SSBR-003", "SSBR-004", "SSBR-005"]
+    acceptable: ["SSBR-002"]
+
+  - id: Q003
+    category: comparison
+    query: "Compare carboxyl and high-level alkoxysilane functionalization for silica-filled SSBR."
+    relevant: ["SSBR-002", "SSBR-005"]
+    acceptable: ["SSBR-001", "SSBR-003", "SSBR-004"]
+
+  - id: Q004
+    category: amino_functionalization
+    query: "Compare chain-end and in-chain amino functionalization for silica-filled SSBR."
+    relevant: ["SSBR-018", "SSBR-021"]
+    acceptable: []
+
+  - id: Q005
+    category: epoxy_functionalization
+    query: "What tire-performance values are reported for epoxy-functionalized SSBR-062?"
+    relevant: ["SSBR-062"]
+    acceptable: []
+
+  - id: Q006
+    category: sustainable_formulation
+    query: "What bio-based modification and filler are studied in SSBR-026?"
+    relevant: ["SSBR-026"]
+    acceptable: []
+
+  - id: Q007
+    category: filler_modification
+    query: "What modifier is used for nanosilica in SSBR-043?"
+    relevant: ["SSBR-043"]
+    acceptable: []
+
+  - id: Q008
+    category: evidence_validity
+    query: "Why is SSBR-100 marked as rejected?"
+    relevant: ["SSBR-100"]
+    acceptable: []
+
+  - id: Q009
+    category: thesis_functionalized_ssbr
+    query: "What does the Chigusa Yamada thesis report about functionalized S-SBR with silica?"
+    relevant: ["THESIS-4E18519220FC"]
+    acceptable: ["SSBR-018", "SSBR-021", "SSBR-062"]
+
+  - id: Q010
+    category: thesis_reactive_mixing
+    query: "What reactive mixing conditions are reported in the Reuvekamp thesis for silica/TESPT/S-SBR/BR compounds?"
+    relevant: ["THESIS-201642CB237B"]
+    acceptable: ["THESIS-D3542CB6ACCD", "THESIS-10598DF05486"]
+
+  - id: Q011
+    category: thesis_tire_performance
+    query: "Which thesis evidence discusses silica-filled tire tread compounds and the balance of wet grip and rolling resistance?"
+    relevant: ["THESIS-FDB583170EF8", "THESIS-B2C2C4A1A05A"]
+    acceptable: ["SSBR-046", "SSBR-062", "THESIS-2995C6866D07"]
+
+  - id: Q012
+    category: thesis_sustainable_filler
+    query: "What sustainable reinforcing filler is studied with SSBR/BR in the Priyanka Sekar thesis?"
+    relevant: ["THESIS-AB1AB6BCDE52"]
+    acceptable: []

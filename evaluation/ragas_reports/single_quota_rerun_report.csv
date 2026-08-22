@@ -1,0 +1,13 @@
+﻿question,mode,sample_count,response_time_ms,faithfulness,answer_relevancy,context_precision,context_recall,citation_accuracy,recommendation_completeness,answer_preview
+What tan delta at 60 C level is desirable for low rolling resistance?,single,3,20666,0.553,0.740,1.000,0.500,1.000,0.000,"## Direct Answer
+
+For low rolling resistance in SSBR tire applications, a **lower tan δ at 60°C is d"
+What tensile strength is reported for carboxyl-functionalized SSBR?,single,3,12724,0.857,0.993,1.000,1.000,1.000,0.250,"**Direct Answer:** The carboxyl-functionalized SSBR reports a tensile strength of **26 MPa**.
+
+**Sup"
+How does vinyl content affect SSBR properties?,single,3,21608,0.816,0.993,1.000,0.667,1.000,0.000,"## Effect of Vinyl Content on SSBR Properties
+
+Vinyl content significantly influences SSBR propertie"
+What performance profile is reported for beta-myrcene-copolymerized SSBR-026?,single,3,16259,0.789,0.000,0.000,0.000,1.000,0.250,"## Answer
+
+**No information is available for beta-myrcene-copolymerized the candidate in the retriev"

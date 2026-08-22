@@ -1,0 +1,6 @@
+﻿metric,EN pre-optimization,EN V18 optimized,delta
+Faithfulness,0.929,0.931,+0.002
+Answer Relevancy,0.658,0.642,-0.017
+Context Precision,1.000,0.950,-0.050
+Context Recall,0.308,0.842,+0.533
+Answer Correctness,0.515,0.717,+0.202

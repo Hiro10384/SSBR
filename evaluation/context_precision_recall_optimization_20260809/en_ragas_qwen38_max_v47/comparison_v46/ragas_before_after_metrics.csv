@@ -1,0 +1,6 @@
+﻿metric,V46-DeepSeek,V47-Qwen3.8-Max,delta
+Faithfulness,0.993,0.983,-0.010
+Answer Relevancy,0.988,0.986,-0.002
+Context Precision,1.000,1.000,+0.000
+Context Recall,0.900,0.925,+0.025
+Answer Correctness,0.848,0.866,+0.017

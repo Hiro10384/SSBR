@@ -1,0 +1,15 @@
+﻿question,mode,sample_count,response_time_ms,faithfulness,answer_relevancy,context_precision,context_recall,citation_accuracy,recommendation_completeness,answer_preview
+What reagent and functional group are reported for SSBR-001?,single,3,27521,0.923,0.855,1.000,1.000,1.000,0.500,"For SSBR-001, the reported functionalization reagent is 3-mercaptopropanol (MPL), and the resulting "
+What performance balance is reported for carboxyl-functionalized SSBR-002?,single,3,24643,0.905,0.921,1.000,1.000,1.000,0.250,"Carboxyl-functionalized SSBR-002 reports an optimal balance of mechanical properties, rolling resist"
+"What dDeltaG' values are reported for SSBR-003, SSBR-004, and SSBR-005?",single,3,26956,1.000,0.911,0.000,1.000,1.000,0.250,The reported dΔG' values representing silica flocculation for the specified solution-polymerized sty
+What does the direct-English knowledge base report about SSBR-021?,single,3,25040,0.724,0.845,1.000,1.000,1.000,1.000,The direct-English knowledge base reports SSBR-021 as an in-chain amino-functionalized solution-poly
+What tire-performance values are reported for epoxy-functionalized SSBR-062?,single,3,26727,0.962,0.971,1.000,1.000,1.000,0.250,"For epoxy-functionalized SSBR-062, the reported tire-performance values indicate enhanced wet-skid r"
+What bio-based modification and filler are studied in SSBR-026?,single,3,39195,0.950,0.927,1.000,1.000,1.000,0.750,"In SSBR-026, the bio-based modification utilizes β-myrcene, a bio-based monoterpene, as the function"
+What modifier is used for nanosilica in SSBR-043?,single,3,31462,0.818,0.961,1.000,1.000,1.000,0.500,The modifier utilized for nanosilica in the SSBR-043 formulation is [3-(2-aminoethyl) aminopropyl] t
+Why is SSBR-100 marked as rejected?,single,3,20289,0.688,0.900,1.000,1.000,1.000,0.750,SSBR-100 is marked as rejected because the sample ID does not map to any actual SSBR formulation wit
+What does the Chigusa Yamada thesis report about functionalized S-SBR with silica?,single,3,26448,0.900,0.582,1.000,1.000,1.000,1.000,The Chigusa Yamada thesis reports an investigation into the influence of differently functionalized 
+What sustainable filler is studied in the Priyanka Sekar thesis for SSBR/BR tire compounds?,single,3,29660,0.864,0.997,1.000,1.000,1.000,0.250,The sustainable filler studied in the Priyanka Sekar thesis for SSBR/BR tire compounds is hydrotherm
+What does the Somayeh Maghami thesis cover about silica-filled tire tread compounds?,single,3,20870,0.838,0.654,1.000,1.000,1.000,0.000,The Somayeh Maghami thesis primarily investigates the viscoelastic properties of silica-filled tire 
+What reactive mixing conditions are reported in the Reuvekamp thesis for silica/TESPT/S-SBR/BR compounds?,single,3,30537,0.450,0.000,1.000,1.000,1.000,0.250,"**Reference only: the retrieved evidence has medium relevance.**
+
+Based on the retrieved samples, sp"

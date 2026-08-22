@@ -1,0 +1,4 @@
+﻿version,faithfulness,answer_relevancy,context_precision,context_recall,citation_accuracy,recommendation_completeness,avg_response_time_s
+V1 final,0.868,0.806,0.821,0.893,0.929,0.571,12.818
+V2 final_v2,0.831,0.679,0.893,0.911,1.0,0.482,12.595
+V3 final_v3,0.9,0.932,0.893,0.929,0.929,0.482,11.247

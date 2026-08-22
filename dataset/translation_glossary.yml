@@ -1,0 +1,35 @@
+project: SSBR English parallel corpus
+source_language: zh-CN
+target_language: en
+rules:
+  - Preserve sample IDs such as SSBR-001 exactly.
+  - Preserve DOI, formulas, SMILES, units, temperatures, numeric values, and reagent abbreviations exactly unless a glossary entry says otherwise.
+  - Preserve YAML front matter keys. Translate only human-readable string values.
+  - Do not invent, normalize, omit, or rewrite scientific data.
+terms:
+  白炭黑: silica
+  滚动阻力: rolling resistance
+  湿地抓地力: wet grip
+  湿滑抓地力: wet grip
+  官能化: functionalization
+  官能团: functional group
+  Payne 效应: Payne effect
+  Payne效应: Payne effect
+  溶聚丁苯橡胶: solution-polymerized styrene-butadiene rubber
+  丁苯橡胶: styrene-butadiene rubber
+  界面相互作用: interfacial interaction
+  填料分散: filler dispersion
+  硅烷: silane
+  巯基: mercapto
+  羟基: hydroxyl
+  羧基: carboxyl
+  氨基: amino
+  环氧: epoxy
+  马来酸酐: maleic anhydride
+  结合橡胶: bound rubber
+  玻璃化转变温度: glass transition temperature
+preferred_expansions:
+  SSBR: solution-polymerized styrene-butadiene rubber (SSBR)
+  TEM: transmission electron microscopy (TEM)
+  DSC: differential scanning calorimetry (DSC)
+  NMR: nuclear magnetic resonance (NMR)

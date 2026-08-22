@@ -1,0 +1,7 @@
+﻿metric,previous_7b,v4_flash_final_v3
+Faithfulness,0.587,0.9
+Answer relevancy,0.651,0.932
+Context precision,0.748,0.893
+Context recall,0.576,0.929
+Citation accuracy,1.0,0.929
+Recommendation completeness,0.292,0.482

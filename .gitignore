@@ -1,0 +1,128 @@
+# SSBR English Project - Git Ignore
+
+# Local caches and generated vector databases.
+.cache/
+.gradio/
+*.cache
+english_literature_kb/chroma_db_en/
+english_literature_kb/chroma_db_en_broken_*/
+Thesis/chroma_db/
+**/chroma.sqlite3
+**/index_metadata.pickle
+
+# Formal literature corpora and runtime indexes are managed as separate data artifacts.
+# These directories remain untouched locally; Git stores code and human-readable evidence.
+knowledge_base/
+Thesis/
+Extended/
+english_literature_kb/
+english_literature_kb_extended/
+SSBR文献/
+literature/
+literature_SI/
+
+# Logs and process markers.
+logs/
+*.log
+*.pid
+.last_ragas_run
+.last_ragas_failed_run
+.tmp/
+tmp/
+temp/
+storage/
+dump.rdb
+*.rdb
+test_output.txt
+edge_test_output.txt
+$null
+
+# Secrets and local environment files.
+.env
+.env.*
+!.env.example
+other/env.txt
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa*
+credentials*.json
+secrets*.json
+
+# Large or local binary source assets.
+*.pdf
+*.sqlite3
+*.sqlite3-wal
+*.sqlite3-shm
+*.bin
+*.pickle
+*.pkl
+*.npy
+*.npz
+dataset/backups/
+*.bak.xlsx
+evaluation/**/*.png
+evaluation/**/*.pdf
+evaluation/**/*.log
+evaluation/**/*.pid
+evaluation/**/backups/
+
+# OS files.
+.DS_Store
+Thumbs.db
+desktop.ini
+*.lnk
+*.tmp
+*.swp
+
+# IDE files.
+.vscode/
+.idea/
+
+# Local tool state and test/coverage caches.
+.agents/
+.codex/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+coverage.xml
+htmlcov/
+
+# Backup files.
+*.bak
+*~
+
+# Excel temporary files.
+~$*.xlsx
+~$*.xls
+
+# Python.
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+.venv/
+venv/
+ENV/
+env/
+
+# Jupyter notebooks.
+.ipynb_checkpoints/

@@ -1,0 +1,6 @@
+﻿metric,EN V40,EN V45,delta
+Faithfulness,0.941,0.947,+0.006
+Answer Relevancy,0.986,0.987,+0.001
+Context Precision,0.958,0.833,-0.125
+Context Recall,0.892,0.842,-0.050
+Answer Correctness,0.838,0.856,+0.018

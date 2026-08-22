@@ -1,0 +1,3961 @@
+{
+  "generated_at": "2026-06-27T22:20:02",
+  "test_case_count": 12,
+  "passes": [
+    {
+      "label": "cold",
+      "top_k": 5,
+      "metrics": {
+        "total_queries": 12,
+        "hit_rate": 1.0,
+        "avg_precision": 0.40000000000000013,
+        "mrr": 0.9166666666666666,
+        "expected_sample_recall": 0.9375,
+        "map": 0.85,
+        "ndcg": 0.8887792916502559,
+        "source_coverage": 1.0,
+        "hit_count": 12,
+        "by_category": {
+          "dispersion": {
+            "hit_rate": 1.0,
+            "avg_precision": 0.6,
+            "count": 1
+          },
+          "functionalization_degree": {
+            "hit_rate": 1.0,
+            "avg_precision": 0.8,
+            "count": 1
+          },
+          "comparison": {
+            "hit_rate": 1.0,
+            "avg_precision": 0.8,
+            "count": 1
+          },
+          "amino_functionalization": {
+            "hit_rate": 1.0,
+            "avg_precision": 0.4,
+            "count": 1
+          },
+          "epoxy_functionalization": {
+            "hit_rate": 1.0,
+            "avg_precision": 0.2,
+            "count": 1
+          },
+          "sustainable_formulation": {
+            "hit_rate": 1.0,
+            "avg_precision": 0.2,
+            "count": 1
+          },
+          "filler_modification": {
+            "hit_rate": 1.0,
+            "avg_precision": 0.2,
+            "count": 1
+          },
+          "evidence_validity": {
+            "hit_rate": 1.0,
+            "avg_precision": 0.2,
+            "count": 1
+          },
+          "thesis_functionalized_ssbr": {
+            "hit_rate": 1.0,
+            "avg_precision": 0.2,
+            "count": 1
+          },
+          "thesis_reactive_mixing": {
+            "hit_rate": 1.0,
+            "avg_precision": 0.6,
+            "count": 1
+          },
+          "thesis_tire_performance": {
+            "hit_rate": 1.0,
+            "avg_precision": 0.4,
+            "count": 1
+          },
+          "thesis_sustainable_filler": {
+            "hit_rate": 1.0,
+            "avg_precision": 0.2,
+            "count": 1
+          }
+        }
+      },
+      "elapsed_ms": 9603,
+      "latency": {
+        "avg_ms": 797.1,
+        "p50_ms": 470,
+        "p95_ms": 571
+      },
+      "embedding_cache_hits": 12,
+      "embedding_cache_misses": 0,
+      "queries": [
+        {
+          "id": "Q001",
+          "hit": true,
+          "expected_sample_recall": 0.25,
+          "source_coverage": 1.0,
+          "stage_timings_ms": {
+            "query_preprocess": 2,
+            "sample_content_load": 401,
+            "embedding_query": 14,
+            "chroma_literature_search": 113,
+            "chroma_thesis_search": 95,
+            "chroma_total_search": 4003,
+            "lexical_search": 84,
+            "source_fusion": 0,
+            "search_total": 4528
+          },
+          "retrieval_diagnostics": {
+            "query": "How can functionalization improve silica dispersion in SSBR compounds?",
+            "expanded_query": "functionalization improve silica dispersion ssbr compounds sio2 si o2 silicon dioxide white carbon black s-sbr solution styrene butadiene rubber solution-polymerized styrene-butadiene rubber",
+            "expanded_terms": [
+              "functionalization",
+              "improve",
+              "silica",
+              "dispersion",
+              "ssbr",
+              "compounds",
+              "sio2",
+              "si o2",
+              "silicon dioxide",
+              "white carbon black",
+              "s-sbr",
+              "solution styrene butadiene rubber",
+              "solution-polymerized styrene-butadiene rubber"
+            ],
+            "intent": "journal_pure",
+            "embedding_cache_hit": true,
+            "lexical_index_ready": true,
+            "dense_result_count": 73,
+            "lexical_result_count": 80,
+            "fused_result_count": 85,
+            "source_counts_top_k": {
+              "journal": 5
+            },
+            "top_k": [
+              {
+                "sample_id": "SSBR-018",
+                "source": "journal",
+                "dense_rank": 1,
+                "lexical_rank": 27,
+                "fused_score": 0.7788440810662729,
+                "similarity": 0.7788070440292358
+              },
+              {
+                "sample_id": "SSBR-048",
+                "source": "journal",
+                "dense_rank": 2,
+                "lexical_rank": 16,
+                "fused_score": 0.7735116229057312,
+                "similarity": 0.7734491229057312
+              },
+              {
+                "sample_id": "SSBR-023",
+                "source": "journal",
+                "dense_rank": 3,
+                "lexical_rank": 73,
+                "fused_score": 0.7677149072215982,
+                "similarity": 0.7677012085914612
+              },
+              {
+                "sample_id": "SSBR-003",
+                "source": "journal",
+                "dense_rank": 4,
+                "lexical_rank": 54,
+                "fused_score": 0.7622250729313603,
+                "similarity": 0.7622065544128418
+              },
+              {
+                "sample_id": "SSBR-001",
+                "source": "journal",
+                "dense_rank": 5,
+                "lexical_rank": 56,
+                "fused_score": 0.7619721050943647,
+                "similarity": 0.7619542479515076
+              }
+            ]
+          }
+        },
+        {
+          "id": "Q002",
+          "hit": true,
+          "expected_sample_recall": 1.0,
+          "source_coverage": 1.0,
+          "stage_timings_ms": {
+            "query_preprocess": 0,
+            "sample_content_load": 148,
+            "embedding_query": 16,
+            "chroma_literature_search": 158,
+            "chroma_thesis_search": 86,
+            "chroma_total_search": 254,
+            "lexical_search": 81,
+            "source_fusion": 0,
+            "search_total": 571
+          },
+          "retrieval_diagnostics": {
+            "query": "What trade-off is observed as MPTES functionalization increases in the SSBR-003 to SSBR-005 series?",
+            "expanded_query": "trade-off observed mptes functionalization increases ssbr-003 ssbr-005 series epoxidized ssbr epoxy-functionalized ssbr epoxy functionalized ssbr essbr 3-mercaptopropyltriethoxysilane mercaptopropyl triethoxysilane s-sbr ssbr solution styrene butadiene rubber solution-polymerized styrene-butadiene rubber",
+            "expanded_terms": [
+              "trade-off",
+              "observed",
+              "mptes",
+              "functionalization",
+              "increases",
+              "ssbr-003",
+              "ssbr-005",
+              "series",
+              "epoxidized ssbr",
+              "epoxy-functionalized ssbr",
+              "epoxy functionalized ssbr",
+              "essbr",
+              "3-mercaptopropyltriethoxysilane",
+              "mercaptopropyl triethoxysilane",
+              "s-sbr",
+              "ssbr",
+              "solution styrene butadiene rubber",
+              "solution-polymerized styrene-butadiene rubber"
+            ],
+            "intent": "comparison",
+            "embedding_cache_hit": true,
+            "lexical_index_ready": true,
+            "dense_result_count": 78,
+            "lexical_result_count": 69,
+            "fused_result_count": 85,
+            "source_counts_top_k": {
+              "journal": 5
+            },
+            "top_k": [
+              {
+                "sample_id": "SSBR-003",
+                "source": "journal",
+                "dense_rank": 2,
+                "lexical_rank": 1,
+                "fused_score": 0.99,
+                "similarity": 0.99
+              },
+              {
+                "sample_id": "SSBR-005",
+                "source": "journal",
+                "dense_rank": 5,
+                "lexical_rank": 6,
+                "fused_score": 0.99,
+                "similarity": 0.99
+              },
+              {
+                "sample_id": "SSBR-004",
+                "source": "journal",
+                "dense_rank": 1,
+                "lexical_rank": 3,
+                "fused_score": 0.9,
+                "similarity": 0.9
+              },
+              {
+                "sample_id": "SSBR-001",
+                "source": "journal",
+                "dense_rank": 9,
+                "lexical_rank": 69,
+                "fused_score": 0.7455203104019165,
+                "similarity": 0.7455203104019165
+              },
+              {
+                "sample_id": "SSBR-002",
+                "source": "journal",
+                "dense_rank": 22,
+                "lexical_rank": null,
+                "fused_score": 0.7272256183624267,
+                "similarity": 0.7272256183624267
+              }
+            ]
+          }
+        },
+        {
+          "id": "Q003",
+          "hit": true,
+          "expected_sample_recall": 1.0,
+          "source_coverage": 1.0,
+          "stage_timings_ms": {
+            "query_preprocess": 0,
+            "sample_content_load": 84,
+            "embedding_query": 3,
+            "chroma_literature_search": 109,
+            "chroma_thesis_search": 109,
+            "chroma_total_search": 228,
+            "lexical_search": 81,
+            "source_fusion": 0,
+            "search_total": 470
+          },
+          "retrieval_diagnostics": {
+            "query": "Compare carboxyl and high-level alkoxysilane functionalization for silica-filled SSBR.",
+            "expanded_query": "compare carboxyl high-level alkoxysilane functionalization silica-filled ssbr silica sio2 si o2 silicon dioxide white carbon black mua mercaptoundecanoic acid 11-mercaptoundecanoic acid s-sbr solution styrene butadiene rubber solution-polymerized styrene-butadiene rubber",
+            "expanded_terms": [
+              "compare",
+              "carboxyl",
+              "high-level",
+              "alkoxysilane",
+              "functionalization",
+              "silica-filled",
+              "ssbr",
+              "silica",
+              "sio2",
+              "si o2",
+              "silicon dioxide",
+              "white carbon black",
+              "mua",
+              "mercaptoundecanoic acid",
+              "11-mercaptoundecanoic acid",
+              "s-sbr",
+              "solution styrene butadiene rubber",
+              "solution-polymerized styrene-butadiene rubber"
+            ],
+            "intent": "comparison",
+            "embedding_cache_hit": true,
+            "lexical_index_ready": true,
+            "dense_result_count": 74,
+            "lexical_result_count": 67,
+            "fused_result_count": 78,
+            "source_counts_top_k": {
+              "journal": 5
+            },
+            "top_k": [
+              {
+                "sample_id": "SSBR-003",
+                "source": "journal",
+                "dense_rank": 1,
+                "lexical_rank": 18,
+                "fused_score": 0.928800973892212,
+                "similarity": 0.928800973892212
+              },
+              {
+                "sample_id": "SSBR-005",
+                "source": "journal",
+                "dense_rank": 2,
+                "lexical_rank": 22,
+                "fused_score": 0.9237489438056946,
+                "similarity": 0.9237489438056946
+              },
+              {
+                "sample_id": "SSBR-030",
+                "source": "journal",
+                "dense_rank": 13,
+                "lexical_rank": 11,
+                "fused_score": 0.9,
+                "similarity": 0.9
+              },
+              {
+                "sample_id": "SSBR-004",
+                "source": "journal",
+                "dense_rank": 14,
+                "lexical_rank": 19,
+                "fused_score": 0.9,
+                "similarity": 0.9
+              },
+              {
+                "sample_id": "SSBR-002",
+                "source": "journal",
+                "dense_rank": 18,
+                "lexical_rank": 1,
+                "fused_score": 0.9,
+                "similarity": 0.9
+              }
+            ]
+          }
+        },
+        {
+          "id": "Q004",
+          "hit": true,
+          "expected_sample_recall": 1.0,
+          "source_coverage": 1.0,
+          "stage_timings_ms": {
+            "query_preprocess": 0,
+            "sample_content_load": 82,
+            "embedding_query": 3,
+            "chroma_literature_search": 100,
+            "chroma_thesis_search": 96,
+            "chroma_total_search": 209,
+            "lexical_search": 80,
+            "source_fusion": 0,
+            "search_total": 415
+          },
+          "retrieval_diagnostics": {
+            "query": "Compare chain-end and in-chain amino functionalization for silica-filled SSBR.",
+            "expanded_query": "compare chain-end in-chain amino functionalization silica-filled ssbr silica sio2 si o2 silicon dioxide white carbon black chain end alpha omega alpha,omega a,w bifunctional difunctional s-sbr solution styrene butadiene rubber solution-polymerized styrene-butadiene rubber",
+            "expanded_terms": [
+              "compare",
+              "chain-end",
+              "in-chain",
+              "amino",
+              "functionalization",
+              "silica-filled",
+              "ssbr",
+              "silica",
+              "sio2",
+              "si o2",
+              "silicon dioxide",
+              "white carbon black",
+              "chain end",
+              "alpha omega",
+              "alpha,omega",
+              "a,w",
+              "bifunctional",
+              "difunctional",
+              "s-sbr",
+              "solution styrene butadiene rubber",
+              "solution-polymerized styrene-butadiene rubber"
+            ],
+            "intent": "comparison",
+            "embedding_cache_hit": true,
+            "lexical_index_ready": true,
+            "dense_result_count": 75,
+            "lexical_result_count": 68,
+            "fused_result_count": 82,
+            "source_counts_top_k": {
+              "journal": 5
+            },
+            "top_k": [
+              {
+                "sample_id": "SSBR-018",
+                "source": "journal",
+                "dense_rank": 1,
+                "lexical_rank": 2,
+                "fused_score": 0.914114134311676,
+                "similarity": 0.914114134311676
+              },
+              {
+                "sample_id": "SSBR-021",
+                "source": "journal",
+                "dense_rank": 2,
+                "lexical_rank": 1,
+                "fused_score": 0.9,
+                "similarity": 0.9
+              },
+              {
+                "sample_id": "SSBR-061",
+                "source": "journal",
+                "dense_rank": 5,
+                "lexical_rank": 61,
+                "fused_score": 0.8502232003211975,
+                "similarity": 0.8502232003211975
+              },
+              {
+                "sample_id": "SSBR-048",
+                "source": "journal",
+                "dense_rank": 8,
+                "lexical_rank": 27,
+                "fused_score": 0.8224848079681396,
+                "similarity": 0.8224848079681396
+              },
+              {
+                "sample_id": "SSBR-001",
+                "source": "journal",
+                "dense_rank": 3,
+                "lexical_rank": 39,
+                "fused_score": 0.7782445660248781,
+                "similarity": 0.7782189249992371
+              }
+            ]
+          }
+        },
+        {
+          "id": "Q005",
+          "hit": true,
+          "expected_sample_recall": 1.0,
+          "source_coverage": 1.0,
+          "stage_timings_ms": {
+            "query_preprocess": 0,
+            "sample_content_load": 70,
+            "embedding_query": 3,
+            "chroma_literature_search": 89,
+            "chroma_thesis_search": 98,
+            "chroma_total_search": 198,
+            "lexical_search": 90,
+            "source_fusion": 2,
+            "search_total": 393
+          },
+          "retrieval_diagnostics": {
+            "query": "What tire-performance values are reported for epoxy-functionalized SSBR-062?",
+            "expanded_query": "tire-performance values reported epoxy-functionalized ssbr-062 epoxidized ssbr epoxy-functionalized ssbr epoxy functionalized ssbr essbr s-sbr ssbr solution styrene butadiene rubber solution-polymerized styrene-butadiene rubber",
+            "expanded_terms": [
+              "tire-performance",
+              "values",
+              "reported",
+              "epoxy-functionalized",
+              "ssbr-062",
+              "epoxidized ssbr",
+              "epoxy-functionalized ssbr",
+              "epoxy functionalized ssbr",
+              "essbr",
+              "s-sbr",
+              "ssbr",
+              "solution styrene butadiene rubber",
+              "solution-polymerized styrene-butadiene rubber"
+            ],
+            "intent": "journal_pure",
+            "embedding_cache_hit": true,
+            "lexical_index_ready": true,
+            "dense_result_count": 73,
+            "lexical_result_count": 59,
+            "fused_result_count": 84,
+            "source_counts_top_k": {
+              "journal": 5
+            },
+            "top_k": [
+              {
+                "sample_id": "SSBR-062",
+                "source": "journal",
+                "dense_rank": 19,
+                "lexical_rank": 7,
+                "fused_score": 0.99,
+                "similarity": 0.99
+              },
+              {
+                "sample_id": "SSBR-116",
+                "source": "journal",
+                "dense_rank": 16,
+                "lexical_rank": 4,
+                "fused_score": 0.9,
+                "similarity": 0.9
+              },
+              {
+                "sample_id": "SSBR-099",
+                "source": "journal",
+                "dense_rank": 22,
+                "lexical_rank": 6,
+                "fused_score": 0.9,
+                "similarity": 0.9
+              },
+              {
+                "sample_id": "SSBR-115",
+                "source": "journal",
+                "dense_rank": 4,
+                "lexical_rank": 9,
+                "fused_score": 0.846429603099823,
+                "similarity": 0.846429603099823
+              },
+              {
+                "sample_id": "SSBR-106",
+                "source": "journal",
+                "dense_rank": 7,
+                "lexical_rank": 5,
+                "fused_score": 0.8356672096252441,
+                "similarity": 0.8356672096252441
+              }
+            ]
+          }
+        },
+        {
+          "id": "Q006",
+          "hit": true,
+          "expected_sample_recall": 1.0,
+          "source_coverage": 1.0,
+          "stage_timings_ms": {
+            "query_preprocess": 0,
+            "sample_content_load": 73,
+            "embedding_query": 11,
+            "chroma_literature_search": 133,
+            "chroma_thesis_search": 97,
+            "chroma_total_search": 322,
+            "lexical_search": 124,
+            "source_fusion": 0,
+            "search_total": 536
+          },
+          "retrieval_diagnostics": {
+            "query": "What bio-based modification and filler are studied in SSBR-026?",
+            "expanded_query": "bio-based modification filler studied ssbr-026 s-sbr ssbr solution styrene butadiene rubber solution-polymerized styrene-butadiene rubber",
+            "expanded_terms": [
+              "bio-based",
+              "modification",
+              "filler",
+              "studied",
+              "ssbr-026",
+              "s-sbr",
+              "ssbr",
+              "solution styrene butadiene rubber",
+              "solution-polymerized styrene-butadiene rubber"
+            ],
+            "intent": "journal_pure",
+            "embedding_cache_hit": true,
+            "lexical_index_ready": true,
+            "dense_result_count": 78,
+            "lexical_result_count": 66,
+            "fused_result_count": 82,
+            "source_counts_top_k": {
+              "journal": 5
+            },
+            "top_k": [
+              {
+                "sample_id": "SSBR-026",
+                "source": "journal",
+                "dense_rank": 31,
+                "lexical_rank": 1,
+                "fused_score": 0.99,
+                "similarity": 0.99
+              },
+              {
+                "sample_id": "SSBR-025",
+                "source": "journal",
+                "dense_rank": 1,
+                "lexical_rank": 51,
+                "fused_score": 0.7067950347077613,
+                "similarity": 0.706775426864624
+              },
+              {
+                "sample_id": "SSBR-084",
+                "source": "journal",
+                "dense_rank": 2,
+                "lexical_rank": 28,
+                "fused_score": 0.6965890637806483,
+                "similarity": 0.6965533494949341
+              },
+              {
+                "sample_id": "SSBR-017",
+                "source": "journal",
+                "dense_rank": 3,
+                "lexical_rank": 65,
+                "fused_score": 0.687991089285337,
+                "similarity": 0.6879757046699524
+              },
+              {
+                "sample_id": "SSBR-047",
+                "source": "journal",
+                "dense_rank": 4,
+                "lexical_rank": 19,
+                "fused_score": 0.6856690055947555,
+                "similarity": 0.6856163740158081
+              }
+            ]
+          }
+        },
+        {
+          "id": "Q007",
+          "hit": true,
+          "expected_sample_recall": 1.0,
+          "source_coverage": 1.0,
+          "stage_timings_ms": {
+            "query_preprocess": 0,
+            "sample_content_load": 68,
+            "embedding_query": 11,
+            "chroma_literature_search": 124,
+            "chroma_thesis_search": 93,
+            "chroma_total_search": 232,
+            "lexical_search": 160,
+            "source_fusion": 0,
+            "search_total": 477
+          },
+          "retrieval_diagnostics": {
+            "query": "What modifier is used for nanosilica in SSBR-043?",
+            "expanded_query": "modifier used nanosilica ssbr-043 silica sio2 si o2 silicon dioxide white carbon black s-sbr ssbr solution styrene butadiene rubber solution-polymerized styrene-butadiene rubber",
+            "expanded_terms": [
+              "modifier",
+              "used",
+              "nanosilica",
+              "ssbr-043",
+              "silica",
+              "sio2",
+              "si o2",
+              "silicon dioxide",
+              "white carbon black",
+              "s-sbr",
+              "ssbr",
+              "solution styrene butadiene rubber",
+              "solution-polymerized styrene-butadiene rubber"
+            ],
+            "intent": "journal_pure",
+            "embedding_cache_hit": true,
+            "lexical_index_ready": true,
+            "dense_result_count": 76,
+            "lexical_result_count": 76,
+            "fused_result_count": 84,
+            "source_counts_top_k": {
+              "journal": 5
+            },
+            "top_k": [
+              {
+                "sample_id": "SSBR-043",
+                "source": "journal",
+                "dense_rank": 28,
+                "lexical_rank": 1,
+                "fused_score": 0.99,
+                "similarity": 0.99
+              },
+              {
+                "sample_id": "SSBR-031",
+                "source": "journal",
+                "dense_rank": 1,
+                "lexical_rank": 7,
+                "fused_score": 0.7252520766939435,
+                "similarity": 0.7251092195510864
+              },
+              {
+                "sample_id": "SSBR-002",
+                "source": "journal",
+                "dense_rank": 2,
+                "lexical_rank": 71,
+                "fused_score": 0.720209616352135,
+                "similarity": 0.7201955318450928
+              },
+              {
+                "sample_id": "SSBR-025",
+                "source": "journal",
+                "dense_rank": 3,
+                "lexical_rank": 67,
+                "fused_score": 0.7128867153053853,
+                "similarity": 0.712871789932251
+              },
+              {
+                "sample_id": "SSBR-024",
+                "source": "journal",
+                "dense_rank": 4,
+                "lexical_rank": null,
+                "fused_score": 0.7047042846679688,
+                "similarity": 0.7047042846679688
+              }
+            ]
+          }
+        },
+        {
+          "id": "Q008",
+          "hit": true,
+          "expected_sample_recall": 1.0,
+          "source_coverage": 1.0,
+          "stage_timings_ms": {
+            "query_preprocess": 1,
+            "sample_content_load": 92,
+            "embedding_query": 6,
+            "chroma_literature_search": 124,
+            "chroma_thesis_search": 111,
+            "chroma_total_search": 244,
+            "lexical_search": 98,
+            "source_fusion": 1,
+            "search_total": 447
+          },
+          "retrieval_diagnostics": {
+            "query": "Why is SSBR-100 marked as rejected?",
+            "expanded_query": "why ssbr-100 marked rejected s-sbr ssbr solution styrene butadiene rubber solution-polymerized styrene-butadiene rubber",
+            "expanded_terms": [
+              "why",
+              "ssbr-100",
+              "marked",
+              "rejected",
+              "s-sbr",
+              "ssbr",
+              "solution styrene butadiene rubber",
+              "solution-polymerized styrene-butadiene rubber"
+            ],
+            "intent": "journal_pure",
+            "embedding_cache_hit": true,
+            "lexical_index_ready": true,
+            "dense_result_count": 87,
+            "lexical_result_count": 71,
+            "fused_result_count": 87,
+            "source_counts_top_k": {
+              "journal": 5
+            },
+            "top_k": [
+              {
+                "sample_id": "SSBR-100",
+                "source": "journal",
+                "dense_rank": 1,
+                "lexical_rank": 4,
+                "fused_score": 0.99,
+                "similarity": 0.99
+              },
+              {
+                "sample_id": "SSBR-101",
+                "source": "journal",
+                "dense_rank": 2,
+                "lexical_rank": null,
+                "fused_score": 0.7005893588066101,
+                "similarity": 0.7005893588066101
+              },
+              {
+                "sample_id": "SSBR-104",
+                "source": "journal",
+                "dense_rank": 3,
+                "lexical_rank": null,
+                "fused_score": 0.699306070804596,
+                "similarity": 0.699306070804596
+              },
+              {
+                "sample_id": "SSBR-108",
+                "source": "journal",
+                "dense_rank": 4,
+                "lexical_rank": 49,
+                "fused_score": 0.6983597512342492,
+                "similarity": 0.6983393430709839
+              },
+              {
+                "sample_id": "SSBR-017",
+                "source": "journal",
+                "dense_rank": 5,
+                "lexical_rank": 60,
+                "fused_score": 0.6971455586115519,
+                "similarity": 0.6971288919448853
+              }
+            ]
+          }
+        },
+        {
+          "id": "Q009",
+          "hit": true,
+          "expected_sample_recall": 1.0,
+          "source_coverage": 1.0,
+          "stage_timings_ms": {
+            "query_preprocess": 1,
+            "sample_content_load": 154,
+            "embedding_query": 9,
+            "chroma_literature_search": 113,
+            "chroma_thesis_search": 101,
+            "chroma_total_search": 224,
+            "lexical_search": 111,
+            "source_fusion": 0,
+            "search_total": 506
+          },
+          "retrieval_diagnostics": {
+            "query": "What does the Chigusa Yamada thesis report about functionalized S-SBR with silica?",
+            "expanded_query": "chigusa yamada thesis report functionalized s-sbr silica sio2 si o2 silicon dioxide white carbon black ssbr solution styrene butadiene rubber solution-polymerized styrene-butadiene rubber",
+            "expanded_terms": [
+              "chigusa",
+              "yamada",
+              "thesis",
+              "report",
+              "functionalized",
+              "s-sbr",
+              "silica",
+              "sio2",
+              "si o2",
+              "silicon dioxide",
+              "white carbon black",
+              "ssbr",
+              "solution styrene butadiene rubber",
+              "solution-polymerized styrene-butadiene rubber"
+            ],
+            "intent": "thesis_pure",
+            "embedding_cache_hit": true,
+            "lexical_index_ready": true,
+            "dense_result_count": 77,
+            "lexical_result_count": 63,
+            "fused_result_count": 82,
+            "source_counts_top_k": {
+              "thesis": 5
+            },
+            "top_k": [
+              {
+                "sample_id": "THESIS-4E18519220FC",
+                "source": "thesis",
+                "dense_rank": 58,
+                "lexical_rank": 1,
+                "fused_score": 0.7421438822746277,
+                "similarity": 0.7411438822746277
+              },
+              {
+                "sample_id": "THESIS-9F45A8016D26",
+                "source": "thesis",
+                "dense_rank": 59,
+                "lexical_rank": 34,
+                "fused_score": 0.6664566515403635,
+                "similarity": 0.6664272397756577
+              },
+              {
+                "sample_id": "THESIS-201642CB237B",
+                "source": "thesis",
+                "dense_rank": 60,
+                "lexical_rank": 5,
+                "fused_score": 0.6480482306003571,
+                "similarity": 0.6478482306003571
+              },
+              {
+                "sample_id": "THESIS-D3542CB6ACCD",
+                "source": "thesis",
+                "dense_rank": 61,
+                "lexical_rank": 39,
+                "fused_score": 0.6461924663201357,
+                "similarity": 0.6461668252944947
+              },
+              {
+                "sample_id": "THESIS-DCA143CB08BC",
+                "source": "thesis",
+                "dense_rank": 62,
+                "lexical_rank": 33,
+                "fused_score": 0.6373464376023322,
+                "similarity": 0.6373161345720292
+              }
+            ]
+          }
+        },
+        {
+          "id": "Q010",
+          "hit": true,
+          "expected_sample_recall": 1.0,
+          "source_coverage": 1.0,
+          "stage_timings_ms": {
+            "query_preprocess": 0,
+            "sample_content_load": 79,
+            "embedding_query": 4,
+            "chroma_literature_search": 96,
+            "chroma_thesis_search": 104,
+            "chroma_total_search": 213,
+            "lexical_search": 128,
+            "source_fusion": 0,
+            "search_total": 429
+          },
+          "retrieval_diagnostics": {
+            "query": "What reactive mixing conditions are reported in the Reuvekamp thesis for silica/TESPT/S-SBR/BR compounds?",
+            "expanded_query": "reactive mixing conditions reported reuvekamp thesis silica tespt s-sbr compounds sio2 si o2 silicon dioxide white carbon black bis(triethoxysilylpropyl) tetrasulfide ssbr solution styrene butadiene rubber solution-polymerized styrene-butadiene rubber",
+            "expanded_terms": [
+              "reactive",
+              "mixing",
+              "conditions",
+              "reported",
+              "reuvekamp",
+              "thesis",
+              "silica",
+              "tespt",
+              "s-sbr",
+              "compounds",
+              "sio2",
+              "si o2",
+              "silicon dioxide",
+              "white carbon black",
+              "bis(triethoxysilylpropyl) tetrasulfide",
+              "ssbr",
+              "solution styrene butadiene rubber",
+              "solution-polymerized styrene-butadiene rubber"
+            ],
+            "intent": "thesis_pure",
+            "embedding_cache_hit": true,
+            "lexical_index_ready": true,
+            "dense_result_count": 74,
+            "lexical_result_count": 43,
+            "fused_result_count": 79,
+            "source_counts_top_k": {
+              "thesis": 5
+            },
+            "top_k": [
+              {
+                "sample_id": "THESIS-201642CB237B",
+                "source": "thesis",
+                "dense_rank": 55,
+                "lexical_rank": 1,
+                "fused_score": 0.6933522114753723,
+                "similarity": 0.6923522114753723
+              },
+              {
+                "sample_id": "THESIS-DCA143CB08BC",
+                "source": "thesis",
+                "dense_rank": 56,
+                "lexical_rank": 17,
+                "fused_score": 0.6377395150100484,
+                "similarity": 0.6376806914806367
+              },
+              {
+                "sample_id": "THESIS-10598DF05486",
+                "source": "thesis",
+                "dense_rank": 57,
+                "lexical_rank": 24,
+                "fused_score": 0.6306597799460094,
+                "similarity": 0.6306181132793427
+              },
+              {
+                "sample_id": "THESIS-D3542CB6ACCD",
+                "source": "thesis",
+                "dense_rank": 58,
+                "lexical_rank": 13,
+                "fused_score": 0.62658101946574,
+                "similarity": 0.6265040963888169
+              },
+              {
+                "sample_id": "THESIS-C9C1C2CB9272",
+                "source": "thesis",
+                "dense_rank": 59,
+                "lexical_rank": 23,
+                "fused_score": 0.6205680903299996,
+                "similarity": 0.62052461206913
+              }
+            ]
+          }
+        },
+        {
+          "id": "Q011",
+          "hit": true,
+          "expected_sample_recall": 1.0,
+          "source_coverage": 1.0,
+          "stage_timings_ms": {
+            "query_preprocess": 0,
+            "sample_content_load": 98,
+            "embedding_query": 5,
+            "chroma_literature_search": 88,
+            "chroma_thesis_search": 81,
+            "chroma_total_search": 180,
+            "lexical_search": 91,
+            "source_fusion": 0,
+            "search_total": 379
+          },
+          "retrieval_diagnostics": {
+            "query": "Which thesis evidence discusses silica-filled tire tread compounds and the balance of wet grip and rolling resistance?",
+            "expanded_query": "thesis evidence discusses silica-filled tire tread compounds balance wet grip rolling resistance silica sio2 si o2 silicon dioxide white carbon black low rolling resistance rolling resistance low tan delta at 60 c low tan delta 60 c tan delta at 60 c wet grip wet skid wet traction high tan delta at 0 c tan delta at 0 c",
+            "expanded_terms": [
+              "thesis",
+              "evidence",
+              "discusses",
+              "silica-filled",
+              "tire",
+              "tread",
+              "compounds",
+              "balance",
+              "wet",
+              "grip",
+              "rolling",
+              "resistance",
+              "silica",
+              "sio2",
+              "si o2",
+              "silicon dioxide",
+              "white carbon black",
+              "low rolling resistance",
+              "rolling resistance",
+              "low tan delta at 60 c",
+              "low tan delta 60 c",
+              "tan delta at 60 c",
+              "wet grip",
+              "wet skid",
+              "wet traction",
+              "high tan delta at 0 c",
+              "tan delta at 0 c"
+            ],
+            "intent": "thesis_pure",
+            "embedding_cache_hit": true,
+            "lexical_index_ready": true,
+            "dense_result_count": 70,
+            "lexical_result_count": 67,
+            "fused_result_count": 75,
+            "source_counts_top_k": {
+              "thesis": 5
+            },
+            "top_k": [
+              {
+                "sample_id": "THESIS-9F45A8016D26",
+                "source": "thesis",
+                "dense_rank": 54,
+                "lexical_rank": 5,
+                "fused_score": 0.8427435245037079,
+                "similarity": 0.842543524503708
+              },
+              {
+                "sample_id": "THESIS-FDB583170EF8",
+                "source": "thesis",
+                "dense_rank": 55,
+                "lexical_rank": 2,
+                "fused_score": 0.8144180779457092,
+                "similarity": 0.8139180779457093
+              },
+              {
+                "sample_id": "THESIS-5F2974759C9C",
+                "source": "thesis",
+                "dense_rank": 56,
+                "lexical_rank": 1,
+                "fused_score": 0.7944818625450135,
+                "similarity": 0.7934818625450135
+              },
+              {
+                "sample_id": "THESIS-B2C2C4A1A05A",
+                "source": "thesis",
+                "dense_rank": 57,
+                "lexical_rank": 3,
+                "fused_score": 0.7879049304326375,
+                "similarity": 0.7875715970993042
+              },
+              {
+                "sample_id": "THESIS-50759ED70987",
+                "source": "thesis",
+                "dense_rank": 58,
+                "lexical_rank": 58,
+                "fused_score": 0.7491987742391126,
+                "similarity": 0.7491815328598023
+              }
+            ]
+          }
+        },
+        {
+          "id": "Q012",
+          "hit": true,
+          "expected_sample_recall": 1.0,
+          "source_coverage": 1.0,
+          "stage_timings_ms": {
+            "query_preprocess": 0,
+            "sample_content_load": 119,
+            "embedding_query": 5,
+            "chroma_literature_search": 117,
+            "chroma_thesis_search": 89,
+            "chroma_total_search": 221,
+            "lexical_search": 61,
+            "source_fusion": 2,
+            "search_total": 414
+          },
+          "retrieval_diagnostics": {
+            "query": "What sustainable reinforcing filler is studied with SSBR/BR in the Priyanka Sekar thesis?",
+            "expanded_query": "sustainable reinforcing filler studied ssbr priyanka sekar thesis s-sbr solution styrene butadiene rubber solution-polymerized styrene-butadiene rubber",
+            "expanded_terms": [
+              "sustainable",
+              "reinforcing",
+              "filler",
+              "studied",
+              "ssbr",
+              "priyanka",
+              "sekar",
+              "thesis",
+              "s-sbr",
+              "solution styrene butadiene rubber",
+              "solution-polymerized styrene-butadiene rubber"
+            ],
+            "intent": "thesis_pure",
+            "embedding_cache_hit": true,
+            "lexical_index_ready": true,
+            "dense_result_count": 78,
+            "lexical_result_count": 50,
+            "fused_result_count": 80,
+            "source_counts_top_k": {
+              "thesis": 5
+            },
+            "top_k": [
+              {
+                "sample_id": "THESIS-AB1AB6BCDE52",
+                "source": "thesis",
+                "dense_rank": 59,
+                "lexical_rank": 1,
+                "fused_score": 0.8009583333730698,
+                "similarity": 0.7999583333730698
+              },
+              {
+                "sample_id": "THESIS-5F2974759C9C",
+                "source": "thesis",
+                "dense_rank": 60,
+                "lexical_rank": 11,
+                "fused_score": 0.7326712400588123,
+                "similarity": 0.7325803309679032
+              },
+              {
+                "sample_id": "THESIS-201642CB237B",
+                "source": "thesis",
+                "dense_rank": 61,
+                "lexical_rank": 4,
+                "fused_score": 0.7197820099592209,
+                "similarity": 0.719532009959221
+              },
+              {
+                "sample_id": "THESIS-4E18519220FC",
+                "source": "thesis",
+                "dense_rank": 62,
+                "lexical_rank": 3,
+                "fused_score": 0.7134587171872456,
+                "similarity": 0.7131253838539123
+              },
+              {
+                "sample_id": "THESIS-49E10D0F6433",
+                "source": "thesis",
+                "dense_rank": 63,
+                "lexical_rank": 17,
+                "fused_score": 0.7116881158983006,
+                "similarity": 0.7116292923688888
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "label": "warm",
+      "top_k": 5,
+      "metrics": {
+        "total_queries": 12,
+        "hit_rate": 1.0,
+        "avg_precision": 0.40000000000000013,
+        "mrr": 0.9166666666666666,
+        "expected_sample_recall": 0.9375,
+        "map": 0.85,
+        "ndcg": 0.8887792916502559,
+        "source_coverage": 1.0,
+        "hit_count": 12,
+        "by_category": {
+          "dispersion": {
+            "hit_rate": 1.0,
+            "avg_precision": 0.6,
+            "count": 1
+          },
+          "functionalization_degree": {
+            "hit_rate": 1.0,
+            "avg_precision": 0.8,
+            "count": 1
+          },
+          "comparison": {
+            "hit_rate": 1.0,
+            "avg_precision": 0.8,
+            "count": 1
+          },
+          "amino_functionalization": {
+            "hit_rate": 1.0,
+            "avg_precision": 0.4,
+            "count": 1
+          },
+          "epoxy_functionalization": {
+            "hit_rate": 1.0,
+            "avg_precision": 0.2,
+            "count": 1
+          },
+          "sustainable_formulation": {
+            "hit_rate": 1.0,
+            "avg_precision": 0.2,
+            "count": 1
+          },
+          "filler_modification": {
+            "hit_rate": 1.0,
+            "avg_precision": 0.2,
+            "count": 1
+          },
+          "evidence_validity": {
+            "hit_rate": 1.0,
+            "avg_precision": 0.2,
+            "count": 1
+          },
+          "thesis_functionalized_ssbr": {
+            "hit_rate": 1.0,
+            "avg_precision": 0.2,
+            "count": 1
+          },
+          "thesis_reactive_mixing": {
+            "hit_rate": 1.0,
+            "avg_precision": 0.6,
+            "count": 1
+          },
+          "thesis_tire_performance": {
+            "hit_rate": 1.0,
+            "avg_precision": 0.4,
+            "count": 1
+          },
+          "thesis_sustainable_filler": {
+            "hit_rate": 1.0,
+            "avg_precision": 0.2,
+            "count": 1
+          }
+        }
+      },
+      "elapsed_ms": 6001,
+      "latency": {
+        "avg_ms": 497.2,
+        "p50_ms": 386,
+        "p95_ms": 490
+      },
+      "embedding_cache_hits": 12,
+      "embedding_cache_misses": 0,
+      "queries": [
+        {
+          "id": "Q001",
+          "hit": true,
+          "expected_sample_recall": 0.25,
+          "source_coverage": 1.0,
+          "stage_timings_ms": {
+            "query_preprocess": 0,
+            "sample_content_load": 371,
+            "embedding_query": 2,
+            "chroma_literature_search": 109,
+            "chroma_thesis_search": 111,
+            "chroma_total_search": 1270,
+            "lexical_search": 62,
+            "source_fusion": 0,
+            "search_total": 1716
+          },
+          "retrieval_diagnostics": {
+            "query": "How can functionalization improve silica dispersion in SSBR compounds?",
+            "expanded_query": "functionalization improve silica dispersion ssbr compounds sio2 si o2 silicon dioxide white carbon black s-sbr solution styrene butadiene rubber solution-polymerized styrene-butadiene rubber",
+            "expanded_terms": [
+              "functionalization",
+              "improve",
+              "silica",
+              "dispersion",
+              "ssbr",
+              "compounds",
+              "sio2",
+              "si o2",
+              "silicon dioxide",
+              "white carbon black",
+              "s-sbr",
+              "solution styrene butadiene rubber",
+              "solution-polymerized styrene-butadiene rubber"
+            ],
+            "intent": "journal_pure",
+            "embedding_cache_hit": true,
+            "lexical_index_ready": true,
+            "dense_result_count": 73,
+            "lexical_result_count": 80,
+            "fused_result_count": 85,
+            "source_counts_top_k": {
+              "journal": 5
+            },
+            "top_k": [
+              {
+                "sample_id": "SSBR-018",
+                "source": "journal",
+                "dense_rank": 1,
+                "lexical_rank": 27,
+                "fused_score": 0.7788440810662729,
+                "similarity": 0.7788070440292358
+              },
+              {
+                "sample_id": "SSBR-048",
+                "source": "journal",
+                "dense_rank": 2,
+                "lexical_rank": 16,
+                "fused_score": 0.7735116229057312,
+                "similarity": 0.7734491229057312
+              },
+              {
+                "sample_id": "SSBR-023",
+                "source": "journal",
+                "dense_rank": 3,
+                "lexical_rank": 73,
+                "fused_score": 0.7677149072215982,
+                "similarity": 0.7677012085914612
+              },
+              {
+                "sample_id": "SSBR-003",
+                "source": "journal",
+                "dense_rank": 4,
+                "lexical_rank": 54,
+                "fused_score": 0.7622250729313603,
+                "similarity": 0.7622065544128418
+              },
+              {
+                "sample_id": "SSBR-001",
+                "source": "journal",
+                "dense_rank": 5,
+                "lexical_rank": 56,
+                "fused_score": 0.7619721050943647,
+                "similarity": 0.7619542479515076
+              }
+            ]
+          }
+        },
+        {
+          "id": "Q002",
+          "hit": true,
+          "expected_sample_recall": 1.0,
+          "source_coverage": 1.0,
+          "stage_timings_ms": {
+            "query_preprocess": 0,
+            "sample_content_load": 77,
+            "embedding_query": 5,
+            "chroma_literature_search": 100,
+            "chroma_thesis_search": 92,
+            "chroma_total_search": 202,
+            "lexical_search": 70,
+            "source_fusion": 0,
+            "search_total": 386
+          },
+          "retrieval_diagnostics": {
+            "query": "What trade-off is observed as MPTES functionalization increases in the SSBR-003 to SSBR-005 series?",
+            "expanded_query": "trade-off observed mptes functionalization increases ssbr-003 ssbr-005 series epoxidized ssbr epoxy-functionalized ssbr epoxy functionalized ssbr essbr 3-mercaptopropyltriethoxysilane mercaptopropyl triethoxysilane s-sbr ssbr solution styrene butadiene rubber solution-polymerized styrene-butadiene rubber",
+            "expanded_terms": [
+              "trade-off",
+              "observed",
+              "mptes",
+              "functionalization",
+              "increases",
+              "ssbr-003",
+              "ssbr-005",
+              "series",
+              "epoxidized ssbr",
+              "epoxy-functionalized ssbr",
+              "epoxy functionalized ssbr",
+              "essbr",
+              "3-mercaptopropyltriethoxysilane",
+              "mercaptopropyl triethoxysilane",
+              "s-sbr",
+              "ssbr",
+              "solution styrene butadiene rubber",
+              "solution-polymerized styrene-butadiene rubber"
+            ],
+            "intent": "comparison",
+            "embedding_cache_hit": true,
+            "lexical_index_ready": true,
+            "dense_result_count": 78,
+            "lexical_result_count": 69,
+            "fused_result_count": 85,
+            "source_counts_top_k": {
+              "journal": 5
+            },
+            "top_k": [
+              {
+                "sample_id": "SSBR-003",
+                "source": "journal",
+                "dense_rank": 2,
+                "lexical_rank": 1,
+                "fused_score": 0.99,
+                "similarity": 0.99
+              },
+              {
+                "sample_id": "SSBR-005",
+                "source": "journal",
+                "dense_rank": 5,
+                "lexical_rank": 6,
+                "fused_score": 0.99,
+                "similarity": 0.99
+              },
+              {
+                "sample_id": "SSBR-004",
+                "source": "journal",
+                "dense_rank": 1,
+                "lexical_rank": 3,
+                "fused_score": 0.9,
+                "similarity": 0.9
+              },
+              {
+                "sample_id": "SSBR-001",
+                "source": "journal",
+                "dense_rank": 9,
+                "lexical_rank": 69,
+                "fused_score": 0.7455203104019165,
+                "similarity": 0.7455203104019165
+              },
+              {
+                "sample_id": "SSBR-002",
+                "source": "journal",
+                "dense_rank": 22,
+                "lexical_rank": null,
+                "fused_score": 0.7272256183624267,
+                "similarity": 0.7272256183624267
+              }
+            ]
+          }
+        },
+        {
+          "id": "Q003",
+          "hit": true,
+          "expected_sample_recall": 1.0,
+          "source_coverage": 1.0,
+          "stage_timings_ms": {
+            "query_preprocess": 0,
+            "sample_content_load": 92,
+            "embedding_query": 4,
+            "chroma_literature_search": 100,
+            "chroma_thesis_search": 100,
+            "chroma_total_search": 212,
+            "lexical_search": 95,
+            "source_fusion": 0,
+            "search_total": 490
+          },
+          "retrieval_diagnostics": {
+            "query": "Compare carboxyl and high-level alkoxysilane functionalization for silica-filled SSBR.",
+            "expanded_query": "compare carboxyl high-level alkoxysilane functionalization silica-filled ssbr silica sio2 si o2 silicon dioxide white carbon black mua mercaptoundecanoic acid 11-mercaptoundecanoic acid s-sbr solution styrene butadiene rubber solution-polymerized styrene-butadiene rubber",
+            "expanded_terms": [
+              "compare",
+              "carboxyl",
+              "high-level",
+              "alkoxysilane",
+              "functionalization",
+              "silica-filled",
+              "ssbr",
+              "silica",
+              "sio2",
+              "si o2",
+              "silicon dioxide",
+              "white carbon black",
+              "mua",
+              "mercaptoundecanoic acid",
+              "11-mercaptoundecanoic acid",
+              "s-sbr",
+              "solution styrene butadiene rubber",
+              "solution-polymerized styrene-butadiene rubber"
+            ],
+            "intent": "comparison",
+            "embedding_cache_hit": true,
+            "lexical_index_ready": true,
+            "dense_result_count": 74,
+            "lexical_result_count": 67,
+            "fused_result_count": 78,
+            "source_counts_top_k": {
+              "journal": 5
+            },
+            "top_k": [
+              {
+                "sample_id": "SSBR-003",
+                "source": "journal",
+                "dense_rank": 1,
+                "lexical_rank": 18,
+                "fused_score": 0.928800973892212,
+                "similarity": 0.928800973892212
+              },
+              {
+                "sample_id": "SSBR-005",
+                "source": "journal",
+                "dense_rank": 2,
+                "lexical_rank": 22,
+                "fused_score": 0.9237489438056946,
+                "similarity": 0.9237489438056946
+              },
+              {
+                "sample_id": "SSBR-030",
+                "source": "journal",
+                "dense_rank": 13,
+                "lexical_rank": 11,
+                "fused_score": 0.9,
+                "similarity": 0.9
+              },
+              {
+                "sample_id": "SSBR-004",
+                "source": "journal",
+                "dense_rank": 14,
+                "lexical_rank": 19,
+                "fused_score": 0.9,
+                "similarity": 0.9
+              },
+              {
+                "sample_id": "SSBR-002",
+                "source": "journal",
+                "dense_rank": 18,
+                "lexical_rank": 1,
+                "fused_score": 0.9,
+                "similarity": 0.9
+              }
+            ]
+          }
+        },
+        {
+          "id": "Q004",
+          "hit": true,
+          "expected_sample_recall": 1.0,
+          "source_coverage": 1.0,
+          "stage_timings_ms": {
+            "query_preprocess": 1,
+            "sample_content_load": 107,
+            "embedding_query": 5,
+            "chroma_literature_search": 117,
+            "chroma_thesis_search": 87,
+            "chroma_total_search": 226,
+            "lexical_search": 74,
+            "source_fusion": 1,
+            "search_total": 446
+          },
+          "retrieval_diagnostics": {
+            "query": "Compare chain-end and in-chain amino functionalization for silica-filled SSBR.",
+            "expanded_query": "compare chain-end in-chain amino functionalization silica-filled ssbr silica sio2 si o2 silicon dioxide white carbon black chain end alpha omega alpha,omega a,w bifunctional difunctional s-sbr solution styrene butadiene rubber solution-polymerized styrene-butadiene rubber",
+            "expanded_terms": [
+              "compare",
+              "chain-end",
+              "in-chain",
+              "amino",
+              "functionalization",
+              "silica-filled",
+              "ssbr",
+              "silica",
+              "sio2",
+              "si o2",
+              "silicon dioxide",
+              "white carbon black",
+              "chain end",
+              "alpha omega",
+              "alpha,omega",
+              "a,w",
+              "bifunctional",
+              "difunctional",
+              "s-sbr",
+              "solution styrene butadiene rubber",
+              "solution-polymerized styrene-butadiene rubber"
+            ],
+            "intent": "comparison",
+            "embedding_cache_hit": true,
+            "lexical_index_ready": true,
+            "dense_result_count": 75,
+            "lexical_result_count": 68,
+            "fused_result_count": 82,
+            "source_counts_top_k": {
+              "journal": 5
+            },
+            "top_k": [
+              {
+                "sample_id": "SSBR-018",
+                "source": "journal",
+                "dense_rank": 1,
+                "lexical_rank": 2,
+                "fused_score": 0.914114134311676,
+                "similarity": 0.914114134311676
+              },
+              {
+                "sample_id": "SSBR-021",
+                "source": "journal",
+                "dense_rank": 2,
+                "lexical_rank": 1,
+                "fused_score": 0.9,
+                "similarity": 0.9
+              },
+              {
+                "sample_id": "SSBR-061",
+                "source": "journal",
+                "dense_rank": 5,
+                "lexical_rank": 61,
+                "fused_score": 0.8502232003211975,
+                "similarity": 0.8502232003211975
+              },
+              {
+                "sample_id": "SSBR-048",
+                "source": "journal",
+                "dense_rank": 8,
+                "lexical_rank": 27,
+                "fused_score": 0.8224848079681396,
+                "similarity": 0.8224848079681396
+              },
+              {
+                "sample_id": "SSBR-001",
+                "source": "journal",
+                "dense_rank": 3,
+                "lexical_rank": 39,
+                "fused_score": 0.7782445660248781,
+                "similarity": 0.7782189249992371
+              }
+            ]
+          }
+        },
+        {
+          "id": "Q005",
+          "hit": true,
+          "expected_sample_recall": 1.0,
+          "source_coverage": 1.0,
+          "stage_timings_ms": {
+            "query_preprocess": 0,
+            "sample_content_load": 97,
+            "embedding_query": 9,
+            "chroma_literature_search": 88,
+            "chroma_thesis_search": 85,
+            "chroma_total_search": 180,
+            "lexical_search": 58,
+            "source_fusion": 1,
+            "search_total": 373
+          },
+          "retrieval_diagnostics": {
+            "query": "What tire-performance values are reported for epoxy-functionalized SSBR-062?",
+            "expanded_query": "tire-performance values reported epoxy-functionalized ssbr-062 epoxidized ssbr epoxy-functionalized ssbr epoxy functionalized ssbr essbr s-sbr ssbr solution styrene butadiene rubber solution-polymerized styrene-butadiene rubber",
+            "expanded_terms": [
+              "tire-performance",
+              "values",
+              "reported",
+              "epoxy-functionalized",
+              "ssbr-062",
+              "epoxidized ssbr",
+              "epoxy-functionalized ssbr",
+              "epoxy functionalized ssbr",
+              "essbr",
+              "s-sbr",
+              "ssbr",
+              "solution styrene butadiene rubber",
+              "solution-polymerized styrene-butadiene rubber"
+            ],
+            "intent": "journal_pure",
+            "embedding_cache_hit": true,
+            "lexical_index_ready": true,
+            "dense_result_count": 73,
+            "lexical_result_count": 59,
+            "fused_result_count": 84,
+            "source_counts_top_k": {
+              "journal": 5
+            },
+            "top_k": [
+              {
+                "sample_id": "SSBR-062",
+                "source": "journal",
+                "dense_rank": 19,
+                "lexical_rank": 7,
+                "fused_score": 0.99,
+                "similarity": 0.99
+              },
+              {
+                "sample_id": "SSBR-116",
+                "source": "journal",
+                "dense_rank": 16,
+                "lexical_rank": 4,
+                "fused_score": 0.9,
+                "similarity": 0.9
+              },
+              {
+                "sample_id": "SSBR-099",
+                "source": "journal",
+                "dense_rank": 22,
+                "lexical_rank": 6,
+                "fused_score": 0.9,
+                "similarity": 0.9
+              },
+              {
+                "sample_id": "SSBR-115",
+                "source": "journal",
+                "dense_rank": 4,
+                "lexical_rank": 9,
+                "fused_score": 0.846429603099823,
+                "similarity": 0.846429603099823
+              },
+              {
+                "sample_id": "SSBR-106",
+                "source": "journal",
+                "dense_rank": 7,
+                "lexical_rank": 5,
+                "fused_score": 0.8356672096252441,
+                "similarity": 0.8356672096252441
+              }
+            ]
+          }
+        },
+        {
+          "id": "Q006",
+          "hit": true,
+          "expected_sample_recall": 1.0,
+          "source_coverage": 1.0,
+          "stage_timings_ms": {
+            "query_preprocess": 0,
+            "sample_content_load": 65,
+            "embedding_query": 10,
+            "chroma_literature_search": 112,
+            "chroma_thesis_search": 105,
+            "chroma_total_search": 228,
+            "lexical_search": 70,
+            "source_fusion": 0,
+            "search_total": 380
+          },
+          "retrieval_diagnostics": {
+            "query": "What bio-based modification and filler are studied in SSBR-026?",
+            "expanded_query": "bio-based modification filler studied ssbr-026 s-sbr ssbr solution styrene butadiene rubber solution-polymerized styrene-butadiene rubber",
+            "expanded_terms": [
+              "bio-based",
+              "modification",
+              "filler",
+              "studied",
+              "ssbr-026",
+              "s-sbr",
+              "ssbr",
+              "solution styrene butadiene rubber",
+              "solution-polymerized styrene-butadiene rubber"
+            ],
+            "intent": "journal_pure",
+            "embedding_cache_hit": true,
+            "lexical_index_ready": true,
+            "dense_result_count": 78,
+            "lexical_result_count": 66,
+            "fused_result_count": 82,
+            "source_counts_top_k": {
+              "journal": 5
+            },
+            "top_k": [
+              {
+                "sample_id": "SSBR-026",
+                "source": "journal",
+                "dense_rank": 31,
+                "lexical_rank": 1,
+                "fused_score": 0.99,
+                "similarity": 0.99
+              },
+              {
+                "sample_id": "SSBR-025",
+                "source": "journal",
+                "dense_rank": 1,
+                "lexical_rank": 51,
+                "fused_score": 0.7067950347077613,
+                "similarity": 0.706775426864624
+              },
+              {
+                "sample_id": "SSBR-084",
+                "source": "journal",
+                "dense_rank": 2,
+                "lexical_rank": 28,
+                "fused_score": 0.6965890637806483,
+                "similarity": 0.6965533494949341
+              },
+              {
+                "sample_id": "SSBR-017",
+                "source": "journal",
+                "dense_rank": 3,
+                "lexical_rank": 65,
+                "fused_score": 0.687991089285337,
+                "similarity": 0.6879757046699524
+              },
+              {
+                "sample_id": "SSBR-047",
+                "source": "journal",
+                "dense_rank": 4,
+                "lexical_rank": 19,
+                "fused_score": 0.6856690055947555,
+                "similarity": 0.6856163740158081
+              }
+            ]
+          }
+        },
+        {
+          "id": "Q007",
+          "hit": true,
+          "expected_sample_recall": 1.0,
+          "source_coverage": 1.0,
+          "stage_timings_ms": {
+            "query_preprocess": 0,
+            "sample_content_load": 69,
+            "embedding_query": 6,
+            "chroma_literature_search": 100,
+            "chroma_thesis_search": 91,
+            "chroma_total_search": 201,
+            "lexical_search": 62,
+            "source_fusion": 0,
+            "search_total": 343
+          },
+          "retrieval_diagnostics": {
+            "query": "What modifier is used for nanosilica in SSBR-043?",
+            "expanded_query": "modifier used nanosilica ssbr-043 silica sio2 si o2 silicon dioxide white carbon black s-sbr ssbr solution styrene butadiene rubber solution-polymerized styrene-butadiene rubber",
+            "expanded_terms": [
+              "modifier",
+              "used",
+              "nanosilica",
+              "ssbr-043",
+              "silica",
+              "sio2",
+              "si o2",
+              "silicon dioxide",
+              "white carbon black",
+              "s-sbr",
+              "ssbr",
+              "solution styrene butadiene rubber",
+              "solution-polymerized styrene-butadiene rubber"
+            ],
+            "intent": "journal_pure",
+            "embedding_cache_hit": true,
+            "lexical_index_ready": true,
+            "dense_result_count": 76,
+            "lexical_result_count": 76,
+            "fused_result_count": 84,
+            "source_counts_top_k": {
+              "journal": 5
+            },
+            "top_k": [
+              {
+                "sample_id": "SSBR-043",
+                "source": "journal",
+                "dense_rank": 28,
+                "lexical_rank": 1,
+                "fused_score": 0.99,
+                "similarity": 0.99
+              },
+              {
+                "sample_id": "SSBR-031",
+                "source": "journal",
+                "dense_rank": 1,
+                "lexical_rank": 7,
+                "fused_score": 0.7252520766939435,
+                "similarity": 0.7251092195510864
+              },
+              {
+                "sample_id": "SSBR-002",
+                "source": "journal",
+                "dense_rank": 2,
+                "lexical_rank": 71,
+                "fused_score": 0.720209616352135,
+                "similarity": 0.7201955318450928
+              },
+              {
+                "sample_id": "SSBR-025",
+                "source": "journal",
+                "dense_rank": 3,
+                "lexical_rank": 67,
+                "fused_score": 0.7128867153053853,
+                "similarity": 0.712871789932251
+              },
+              {
+                "sample_id": "SSBR-024",
+                "source": "journal",
+                "dense_rank": 4,
+                "lexical_rank": null,
+                "fused_score": 0.7047042846679688,
+                "similarity": 0.7047042846679688
+              }
+            ]
+          }
+        },
+        {
+          "id": "Q008",
+          "hit": true,
+          "expected_sample_recall": 1.0,
+          "source_coverage": 1.0,
+          "stage_timings_ms": {
+            "query_preprocess": 0,
+            "sample_content_load": 79,
+            "embedding_query": 28,
+            "chroma_literature_search": 107,
+            "chroma_thesis_search": 93,
+            "chroma_total_search": 211,
+            "lexical_search": 62,
+            "source_fusion": 1,
+            "search_total": 387
+          },
+          "retrieval_diagnostics": {
+            "query": "Why is SSBR-100 marked as rejected?",
+            "expanded_query": "why ssbr-100 marked rejected s-sbr ssbr solution styrene butadiene rubber solution-polymerized styrene-butadiene rubber",
+            "expanded_terms": [
+              "why",
+              "ssbr-100",
+              "marked",
+              "rejected",
+              "s-sbr",
+              "ssbr",
+              "solution styrene butadiene rubber",
+              "solution-polymerized styrene-butadiene rubber"
+            ],
+            "intent": "journal_pure",
+            "embedding_cache_hit": true,
+            "lexical_index_ready": true,
+            "dense_result_count": 87,
+            "lexical_result_count": 71,
+            "fused_result_count": 87,
+            "source_counts_top_k": {
+              "journal": 5
+            },
+            "top_k": [
+              {
+                "sample_id": "SSBR-100",
+                "source": "journal",
+                "dense_rank": 1,
+                "lexical_rank": 4,
+                "fused_score": 0.99,
+                "similarity": 0.99
+              },
+              {
+                "sample_id": "SSBR-101",
+                "source": "journal",
+                "dense_rank": 2,
+                "lexical_rank": null,
+                "fused_score": 0.7005893588066101,
+                "similarity": 0.7005893588066101
+              },
+              {
+                "sample_id": "SSBR-104",
+                "source": "journal",
+                "dense_rank": 3,
+                "lexical_rank": null,
+                "fused_score": 0.699306070804596,
+                "similarity": 0.699306070804596
+              },
+              {
+                "sample_id": "SSBR-108",
+                "source": "journal",
+                "dense_rank": 4,
+                "lexical_rank": 49,
+                "fused_score": 0.6983597512342492,
+                "similarity": 0.6983393430709839
+              },
+              {
+                "sample_id": "SSBR-017",
+                "source": "journal",
+                "dense_rank": 5,
+                "lexical_rank": 60,
+                "fused_score": 0.6971455586115519,
+                "similarity": 0.6971288919448853
+              }
+            ]
+          }
+        },
+        {
+          "id": "Q009",
+          "hit": true,
+          "expected_sample_recall": 1.0,
+          "source_coverage": 1.0,
+          "stage_timings_ms": {
+            "query_preprocess": 0,
+            "sample_content_load": 98,
+            "embedding_query": 2,
+            "chroma_literature_search": 101,
+            "chroma_thesis_search": 90,
+            "chroma_total_search": 202,
+            "lexical_search": 60,
+            "source_fusion": 1,
+            "search_total": 370
+          },
+          "retrieval_diagnostics": {
+            "query": "What does the Chigusa Yamada thesis report about functionalized S-SBR with silica?",
+            "expanded_query": "chigusa yamada thesis report functionalized s-sbr silica sio2 si o2 silicon dioxide white carbon black ssbr solution styrene butadiene rubber solution-polymerized styrene-butadiene rubber",
+            "expanded_terms": [
+              "chigusa",
+              "yamada",
+              "thesis",
+              "report",
+              "functionalized",
+              "s-sbr",
+              "silica",
+              "sio2",
+              "si o2",
+              "silicon dioxide",
+              "white carbon black",
+              "ssbr",
+              "solution styrene butadiene rubber",
+              "solution-polymerized styrene-butadiene rubber"
+            ],
+            "intent": "thesis_pure",
+            "embedding_cache_hit": true,
+            "lexical_index_ready": true,
+            "dense_result_count": 77,
+            "lexical_result_count": 63,
+            "fused_result_count": 82,
+            "source_counts_top_k": {
+              "thesis": 5
+            },
+            "top_k": [
+              {
+                "sample_id": "THESIS-4E18519220FC",
+                "source": "thesis",
+                "dense_rank": 58,
+                "lexical_rank": 1,
+                "fused_score": 0.7421438822746277,
+                "similarity": 0.7411438822746277
+              },
+              {
+                "sample_id": "THESIS-9F45A8016D26",
+                "source": "thesis",
+                "dense_rank": 59,
+                "lexical_rank": 34,
+                "fused_score": 0.6664566515403635,
+                "similarity": 0.6664272397756577
+              },
+              {
+                "sample_id": "THESIS-201642CB237B",
+                "source": "thesis",
+                "dense_rank": 60,
+                "lexical_rank": 5,
+                "fused_score": 0.6480482306003571,
+                "similarity": 0.6478482306003571
+              },
+              {
+                "sample_id": "THESIS-D3542CB6ACCD",
+                "source": "thesis",
+                "dense_rank": 61,
+                "lexical_rank": 39,
+                "fused_score": 0.6461924663201357,
+                "similarity": 0.6461668252944947
+              },
+              {
+                "sample_id": "THESIS-DCA143CB08BC",
+                "source": "thesis",
+                "dense_rank": 62,
+                "lexical_rank": 33,
+                "fused_score": 0.6373464376023322,
+                "similarity": 0.6373161345720292
+              }
+            ]
+          }
+        },
+        {
+          "id": "Q010",
+          "hit": true,
+          "expected_sample_recall": 1.0,
+          "source_coverage": 1.0,
+          "stage_timings_ms": {
+            "query_preprocess": 0,
+            "sample_content_load": 67,
+            "embedding_query": 31,
+            "chroma_literature_search": 106,
+            "chroma_thesis_search": 95,
+            "chroma_total_search": 211,
+            "lexical_search": 75,
+            "source_fusion": 0,
+            "search_total": 390
+          },
+          "retrieval_diagnostics": {
+            "query": "What reactive mixing conditions are reported in the Reuvekamp thesis for silica/TESPT/S-SBR/BR compounds?",
+            "expanded_query": "reactive mixing conditions reported reuvekamp thesis silica tespt s-sbr compounds sio2 si o2 silicon dioxide white carbon black bis(triethoxysilylpropyl) tetrasulfide ssbr solution styrene butadiene rubber solution-polymerized styrene-butadiene rubber",
+            "expanded_terms": [
+              "reactive",
+              "mixing",
+              "conditions",
+              "reported",
+              "reuvekamp",
+              "thesis",
+              "silica",
+              "tespt",
+              "s-sbr",
+              "compounds",
+              "sio2",
+              "si o2",
+              "silicon dioxide",
+              "white carbon black",
+              "bis(triethoxysilylpropyl) tetrasulfide",
+              "ssbr",
+              "solution styrene butadiene rubber",
+              "solution-polymerized styrene-butadiene rubber"
+            ],
+            "intent": "thesis_pure",
+            "embedding_cache_hit": true,
+            "lexical_index_ready": true,
+            "dense_result_count": 74,
+            "lexical_result_count": 43,
+            "fused_result_count": 79,
+            "source_counts_top_k": {
+              "thesis": 5
+            },
+            "top_k": [
+              {
+                "sample_id": "THESIS-201642CB237B",
+                "source": "thesis",
+                "dense_rank": 55,
+                "lexical_rank": 1,
+                "fused_score": 0.6933522114753723,
+                "similarity": 0.6923522114753723
+              },
+              {
+                "sample_id": "THESIS-DCA143CB08BC",
+                "source": "thesis",
+                "dense_rank": 56,
+                "lexical_rank": 17,
+                "fused_score": 0.6377395150100484,
+                "similarity": 0.6376806914806367
+              },
+              {
+                "sample_id": "THESIS-10598DF05486",
+                "source": "thesis",
+                "dense_rank": 57,
+                "lexical_rank": 24,
+                "fused_score": 0.6306597799460094,
+                "similarity": 0.6306181132793427
+              },
+              {
+                "sample_id": "THESIS-D3542CB6ACCD",
+                "source": "thesis",
+                "dense_rank": 58,
+                "lexical_rank": 13,
+                "fused_score": 0.62658101946574,
+                "similarity": 0.6265040963888169
+              },
+              {
+                "sample_id": "THESIS-C9C1C2CB9272",
+                "source": "thesis",
+                "dense_rank": 59,
+                "lexical_rank": 23,
+                "fused_score": 0.6205680903299996,
+                "similarity": 0.62052461206913
+              }
+            ]
+          }
+        },
+        {
+          "id": "Q011",
+          "hit": true,
+          "expected_sample_recall": 1.0,
+          "source_coverage": 1.0,
+          "stage_timings_ms": {
+            "query_preprocess": 0,
+            "sample_content_load": 87,
+            "embedding_query": 4,
+            "chroma_literature_search": 96,
+            "chroma_thesis_search": 94,
+            "chroma_total_search": 200,
+            "lexical_search": 60,
+            "source_fusion": 0,
+            "search_total": 358
+          },
+          "retrieval_diagnostics": {
+            "query": "Which thesis evidence discusses silica-filled tire tread compounds and the balance of wet grip and rolling resistance?",
+            "expanded_query": "thesis evidence discusses silica-filled tire tread compounds balance wet grip rolling resistance silica sio2 si o2 silicon dioxide white carbon black low rolling resistance rolling resistance low tan delta at 60 c low tan delta 60 c tan delta at 60 c wet grip wet skid wet traction high tan delta at 0 c tan delta at 0 c",
+            "expanded_terms": [
+              "thesis",
+              "evidence",
+              "discusses",
+              "silica-filled",
+              "tire",
+              "tread",
+              "compounds",
+              "balance",
+              "wet",
+              "grip",
+              "rolling",
+              "resistance",
+              "silica",
+              "sio2",
+              "si o2",
+              "silicon dioxide",
+              "white carbon black",
+              "low rolling resistance",
+              "rolling resistance",
+              "low tan delta at 60 c",
+              "low tan delta 60 c",
+              "tan delta at 60 c",
+              "wet grip",
+              "wet skid",
+              "wet traction",
+              "high tan delta at 0 c",
+              "tan delta at 0 c"
+            ],
+            "intent": "thesis_pure",
+            "embedding_cache_hit": true,
+            "lexical_index_ready": true,
+            "dense_result_count": 70,
+            "lexical_result_count": 67,
+            "fused_result_count": 75,
+            "source_counts_top_k": {
+              "thesis": 5
+            },
+            "top_k": [
+              {
+                "sample_id": "THESIS-9F45A8016D26",
+                "source": "thesis",
+                "dense_rank": 54,
+                "lexical_rank": 5,
+                "fused_score": 0.8427435245037079,
+                "similarity": 0.842543524503708
+              },
+              {
+                "sample_id": "THESIS-FDB583170EF8",
+                "source": "thesis",
+                "dense_rank": 55,
+                "lexical_rank": 2,
+                "fused_score": 0.8144180779457092,
+                "similarity": 0.8139180779457093
+              },
+              {
+                "sample_id": "THESIS-5F2974759C9C",
+                "source": "thesis",
+                "dense_rank": 56,
+                "lexical_rank": 1,
+                "fused_score": 0.7944818625450135,
+                "similarity": 0.7934818625450135
+              },
+              {
+                "sample_id": "THESIS-B2C2C4A1A05A",
+                "source": "thesis",
+                "dense_rank": 57,
+                "lexical_rank": 3,
+                "fused_score": 0.7879049304326375,
+                "similarity": 0.7875715970993042
+              },
+              {
+                "sample_id": "THESIS-50759ED70987",
+                "source": "thesis",
+                "dense_rank": 58,
+                "lexical_rank": 58,
+                "fused_score": 0.7491987742391126,
+                "similarity": 0.7491815328598023
+              }
+            ]
+          }
+        },
+        {
+          "id": "Q012",
+          "hit": true,
+          "expected_sample_recall": 1.0,
+          "source_coverage": 1.0,
+          "stage_timings_ms": {
+            "query_preprocess": 0,
+            "sample_content_load": 74,
+            "embedding_query": 2,
+            "chroma_literature_search": 89,
+            "chroma_thesis_search": 86,
+            "chroma_total_search": 185,
+            "lexical_search": 59,
+            "source_fusion": 0,
+            "search_total": 327
+          },
+          "retrieval_diagnostics": {
+            "query": "What sustainable reinforcing filler is studied with SSBR/BR in the Priyanka Sekar thesis?",
+            "expanded_query": "sustainable reinforcing filler studied ssbr priyanka sekar thesis s-sbr solution styrene butadiene rubber solution-polymerized styrene-butadiene rubber",
+            "expanded_terms": [
+              "sustainable",
+              "reinforcing",
+              "filler",
+              "studied",
+              "ssbr",
+              "priyanka",
+              "sekar",
+              "thesis",
+              "s-sbr",
+              "solution styrene butadiene rubber",
+              "solution-polymerized styrene-butadiene rubber"
+            ],
+            "intent": "thesis_pure",
+            "embedding_cache_hit": true,
+            "lexical_index_ready": true,
+            "dense_result_count": 78,
+            "lexical_result_count": 50,
+            "fused_result_count": 80,
+            "source_counts_top_k": {
+              "thesis": 5
+            },
+            "top_k": [
+              {
+                "sample_id": "THESIS-AB1AB6BCDE52",
+                "source": "thesis",
+                "dense_rank": 59,
+                "lexical_rank": 1,
+                "fused_score": 0.8009583333730698,
+                "similarity": 0.7999583333730698
+              },
+              {
+                "sample_id": "THESIS-5F2974759C9C",
+                "source": "thesis",
+                "dense_rank": 60,
+                "lexical_rank": 11,
+                "fused_score": 0.7326712400588123,
+                "similarity": 0.7325803309679032
+              },
+              {
+                "sample_id": "THESIS-201642CB237B",
+                "source": "thesis",
+                "dense_rank": 61,
+                "lexical_rank": 4,
+                "fused_score": 0.7197820099592209,
+                "similarity": 0.719532009959221
+              },
+              {
+                "sample_id": "THESIS-4E18519220FC",
+                "source": "thesis",
+                "dense_rank": 62,
+                "lexical_rank": 3,
+                "fused_score": 0.7134587171872456,
+                "similarity": 0.7131253838539123
+              },
+              {
+                "sample_id": "THESIS-49E10D0F6433",
+                "source": "thesis",
+                "dense_rank": 63,
+                "lexical_rank": 17,
+                "fused_score": 0.7116881158983006,
+                "similarity": 0.7116292923688888
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "label": "warm",
+      "top_k": 10,
+      "metrics": {
+        "total_queries": 12,
+        "hit_rate": 1.0,
+        "avg_precision": 0.2166666666666667,
+        "mrr": 0.9166666666666666,
+        "expected_sample_recall": 0.9791666666666666,
+        "map": 0.8638888888888889,
+        "ndcg": 0.9101603153391894,
+        "source_coverage": 1.0,
+        "hit_count": 12,
+        "by_category": {
+          "dispersion": {
+            "hit_rate": 1.0,
+            "avg_precision": 0.5,
+            "count": 1
+          },
+          "functionalization_degree": {
+            "hit_rate": 1.0,
+            "avg_precision": 0.4,
+            "count": 1
+          },
+          "comparison": {
+            "hit_rate": 1.0,
+            "avg_precision": 0.4,
+            "count": 1
+          },
+          "amino_functionalization": {
+            "hit_rate": 1.0,
+            "avg_precision": 0.2,
+            "count": 1
+          },
+          "epoxy_functionalization": {
+            "hit_rate": 1.0,
+            "avg_precision": 0.1,
+            "count": 1
+          },
+          "sustainable_formulation": {
+            "hit_rate": 1.0,
+            "avg_precision": 0.1,
+            "count": 1
+          },
+          "filler_modification": {
+            "hit_rate": 1.0,
+            "avg_precision": 0.1,
+            "count": 1
+          },
+          "evidence_validity": {
+            "hit_rate": 1.0,
+            "avg_precision": 0.1,
+            "count": 1
+          },
+          "thesis_functionalized_ssbr": {
+            "hit_rate": 1.0,
+            "avg_precision": 0.1,
+            "count": 1
+          },
+          "thesis_reactive_mixing": {
+            "hit_rate": 1.0,
+            "avg_precision": 0.3,
+            "count": 1
+          },
+          "thesis_tire_performance": {
+            "hit_rate": 1.0,
+            "avg_precision": 0.2,
+            "count": 1
+          },
+          "thesis_sustainable_filler": {
+            "hit_rate": 1.0,
+            "avg_precision": 0.1,
+            "count": 1
+          }
+        }
+      },
+      "elapsed_ms": 7041,
+      "latency": {
+        "avg_ms": 582.1,
+        "p50_ms": 468,
+        "p95_ms": 601
+      },
+      "embedding_cache_hits": 12,
+      "embedding_cache_misses": 0,
+      "queries": [
+        {
+          "id": "Q001",
+          "hit": true,
+          "expected_sample_recall": 0.75,
+          "source_coverage": 1.0,
+          "stage_timings_ms": {
+            "query_preprocess": 0,
+            "sample_content_load": 333,
+            "embedding_query": 4,
+            "chroma_literature_search": 121,
+            "chroma_thesis_search": 149,
+            "chroma_total_search": 1347,
+            "lexical_search": 118,
+            "source_fusion": 0,
+            "search_total": 1812
+          },
+          "retrieval_diagnostics": {
+            "query": "How can functionalization improve silica dispersion in SSBR compounds?",
+            "expanded_query": "functionalization improve silica dispersion ssbr compounds sio2 si o2 silicon dioxide white carbon black s-sbr solution styrene butadiene rubber solution-polymerized styrene-butadiene rubber",
+            "expanded_terms": [
+              "functionalization",
+              "improve",
+              "silica",
+              "dispersion",
+              "ssbr",
+              "compounds",
+              "sio2",
+              "si o2",
+              "silicon dioxide",
+              "white carbon black",
+              "s-sbr",
+              "solution styrene butadiene rubber",
+              "solution-polymerized styrene-butadiene rubber"
+            ],
+            "intent": "journal_pure",
+            "embedding_cache_hit": true,
+            "lexical_index_ready": true,
+            "dense_result_count": 77,
+            "lexical_result_count": 86,
+            "fused_result_count": 87,
+            "source_counts_top_k": {
+              "journal": 10
+            },
+            "top_k": [
+              {
+                "sample_id": "SSBR-018",
+                "source": "journal",
+                "dense_rank": 1,
+                "lexical_rank": 27,
+                "fused_score": 0.7788440810662729,
+                "similarity": 0.7788070440292358
+              },
+              {
+                "sample_id": "SSBR-048",
+                "source": "journal",
+                "dense_rank": 2,
+                "lexical_rank": 16,
+                "fused_score": 0.7735116229057312,
+                "similarity": 0.7734491229057312
+              },
+              {
+                "sample_id": "SSBR-023",
+                "source": "journal",
+                "dense_rank": 3,
+                "lexical_rank": 73,
+                "fused_score": 0.7677149072215982,
+                "similarity": 0.7677012085914612
+              },
+              {
+                "sample_id": "SSBR-003",
+                "source": "journal",
+                "dense_rank": 4,
+                "lexical_rank": 54,
+                "fused_score": 0.7622250729313603,
+                "similarity": 0.7622065544128418
+              },
+              {
+                "sample_id": "SSBR-001",
+                "source": "journal",
+                "dense_rank": 5,
+                "lexical_rank": 56,
+                "fused_score": 0.7619721050943647,
+                "similarity": 0.7619542479515076
+              },
+              {
+                "sample_id": "SSBR-021",
+                "source": "journal",
+                "dense_rank": 6,
+                "lexical_rank": 24,
+                "fused_score": 0.7563005119959514,
+                "similarity": 0.7562588453292847
+              },
+              {
+                "sample_id": "SSBR-071",
+                "source": "journal",
+                "dense_rank": 7,
+                "lexical_rank": 38,
+                "fused_score": 0.7498944107105857,
+                "similarity": 0.7498680949211121
+              },
+              {
+                "sample_id": "SSBR-047",
+                "source": "journal",
+                "dense_rank": 8,
+                "lexical_rank": 45,
+                "fused_score": 0.7456086770905389,
+                "similarity": 0.7455864548683167
+              },
+              {
+                "sample_id": "SSBR-005",
+                "source": "journal",
+                "dense_rank": 9,
+                "lexical_rank": 58,
+                "fused_score": 0.7380275882688062,
+                "similarity": 0.7380103468894958
+              },
+              {
+                "sample_id": "SSBR-114",
+                "source": "journal",
+                "dense_rank": 10,
+                "lexical_rank": 29,
+                "fused_score": 0.7351628854685817,
+                "similarity": 0.7351284027099609
+              }
+            ]
+          }
+        },
+        {
+          "id": "Q002",
+          "hit": true,
+          "expected_sample_recall": 1.0,
+          "source_coverage": 1.0,
+          "stage_timings_ms": {
+            "query_preprocess": 0,
+            "sample_content_load": 85,
+            "embedding_query": 2,
+            "chroma_literature_search": 122,
+            "chroma_thesis_search": 129,
+            "chroma_total_search": 290,
+            "lexical_search": 133,
+            "source_fusion": 5,
+            "search_total": 551
+          },
+          "retrieval_diagnostics": {
+            "query": "What trade-off is observed as MPTES functionalization increases in the SSBR-003 to SSBR-005 series?",
+            "expanded_query": "trade-off observed mptes functionalization increases ssbr-003 ssbr-005 series epoxidized ssbr epoxy-functionalized ssbr epoxy functionalized ssbr essbr 3-mercaptopropyltriethoxysilane mercaptopropyl triethoxysilane s-sbr ssbr solution styrene butadiene rubber solution-polymerized styrene-butadiene rubber",
+            "expanded_terms": [
+              "trade-off",
+              "observed",
+              "mptes",
+              "functionalization",
+              "increases",
+              "ssbr-003",
+              "ssbr-005",
+              "series",
+              "epoxidized ssbr",
+              "epoxy-functionalized ssbr",
+              "epoxy functionalized ssbr",
+              "essbr",
+              "3-mercaptopropyltriethoxysilane",
+              "mercaptopropyl triethoxysilane",
+              "s-sbr",
+              "ssbr",
+              "solution styrene butadiene rubber",
+              "solution-polymerized styrene-butadiene rubber"
+            ],
+            "intent": "comparison",
+            "embedding_cache_hit": true,
+            "lexical_index_ready": true,
+            "dense_result_count": 82,
+            "lexical_result_count": 85,
+            "fused_result_count": 87,
+            "source_counts_top_k": {
+              "journal": 10
+            },
+            "top_k": [
+              {
+                "sample_id": "SSBR-003",
+                "source": "journal",
+                "dense_rank": 2,
+                "lexical_rank": 1,
+                "fused_score": 0.99,
+                "similarity": 0.99
+              },
+              {
+                "sample_id": "SSBR-005",
+                "source": "journal",
+                "dense_rank": 5,
+                "lexical_rank": 6,
+                "fused_score": 0.99,
+                "similarity": 0.99
+              },
+              {
+                "sample_id": "SSBR-004",
+                "source": "journal",
+                "dense_rank": 1,
+                "lexical_rank": 3,
+                "fused_score": 0.9,
+                "similarity": 0.9
+              },
+              {
+                "sample_id": "SSBR-001",
+                "source": "journal",
+                "dense_rank": 9,
+                "lexical_rank": 69,
+                "fused_score": 0.7455203104019165,
+                "similarity": 0.7455203104019165
+              },
+              {
+                "sample_id": "SSBR-002",
+                "source": "journal",
+                "dense_rank": 22,
+                "lexical_rank": 70,
+                "fused_score": 0.7272256183624267,
+                "similarity": 0.7272256183624267
+              },
+              {
+                "sample_id": "SSBR-084",
+                "source": "journal",
+                "dense_rank": 3,
+                "lexical_rank": 38,
+                "fused_score": 0.7086370888760215,
+                "similarity": 0.7086107730865479
+              },
+              {
+                "sample_id": "SSBR-025",
+                "source": "journal",
+                "dense_rank": 4,
+                "lexical_rank": 67,
+                "fused_score": 0.6965558174973103,
+                "similarity": 0.696540892124176
+              },
+              {
+                "sample_id": "SSBR-018",
+                "source": "journal",
+                "dense_rank": 6,
+                "lexical_rank": 40,
+                "fused_score": 0.6789774555206299,
+                "similarity": 0.6789524555206299
+              },
+              {
+                "sample_id": "SSBR-114",
+                "source": "journal",
+                "dense_rank": 7,
+                "lexical_rank": 44,
+                "fused_score": 0.6721894920089028,
+                "similarity": 0.6721667647361755
+              },
+              {
+                "sample_id": "SSBR-024",
+                "source": "journal",
+                "dense_rank": 8,
+                "lexical_rank": 60,
+                "fused_score": 0.6660555374781291,
+                "similarity": 0.6660388708114624
+              }
+            ]
+          }
+        },
+        {
+          "id": "Q003",
+          "hit": true,
+          "expected_sample_recall": 1.0,
+          "source_coverage": 1.0,
+          "stage_timings_ms": {
+            "query_preprocess": 0,
+            "sample_content_load": 119,
+            "embedding_query": 3,
+            "chroma_literature_search": 131,
+            "chroma_thesis_search": 141,
+            "chroma_total_search": 284,
+            "lexical_search": 105,
+            "source_fusion": 1,
+            "search_total": 601
+          },
+          "retrieval_diagnostics": {
+            "query": "Compare carboxyl and high-level alkoxysilane functionalization for silica-filled SSBR.",
+            "expanded_query": "compare carboxyl high-level alkoxysilane functionalization silica-filled ssbr silica sio2 si o2 silicon dioxide white carbon black mua mercaptoundecanoic acid 11-mercaptoundecanoic acid s-sbr solution styrene butadiene rubber solution-polymerized styrene-butadiene rubber",
+            "expanded_terms": [
+              "compare",
+              "carboxyl",
+              "high-level",
+              "alkoxysilane",
+              "functionalization",
+              "silica-filled",
+              "ssbr",
+              "silica",
+              "sio2",
+              "si o2",
+              "silicon dioxide",
+              "white carbon black",
+              "mua",
+              "mercaptoundecanoic acid",
+              "11-mercaptoundecanoic acid",
+              "s-sbr",
+              "solution styrene butadiene rubber",
+              "solution-polymerized styrene-butadiene rubber"
+            ],
+            "intent": "comparison",
+            "embedding_cache_hit": true,
+            "lexical_index_ready": true,
+            "dense_result_count": 80,
+            "lexical_result_count": 82,
+            "fused_result_count": 86,
+            "source_counts_top_k": {
+              "journal": 8,
+              "thesis": 2
+            },
+            "top_k": [
+              {
+                "sample_id": "SSBR-003",
+                "source": "journal",
+                "dense_rank": 1,
+                "lexical_rank": 18,
+                "fused_score": 0.928800973892212,
+                "similarity": 0.928800973892212
+              },
+              {
+                "sample_id": "SSBR-005",
+                "source": "journal",
+                "dense_rank": 2,
+                "lexical_rank": 22,
+                "fused_score": 0.9237489438056946,
+                "similarity": 0.9237489438056946
+              },
+              {
+                "sample_id": "SSBR-030",
+                "source": "journal",
+                "dense_rank": 13,
+                "lexical_rank": 11,
+                "fused_score": 0.9,
+                "similarity": 0.9
+              },
+              {
+                "sample_id": "SSBR-004",
+                "source": "journal",
+                "dense_rank": 14,
+                "lexical_rank": 19,
+                "fused_score": 0.9,
+                "similarity": 0.9
+              },
+              {
+                "sample_id": "SSBR-002",
+                "source": "journal",
+                "dense_rank": 18,
+                "lexical_rank": 1,
+                "fused_score": 0.9,
+                "similarity": 0.9
+              },
+              {
+                "sample_id": "THESIS-4E18519220FC",
+                "source": "thesis",
+                "dense_rank": 61,
+                "lexical_rank": 2,
+                "fused_score": 0.8280000000000001,
+                "similarity": 0.8280000000000001
+              },
+              {
+                "sample_id": "THESIS-10598DF05486",
+                "source": "thesis",
+                "dense_rank": 72,
+                "lexical_rank": 28,
+                "fused_score": 0.8280000000000001,
+                "similarity": 0.8280000000000001
+              },
+              {
+                "sample_id": "SSBR-048",
+                "source": "journal",
+                "dense_rank": 3,
+                "lexical_rank": 24,
+                "fused_score": 0.82463951587677,
+                "similarity": 0.82463951587677
+              },
+              {
+                "sample_id": "SSBR-071",
+                "source": "journal",
+                "dense_rank": 4,
+                "lexical_rank": 46,
+                "fused_score": 0.8179608750343322,
+                "similarity": 0.8179608750343322
+              },
+              {
+                "sample_id": "SSBR-061",
+                "source": "journal",
+                "dense_rank": 7,
+                "lexical_rank": 54,
+                "fused_score": 0.808967010974884,
+                "similarity": 0.808967010974884
+              }
+            ]
+          }
+        },
+        {
+          "id": "Q004",
+          "hit": true,
+          "expected_sample_recall": 1.0,
+          "source_coverage": 1.0,
+          "stage_timings_ms": {
+            "query_preprocess": 0,
+            "sample_content_load": 85,
+            "embedding_query": 8,
+            "chroma_literature_search": 163,
+            "chroma_thesis_search": 149,
+            "chroma_total_search": 325,
+            "lexical_search": 123,
+            "source_fusion": 0,
+            "search_total": 575
+          },
+          "retrieval_diagnostics": {
+            "query": "Compare chain-end and in-chain amino functionalization for silica-filled SSBR.",
+            "expanded_query": "compare chain-end in-chain amino functionalization silica-filled ssbr silica sio2 si o2 silicon dioxide white carbon black chain end alpha omega alpha,omega a,w bifunctional difunctional s-sbr solution styrene butadiene rubber solution-polymerized styrene-butadiene rubber",
+            "expanded_terms": [
+              "compare",
+              "chain-end",
+              "in-chain",
+              "amino",
+              "functionalization",
+              "silica-filled",
+              "ssbr",
+              "silica",
+              "sio2",
+              "si o2",
+              "silicon dioxide",
+              "white carbon black",
+              "chain end",
+              "alpha omega",
+              "alpha,omega",
+              "a,w",
+              "bifunctional",
+              "difunctional",
+              "s-sbr",
+              "solution styrene butadiene rubber",
+              "solution-polymerized styrene-butadiene rubber"
+            ],
+            "intent": "comparison",
+            "embedding_cache_hit": true,
+            "lexical_index_ready": true,
+            "dense_result_count": 82,
+            "lexical_result_count": 83,
+            "fused_result_count": 86,
+            "source_counts_top_k": {
+              "journal": 10
+            },
+            "top_k": [
+              {
+                "sample_id": "SSBR-018",
+                "source": "journal",
+                "dense_rank": 1,
+                "lexical_rank": 2,
+                "fused_score": 0.914114134311676,
+                "similarity": 0.914114134311676
+              },
+              {
+                "sample_id": "SSBR-021",
+                "source": "journal",
+                "dense_rank": 2,
+                "lexical_rank": 1,
+                "fused_score": 0.9,
+                "similarity": 0.9
+              },
+              {
+                "sample_id": "SSBR-061",
+                "source": "journal",
+                "dense_rank": 5,
+                "lexical_rank": 61,
+                "fused_score": 0.8502232003211975,
+                "similarity": 0.8502232003211975
+              },
+              {
+                "sample_id": "SSBR-048",
+                "source": "journal",
+                "dense_rank": 8,
+                "lexical_rank": 27,
+                "fused_score": 0.8224848079681396,
+                "similarity": 0.8224848079681396
+              },
+              {
+                "sample_id": "SSBR-001",
+                "source": "journal",
+                "dense_rank": 3,
+                "lexical_rank": 39,
+                "fused_score": 0.7782445660248781,
+                "similarity": 0.7782189249992371
+              },
+              {
+                "sample_id": "SSBR-003",
+                "source": "journal",
+                "dense_rank": 4,
+                "lexical_rank": 35,
+                "fused_score": 0.777790388407026,
+                "similarity": 0.7777618169784546
+              },
+              {
+                "sample_id": "SSBR-005",
+                "source": "journal",
+                "dense_rank": 6,
+                "lexical_rank": 47,
+                "fused_score": 0.7639605380322071,
+                "similarity": 0.7639392614364624
+              },
+              {
+                "sample_id": "SSBR-031",
+                "source": "journal",
+                "dense_rank": 7,
+                "lexical_rank": 38,
+                "fused_score": 0.7624512020161277,
+                "similarity": 0.762424886226654
+              },
+              {
+                "sample_id": "SSBR-101",
+                "source": "journal",
+                "dense_rank": 29,
+                "lexical_rank": 6,
+                "fused_score": 0.7621457147598266,
+                "similarity": 0.7621457147598266
+              },
+              {
+                "sample_id": "SSBR-043",
+                "source": "journal",
+                "dense_rank": 31,
+                "lexical_rank": 18,
+                "fused_score": 0.7557782101631164,
+                "similarity": 0.7557782101631164
+              }
+            ]
+          }
+        },
+        {
+          "id": "Q005",
+          "hit": true,
+          "expected_sample_recall": 1.0,
+          "source_coverage": 1.0,
+          "stage_timings_ms": {
+            "query_preprocess": 1,
+            "sample_content_load": 94,
+            "embedding_query": 5,
+            "chroma_literature_search": 159,
+            "chroma_thesis_search": 104,
+            "chroma_total_search": 274,
+            "lexical_search": 65,
+            "source_fusion": 0,
+            "search_total": 468
+          },
+          "retrieval_diagnostics": {
+            "query": "What tire-performance values are reported for epoxy-functionalized SSBR-062?",
+            "expanded_query": "tire-performance values reported epoxy-functionalized ssbr-062 epoxidized ssbr epoxy-functionalized ssbr epoxy functionalized ssbr essbr s-sbr ssbr solution styrene butadiene rubber solution-polymerized styrene-butadiene rubber",
+            "expanded_terms": [
+              "tire-performance",
+              "values",
+              "reported",
+              "epoxy-functionalized",
+              "ssbr-062",
+              "epoxidized ssbr",
+              "epoxy-functionalized ssbr",
+              "epoxy functionalized ssbr",
+              "essbr",
+              "s-sbr",
+              "ssbr",
+              "solution styrene butadiene rubber",
+              "solution-polymerized styrene-butadiene rubber"
+            ],
+            "intent": "journal_pure",
+            "embedding_cache_hit": true,
+            "lexical_index_ready": true,
+            "dense_result_count": 78,
+            "lexical_result_count": 73,
+            "fused_result_count": 86,
+            "source_counts_top_k": {
+              "journal": 10
+            },
+            "top_k": [
+              {
+                "sample_id": "SSBR-062",
+                "source": "journal",
+                "dense_rank": 19,
+                "lexical_rank": 7,
+                "fused_score": 0.99,
+                "similarity": 0.99
+              },
+              {
+                "sample_id": "SSBR-116",
+                "source": "journal",
+                "dense_rank": 16,
+                "lexical_rank": 4,
+                "fused_score": 0.9,
+                "similarity": 0.9
+              },
+              {
+                "sample_id": "SSBR-099",
+                "source": "journal",
+                "dense_rank": 22,
+                "lexical_rank": 6,
+                "fused_score": 0.9,
+                "similarity": 0.9
+              },
+              {
+                "sample_id": "SSBR-115",
+                "source": "journal",
+                "dense_rank": 4,
+                "lexical_rank": 9,
+                "fused_score": 0.846429603099823,
+                "similarity": 0.846429603099823
+              },
+              {
+                "sample_id": "SSBR-106",
+                "source": "journal",
+                "dense_rank": 7,
+                "lexical_rank": 5,
+                "fused_score": 0.8356672096252441,
+                "similarity": 0.8356672096252441
+              },
+              {
+                "sample_id": "SSBR-088",
+                "source": "journal",
+                "dense_rank": 15,
+                "lexical_rank": 1,
+                "fused_score": 0.8197266030311584,
+                "similarity": 0.8197266030311584
+              },
+              {
+                "sample_id": "SSBR-076",
+                "source": "journal",
+                "dense_rank": 17,
+                "lexical_rank": 16,
+                "fused_score": 0.8173785972595214,
+                "similarity": 0.8173785972595214
+              },
+              {
+                "sample_id": "SSBR-114",
+                "source": "journal",
+                "dense_rank": 1,
+                "lexical_rank": 25,
+                "fused_score": 0.8056857042694092,
+                "similarity": 0.8056457042694092
+              },
+              {
+                "sample_id": "SSBR-109",
+                "source": "journal",
+                "dense_rank": 23,
+                "lexical_rank": 2,
+                "fused_score": 0.8022551107406616,
+                "similarity": 0.8022551107406616
+              },
+              {
+                "sample_id": "SSBR-101",
+                "source": "journal",
+                "dense_rank": 31,
+                "lexical_rank": 3,
+                "fused_score": 0.7810079026222229,
+                "similarity": 0.7810079026222229
+              }
+            ]
+          }
+        },
+        {
+          "id": "Q006",
+          "hit": true,
+          "expected_sample_recall": 1.0,
+          "source_coverage": 1.0,
+          "stage_timings_ms": {
+            "query_preprocess": 0,
+            "sample_content_load": 80,
+            "embedding_query": 3,
+            "chroma_literature_search": 131,
+            "chroma_thesis_search": 119,
+            "chroma_total_search": 264,
+            "lexical_search": 84,
+            "source_fusion": 0,
+            "search_total": 439
+          },
+          "retrieval_diagnostics": {
+            "query": "What bio-based modification and filler are studied in SSBR-026?",
+            "expanded_query": "bio-based modification filler studied ssbr-026 s-sbr ssbr solution styrene butadiene rubber solution-polymerized styrene-butadiene rubber",
+            "expanded_terms": [
+              "bio-based",
+              "modification",
+              "filler",
+              "studied",
+              "ssbr-026",
+              "s-sbr",
+              "ssbr",
+              "solution styrene butadiene rubber",
+              "solution-polymerized styrene-butadiene rubber"
+            ],
+            "intent": "journal_pure",
+            "embedding_cache_hit": true,
+            "lexical_index_ready": true,
+            "dense_result_count": 81,
+            "lexical_result_count": 78,
+            "fused_result_count": 84,
+            "source_counts_top_k": {
+              "journal": 10
+            },
+            "top_k": [
+              {
+                "sample_id": "SSBR-026",
+                "source": "journal",
+                "dense_rank": 31,
+                "lexical_rank": 1,
+                "fused_score": 0.99,
+                "similarity": 0.99
+              },
+              {
+                "sample_id": "SSBR-025",
+                "source": "journal",
+                "dense_rank": 1,
+                "lexical_rank": 51,
+                "fused_score": 0.7067950347077613,
+                "similarity": 0.706775426864624
+              },
+              {
+                "sample_id": "SSBR-084",
+                "source": "journal",
+                "dense_rank": 2,
+                "lexical_rank": 28,
+                "fused_score": 0.6965890637806483,
+                "similarity": 0.6965533494949341
+              },
+              {
+                "sample_id": "SSBR-017",
+                "source": "journal",
+                "dense_rank": 3,
+                "lexical_rank": 65,
+                "fused_score": 0.687991089285337,
+                "similarity": 0.6879757046699524
+              },
+              {
+                "sample_id": "SSBR-047",
+                "source": "journal",
+                "dense_rank": 4,
+                "lexical_rank": 19,
+                "fused_score": 0.6856690055947555,
+                "similarity": 0.6856163740158081
+              },
+              {
+                "sample_id": "SSBR-031",
+                "source": "journal",
+                "dense_rank": 5,
+                "lexical_rank": 36,
+                "fused_score": 0.6795253773795233,
+                "similarity": 0.6794975996017456
+              },
+              {
+                "sample_id": "SSBR-048",
+                "source": "journal",
+                "dense_rank": 6,
+                "lexical_rank": 25,
+                "fused_score": 0.6762141042137146,
+                "similarity": 0.6761741042137146
+              },
+              {
+                "sample_id": "SSBR-106",
+                "source": "journal",
+                "dense_rank": 7,
+                "lexical_rank": 31,
+                "fused_score": 0.6759993553469258,
+                "similarity": 0.6759670972824097
+              },
+              {
+                "sample_id": "SSBR-018",
+                "source": "journal",
+                "dense_rank": 8,
+                "lexical_rank": 23,
+                "fused_score": 0.6754721071823784,
+                "similarity": 0.6754286289215088
+              },
+              {
+                "sample_id": "SSBR-068",
+                "source": "journal",
+                "dense_rank": 9,
+                "lexical_rank": 37,
+                "fused_score": 0.6735297106665534,
+                "similarity": 0.6735026836395264
+              }
+            ]
+          }
+        },
+        {
+          "id": "Q007",
+          "hit": true,
+          "expected_sample_recall": 1.0,
+          "source_coverage": 1.0,
+          "stage_timings_ms": {
+            "query_preprocess": 0,
+            "sample_content_load": 86,
+            "embedding_query": 2,
+            "chroma_literature_search": 126,
+            "chroma_thesis_search": 113,
+            "chroma_total_search": 251,
+            "lexical_search": 72,
+            "source_fusion": 1,
+            "search_total": 419
+          },
+          "retrieval_diagnostics": {
+            "query": "What modifier is used for nanosilica in SSBR-043?",
+            "expanded_query": "modifier used nanosilica ssbr-043 silica sio2 si o2 silicon dioxide white carbon black s-sbr ssbr solution styrene butadiene rubber solution-polymerized styrene-butadiene rubber",
+            "expanded_terms": [
+              "modifier",
+              "used",
+              "nanosilica",
+              "ssbr-043",
+              "silica",
+              "sio2",
+              "si o2",
+              "silicon dioxide",
+              "white carbon black",
+              "s-sbr",
+              "ssbr",
+              "solution styrene butadiene rubber",
+              "solution-polymerized styrene-butadiene rubber"
+            ],
+            "intent": "journal_pure",
+            "embedding_cache_hit": true,
+            "lexical_index_ready": true,
+            "dense_result_count": 79,
+            "lexical_result_count": 80,
+            "fused_result_count": 85,
+            "source_counts_top_k": {
+              "journal": 10
+            },
+            "top_k": [
+              {
+                "sample_id": "SSBR-043",
+                "source": "journal",
+                "dense_rank": 28,
+                "lexical_rank": 1,
+                "fused_score": 0.99,
+                "similarity": 0.99
+              },
+              {
+                "sample_id": "SSBR-031",
+                "source": "journal",
+                "dense_rank": 1,
+                "lexical_rank": 7,
+                "fused_score": 0.7252520766939435,
+                "similarity": 0.7251092195510864
+              },
+              {
+                "sample_id": "SSBR-002",
+                "source": "journal",
+                "dense_rank": 2,
+                "lexical_rank": 71,
+                "fused_score": 0.720209616352135,
+                "similarity": 0.7201955318450928
+              },
+              {
+                "sample_id": "SSBR-025",
+                "source": "journal",
+                "dense_rank": 3,
+                "lexical_rank": 67,
+                "fused_score": 0.7128867153053853,
+                "similarity": 0.712871789932251
+              },
+              {
+                "sample_id": "SSBR-024",
+                "source": "journal",
+                "dense_rank": 4,
+                "lexical_rank": null,
+                "fused_score": 0.7047042846679688,
+                "similarity": 0.7047042846679688
+              },
+              {
+                "sample_id": "SSBR-048",
+                "source": "journal",
+                "dense_rank": 5,
+                "lexical_rank": 20,
+                "fused_score": 0.703787735748291,
+                "similarity": 0.703737735748291
+              },
+              {
+                "sample_id": "SSBR-107",
+                "source": "journal",
+                "dense_rank": 6,
+                "lexical_rank": 6,
+                "fused_score": 0.7022133590380351,
+                "similarity": 0.7020466923713684
+              },
+              {
+                "sample_id": "SSBR-115",
+                "source": "journal",
+                "dense_rank": 7,
+                "lexical_rank": 73,
+                "fused_score": 0.6975836649463601,
+                "similarity": 0.6975699663162231
+              },
+              {
+                "sample_id": "SSBR-040",
+                "source": "journal",
+                "dense_rank": 8,
+                "lexical_rank": 19,
+                "fused_score": 0.6961609727959884,
+                "similarity": 0.696108341217041
+              },
+              {
+                "sample_id": "SSBR-111",
+                "source": "journal",
+                "dense_rank": 9,
+                "lexical_rank": 54,
+                "fused_score": 0.6951986962071172,
+                "similarity": 0.6951801776885986
+              }
+            ]
+          }
+        },
+        {
+          "id": "Q008",
+          "hit": true,
+          "expected_sample_recall": 1.0,
+          "source_coverage": 1.0,
+          "stage_timings_ms": {
+            "query_preprocess": 0,
+            "sample_content_load": 88,
+            "embedding_query": 4,
+            "chroma_literature_search": 120,
+            "chroma_thesis_search": 121,
+            "chroma_total_search": 255,
+            "lexical_search": 57,
+            "source_fusion": 0,
+            "search_total": 410
+          },
+          "retrieval_diagnostics": {
+            "query": "Why is SSBR-100 marked as rejected?",
+            "expanded_query": "why ssbr-100 marked rejected s-sbr ssbr solution styrene butadiene rubber solution-polymerized styrene-butadiene rubber",
+            "expanded_terms": [
+              "why",
+              "ssbr-100",
+              "marked",
+              "rejected",
+              "s-sbr",
+              "ssbr",
+              "solution styrene butadiene rubber",
+              "solution-polymerized styrene-butadiene rubber"
+            ],
+            "intent": "journal_pure",
+            "embedding_cache_hit": true,
+            "lexical_index_ready": true,
+            "dense_result_count": 87,
+            "lexical_result_count": 78,
+            "fused_result_count": 87,
+            "source_counts_top_k": {
+              "journal": 10
+            },
+            "top_k": [
+              {
+                "sample_id": "SSBR-100",
+                "source": "journal",
+                "dense_rank": 1,
+                "lexical_rank": 4,
+                "fused_score": 0.99,
+                "similarity": 0.99
+              },
+              {
+                "sample_id": "SSBR-101",
+                "source": "journal",
+                "dense_rank": 2,
+                "lexical_rank": null,
+                "fused_score": 0.7005893588066101,
+                "similarity": 0.7005893588066101
+              },
+              {
+                "sample_id": "SSBR-104",
+                "source": "journal",
+                "dense_rank": 3,
+                "lexical_rank": null,
+                "fused_score": 0.699306070804596,
+                "similarity": 0.699306070804596
+              },
+              {
+                "sample_id": "SSBR-108",
+                "source": "journal",
+                "dense_rank": 4,
+                "lexical_rank": 49,
+                "fused_score": 0.6983597512342492,
+                "similarity": 0.6983393430709839
+              },
+              {
+                "sample_id": "SSBR-017",
+                "source": "journal",
+                "dense_rank": 5,
+                "lexical_rank": 60,
+                "fused_score": 0.6971455586115519,
+                "similarity": 0.6971288919448853
+              },
+              {
+                "sample_id": "SSBR-107",
+                "source": "journal",
+                "dense_rank": 6,
+                "lexical_rank": 26,
+                "fused_score": 0.6966274546109713,
+                "similarity": 0.6965889930725098
+              },
+              {
+                "sample_id": "SSBR-109",
+                "source": "journal",
+                "dense_rank": 7,
+                "lexical_rank": 24,
+                "fused_score": 0.6934918791453044,
+                "similarity": 0.6934502124786377
+              },
+              {
+                "sample_id": "SSBR-106",
+                "source": "journal",
+                "dense_rank": 8,
+                "lexical_rank": 19,
+                "fused_score": 0.6913620836358322,
+                "similarity": 0.6913094520568848
+              },
+              {
+                "sample_id": "SSBR-015",
+                "source": "journal",
+                "dense_rank": 9,
+                "lexical_rank": null,
+                "fused_score": 0.6890447735786438,
+                "similarity": 0.6890447735786438
+              },
+              {
+                "sample_id": "SSBR-018",
+                "source": "journal",
+                "dense_rank": 10,
+                "lexical_rank": 10,
+                "fused_score": 0.6849890781402588,
+                "similarity": 0.6848890781402588
+              }
+            ]
+          }
+        },
+        {
+          "id": "Q009",
+          "hit": true,
+          "expected_sample_recall": 1.0,
+          "source_coverage": 1.0,
+          "stage_timings_ms": {
+            "query_preprocess": 1,
+            "sample_content_load": 81,
+            "embedding_query": 3,
+            "chroma_literature_search": 122,
+            "chroma_thesis_search": 101,
+            "chroma_total_search": 234,
+            "lexical_search": 72,
+            "source_fusion": 0,
+            "search_total": 397
+          },
+          "retrieval_diagnostics": {
+            "query": "What does the Chigusa Yamada thesis report about functionalized S-SBR with silica?",
+            "expanded_query": "chigusa yamada thesis report functionalized s-sbr silica sio2 si o2 silicon dioxide white carbon black ssbr solution styrene butadiene rubber solution-polymerized styrene-butadiene rubber",
+            "expanded_terms": [
+              "chigusa",
+              "yamada",
+              "thesis",
+              "report",
+              "functionalized",
+              "s-sbr",
+              "silica",
+              "sio2",
+              "si o2",
+              "silicon dioxide",
+              "white carbon black",
+              "ssbr",
+              "solution styrene butadiene rubber",
+              "solution-polymerized styrene-butadiene rubber"
+            ],
+            "intent": "thesis_pure",
+            "embedding_cache_hit": true,
+            "lexical_index_ready": true,
+            "dense_result_count": 80,
+            "lexical_result_count": 76,
+            "fused_result_count": 82,
+            "source_counts_top_k": {
+              "thesis": 10
+            },
+            "top_k": [
+              {
+                "sample_id": "THESIS-4E18519220FC",
+                "source": "thesis",
+                "dense_rank": 61,
+                "lexical_rank": 1,
+                "fused_score": 0.7421438822746277,
+                "similarity": 0.7411438822746277
+              },
+              {
+                "sample_id": "THESIS-9F45A8016D26",
+                "source": "thesis",
+                "dense_rank": 62,
+                "lexical_rank": 34,
+                "fused_score": 0.6664566515403635,
+                "similarity": 0.6664272397756577
+              },
+              {
+                "sample_id": "THESIS-201642CB237B",
+                "source": "thesis",
+                "dense_rank": 63,
+                "lexical_rank": 5,
+                "fused_score": 0.6480482306003571,
+                "similarity": 0.6478482306003571
+              },
+              {
+                "sample_id": "THESIS-D3542CB6ACCD",
+                "source": "thesis",
+                "dense_rank": 64,
+                "lexical_rank": 39,
+                "fused_score": 0.6461924663201357,
+                "similarity": 0.6461668252944947
+              },
+              {
+                "sample_id": "THESIS-DCA143CB08BC",
+                "source": "thesis",
+                "dense_rank": 65,
+                "lexical_rank": 33,
+                "fused_score": 0.6373464376023322,
+                "similarity": 0.6373161345720292
+              },
+              {
+                "sample_id": "THESIS-A55981728C8E",
+                "source": "thesis",
+                "dense_rank": 66,
+                "lexical_rank": 6,
+                "fused_score": 0.6299609126249949,
+                "similarity": 0.6297942459583282
+              },
+              {
+                "sample_id": "THESIS-5DA8869DEC83",
+                "source": "thesis",
+                "dense_rank": 67,
+                "lexical_rank": 22,
+                "fused_score": 0.6292905807928606,
+                "similarity": 0.629245126247406
+              },
+              {
+                "sample_id": "THESIS-50759ED70987",
+                "source": "thesis",
+                "dense_rank": 68,
+                "lexical_rank": 29,
+                "fused_score": 0.6215110733920131,
+                "similarity": 0.6214765906333923
+              },
+              {
+                "sample_id": "THESIS-10598DF05486",
+                "source": "thesis",
+                "dense_rank": 69,
+                "lexical_rank": 36,
+                "fused_score": 0.6129544606076346,
+                "similarity": 0.6129266828298569
+              },
+              {
+                "sample_id": "THESIS-FDB583170EF8",
+                "source": "thesis",
+                "dense_rank": 70,
+                "lexical_rank": 16,
+                "fused_score": 0.6113405094146729,
+                "similarity": 0.6112780094146729
+              }
+            ]
+          }
+        },
+        {
+          "id": "Q010",
+          "hit": true,
+          "expected_sample_recall": 1.0,
+          "source_coverage": 1.0,
+          "stage_timings_ms": {
+            "query_preprocess": 0,
+            "sample_content_load": 82,
+            "embedding_query": 3,
+            "chroma_literature_search": 118,
+            "chroma_thesis_search": 108,
+            "chroma_total_search": 238,
+            "lexical_search": 63,
+            "source_fusion": 0,
+            "search_total": 392
+          },
+          "retrieval_diagnostics": {
+            "query": "What reactive mixing conditions are reported in the Reuvekamp thesis for silica/TESPT/S-SBR/BR compounds?",
+            "expanded_query": "reactive mixing conditions reported reuvekamp thesis silica tespt s-sbr compounds sio2 si o2 silicon dioxide white carbon black bis(triethoxysilylpropyl) tetrasulfide ssbr solution styrene butadiene rubber solution-polymerized styrene-butadiene rubber",
+            "expanded_terms": [
+              "reactive",
+              "mixing",
+              "conditions",
+              "reported",
+              "reuvekamp",
+              "thesis",
+              "silica",
+              "tespt",
+              "s-sbr",
+              "compounds",
+              "sio2",
+              "si o2",
+              "silicon dioxide",
+              "white carbon black",
+              "bis(triethoxysilylpropyl) tetrasulfide",
+              "ssbr",
+              "solution styrene butadiene rubber",
+              "solution-polymerized styrene-butadiene rubber"
+            ],
+            "intent": "thesis_pure",
+            "embedding_cache_hit": true,
+            "lexical_index_ready": true,
+            "dense_result_count": 79,
+            "lexical_result_count": 47,
+            "fused_result_count": 83,
+            "source_counts_top_k": {
+              "thesis": 10
+            },
+            "top_k": [
+              {
+                "sample_id": "THESIS-201642CB237B",
+                "source": "thesis",
+                "dense_rank": 60,
+                "lexical_rank": 1,
+                "fused_score": 0.6933522114753723,
+                "similarity": 0.6923522114753723
+              },
+              {
+                "sample_id": "THESIS-DCA143CB08BC",
+                "source": "thesis",
+                "dense_rank": 61,
+                "lexical_rank": 17,
+                "fused_score": 0.6377395150100484,
+                "similarity": 0.6376806914806367
+              },
+              {
+                "sample_id": "THESIS-10598DF05486",
+                "source": "thesis",
+                "dense_rank": 62,
+                "lexical_rank": 24,
+                "fused_score": 0.6306597799460094,
+                "similarity": 0.6306181132793427
+              },
+              {
+                "sample_id": "THESIS-D3542CB6ACCD",
+                "source": "thesis",
+                "dense_rank": 63,
+                "lexical_rank": 13,
+                "fused_score": 0.62658101946574,
+                "similarity": 0.6265040963888169
+              },
+              {
+                "sample_id": "THESIS-C9C1C2CB9272",
+                "source": "thesis",
+                "dense_rank": 64,
+                "lexical_rank": 23,
+                "fused_score": 0.6205680903299996,
+                "similarity": 0.62052461206913
+              },
+              {
+                "sample_id": "THESIS-1C8B676440CE",
+                "source": "thesis",
+                "dense_rank": 65,
+                "lexical_rank": 19,
+                "fused_score": 0.6137814647774948,
+                "similarity": 0.6137288331985474
+              },
+              {
+                "sample_id": "THESIS-1F7BC2E16FAE",
+                "source": "thesis",
+                "dense_rank": 66,
+                "lexical_rank": 34,
+                "fused_score": 0.6115249662118799,
+                "similarity": 0.6114955544471741
+              },
+              {
+                "sample_id": "THESIS-4E18519220FC",
+                "source": "thesis",
+                "dense_rank": 67,
+                "lexical_rank": 3,
+                "fused_score": 0.6109478804667791,
+                "similarity": 0.6106145471334458
+              },
+              {
+                "sample_id": "THESIS-9F45A8016D26",
+                "source": "thesis",
+                "dense_rank": 68,
+                "lexical_rank": 30,
+                "fused_score": 0.606258364947637,
+                "similarity": 0.6062250316143036
+              },
+              {
+                "sample_id": "THESIS-A55981728C8E",
+                "source": "thesis",
+                "dense_rank": 69,
+                "lexical_rank": 4,
+                "fused_score": 0.5895593407154083,
+                "similarity": 0.5893093407154083
+              }
+            ]
+          }
+        },
+        {
+          "id": "Q011",
+          "hit": true,
+          "expected_sample_recall": 1.0,
+          "source_coverage": 1.0,
+          "stage_timings_ms": {
+            "query_preprocess": 0,
+            "sample_content_load": 74,
+            "embedding_query": 4,
+            "chroma_literature_search": 119,
+            "chroma_thesis_search": 173,
+            "chroma_total_search": 301,
+            "lexical_search": 136,
+            "source_fusion": 0,
+            "search_total": 521
+          },
+          "retrieval_diagnostics": {
+            "query": "Which thesis evidence discusses silica-filled tire tread compounds and the balance of wet grip and rolling resistance?",
+            "expanded_query": "thesis evidence discusses silica-filled tire tread compounds balance wet grip rolling resistance silica sio2 si o2 silicon dioxide white carbon black low rolling resistance rolling resistance low tan delta at 60 c low tan delta 60 c tan delta at 60 c wet grip wet skid wet traction high tan delta at 0 c tan delta at 0 c",
+            "expanded_terms": [
+              "thesis",
+              "evidence",
+              "discusses",
+              "silica-filled",
+              "tire",
+              "tread",
+              "compounds",
+              "balance",
+              "wet",
+              "grip",
+              "rolling",
+              "resistance",
+              "silica",
+              "sio2",
+              "si o2",
+              "silicon dioxide",
+              "white carbon black",
+              "low rolling resistance",
+              "rolling resistance",
+              "low tan delta at 60 c",
+              "low tan delta 60 c",
+              "tan delta at 60 c",
+              "wet grip",
+              "wet skid",
+              "wet traction",
+              "high tan delta at 0 c",
+              "tan delta at 0 c"
+            ],
+            "intent": "thesis_pure",
+            "embedding_cache_hit": true,
+            "lexical_index_ready": true,
+            "dense_result_count": 72,
+            "lexical_result_count": 74,
+            "fused_result_count": 79,
+            "source_counts_top_k": {
+              "thesis": 10
+            },
+            "top_k": [
+              {
+                "sample_id": "THESIS-9F45A8016D26",
+                "source": "thesis",
+                "dense_rank": 56,
+                "lexical_rank": 5,
+                "fused_score": 0.8427435245037079,
+                "similarity": 0.842543524503708
+              },
+              {
+                "sample_id": "THESIS-FDB583170EF8",
+                "source": "thesis",
+                "dense_rank": 57,
+                "lexical_rank": 2,
+                "fused_score": 0.8144180779457092,
+                "similarity": 0.8139180779457093
+              },
+              {
+                "sample_id": "THESIS-5F2974759C9C",
+                "source": "thesis",
+                "dense_rank": 58,
+                "lexical_rank": 1,
+                "fused_score": 0.7944818625450135,
+                "similarity": 0.7934818625450135
+              },
+              {
+                "sample_id": "THESIS-B2C2C4A1A05A",
+                "source": "thesis",
+                "dense_rank": 59,
+                "lexical_rank": 3,
+                "fused_score": 0.7879049304326375,
+                "similarity": 0.7875715970993042
+              },
+              {
+                "sample_id": "THESIS-50759ED70987",
+                "source": "thesis",
+                "dense_rank": 60,
+                "lexical_rank": 58,
+                "fused_score": 0.7491987742391126,
+                "similarity": 0.7491815328598023
+              },
+              {
+                "sample_id": "THESIS-1F7BC2E16FAE",
+                "source": "thesis",
+                "dense_rank": 61,
+                "lexical_rank": 29,
+                "fused_score": 0.7484288230353389,
+                "similarity": 0.7483943402767181
+              },
+              {
+                "sample_id": "THESIS-1C8B676440CE",
+                "source": "thesis",
+                "dense_rank": 62,
+                "lexical_rank": 27,
+                "fused_score": 0.7402960943204385,
+                "similarity": 0.7402590572834015
+              },
+              {
+                "sample_id": "THESIS-DCA143CB08BC",
+                "source": "thesis",
+                "dense_rank": 63,
+                "lexical_rank": 74,
+                "fused_score": 0.7315804701528034,
+                "similarity": 0.7315669566392898
+              },
+              {
+                "sample_id": "THESIS-201642CB237B",
+                "source": "thesis",
+                "dense_rank": 64,
+                "lexical_rank": 56,
+                "fused_score": 0.7238179679598128,
+                "similarity": 0.7238001108169556
+              },
+              {
+                "sample_id": "THESIS-A55981728C8E",
+                "source": "thesis",
+                "dense_rank": 65,
+                "lexical_rank": 34,
+                "fused_score": 0.72205524131831,
+                "similarity": 0.7220258295536042
+              }
+            ]
+          }
+        },
+        {
+          "id": "Q012",
+          "hit": true,
+          "expected_sample_recall": 1.0,
+          "source_coverage": 1.0,
+          "stage_timings_ms": {
+            "query_preprocess": 0,
+            "sample_content_load": 73,
+            "embedding_query": 17,
+            "chroma_literature_search": 117,
+            "chroma_thesis_search": 108,
+            "chroma_total_search": 236,
+            "lexical_search": 69,
+            "source_fusion": 1,
+            "search_total": 400
+          },
+          "retrieval_diagnostics": {
+            "query": "What sustainable reinforcing filler is studied with SSBR/BR in the Priyanka Sekar thesis?",
+            "expanded_query": "sustainable reinforcing filler studied ssbr priyanka sekar thesis s-sbr solution styrene butadiene rubber solution-polymerized styrene-butadiene rubber",
+            "expanded_terms": [
+              "sustainable",
+              "reinforcing",
+              "filler",
+              "studied",
+              "ssbr",
+              "priyanka",
+              "sekar",
+              "thesis",
+              "s-sbr",
+              "solution styrene butadiene rubber",
+              "solution-polymerized styrene-butadiene rubber"
+            ],
+            "intent": "thesis_pure",
+            "embedding_cache_hit": true,
+            "lexical_index_ready": true,
+            "dense_result_count": 84,
+            "lexical_result_count": 59,
+            "fused_result_count": 85,
+            "source_counts_top_k": {
+              "thesis": 10
+            },
+            "top_k": [
+              {
+                "sample_id": "THESIS-AB1AB6BCDE52",
+                "source": "thesis",
+                "dense_rank": 65,
+                "lexical_rank": 1,
+                "fused_score": 0.8009583333730698,
+                "similarity": 0.7999583333730698
+              },
+              {
+                "sample_id": "THESIS-5F2974759C9C",
+                "source": "thesis",
+                "dense_rank": 66,
+                "lexical_rank": 11,
+                "fused_score": 0.7326712400588123,
+                "similarity": 0.7325803309679032
+              },
+              {
+                "sample_id": "THESIS-201642CB237B",
+                "source": "thesis",
+                "dense_rank": 67,
+                "lexical_rank": 4,
+                "fused_score": 0.7197820099592209,
+                "similarity": 0.719532009959221
+              },
+              {
+                "sample_id": "THESIS-4E18519220FC",
+                "source": "thesis",
+                "dense_rank": 68,
+                "lexical_rank": 3,
+                "fused_score": 0.7134587171872456,
+                "similarity": 0.7131253838539123
+              },
+              {
+                "sample_id": "THESIS-49E10D0F6433",
+                "source": "thesis",
+                "dense_rank": 69,
+                "lexical_rank": 17,
+                "fused_score": 0.7116881158983006,
+                "similarity": 0.7116292923688888
+              },
+              {
+                "sample_id": "THESIS-A55981728C8E",
+                "source": "thesis",
+                "dense_rank": 70,
+                "lexical_rank": 5,
+                "fused_score": 0.6883730437278748,
+                "similarity": 0.6881730437278748
+              },
+              {
+                "sample_id": "THESIS-2995C6866D07",
+                "source": "thesis",
+                "dense_rank": 71,
+                "lexical_rank": 8,
+                "fused_score": 0.6853189409971238,
+                "similarity": 0.6851939409971237
+              },
+              {
+                "sample_id": "THESIS-FDB583170EF8",
+                "source": "thesis",
+                "dense_rank": 72,
+                "lexical_rank": 25,
+                "fused_score": 0.6847646170043946,
+                "similarity": 0.6847246170043946
+              },
+              {
+                "sample_id": "THESIS-1C8B676440CE",
+                "source": "thesis",
+                "dense_rank": 73,
+                "lexical_rank": 24,
+                "fused_score": 0.6759882539908092,
+                "similarity": 0.6759465873241425
+              },
+              {
+                "sample_id": "THESIS-C9C1C2CB9272",
+                "source": "thesis",
+                "dense_rank": 74,
+                "lexical_rank": 20,
+                "fused_score": 0.6657863027334213,
+                "similarity": 0.6657363027334213
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

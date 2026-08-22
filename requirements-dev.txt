@@ -1,0 +1,4 @@
+# SSBR English development and verification dependencies
+
+pytest>=8.0.0
+ruff>=0.6.0

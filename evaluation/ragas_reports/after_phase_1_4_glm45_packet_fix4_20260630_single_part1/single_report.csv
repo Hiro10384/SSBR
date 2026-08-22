@@ -1,0 +1,9 @@
+﻿question,mode,sample_count,response_time_ms,search_time_ms,rerank_time_ms,generation_time_ms,validation_time_ms,evidence_packet_count,post_generation_validation_passed,faithfulness,answer_relevancy,context_precision,context_recall,citation_accuracy,recommendation_completeness,answer_preview
+What reagent and functional group are reported for SSBR-001?,single,3,34941,2904,15097,14883,0,3,True,1.000,0.862,1.000,0.000,1.000,1.000,Direct answer: SSBR-001 reports 3-mercaptopropanol (MPL) as the functionalization reagent and -OH (h
+What performance balance is reported for carboxyl-functionalized SSBR-002?,single,3,16558,751,60,14837,0,3,True,0.833,0.742,1.000,1.000,1.000,1.000,"Direct answer: The cited evidence packets support the source-specific findings below [SSBR-002].
+
+Ev"
+"What dDeltaG' values are reported for SSBR-003, SSBR-004, and SSBR-005?",single,3,16274,774,61,15027,0,3,True,0.917,0.965,0.000,1.000,1.000,1.000,Direct answer: The reported dDeltaG' values are SSBR-003: 398.85 kPa; SSBR-004: 285.96 kPa; SSBR-005
+What does the direct-English knowledge base report about SSBR-021?,single,3,16845,797,43,15488,1,3,True,0.625,0.888,1.000,0.667,1.000,1.000,Direct answer: SSBR-021 is reported as dimethylamino (amino)-functionalized SSBR using DPE-NMe2 (1-(
+What tire-performance values are reported for epoxy-functionalized SSBR-062?,single,3,13360,579,46,12181,0,3,True,1.000,0.878,1.000,1.000,1.000,1.000,"Direct answer: The reported tire-performance values are SSBR-062: tan delta at 0 C 0.467, tan delta "
+What bio-based modification and filler are studied in SSBR-026?,single,3,14128,409,67,13210,0,3,True,0.333,0.655,1.000,1.000,1.000,1.000,"Direct answer: In SSBR compounds, functionalization improves silica dispersion with alkoxysilane, am"

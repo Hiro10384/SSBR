@@ -1,0 +1,7 @@
+metric,uploaded_baseline,new_single_thesis_qwen3_5,delta
+Faithfulness,0.410,0.835,0.425
+Answer Relevancy,0.612,0.794,0.182
+Context Precision,0.704,0.917,0.213
+Citation Accuracy,1.000,1.000,0.000
+Recommendation,0.312,0.479,0.167
+Response Time (ms),9132,27446,18314

@@ -1,0 +1,1515 @@
+[
+  {
+    "question": "How does amino functionalization in Journal-071 change silica dispersion and tire dynamic performance?",
+    "answer": "## Direct answer: How does amino functionalization in Journal-071 change silica dispersion and tire dynamic performance\n- Journal-071 — mechanism: Amino-containing 1,1-diphenylethylene (DPE) derivatives were introduced into the SSBR chain or chain ends via living anionic polymerization, significantly improving silica dispersion and enhancing the comprehensive performance of tire tread compounds through hydrogen bonding between amino groups and surface hydroxyl groups of silica.\n- dispersion: Amino functionalization reduces silica aggregate size from about 200 nm to 90-125 nm.\n- tanδ@0℃: α-SSBR showed a higher tan δ at 0°C, indicating better wet skid resistance.\n- tanδ@60℃: The F-SSBR composites showed a decreased tan δ at 60°C, indicating reduced rolling resistance;.",
+    "contexts": [
+      "Source: journal::Journal-071 | Improvement of silica dispersion in solution polymerized styrene-butadiene rubber via introducing amino functional groups\n- Amino-containing 1,1-diphenylethylene (DPE) derivatives were introduced into the SSBR chain or chain ends via living anionic polymerization, significantly improving silica dispersion and enhancing the comprehensive performance of tire tread compounds through hydrogen bonding between amino groups and surface hydroxyl groups of silica.\n- [1.] Upon the introduction of amino groups, the silica aggregate size was significantly reduced from approximately 200 nm to 90-125 nm, and both 3D TXM and SEM confirmed a substantial improvement in dispersion.\n- [5.] α-SSBR showed a higher tan δ at 0°C, indicating better wet skid resistance.\n- [5.] The F-SSBR composites showed a decreased tan δ at 60°C, indicating reduced rolling resistance;\n- [3.] α,ω-SSBR exhibited the highest Payne effect, attributed to a stronger filler network formed by strong interfacial interactions, rather than poor dispersion."
+    ],
+    "ground_truth": "Journal-071 introduces amino-containing DPE derivatives into the SSBR chain or chain ends by living anionic polymerization. Hydrogen bonding between the amino groups and silica surface hydroxyls reduces aggregate size from about 200 nm to 90–125 nm. The functionalized composites show lower tan delta at 60°C, while chain-end amino-functionalized alpha-SSBR shows higher tan delta at 0°C, indicating lower rolling resistance and better wet skid resistance, respectively.",
+    "ground_truth_context": [
+      "Journal-071: amino-containing DPE derivatives are introduced into the SSBR chain or chain ends by living anionic polymerization, and amino groups form strong hydrogen bonds with silica surface hydroxyls.",
+      "After amino introduction, silica aggregate size decreases from about 200 nm to 90–125 nm, as confirmed by 3D TXM and SEM.",
+      "F-SSBR composites have lower tan delta at 60°C; chain-end amino-functionalized alpha-SSBR has higher tan delta at 0°C."
+    ],
+    "expected_samples": [
+      "journal::Journal-071"
+    ],
+    "expected_sources": [
+      "journal"
+    ],
+    "category": "journal_pure",
+    "difficulty": "medium",
+    "retrieved_samples": [
+      "journal::Journal-071",
+      "journal::Journal-071",
+      "journal::Journal-071"
+    ],
+    "retrieved_sources": [
+      "journal"
+    ],
+    "response_time_ms": 26977,
+    "sample_count": 3,
+    "mode": "current",
+    "case_id": "CUR-001",
+    "language": "en",
+    "task_type": "answer",
+    "context_provenance": "generation_evidence_packets",
+    "generation_packet_count": 1,
+    "ragas_context_count": 1,
+    "ragas_context_projection_revision": "unified-generation-context-v2",
+    "stage_timings_ms": {
+      "total_ms": 24238,
+      "candidate_count": 120,
+      "returned_count": 120,
+      "v2_search_total": 9580,
+      "query_planning": 0,
+      "v2_retrieval": 9581,
+      "quality_scoring": 186,
+      "rerank": 7405,
+      "evidence_fusion": 13,
+      "generation_context_selection": 178,
+      "evidence_sufficiency": 0,
+      "workflow_total": 17383
+    },
+    "latency_breakdown_ms": {
+      "search": 9581,
+      "rerank": 7405,
+      "generation": 9537,
+      "total": 26977
+    },
+    "post_generation_validation": {
+      "valid": true,
+      "unsupported_numbers": [],
+      "packet_count": 1,
+      "claim_grounding": {
+        "valid": true,
+        "claim_count": 4,
+        "cited_claim_count": 4,
+        "citation_coverage": 1.0,
+        "valid_evidence_ids": [
+          "ev-summary-0aba432ecb9d"
+        ],
+        "used_evidence_ids": [
+          "ev-summary-0aba432ecb9d"
+        ],
+        "invalid_citations": [],
+        "uncited_claims": [],
+        "numeric_validation": {
+          "valid": true,
+          "unsupported_numbers": [],
+          "packet_count": 1
+        },
+        "used_evidence_excerpt_fallback": false
+      },
+      "answer_obligation_coverage": {
+        "required_obligation_ids": [
+          "document:journal::Journal-071",
+          "document_facet:journal::Journal-071:mechanism",
+          "document_facet:journal::Journal-071:dispersion",
+          "document_facet:journal::Journal-071:dynamic_performance",
+          "field:tanδ@0℃",
+          "field:tanδ@60℃"
+        ],
+        "missing_before": [],
+        "appended_count": 0,
+        "missing_after": [],
+        "missing_outcomes_before": [],
+        "missing_outcomes_after": [],
+        "document_packet_count": 1
+      },
+      "minimal_answer_projection": {
+        "structure_used": "single_document",
+        "required_fact_count": 4,
+        "optional_suppressed_count": 1,
+        "deduplicated_count": 1,
+        "suppressed_internal_evidence_count": 0,
+        "suppressed_background_evidence_count": 0,
+        "numeric_consistency": {
+          "valid": true,
+          "issue_count": 0,
+          "repair_count": 0,
+          "remaining_issues": []
+        },
+        "required_obligation_ids": [
+          "document:journal::Journal-071",
+          "document_facet:journal::Journal-071:mechanism",
+          "document_facet:journal::Journal-071:dispersion",
+          "document_facet:journal::Journal-071:dynamic_performance",
+          "field:tanδ@0℃",
+          "field:tanδ@60℃"
+        ],
+        "attempted": true,
+        "accepted": true
+      },
+      "generation_error": null,
+      "used_evidence_bounded_fallback": false,
+      "grounding_repair_attempted": true,
+      "grounding_repair_strategy": "deterministic_evidence_projection",
+      "model_latency_policy": {
+        "timeout_seconds": 22.0,
+        "max_attempts": 1,
+        "transport_max_retries": 0
+      },
+      "rag_v2_sufficiency": {
+        "status": "sufficient",
+        "missing_requirements": [],
+        "allowed_answer_modes": [
+          "evidence-bound answer"
+        ],
+        "blocked_claim_types": [],
+        "rationale": "All hard evidence requirements for this query plan are satisfied.",
+        "coverage": {},
+        "formula_decision_coverage": {},
+        "output_mode": "strict",
+        "scoped_conflicts": [],
+        "warnings": []
+      }
+    },
+    "model_used": "deepseek-v4-flash-0731",
+    "generation_attempt_count": 1,
+    "generation_retry_history": []
+  },
+  {
+    "question": "What mechanism and dynamic-performance advantages does the VOC-free BEP coupling agent in Journal-029 have over Si-69?",
+    "answer": "## Direct answer: What mechanism and dynamic-performance advantages does the VOC-free BEP coupling agent in Journal-029 have over Si-69\n- Journal-029 — mechanism: Interfacial Modification Mechanism - Epoxy ring-opening reaction with silanol groups on SiO2 - Polysulfide bonds (-Sx-) participate in vulcanization crosslinking - Formation of a filler-coupling agent-rubber covalent network.\n- BEP releases no ethanol or other volatile by-products.\n- dynamic performance: tan δ @ 0°C: Si-69 0.35, BEP 0.40, Improvement +14%. tan δ @ 60°C: Si-69 0.12, BEP 0.08, Improvement -33%.",
+    "contexts": [
+      "Source: journal::Journal-029 | Performance enhancement of rubber composites using VOC-Free interfacial silica coupling agent\n- [2.] Interfacial Modification Mechanism - Epoxy ring-opening reaction with silanol groups on SiO2 - Polysulfide bonds (-Sx-) participate in vulcanization crosslinking - Formation of a filler-coupling agent-rubber covalent network\n- [1.] Advantages of VOC-Free Technology - BEP does not release volatile by-products such as ethanol - Complies with increasingly stringent environmental regulations - Improved air quality in the mixing workshop\n- 3. | Metric | Si-69 | BEP | Improvement | tan δ @ 0°C | 0.35 | 0.40 | +14% | | Metric | Si-69 | BEP | Improvement | tan δ @ 60°C | 0.12 | 0.08 | -33%\n- As a VOC-free alternative to silane coupling agents, BEP: - Meets environmental regulations such as EU REACH - Suitable for green tire production - Can directly replace traditional Si-69 - Superior overall performance"
+    ],
+    "ground_truth": "BEP reacts with silica silanols through epoxy ring opening, its polysulfide bonds participate in vulcanization, and it releases no ethanol or similar VOC by-products. Relative to Si-69, BEP reduces tan delta at 60°C from 0.12 to 0.08, about 33%, while increasing tan delta at 0°C from 0.35 to 0.40, about 14%, balancing lower rolling resistance with wet grip.",
+    "ground_truth_context": [
+      "Journal-029: BEP releases no volatile by-products such as ethanol; its epoxy groups react with silica silanols and its polysulfide bonds participate in vulcanization.",
+      "Tan delta at 60°C is 0.12 for Si-69 and 0.08 for BEP, an improvement of about 33%.",
+      "Tan delta at 0°C is 0.35 for Si-69 and 0.40 for BEP, an improvement of about 14%."
+    ],
+    "expected_samples": [
+      "journal::Journal-029"
+    ],
+    "expected_sources": [
+      "journal"
+    ],
+    "category": "journal_pure",
+    "difficulty": "easy",
+    "retrieved_samples": [
+      "journal::Journal-029",
+      "journal::Journal-029",
+      "journal::Journal-029"
+    ],
+    "retrieved_sources": [
+      "journal"
+    ],
+    "response_time_ms": 9305,
+    "sample_count": 3,
+    "mode": "current",
+    "case_id": "CUR-002",
+    "language": "en",
+    "task_type": "answer",
+    "context_provenance": "generation_evidence_packets",
+    "generation_packet_count": 1,
+    "ragas_context_count": 1,
+    "ragas_context_projection_revision": "unified-generation-context-v2",
+    "stage_timings_ms": {
+      "total_ms": 5182,
+      "candidate_count": 120,
+      "returned_count": 120,
+      "v2_search_total": 2391,
+      "query_planning": 0,
+      "v2_retrieval": 2392,
+      "quality_scoring": 145,
+      "rerank": 97,
+      "evidence_fusion": 9,
+      "generation_context_selection": 139,
+      "evidence_sufficiency": 0,
+      "workflow_total": 2796
+    },
+    "latency_breakdown_ms": {
+      "search": 2392,
+      "rerank": 97,
+      "generation": 6480,
+      "total": 9305
+    },
+    "post_generation_validation": {
+      "valid": true,
+      "unsupported_numbers": [],
+      "packet_count": 1,
+      "claim_grounding": {
+        "valid": true,
+        "claim_count": 3,
+        "cited_claim_count": 3,
+        "citation_coverage": 1.0,
+        "valid_evidence_ids": [
+          "ev-summary-743fd92a0091"
+        ],
+        "used_evidence_ids": [
+          "ev-summary-743fd92a0091"
+        ],
+        "invalid_citations": [],
+        "uncited_claims": [],
+        "numeric_validation": {
+          "valid": true,
+          "unsupported_numbers": [],
+          "packet_count": 1
+        },
+        "used_evidence_excerpt_fallback": false
+      },
+      "answer_obligation_coverage": {
+        "required_obligation_ids": [
+          "document:journal::Journal-029",
+          "document_facet:journal::Journal-029:mechanism",
+          "document_facet:journal::Journal-029:benefits"
+        ],
+        "missing_before": [],
+        "appended_count": 0,
+        "missing_after": [],
+        "missing_outcomes_before": [],
+        "missing_outcomes_after": [],
+        "document_packet_count": 1
+      },
+      "minimal_answer_projection": {
+        "structure_used": "single_document",
+        "required_fact_count": 3,
+        "optional_suppressed_count": 1,
+        "deduplicated_count": 0,
+        "suppressed_internal_evidence_count": 0,
+        "suppressed_background_evidence_count": 0,
+        "numeric_consistency": {
+          "valid": true,
+          "issue_count": 0,
+          "repair_count": 0,
+          "remaining_issues": []
+        },
+        "required_obligation_ids": [
+          "document:journal::Journal-029",
+          "document_facet:journal::Journal-029:mechanism",
+          "document_facet:journal::Journal-029:benefits",
+          "field:tanδ@0℃",
+          "field:tanδ@60℃"
+        ],
+        "attempted": true,
+        "accepted": true
+      },
+      "generation_error": null,
+      "used_evidence_bounded_fallback": false,
+      "grounding_repair_attempted": true,
+      "grounding_repair_strategy": "deterministic_evidence_projection",
+      "model_latency_policy": {
+        "timeout_seconds": 22.0,
+        "max_attempts": 1,
+        "transport_max_retries": 0
+      },
+      "rag_v2_sufficiency": {
+        "status": "sufficient",
+        "missing_requirements": [],
+        "allowed_answer_modes": [
+          "evidence-bound answer"
+        ],
+        "blocked_claim_types": [],
+        "rationale": "All hard evidence requirements for this query plan are satisfied.",
+        "coverage": {},
+        "formula_decision_coverage": {},
+        "output_mode": "strict",
+        "scoped_conflicts": [],
+        "warnings": []
+      }
+    },
+    "model_used": "deepseek-v4-flash-0731",
+    "generation_attempt_count": 1,
+    "generation_retry_history": []
+  },
+  {
+    "question": "What end-capping conditions and efficiencies are recommended for POSS dual-end functionalized SSBR in Thesis-014?",
+    "answer": "## Direct answer: What end-capping conditions and efficiencies are recommended for POSS dual-end functionalized SSBR in Thesis-014\n- Thesis-014 — process conditions: Adding DPE before end-capping at DPE/Li = 1.2 gives 75.3% end-capping efficiency and suppresses side reactions.\n- The recommended conditions are THF/Li > 5, POSS/Li = 1.1, 60°C for 50 min, with POSS powder directly added to the polymerization solution.",
+    "contexts": [
+      "Source: thesis::Thesis-014 | Synthesis Study of POSS Dual End-Group Functionalized SSBR\n- Recommended conditions are THF/Li > 5, POSS/Li = 1.1, 60°C for 50 min, with undiluted POSS powder added directly to the polymer solution.\n- Adding DPE before end-capping at DPE/Li = 1.2 gives 75.3% end-capping efficiency and suppresses side reactions."
+    ],
+    "ground_truth": "The recommended conditions are THF/Li greater than 5, POSS/Li of 1.1, 60°C for 50 min, with POSS powder added directly to the polymerization solution. For SSBR, adding DPE at DPE/Li=1.2 before end-capping gives 75.3% efficiency, while adding PS gives 63.8%; DPE or PS changes the chain-end structure and suppresses side reactions.",
+    "ground_truth_context": [
+      "Thesis-014: the optimal end-capping conditions are THF/Li>5, POSS/Li=1.1, 60°C, 50 min, with POSS powder added directly to the polymerization solution.",
+      "For POSS-SSBR-POSS, adding DPE at DPE/Li=1.2 before end-capping gives 75.3% end-capping efficiency.",
+      "Adding PS before POSS-SSBR-POSS end-capping gives 63.8% efficiency; both pretreatments suppress side reactions."
+    ],
+    "expected_samples": [
+      "thesis::Thesis-014"
+    ],
+    "expected_sources": [
+      "thesis"
+    ],
+    "category": "thesis_pure",
+    "difficulty": "medium",
+    "retrieved_samples": [
+      "thesis::Thesis-014",
+      "thesis::Thesis-014",
+      "thesis::Thesis-014"
+    ],
+    "retrieved_sources": [
+      "thesis"
+    ],
+    "response_time_ms": 10174,
+    "sample_count": 3,
+    "mode": "current",
+    "case_id": "CUR-003",
+    "language": "en",
+    "task_type": "answer",
+    "context_provenance": "generation_evidence_packets",
+    "generation_packet_count": 1,
+    "ragas_context_count": 1,
+    "ragas_context_projection_revision": "unified-generation-context-v2",
+    "stage_timings_ms": {
+      "total_ms": 7958,
+      "candidate_count": 120,
+      "returned_count": 120,
+      "v2_search_total": 3445,
+      "query_planning": 0,
+      "v2_retrieval": 3446,
+      "quality_scoring": 76,
+      "rerank": 51,
+      "evidence_fusion": 8,
+      "generation_context_selection": 62,
+      "evidence_sufficiency": 0,
+      "workflow_total": 3653
+    },
+    "latency_breakdown_ms": {
+      "search": 3446,
+      "rerank": 51,
+      "generation": 6471,
+      "total": 10174
+    },
+    "post_generation_validation": {
+      "valid": true,
+      "unsupported_numbers": [],
+      "packet_count": 1,
+      "claim_grounding": {
+        "valid": true,
+        "claim_count": 2,
+        "cited_claim_count": 2,
+        "citation_coverage": 1.0,
+        "valid_evidence_ids": [
+          "ev-summary-8822a5c5c818"
+        ],
+        "used_evidence_ids": [
+          "ev-summary-8822a5c5c818"
+        ],
+        "invalid_citations": [],
+        "uncited_claims": [],
+        "numeric_validation": {
+          "valid": true,
+          "unsupported_numbers": [],
+          "packet_count": 1
+        },
+        "used_evidence_excerpt_fallback": false
+      },
+      "answer_obligation_coverage": {
+        "required_obligation_ids": [
+          "document:thesis::Thesis-014",
+          "document_facet:thesis::Thesis-014:process_conditions",
+          "document_facet:thesis::Thesis-014:efficiency",
+          "document_facet:thesis::Thesis-014:recommendation",
+          "field:temperature",
+          "field:time",
+          "field:mixing/cure condition"
+        ],
+        "missing_before": [
+          "field:mixing/cure condition"
+        ],
+        "appended_count": 0,
+        "missing_after": [
+          "field:mixing/cure condition"
+        ],
+        "missing_outcomes_before": [],
+        "missing_outcomes_after": [],
+        "document_packet_count": 1
+      },
+      "minimal_answer_projection": {
+        "structure_used": "single_document",
+        "required_fact_count": 2,
+        "optional_suppressed_count": 0,
+        "deduplicated_count": 3,
+        "suppressed_internal_evidence_count": 1,
+        "suppressed_background_evidence_count": 0,
+        "numeric_consistency": {
+          "valid": true,
+          "issue_count": 0,
+          "repair_count": 0,
+          "remaining_issues": []
+        },
+        "required_obligation_ids": [
+          "document:thesis::Thesis-014",
+          "document_facet:thesis::Thesis-014:process_conditions",
+          "document_facet:thesis::Thesis-014:efficiency",
+          "document_facet:thesis::Thesis-014:recommendation",
+          "field:temperature",
+          "field:time",
+          "field:mixing/cure condition"
+        ],
+        "attempted": true,
+        "accepted": true
+      },
+      "generation_error": null,
+      "used_evidence_bounded_fallback": false,
+      "grounding_repair_attempted": false,
+      "grounding_repair_strategy": "none",
+      "model_latency_policy": {
+        "timeout_seconds": 22.0,
+        "max_attempts": 1,
+        "transport_max_retries": 0
+      },
+      "rag_v2_sufficiency": {
+        "status": "sufficient",
+        "missing_requirements": [],
+        "allowed_answer_modes": [
+          "evidence-bound answer"
+        ],
+        "blocked_claim_types": [],
+        "rationale": "All hard evidence requirements for this query plan are satisfied.",
+        "coverage": {},
+        "formula_decision_coverage": {},
+        "output_mode": "strict",
+        "scoped_conflicts": [],
+        "warnings": []
+      }
+    },
+    "model_used": "deepseek-v4-flash-0731",
+    "generation_attempt_count": 1,
+    "generation_retry_history": []
+  },
+  {
+    "question": "How does Thesis-035 assess the benefits and limitations of ESSBR as a VOC-free macromolecular coupling agent?",
+    "answer": "## Direct answer: How does Thesis-035 assess the benefits and limitations of ESSBR as a VOC-free macromolecular coupling agent\n- Thesis-035 — mechanism: ESSBR epoxy groups ring-open with silica silanols without VOC emissions, so ESSBR acts as a macromolecular coupling agent.\n- quantitative effects: The composite reaches a maximum tensile strength of 22.8 MPa.\n- limitations: Mooney viscosity rises from 54.2 to 61.1 as epoxy degree increases; high-epoxy ESSBR is only suitable as a coupling agent and cannot be used as matrix rubber.\n- ESSBR partly replaces SSBR while acting as a macromolecular coupling agent.",
+    "contexts": [
+      "Source: thesis::Thesis-035 | Preparation and Properties of Epoxidized Solution-Polymerized Styrene-Butadiene Rubber/Nanofiller Composites\n- [Structure-Property Relationships and Mechanisms] the ring-opening reaction between epoxy groups and silanol groups does not produce volatile organic compounds. (PDF p.70, L4, reported); - **Research Objective**: Used as a macromolecular coupling agent, aiming to completely eliminate VOCs and obtain high-performance silica/rubber nanocomposites\n- The ESSBR composite reaches a maximum tensile strength of 22.8 MPa with good wet grip and low rolling resistance.\n- ESSBR partly replaces SSBR while acting as a macromolecular coupling agent.\n- ESSBR is a candidate to replace traditional TESPD without VOC emission.\n- Mooney viscosity rises from 54.2 to 61.1 as epoxy degree increases; high-epoxy ESSBR is only suitable as a coupling agent and cannot be used as matrix rubber."
+    ],
+    "ground_truth": "ESSBR epoxy groups undergo ring opening with silica silanols without producing VOCs. ESSBR can partly replace SSBR as a macromolecular coupling agent and may replace conventional TESPD. The related silica/ESSBR/SSBR/BR composites reach a maximum tensile strength of 22.8 MPa with good wet-skid and low-rolling-resistance behavior. However, Mooney viscosity rises from 54.2 for the base rubber as epoxy degree increases, so high-epoxy ESSBR has poor processability and is suitable only as a coupling agent, not as the matrix rubber.",
+    "ground_truth_context": [
+      "Thesis-035: ESSBR epoxy groups react with silica silanols without VOC emissions, allowing ESSBR to act as a macromolecular replacement for TESPD.",
+      "Silica/ESSBR/SSBR/BR composites reach a maximum tensile strength of 22.8 MPa and show good wet-skid and low-rolling-resistance performance.",
+      "Mooney viscosity rises from 54.2 for SSBR2557 to 61.1 for ESSBR at 7% epoxy degree; high-epoxy material is a coupling agent rather than a matrix rubber."
+    ],
+    "expected_samples": [
+      "thesis::Thesis-035"
+    ],
+    "expected_sources": [
+      "thesis"
+    ],
+    "category": "thesis_pure",
+    "difficulty": "medium",
+    "retrieved_samples": [
+      "thesis::Thesis-035",
+      "thesis::Thesis-035",
+      "thesis::Thesis-035"
+    ],
+    "retrieved_sources": [
+      "thesis"
+    ],
+    "response_time_ms": 8642,
+    "sample_count": 3,
+    "mode": "current",
+    "case_id": "CUR-004",
+    "language": "en",
+    "task_type": "answer",
+    "context_provenance": "generation_evidence_packets",
+    "generation_packet_count": 1,
+    "ragas_context_count": 1,
+    "ragas_context_projection_revision": "unified-generation-context-v2",
+    "stage_timings_ms": {
+      "total_ms": 4953,
+      "candidate_count": 120,
+      "returned_count": 120,
+      "v2_search_total": 2241,
+      "query_planning": 0,
+      "v2_retrieval": 2242,
+      "quality_scoring": 77,
+      "rerank": 57,
+      "evidence_fusion": 7,
+      "generation_context_selection": 81,
+      "evidence_sufficiency": 0,
+      "workflow_total": 2480
+    },
+    "latency_breakdown_ms": {
+      "search": 2242,
+      "rerank": 57,
+      "generation": 6102,
+      "total": 8642
+    },
+    "post_generation_validation": {
+      "valid": true,
+      "unsupported_numbers": [],
+      "packet_count": 1,
+      "claim_grounding": {
+        "valid": true,
+        "claim_count": 4,
+        "cited_claim_count": 4,
+        "citation_coverage": 1.0,
+        "valid_evidence_ids": [
+          "ev-summary-033d938377da"
+        ],
+        "used_evidence_ids": [
+          "ev-summary-033d938377da"
+        ],
+        "invalid_citations": [],
+        "uncited_claims": [],
+        "numeric_validation": {
+          "valid": true,
+          "unsupported_numbers": [],
+          "packet_count": 1
+        },
+        "used_evidence_excerpt_fallback": false
+      },
+      "answer_obligation_coverage": {
+        "required_obligation_ids": [
+          "document:thesis::Thesis-035",
+          "document_facet:thesis::Thesis-035:mechanism",
+          "document_facet:thesis::Thesis-035:benefits",
+          "field:tensile strength",
+          "field:Mooney viscosity"
+        ],
+        "missing_before": [
+          "document_facet:thesis::Thesis-035:benefits"
+        ],
+        "appended_count": 1,
+        "missing_after": [],
+        "missing_outcomes_before": [],
+        "missing_outcomes_after": [],
+        "document_packet_count": 1
+      },
+      "minimal_answer_projection": {
+        "structure_used": "single_document",
+        "required_fact_count": 3,
+        "optional_suppressed_count": 4,
+        "deduplicated_count": 0,
+        "suppressed_internal_evidence_count": 0,
+        "suppressed_background_evidence_count": 0,
+        "numeric_consistency": {
+          "valid": true,
+          "issue_count": 0,
+          "repair_count": 0,
+          "remaining_issues": []
+        },
+        "required_obligation_ids": [
+          "document:thesis::Thesis-035",
+          "document_facet:thesis::Thesis-035:mechanism",
+          "document_facet:thesis::Thesis-035:benefits",
+          "field:mixing/cure condition"
+        ],
+        "attempted": true,
+        "accepted": true
+      },
+      "generation_error": null,
+      "used_evidence_bounded_fallback": false,
+      "grounding_repair_attempted": true,
+      "grounding_repair_strategy": "deterministic_evidence_projection",
+      "model_latency_policy": {
+        "timeout_seconds": 22.0,
+        "max_attempts": 1,
+        "transport_max_retries": 0
+      },
+      "rag_v2_sufficiency": {
+        "status": "sufficient",
+        "missing_requirements": [],
+        "allowed_answer_modes": [
+          "evidence-bound answer"
+        ],
+        "blocked_claim_types": [],
+        "rationale": "All hard evidence requirements for this query plan are satisfied.",
+        "coverage": {},
+        "formula_decision_coverage": {},
+        "output_mode": "strict",
+        "scoped_conflicts": [],
+        "warnings": []
+      }
+    },
+    "model_used": "deepseek-v4-flash-0731",
+    "generation_attempt_count": 1,
+    "generation_retry_history": []
+  },
+  {
+    "question": "Which key process windows does Patent-001 claim for an end-functionalized SSBR/silica composite, and what dynamic performance is reported for Example 1?",
+    "answer": "## Direct answer: Which key process windows does Patent-001 claim for an end-functionalized SSBR/silica composite, and what dynamic performance is reported for Example 1\n- Patent-001 — process conditions: The invention provides a preparation method for a silica-filled end-group functionalized solution polymerized styrene-butadiene rubber composite material, comprising: under nitrogen protection, polymerizing a mixture of styrene and butadiene with a dilithium initiator at 50°C for 3 hours, raising the temperature to 65-75°C, adding a halosilane coupling agent for an end-capping reaction for 0.5-2 hours to obtain an end-group functionalized SSBR rubber.\n- dynamic performance: In Example 1, the silica/end-functionalized the cited SSBR material vulcanizate showed a 60°C tan delta of 0.069, lower than 0.076 for the non-functionalized control, indicating reduced rolling resistance.\n- formulation boundaries: then mixing nano-silica powder accounting for 3-10 wt% of the rubber mass with cyclohexane and adding it to the rubber solution, heating and refluxing at 70-100°C for 2-5 hours, removing the solvent, reacting again at 60-120°C for 0.5-6 hours, and drying, so that the molecular ends are firmly bonded to the filler.\n- In Example 1, the silica/end-functionalized the cited SSBR material vulcanizate showed a 0°C tan delta of 0.417, higher than 0.269 for the non-functionalized control, indicating improved wet skid resistance.",
+    "contexts": [
+      "Source: patent::Patent-001 | Preparation method of silica-filled end-group functionalized solution polymerized styrene-butadiene rubber composite material\n- The invention provides a preparation method for a silica-filled end-group functionalized solution polymerized styrene-butadiene rubber composite material, comprising: under nitrogen protection, polymerizing a mixture of styrene and butadiene with a dilithium initiator at 50°C for 3 hours, raising the temperature to 65-75°C, adding a halosilane coupling agent for an end-capping reaction for 0.5-2 hours to obtain an end-group functionalized SSBR rubber\n- In Example 1, the silica/end-functionalized SSBR-1 vulcanizate showed a 0°C tan delta of 0.417, higher than 0.269 for the non-functionalized control, indicating improved wet skid resistance [PDF p.8]\n- then mixing nano-silica powder accounting for 3-10 wt% of the rubber mass with cyclohexane and adding it to the rubber solution, heating and refluxing at 70-100°C for 2-5 hours, removing the solvent, reacting again at 60-120°C for 0.5-6 hours, and drying, so that the molecular ends are firmly bonded to the filler [PDF p.1][PDF p.2][PDF p.5]\n- In Example 1, the silica/end-functionalized SSBR-1 vulcanizate showed a 60°C tan delta of 0.069, lower than 0.076 for the non-functionalized control, indicating reduced rolling resistance [PDF p.8]"
+    ],
+    "ground_truth": "Patent-001 requires dilithium-initiated styrene/butadiene polymerization at 50°C for 3 h, followed by halosilane end-capping at 65–75°C for 0.5–2 h. Nanosilica is 3–10 wt% of the end-functionalized SSBR, refluxed at 70–100°C for 2–5 h, then reacted after solvent removal at 60–120°C for 0.5–6 h. Example 1 reports tan delta at 0°C of 0.417 versus 0.269 for the nonfunctional control, and tan delta at 60°C of 0.069 versus 0.076, indicating better wet skid and lower rolling resistance.",
+    "ground_truth_context": [
+      "Patent-001 claim: polymerize at 50°C for 3 h; end-cap with a halosilane at 65–75°C for 0.5–2 h; use nanosilica at 3–10 wt% of rubber.",
+      "After silica addition, reflux at 70–100°C for 2–5 h and react after solvent removal at 60–120°C for 0.5–6 h.",
+      "Example 1: tan delta at 0°C is 0.417 versus 0.269 for the control; tan delta at 60°C is 0.069 versus 0.076."
+    ],
+    "expected_samples": [
+      "patent::Patent-001"
+    ],
+    "expected_sources": [
+      "patent"
+    ],
+    "category": "patent_pure",
+    "difficulty": "hard",
+    "retrieved_samples": [
+      "patent::Patent-001",
+      "patent::Patent-001",
+      "patent::Patent-001"
+    ],
+    "retrieved_sources": [
+      "patent"
+    ],
+    "response_time_ms": 8928,
+    "sample_count": 3,
+    "mode": "current",
+    "case_id": "CUR-005",
+    "language": "en",
+    "task_type": "answer",
+    "context_provenance": "generation_evidence_packets",
+    "generation_packet_count": 1,
+    "ragas_context_count": 1,
+    "ragas_context_projection_revision": "unified-generation-context-v2",
+    "stage_timings_ms": {
+      "total_ms": 5261,
+      "candidate_count": 120,
+      "returned_count": 120,
+      "v2_search_total": 2329,
+      "query_planning": 0,
+      "v2_retrieval": 2330,
+      "quality_scoring": 158,
+      "rerank": 60,
+      "evidence_fusion": 13,
+      "generation_context_selection": 200,
+      "evidence_sufficiency": 0,
+      "workflow_total": 2777
+    },
+    "latency_breakdown_ms": {
+      "search": 2330,
+      "rerank": 60,
+      "generation": 6092,
+      "total": 8928
+    },
+    "post_generation_validation": {
+      "valid": true,
+      "unsupported_numbers": [],
+      "packet_count": 1,
+      "claim_grounding": {
+        "valid": true,
+        "claim_count": 4,
+        "cited_claim_count": 4,
+        "citation_coverage": 1.0,
+        "valid_evidence_ids": [
+          "ev-summary-7cbb158ad5f8"
+        ],
+        "used_evidence_ids": [
+          "ev-summary-7cbb158ad5f8"
+        ],
+        "invalid_citations": [],
+        "uncited_claims": [],
+        "numeric_validation": {
+          "valid": true,
+          "unsupported_numbers": [],
+          "packet_count": 1
+        },
+        "used_evidence_excerpt_fallback": false
+      },
+      "answer_obligation_coverage": {
+        "required_obligation_ids": [
+          "document:patent::Patent-001",
+          "document_facet:patent::Patent-001:process_conditions",
+          "document_facet:patent::Patent-001:dynamic_performance",
+          "field:tanδ@0℃",
+          "field:tanδ@60℃"
+        ],
+        "missing_before": [
+          "field:tanδ@0℃"
+        ],
+        "appended_count": 1,
+        "missing_after": [],
+        "missing_outcomes_before": [],
+        "missing_outcomes_after": [],
+        "document_packet_count": 1
+      },
+      "minimal_answer_projection": {
+        "structure_used": "single_document",
+        "required_fact_count": 3,
+        "optional_suppressed_count": 1,
+        "deduplicated_count": 0,
+        "suppressed_internal_evidence_count": 0,
+        "suppressed_background_evidence_count": 0,
+        "numeric_consistency": {
+          "valid": true,
+          "issue_count": 0,
+          "repair_count": 0,
+          "remaining_issues": []
+        },
+        "required_obligation_ids": [
+          "document:patent::Patent-001",
+          "document_facet:patent::Patent-001:process_conditions",
+          "document_facet:patent::Patent-001:dynamic_performance",
+          "field:tanδ@0℃",
+          "field:tanδ@60℃"
+        ],
+        "attempted": true,
+        "accepted": true
+      },
+      "generation_error": null,
+      "used_evidence_bounded_fallback": false,
+      "grounding_repair_attempted": true,
+      "grounding_repair_strategy": "deterministic_evidence_projection",
+      "model_latency_policy": {
+        "timeout_seconds": 22.0,
+        "max_attempts": 1,
+        "transport_max_retries": 0
+      },
+      "rag_v2_sufficiency": {
+        "status": "sufficient",
+        "missing_requirements": [],
+        "allowed_answer_modes": [
+          "evidence-bound answer"
+        ],
+        "blocked_claim_types": [],
+        "rationale": "All hard evidence requirements for this query plan are satisfied.",
+        "coverage": {},
+        "formula_decision_coverage": {},
+        "output_mode": "strict",
+        "scoped_conflicts": [],
+        "warnings": []
+      }
+    },
+    "model_used": "deepseek-v4-flash-0731",
+    "generation_attempt_count": 1,
+    "generation_retry_history": []
+  },
+  {
+    "question": "What are the formulation boundaries of the low-Tg functionalized SBR tread in Patent-026, and does Example W1 improve the braking/rolling-resistance balance?",
+    "answer": "## Direct answer: What are the formulation boundaries of the low-Tg functionalized SBR tread in Patent-026, and does Example W1 improve the braking/rolling-resistance balance\n- Patent-026 — dynamic performance: Example W1 exhibits a shear modulus G* of 0.87 MPa measured at 60 °C, falling within the target range of 0.7 MPa to 1.1 MPa while maintaining wet braking (100) and dry braking (100) performance relative to Control C1; [Example W1] In tire tests normalized to Control C1 as 100, the wet braking index is 100, the dry braking index is 100, and the rolling resistance index is 100.\n- formulation boundaries: The invention provides a rubber composition for a tire tread based on a cross-linkable rubber composition comprising, per 100 parts by weight of rubber (phr): greater than 80 phr of a modified styrene-butadiene rubber (SBR) component having within its polymer chain an alkoxysilane moiety bearing an amine functional group; between 0 and 20 phr of an additional highly unsaturated diene elastomer; between 80 phr and 150 phr of an inorganic reinforcing filler; an effective amount of a plasticizing system including a plasticizing resin having a glass transition temperature Tg of at least 25 °C and a plasticizing liquid, wherein the effective amount provides a shear modulus G* for the rubber composition as measured at 60 °C of between 0.7 MPa and 1.1 MPa.",
+    "contexts": [
+      "Source: patent::Patent-026 | Tire Tread with Low Tg Functionalized SBR\n- Example W1 exhibits a shear modulus G* of 0.87 MPa measured at 60 °C, falling within the target range of 0.7 MPa to 1.1 MPa while maintaining wet braking (100) and dry braking (100) performance relative to Control C1 [PDF p.17]; [Example W1] In tire tests normalized to Control C1 as 100, the wet braking index is 100, the dry braking index is 100, and the rolling resistance index is 100 [PDF p.17]\n- The invention provides a rubber composition for a tire tread based on a cross-linkable rubber composition comprising, per 100 parts by weight of rubber (phr): greater than 80 phr of a modified styrene-butadiene rubber (SBR) component having within its polymer chain an alkoxysilane moiety bearing an amine functional group; between 0 and 20 phr of an additional highly unsaturated diene elastomer; between 80 phr and 150 phr of an inorganic reinforcing filler; an effective amount of a plasticizing system including a plasticizing resin having a glass transition temperature Tg of at least 25 °C and a plasticizing liquid, wherein the effective amount provides a shear modulus G* for the rubber composition as measured at 60 °C of between 0.7 MPa and 1.1 MPa\n- [Comparative Example C1] Serving as the baseline in tire tests (normalized to 100), the wet braking index is 88.1, the dry braking index is 96.4, and the rolling resistance index is 107.7 [PDF p.17]"
+    ],
+    "ground_truth": "Patent-026 claims more than 80 phr modified SBR containing an in-chain amino-functional alkoxysilane moiety, 0–20 phr additional highly unsaturated diene elastomer, 80–150 phr inorganic reinforcing filler, and a plasticizer system that gives G* at 60°C of 0.7–1.1 MPa. Example W1 has G*=0.87 MPa and wet braking, dry braking, and rolling-resistance indices all equal to 100. Relative to control C1 at 88.1 wet braking and 107.7 rolling resistance, W1 preserves braking while reducing rolling resistance.",
+    "ground_truth_context": [
+      "Patent-026: more than 80 phr modified SBR with an in-chain amino-functional alkoxysilane moiety, 0–20 phr additional highly unsaturated diene elastomer, and 80–150 phr inorganic filler.",
+      "The claimed G* range at 60°C is 0.7–1.1 MPa; Example W1 has G*=0.87 MPa.",
+      "W1 wet braking, dry braking, and rolling-resistance indices are all 100; control C1 gives 88.1, 96.4, and 107.7, respectively."
+    ],
+    "expected_samples": [
+      "patent::Patent-026"
+    ],
+    "expected_sources": [
+      "patent"
+    ],
+    "category": "patent_pure",
+    "difficulty": "hard",
+    "retrieved_samples": [
+      "patent::Patent-026",
+      "patent::Patent-026",
+      "patent::Patent-026"
+    ],
+    "retrieved_sources": [
+      "patent"
+    ],
+    "response_time_ms": 19139,
+    "sample_count": 3,
+    "mode": "current",
+    "case_id": "CUR-006",
+    "language": "en",
+    "task_type": "answer",
+    "context_provenance": "generation_evidence_packets",
+    "generation_packet_count": 1,
+    "ragas_context_count": 1,
+    "ragas_context_projection_revision": "unified-generation-context-v2",
+    "stage_timings_ms": {
+      "total_ms": 6236,
+      "candidate_count": 120,
+      "returned_count": 120,
+      "v2_search_total": 3334,
+      "query_planning": 0,
+      "v2_retrieval": 3334,
+      "quality_scoring": 208,
+      "rerank": 3834,
+      "evidence_fusion": 13,
+      "generation_context_selection": 165,
+      "evidence_sufficiency": 0,
+      "workflow_total": 7585
+    },
+    "latency_breakdown_ms": {
+      "search": 3334,
+      "rerank": 3834,
+      "generation": 11468,
+      "total": 19139
+    },
+    "post_generation_validation": {
+      "valid": true,
+      "unsupported_numbers": [],
+      "packet_count": 1,
+      "claim_grounding": {
+        "valid": true,
+        "claim_count": 2,
+        "cited_claim_count": 2,
+        "citation_coverage": 1.0,
+        "valid_evidence_ids": [
+          "ev-summary-1658c1ab0668"
+        ],
+        "used_evidence_ids": [
+          "ev-summary-1658c1ab0668"
+        ],
+        "invalid_citations": [],
+        "uncited_claims": [],
+        "numeric_validation": {
+          "valid": true,
+          "unsupported_numbers": [],
+          "packet_count": 1
+        },
+        "used_evidence_excerpt_fallback": false
+      },
+      "answer_obligation_coverage": {
+        "required_obligation_ids": [
+          "document:patent::Patent-026",
+          "document_facet:patent::Patent-026:dynamic_performance",
+          "document_facet:patent::Patent-026:formulation_boundaries"
+        ],
+        "missing_before": [],
+        "appended_count": 0,
+        "missing_after": [],
+        "missing_outcomes_before": [],
+        "missing_outcomes_after": [],
+        "document_packet_count": 1
+      },
+      "minimal_answer_projection": {
+        "structure_used": "single_document",
+        "required_fact_count": 2,
+        "optional_suppressed_count": 0,
+        "deduplicated_count": 0,
+        "suppressed_internal_evidence_count": 0,
+        "suppressed_background_evidence_count": 0,
+        "numeric_consistency": {
+          "valid": true,
+          "issue_count": 0,
+          "repair_count": 0,
+          "remaining_issues": []
+        },
+        "required_obligation_ids": [
+          "document:patent::Patent-026",
+          "document_facet:patent::Patent-026:dynamic_performance",
+          "document_facet:patent::Patent-026:formulation_boundaries"
+        ],
+        "attempted": true,
+        "accepted": true
+      },
+      "generation_error": null,
+      "used_evidence_bounded_fallback": false,
+      "grounding_repair_attempted": true,
+      "grounding_repair_strategy": "deterministic_evidence_projection",
+      "model_latency_policy": {
+        "timeout_seconds": 22.0,
+        "max_attempts": 1,
+        "transport_max_retries": 0
+      },
+      "rag_v2_sufficiency": {
+        "status": "sufficient",
+        "missing_requirements": [],
+        "allowed_answer_modes": [
+          "evidence-bound answer"
+        ],
+        "blocked_claim_types": [],
+        "rationale": "All hard evidence requirements for this query plan are satisfied.",
+        "coverage": {},
+        "formula_decision_coverage": {},
+        "output_mode": "strict",
+        "scoped_conflicts": [],
+        "warnings": []
+      }
+    },
+    "model_used": "deepseek-v4-flash-0731",
+    "generation_attempt_count": 4,
+    "generation_retry_history": [
+      {
+        "failed_attempt": 1,
+        "reason": "model generation error: RuntimeError",
+        "model": "deepseek-v4-flash-0731"
+      },
+      {
+        "failed_attempt": 1,
+        "reason": "model generation error: RuntimeError",
+        "model": "deepseek-v4-flash-0731"
+      },
+      {
+        "failed_attempt": 3,
+        "reason": "model generation error: RuntimeError",
+        "model": "deepseek-v4-flash-0731"
+      }
+    ]
+  },
+  {
+    "question": "Synthesize the Journal-029 BEP route and the Thesis-035 ESSBR route for VOC-free silica interface modification.",
+    "answer": "## Direct answer: Synthesize the Journal-029 BEP route and the Thesis-035 ESSBR route for VOC-free silica interface modification\n- Common ground: The sources address complementary routes for strengthening the SSBR/silica interface.\n- Differences and evidence roles (Cross-document evidence relationship): Thesis-035 (Preparation and Properties of Epoxidized Solution-Polymerized Styrene-Butadiene Rubber/Nanofiller Composites) supplies application and performance evidence; Journal-029 (Performance enhancement of rubber composites using VOC-Free interfacial silica coupling agent) supplies mechanism and dynamic-performance evidence.\n- Applicability boundary: Mooney viscosity rises from 54.2 to 61.1 as epoxy degree increases; high-epoxy ESSBR is only suitable as a coupling agent and cannot be used as matrix rubber.\n\n## Key evidence by document\n### Thesis-035\n- mechanism: ESSBR epoxy groups ring-open with silica silanols without VOC emissions, so ESSBR acts as a macromolecular coupling agent.\n- quantitative effects: The composite reaches a maximum tensile strength of 22.8 MPa.\n### Journal-029\n- quantitative effects: BEP epoxy groups ring-open with silica silanols and its polysulfide bonds participate in vulcanization; tan delta is 0.08 at 60°C and 0.40 at 0°C.",
+    "contexts": [
+      "Source: thesis::Thesis-035 | Preparation and Properties of Epoxidized Solution-Polymerized Styrene-Butadiene Rubber/Nanofiller Composites\n- [Structure-Property Relationships and Mechanisms] the ring-opening reaction between epoxy groups and silanol groups does not produce volatile organic compounds. (PDF p.70, L4, reported); - **Research Objective**: Used as a macromolecular coupling agent, aiming to completely eliminate VOCs and obtain high-performance silica/rubber nanocomposites\n- The ESSBR composite reaches a maximum tensile strength of 22.8 MPa with good wet grip and low rolling resistance.\n- ESSBR partly replaces SSBR while acting as a macromolecular coupling agent.\n- ESSBR is a candidate to replace traditional TESPD without VOC emission.\n- Mooney viscosity rises from 54.2 to 61.1 as epoxy degree increases; high-epoxy ESSBR is only suitable as a coupling agent and cannot be used as matrix rubber.\n\n---\n\nSource: journal::Journal-029 | Performance enhancement of rubber composites using VOC-Free interfacial silica coupling agent\n- BEP epoxy groups ring-open with silica silanols and its polysulfide bonds participate in vulcanization; tan delta is 0.08 at 60°C and 0.40 at 0°C.\n- BEP releases no ethanol or other volatile by-products."
+    ],
+    "ground_truth": "BEP is a small-molecule epoxy polysulfide coupling agent: its epoxy groups react with silanols, its polysulfide bonds participate in vulcanization, and it emits no ethanol. Journal-029 reports tan delta at 60°C of 0.08 and at 0°C of 0.40. ESSBR is a macromolecular coupling agent whose epoxy groups react with silanols without VOC emissions; Thesis-035 reports a maximum composite tensile strength of 22.8 MPa. Both avoid conventional-silane VOCs, but high-epoxy ESSBR has rising Mooney viscosity and should be used only as a coupling agent.",
+    "ground_truth_context": [
+      "Journal-029: BEP is a VOC-free epoxy polysulfide coupling agent with tan delta at 60°C of 0.08 and at 0°C of 0.40.",
+      "Thesis-035: ESSBR acts as a macromolecular coupling agent with silica silanols without VOC emissions; composite tensile strength reaches 22.8 MPa.",
+      "Thesis-035 also states that high-epoxy ESSBR has higher Mooney viscosity and poorer processability and is suitable only as a coupling agent."
+    ],
+    "expected_samples": [
+      "journal::Journal-029",
+      "thesis::Thesis-035"
+    ],
+    "expected_sources": [
+      "journal",
+      "thesis"
+    ],
+    "category": "journal_thesis",
+    "difficulty": "hard",
+    "retrieved_samples": [
+      "thesis::Thesis-035",
+      "journal::Journal-029",
+      "journal::Journal-029",
+      "journal::Journal-029",
+      "journal::Journal-029"
+    ],
+    "retrieved_sources": [
+      "thesis",
+      "journal"
+    ],
+    "response_time_ms": 22592,
+    "sample_count": 5,
+    "mode": "current",
+    "case_id": "CUR-007",
+    "language": "en",
+    "task_type": "synthesize",
+    "context_provenance": "generation_evidence_packets",
+    "generation_packet_count": 2,
+    "ragas_context_count": 1,
+    "ragas_context_projection_revision": "unified-generation-context-v2",
+    "stage_timings_ms": {
+      "total_ms": 13158,
+      "candidate_count": 240,
+      "returned_count": 240,
+      "v2_search_total": 5389,
+      "query_planning": 0,
+      "v2_retrieval": 5391,
+      "quality_scoring": 372,
+      "rerank": 137,
+      "evidence_fusion": 14,
+      "generation_context_selection": 220,
+      "evidence_sufficiency": 0,
+      "workflow_total": 6155
+    },
+    "latency_breakdown_ms": {
+      "search": 5391,
+      "rerank": 137,
+      "generation": 16194,
+      "total": 22592
+    },
+    "post_generation_validation": {
+      "valid": true,
+      "unsupported_numbers": [],
+      "packet_count": 2,
+      "claim_grounding": {
+        "valid": true,
+        "claim_count": 6,
+        "cited_claim_count": 6,
+        "citation_coverage": 1.0,
+        "valid_evidence_ids": [
+          "ev-summary-06feba814ce3",
+          "ev-summary-0b85959b6b14"
+        ],
+        "used_evidence_ids": [
+          "ev-summary-06feba814ce3",
+          "ev-summary-0b85959b6b14"
+        ],
+        "invalid_citations": [],
+        "uncited_claims": [],
+        "numeric_validation": {
+          "valid": true,
+          "unsupported_numbers": [],
+          "packet_count": 2
+        },
+        "used_evidence_excerpt_fallback": false
+      },
+      "answer_obligation_coverage": {
+        "required_obligation_ids": [
+          "document:journal::Journal-029",
+          "document:thesis::Thesis-035",
+          "cross_document_relation",
+          "document_outcome:thesis::Thesis-035",
+          "document_outcome:journal::Journal-029"
+        ],
+        "missing_before": [],
+        "appended_count": 0,
+        "missing_after": [],
+        "missing_outcomes_before": [],
+        "missing_outcomes_after": [],
+        "document_packet_count": 2
+      },
+      "grounding_repair_attempted": false,
+      "grounding_repair_strategy": "none",
+      "model_latency_policy": {
+        "timeout_seconds": 22.0,
+        "max_attempts": 1,
+        "transport_max_retries": 0,
+        "prompt_chars": 2623
+      },
+      "generation_error": null,
+      "used_evidence_bounded_fallback": false,
+      "minimal_answer_projection": {
+        "structure_used": "multi_document",
+        "required_fact_count": 4,
+        "optional_suppressed_count": 5,
+        "deduplicated_count": 0,
+        "suppressed_internal_evidence_count": 0,
+        "suppressed_background_evidence_count": 0,
+        "numeric_consistency": {
+          "valid": true,
+          "issue_count": 0,
+          "repair_count": 0,
+          "remaining_issues": []
+        },
+        "required_obligation_ids": [
+          "document:journal::Journal-029",
+          "document:thesis::Thesis-035",
+          "cross_document_relation"
+        ],
+        "attempted": true,
+        "accepted": true
+      }
+    },
+    "model_used": "deepseek-v4-flash-0731",
+    "generation_attempt_count": 1,
+    "generation_retry_history": []
+  },
+  {
+    "question": "Synthesize the amino-functional routes in Journal-071 and Patent-026: how do they act in silica systems, and what evidence does each provide?",
+    "answer": "## Direct answer: Synthesize the amino-functional routes in Journal-071 and Patent-026: how do they act in silica systems, and what evidence does each provide\n- Common ground: All routes use amino functionalization to strengthen the SSBR/silica interface.\n- Differences and evidence roles (Cross-document evidence relationship): Journal-071 (Improvement of silica dispersion in solution polymerized styrene-butadiene rubber via introducing amino functional groups) supplies mechanism and microscopic dispersion evidence; Patent-026 (Tire Tread with Low Tg Functionalized SBR) supplies claim boundaries and worked-example performance.\n\n## Key evidence by document\n### Journal-071\n- mechanism: Amino groups hydrogen-bond to silica silanols and improve silica dispersion.\n- quantitative effects: Amino functionalization reduces silica aggregate size from about 200 nm to 90-125 nm.\n### Patent-026\n- quantitative effects: Example W1 gives G* at 60°C of 0.87 MPa, wet- and dry-braking indices of 100, and a rolling-resistance index of 100 versus 107.7 for C1.\n- quantitative effects: Patent-026 claims a tread formulation containing greater than 80 phr of modified SBR with an in-chain amine-functional alkoxysilane moiety and 80-150 phr of inorganic reinforcing filler.",
+    "contexts": [
+      "Source: journal::Journal-071 | Improvement of silica dispersion in solution polymerized styrene-butadiene rubber via introducing amino functional groups\n- Journal-071 introduces an amino-containing DPE derivative in-chain or at chain ends; its amino groups hydrogen-bond to silica silanols.\n- Amino functionalization reduces silica aggregate size from about 200 nm to 90-125 nm.\n- Journal-071 reports a higher tan delta at 0°C, indicating better wet grip.\n- Journal-071 reports a lower tan delta at 60°C, indicating reduced rolling resistance.\n\n---\n\nSource: patent::Patent-026 | Tire Tread with Low Tg Functionalized SBR\n- Patent-026 claims greater than 80 phr of in-chain amine-functional alkoxysilane-modified SBR and 80-150 phr of inorganic reinforcing filler.\n- Example W1 gives G* at 60°C of 0.87 MPa, wet- and dry-braking indices of 100, and a rolling-resistance index of 100 versus 107.7 for C1."
+    ],
+    "ground_truth": "Journal-071 uses amino-containing DPE derivatives for in-chain or chain-end functionalization; hydrogen bonding reduces silica aggregates from about 200 nm to 90–125 nm and the paper provides trends for tan delta at 0°C and 60°C. Patent-026 instead claims a tread formulation with in-chain amino-functional alkoxysilane-modified SBR and 80–150 phr inorganic filler; Example W1 provides G* at 60°C of 0.87 MPa and braking/rolling-resistance indices. The journal supplies microscopic dispersion mechanism evidence, while the patent supplies claim boundaries and tire-level performance evidence.",
+    "ground_truth_context": [
+      "Journal-071: in-chain or chain-end DPE amino functionalization reduces silica aggregates from about 200 nm to 90–125 nm through hydrogen bonding.",
+      "Patent-026: modified SBR contains an in-chain amino-functional alkoxysilane moiety and the tread uses 80–150 phr inorganic filler.",
+      "Patent-026 W1 has G*=0.87 MPa at 60°C and wet braking, dry braking, and rolling-resistance indices all equal to 100."
+    ],
+    "expected_samples": [
+      "journal::Journal-071",
+      "patent::Patent-026"
+    ],
+    "expected_sources": [
+      "journal",
+      "patent"
+    ],
+    "category": "journal_patent",
+    "difficulty": "hard",
+    "retrieved_samples": [
+      "journal::Journal-071",
+      "journal::Journal-071",
+      "journal::Journal-071",
+      "journal::Journal-071",
+      "patent::Patent-026"
+    ],
+    "retrieved_sources": [
+      "journal",
+      "patent"
+    ],
+    "response_time_ms": 18092,
+    "sample_count": 5,
+    "mode": "current",
+    "case_id": "CUR-008",
+    "language": "en",
+    "task_type": "synthesize",
+    "context_provenance": "generation_evidence_packets",
+    "generation_packet_count": 2,
+    "ragas_context_count": 1,
+    "ragas_context_projection_revision": "unified-generation-context-v2",
+    "stage_timings_ms": {
+      "total_ms": 13304,
+      "candidate_count": 240,
+      "returned_count": 240,
+      "v2_search_total": 5590,
+      "query_planning": 0,
+      "v2_retrieval": 5592,
+      "quality_scoring": 427,
+      "rerank": 178,
+      "evidence_fusion": 17,
+      "generation_context_selection": 565,
+      "evidence_sufficiency": 0,
+      "workflow_total": 6799
+    },
+    "latency_breakdown_ms": {
+      "search": 5592,
+      "rerank": 178,
+      "generation": 10770,
+      "total": 18092
+    },
+    "post_generation_validation": {
+      "valid": true,
+      "unsupported_numbers": [],
+      "packet_count": 2,
+      "claim_grounding": {
+        "valid": true,
+        "claim_count": 6,
+        "cited_claim_count": 6,
+        "citation_coverage": 1.0,
+        "valid_evidence_ids": [
+          "ev-summary-57b514ee2b0d",
+          "ev-summary-9718f17055ae"
+        ],
+        "used_evidence_ids": [
+          "ev-summary-9718f17055ae",
+          "ev-summary-57b514ee2b0d"
+        ],
+        "invalid_citations": [],
+        "uncited_claims": [],
+        "numeric_validation": {
+          "valid": true,
+          "unsupported_numbers": [],
+          "packet_count": 2
+        },
+        "used_evidence_excerpt_fallback": false
+      },
+      "answer_obligation_coverage": {
+        "required_obligation_ids": [
+          "document:journal::Journal-071",
+          "document:patent::Patent-026",
+          "cross_document_relation",
+          "document_outcome:journal::Journal-071",
+          "document_outcome:patent::Patent-026"
+        ],
+        "missing_before": [],
+        "appended_count": 0,
+        "missing_after": [],
+        "missing_outcomes_before": [],
+        "missing_outcomes_after": [],
+        "document_packet_count": 2
+      },
+      "grounding_repair_attempted": false,
+      "grounding_repair_strategy": "none",
+      "model_latency_policy": {
+        "timeout_seconds": 22.0,
+        "max_attempts": 1,
+        "transport_max_retries": 0,
+        "prompt_chars": 2253
+      },
+      "generation_error": null,
+      "used_evidence_bounded_fallback": false,
+      "minimal_answer_projection": {
+        "structure_used": "multi_document",
+        "required_fact_count": 4,
+        "optional_suppressed_count": 3,
+        "deduplicated_count": 1,
+        "suppressed_internal_evidence_count": 0,
+        "suppressed_background_evidence_count": 0,
+        "numeric_consistency": {
+          "valid": true,
+          "issue_count": 0,
+          "repair_count": 0,
+          "remaining_issues": []
+        },
+        "required_obligation_ids": [
+          "document:journal::Journal-071",
+          "document:patent::Patent-026",
+          "cross_document_relation"
+        ],
+        "attempted": true,
+        "accepted": true
+      }
+    },
+    "model_used": "deepseek-v4-flash-0731",
+    "generation_attempt_count": 1,
+    "generation_retry_history": []
+  },
+  {
+    "question": "How does the ESSBR preparation evidence in Patent-002 complement the composite-application evidence in Thesis-035?",
+    "answer": "## Direct answer: How does the ESSBR preparation evidence in Patent-002 complement the composite-application evidence in Thesis-035\n- Common ground: Both sources concern ESSBR, linking its controllable preparation to composite use.\n- Differences and evidence roles (Cross-document evidence relationship): Thesis-035 (Preparation and Properties of Epoxidized Solution-Polymerized Styrene-Butadiene Rubber/Nanofiller Composites) supplies application and performance evidence; Patent-002 (Preparation method of epoxidized solution-polymerized styrene-butadiene rubber) answers how the material is prepared.\n- Applicability boundary: Mooney viscosity rises from 54.2 to 61.1 as epoxy degree increases; high-epoxy ESSBR is only suitable as a coupling agent and cannot be used as matrix rubber.\n\n## Key evidence by document\n### Thesis-035\n- mechanism: ESSBR epoxy groups ring-open with silica silanols without VOC emissions, so ESSBR acts as a macromolecular coupling agent.\n- quantitative effects: The composite reaches a maximum tensile strength of 22.8 MPa.\n- time: the ring-opening reaction between epoxy groups and silanol groups does not produce volatile organic compounds. ; - Research Objective: Used as a macromolecular coupling agent, aiming to completely eliminate VOCs and obtain high-performance silica/rubber nanocomposites.\n- The composite reaches a maximum tensile strength of 22.8 MPa while retaining good wet grip and low rolling resistance.\n### Patent-002\n- mechanism: H2O2 and formic acid generate performic acid in situ to epoxidize SSBR double bonds.\n- quantitative effects: Patent-002 examples react for 2 h at 40-50°C and give epoxidation degrees of 6.87%, 14.73%, and 32.68%.\n- temperature: Example 1 reacts at 50°C for 2 h and gives an epoxidation degree of 32.68%.",
+    "contexts": [
+      "Source: thesis::Thesis-035 | Preparation and Properties of Epoxidized Solution-Polymerized Styrene-Butadiene Rubber/Nanofiller Composites\n- [Structure-Property Relationships and Mechanisms] the ring-opening reaction between epoxy groups and silanol groups does not produce volatile organic compounds. (PDF p.70, L4, reported); - **Research Objective**: Used as a macromolecular coupling agent, aiming to completely eliminate VOCs and obtain high-performance silica/rubber nanocomposites\n- The ESSBR composite reaches a maximum tensile strength of 22.8 MPa with good wet grip and low rolling resistance.\n- ESSBR partly replaces SSBR while acting as a macromolecular coupling agent.\n- ESSBR is a candidate to replace traditional TESPD without VOC emission.\n- Mooney viscosity rises from 54.2 to 61.1 as epoxy degree increases; high-epoxy ESSBR is only suitable as a coupling agent and cannot be used as matrix rubber.\n\n---\n\nSource: patent::Patent-002 | Preparation method of epoxidized solution-polymerized styrene-butadiene rubber\n- The invention provides a preparation method for epoxidized solution-polymerized styrene-butadiene rubber, using a mild H2O2 and HCOOH peracid system to generate performic acid in situ, which undergoes an epoxidation reaction with double bonds on the molecular chains of solution-polymerized styrene-butadiene rubber (SSBR) in an organic phase to obtain epoxidized solution-polymerized styrene-butadiene rubber [PDF p.1]\n- In Example 1, the epoxidized SSBR prepared using toluene as solvent and reacting at 50°C for 2 hours had a measured epoxidation degree of 32.68% after drying [PDF p.4]\n- In Example 2, the epoxidized SSBR prepared using cyclopentane as solvent and reacting at 40°C for 2 hours had a measured epoxidation degree of 14.73% after drying [PDF p.4]\n- In Example 3, using cyclopentane as solvent, reacting at 40°C for 2 hours with lower amounts of formic acid and hydrogen peroxide, the resulting epoxidized SSBR had a measured epoxidation degree of 6.87% after drying [PDF p.4]"
+    ],
+    "ground_truth": "Patent-002 uses hydrogen peroxide and formic acid to generate performic acid in situ and epoxidize SSBR double bonds. Its examples react for 2 h at 40–50°C and obtain epoxy degrees including 6.87%, 14.73%, and 32.68%, demonstrating a tunable preparation route. Thesis-035 then uses ESSBR as a VOC-free macromolecular coupling agent, reports maximum silica-composite tensile strength of 22.8 MPa, and notes that high epoxy degree raises Mooney viscosity and limits ESSBR to coupling-agent use. The patent answers how to prepare ESSBR; the thesis answers how to use it and where its performance boundary lies.",
+    "ground_truth_context": [
+      "Patent-002: hydrogen peroxide and formic acid generate performic acid in situ and react with SSBR for 2 h at 40–50°C.",
+      "Patent-002 examples report epoxy degrees of 6.87%, 14.73%, and 32.68%, showing tunable epoxidation.",
+      "Thesis-035: ESSBR is a VOC-free macromolecular coupling agent with composite tensile strength up to 22.8 MPa; high epoxy degree raises Mooney viscosity and is unsuitable for matrix-rubber use."
+    ],
+    "expected_samples": [
+      "thesis::Thesis-035",
+      "patent::Patent-002"
+    ],
+    "expected_sources": [
+      "thesis",
+      "patent"
+    ],
+    "category": "thesis_patent",
+    "difficulty": "hard",
+    "retrieved_samples": [
+      "thesis::Thesis-035",
+      "thesis::Thesis-035",
+      "patent::Patent-002",
+      "thesis::Thesis-035",
+      "thesis::Thesis-035"
+    ],
+    "retrieved_sources": [
+      "thesis",
+      "patent"
+    ],
+    "response_time_ms": 25149,
+    "sample_count": 5,
+    "mode": "current",
+    "case_id": "CUR-009",
+    "language": "en",
+    "task_type": "synthesize",
+    "context_provenance": "generation_evidence_packets",
+    "generation_packet_count": 2,
+    "ragas_context_count": 1,
+    "ragas_context_projection_revision": "unified-generation-context-v2",
+    "stage_timings_ms": {
+      "total_ms": 22351,
+      "candidate_count": 240,
+      "returned_count": 240,
+      "v2_search_total": 8468,
+      "query_planning": 0,
+      "v2_retrieval": 8469,
+      "quality_scoring": 365,
+      "rerank": 178,
+      "evidence_fusion": 28,
+      "generation_context_selection": 838,
+      "evidence_sufficiency": 0,
+      "workflow_total": 9911
+    },
+    "latency_breakdown_ms": {
+      "search": 8469,
+      "rerank": 178,
+      "generation": 14747,
+      "total": 25149
+    },
+    "post_generation_validation": {
+      "valid": true,
+      "unsupported_numbers": [],
+      "packet_count": 2,
+      "claim_grounding": {
+        "valid": true,
+        "claim_count": 10,
+        "cited_claim_count": 10,
+        "citation_coverage": 1.0,
+        "valid_evidence_ids": [
+          "ev-summary-92053dd7dbf9",
+          "ev-summary-c8ae2b685906"
+        ],
+        "used_evidence_ids": [
+          "ev-summary-92053dd7dbf9",
+          "ev-summary-c8ae2b685906"
+        ],
+        "invalid_citations": [],
+        "uncited_claims": [],
+        "numeric_validation": {
+          "valid": true,
+          "unsupported_numbers": [],
+          "packet_count": 2
+        },
+        "used_evidence_excerpt_fallback": false
+      },
+      "answer_obligation_coverage": {
+        "required_obligation_ids": [
+          "document:patent::Patent-002",
+          "document_facet:patent::Patent-002:mechanism",
+          "document_facet:patent::Patent-002:process_conditions",
+          "document_facet:patent::Patent-002:preparation",
+          "document:thesis::Thesis-035",
+          "document_facet:thesis::Thesis-035:mechanism",
+          "document_facet:thesis::Thesis-035:process_conditions",
+          "document_facet:thesis::Thesis-035:application",
+          "field:temperature",
+          "field:time",
+          "cross_document_relation",
+          "document_outcome:thesis::Thesis-035",
+          "document_outcome:patent::Patent-002"
+        ],
+        "missing_before": [],
+        "appended_count": 0,
+        "missing_after": [],
+        "missing_outcomes_before": [],
+        "missing_outcomes_after": [],
+        "document_packet_count": 2
+      },
+      "grounding_repair_attempted": true,
+      "grounding_repair_strategy": "deterministic_evidence_projection",
+      "model_latency_policy": {
+        "timeout_seconds": 22.0,
+        "max_attempts": 1,
+        "transport_max_retries": 0,
+        "prompt_chars": 3556
+      },
+      "generation_error": null,
+      "used_evidence_bounded_fallback": false,
+      "minimal_answer_projection": {
+        "structure_used": "multi_document",
+        "required_fact_count": 8,
+        "optional_suppressed_count": 4,
+        "deduplicated_count": 0,
+        "suppressed_internal_evidence_count": 0,
+        "suppressed_background_evidence_count": 0,
+        "numeric_consistency": {
+          "valid": true,
+          "issue_count": 0,
+          "repair_count": 0,
+          "remaining_issues": []
+        },
+        "required_obligation_ids": [
+          "document:patent::Patent-002",
+          "document_facet:patent::Patent-002:mechanism",
+          "document_facet:patent::Patent-002:process_conditions",
+          "document_facet:patent::Patent-002:preparation",
+          "document:thesis::Thesis-035",
+          "document_facet:thesis::Thesis-035:mechanism",
+          "document_facet:thesis::Thesis-035:process_conditions",
+          "document_facet:thesis::Thesis-035:application",
+          "field:temperature",
+          "field:time",
+          "cross_document_relation"
+        ],
+        "attempted": true,
+        "accepted": true
+      }
+    },
+    "model_used": "deepseek-v4-flash-0731",
+    "generation_attempt_count": 1,
+    "generation_retry_history": []
+  },
+  {
+    "question": "Synthesize evidence from Journal-071, Thesis-038, and Patent-001 on the mechanisms and quantitative effects of amino functionalization, siloxane additives, and halosilane end-capping for improving the SSBR/silica interface.",
+    "answer": "## Direct answer: Synthesize evidence from Journal-071, Thesis-038, and Patent-001 on the mechanisms and quantitative effects of amino functionalization, siloxane additives, and halosilane end-capping for improving the SSBR/silica interface\n- Common ground: The sources address complementary routes for strengthening the SSBR/silica interface.\n- Differences and evidence roles (Cross-document evidence relationship): Thesis-038 (Preparation of Siloxane-Functionalized Polymers and Study on Their Modification of Silica-Reinforced SSBR Performance) supplies application and performance evidence; Journal-071 (Improvement of silica dispersion in solution polymerized styrene-butadiene rubber via introducing amino functional groups) supplies mechanism and microscopic dispersion evidence; Patent-001 (Preparation method of silica-filled end-group functionalized solution polymerized styrene-butadiene rubber composite material) supplies claim boundaries and worked-example performance.\n\n## Key evidence by document\n### Thesis-038\n- mechanism: The mechanism by which siloxane groups react with silanol groups on the silica surface to improve dispersion and dynamic mechanical properties was elucidated .\n- quantitative effects: TMPB gives the best overall performance at 3.8% grafting; VTPH1 gives tan delta at 0°C/60°C of 0.877/0.079; VTFS3 gives an Akron abrasion volume of 0.431 cm3, 47% below the control.\n### Journal-071\n- mechanism: Amino groups hydrogen-bond to silica silanols and improve silica dispersion.\n- quantitative effects: Amino functionalization reduces silica aggregate size from about 200 nm to 90-125 nm.\n### Patent-001\n- mechanism: Patent-001 end-functionalized SSBR is reacted with 3-10 wt% nanosilica so the chain ends bond to the filler.\n- quantitative effects: Patent-001 Example 1 gives tan delta at 0°C/60°C of 0.417/0.069.",
+    "contexts": [
+      "Source: thesis::Thesis-038 | Preparation of Siloxane-Functionalized Polymers and Study on Their Modification of Silica-Reinforced SSBR Performance\n- The mechanism by which siloxane groups react with silanol groups on the silica surface to improve dispersion and dynamic mechanical properties was elucidated (PDF p.18, L2, reported)\n- TMPB gives the best overall performance at a grafting rate of 3.8%.\n- VTPH1 gives tan delta at 0°C of 0.877.\n- VTPH1 gives tan delta at 60°C of 0.079.\n- VTFS3 gives an Akron abrasion volume of 0.431 cm3, 47% below the control.\n\n---\n\nSource: journal::Journal-071 | Improvement of silica dispersion in solution polymerized styrene-butadiene rubber via introducing amino functional groups\n- Journal-071 introduces an amino-containing DPE derivative in-chain or at chain ends; its amino groups hydrogen-bond to silica silanols.\n- Amino functionalization reduces silica aggregate size from about 200 nm to 90-125 nm.\n\n---\n\nSource: patent::Patent-001 | Preparation method of silica-filled end-group functionalized solution polymerized styrene-butadiene rubber composite material\n- a halosilane coupling agent ... end-capping ... end-group functionalized solution polymerized styrene-butadiene rubber ... 3-10 wt% ... nano-silica powder ... molecular ends are firmly bonded to the filler\n- In Example 1, the silica/end-functionalized SSBR-1 vulcanizate showed a 0°C tan delta of 0.417, higher than 0.269 for the non-functionalized control, indicating improved wet skid resistance [PDF p.8]\n- In Example 1, the silica/end-functionalized SSBR-1 vulcanizate showed a 60°C tan delta of 0.069, lower than 0.076 for the non-functionalized control, indicating reduced rolling resistance [PDF p.8]"
+    ],
+    "ground_truth": "In the journal route, amino groups hydrogen-bond to silanols and reduce silica aggregates from about 200 nm to 90–125 nm. The thesis route uses methoxy-bearing TMPB, VTPH, and VTFS additives: TMPB performs best at 3.8% grafting, VTPH1 gives tan delta at 0°C/60°C of 0.877/0.079, and VTFS3 gives abrasion volume of 0.431 cm3, 47% below the control. The patent route end-caps SSBR with halosilane and reacts it with 3–10 wt% nanosilica; Example 1 gives tan delta at 0°C/60°C of 0.417/0.069. These sources emphasize hydrogen-bond anchoring, methoxy-siloxane addition, and covalent end-capping, respectively, while all strengthen rubber–filler interaction and suppress filler aggregation.",
+    "ground_truth_context": [
+      "Journal-071: amino/silanol hydrogen bonding reduces silica aggregates from about 200 nm to 90–125 nm.",
+      "Thesis-038: TMPB performs best at 3.8% grafting; VTPH1 has tan delta at 0°C=0.877 and at 60°C=0.079; VTFS3 abrasion volume is 0.431 cm3, 47% below control.",
+      "Patent-001: halosilane-end-capped SSBR reacts with 3–10 wt% nanosilica; Example 1 has tan delta at 0°C=0.417 and at 60°C=0.069."
+    ],
+    "expected_samples": [
+      "journal::Journal-071",
+      "thesis::Thesis-038",
+      "patent::Patent-001"
+    ],
+    "expected_sources": [
+      "journal",
+      "thesis",
+      "patent"
+    ],
+    "category": "three_library",
+    "difficulty": "hard",
+    "retrieved_samples": [
+      "thesis::Thesis-038",
+      "thesis::Thesis-038",
+      "journal::Journal-071",
+      "thesis::Thesis-038",
+      "patent::Patent-001"
+    ],
+    "retrieved_sources": [
+      "thesis",
+      "journal",
+      "patent"
+    ],
+    "response_time_ms": 29562,
+    "sample_count": 5,
+    "mode": "current",
+    "case_id": "CUR-010",
+    "language": "en",
+    "task_type": "synthesize",
+    "context_provenance": "generation_evidence_packets",
+    "generation_packet_count": 3,
+    "ragas_context_count": 1,
+    "ragas_context_projection_revision": "unified-generation-context-v2",
+    "stage_timings_ms": {
+      "total_ms": 24343,
+      "candidate_count": 240,
+      "returned_count": 240,
+      "v2_search_total": 9555,
+      "query_planning": 0,
+      "v2_retrieval": 9557,
+      "quality_scoring": 321,
+      "rerank": 203,
+      "evidence_fusion": 26,
+      "generation_context_selection": 1103,
+      "evidence_sufficiency": 0,
+      "workflow_total": 11245
+    },
+    "latency_breakdown_ms": {
+      "search": 9557,
+      "rerank": 203,
+      "generation": 17824,
+      "total": 29562
+    },
+    "post_generation_validation": {
+      "valid": true,
+      "unsupported_numbers": [],
+      "packet_count": 3,
+      "claim_grounding": {
+        "valid": true,
+        "claim_count": 8,
+        "cited_claim_count": 8,
+        "citation_coverage": 1.0,
+        "valid_evidence_ids": [
+          "ev-summary-4f1e65b8b5fb",
+          "ev-summary-9718f17055ae",
+          "ev-summary-bc2828d69828"
+        ],
+        "used_evidence_ids": [
+          "ev-summary-bc2828d69828",
+          "ev-summary-9718f17055ae",
+          "ev-summary-4f1e65b8b5fb"
+        ],
+        "invalid_citations": [],
+        "uncited_claims": [],
+        "numeric_validation": {
+          "valid": true,
+          "unsupported_numbers": [],
+          "packet_count": 3
+        },
+        "used_evidence_excerpt_fallback": false
+      },
+      "answer_obligation_coverage": {
+        "required_obligation_ids": [
+          "document:journal::Journal-071",
+          "document_facet:journal::Journal-071:mechanism",
+          "document_facet:journal::Journal-071:quantitative_effect",
+          "document:thesis::Thesis-038",
+          "document_facet:thesis::Thesis-038:mechanism",
+          "document_facet:thesis::Thesis-038:quantitative_effect",
+          "document:patent::Patent-001",
+          "document_facet:patent::Patent-001:mechanism",
+          "document_facet:patent::Patent-001:quantitative_effect",
+          "cross_document_relation",
+          "document_outcome:thesis::Thesis-038",
+          "document_outcome:journal::Journal-071",
+          "document_outcome:patent::Patent-001"
+        ],
+        "missing_before": [],
+        "appended_count": 0,
+        "missing_after": [],
+        "missing_outcomes_before": [],
+        "missing_outcomes_after": [],
+        "document_packet_count": 3
+      },
+      "grounding_repair_attempted": true,
+      "grounding_repair_strategy": "deterministic_evidence_projection",
+      "model_latency_policy": {
+        "timeout_seconds": 22.0,
+        "max_attempts": 1,
+        "transport_max_retries": 0,
+        "prompt_chars": 3418
+      },
+      "generation_error": null,
+      "used_evidence_bounded_fallback": false,
+      "minimal_answer_projection": {
+        "structure_used": "multi_document",
+        "required_fact_count": 6,
+        "optional_suppressed_count": 8,
+        "deduplicated_count": 0,
+        "suppressed_internal_evidence_count": 0,
+        "suppressed_background_evidence_count": 0,
+        "numeric_consistency": {
+          "valid": true,
+          "issue_count": 0,
+          "repair_count": 0,
+          "remaining_issues": []
+        },
+        "required_obligation_ids": [
+          "document:journal::Journal-071",
+          "document_facet:journal::Journal-071:mechanism",
+          "document_facet:journal::Journal-071:quantitative_effect",
+          "document:thesis::Thesis-038",
+          "document_facet:thesis::Thesis-038:mechanism",
+          "document_facet:thesis::Thesis-038:quantitative_effect",
+          "document:patent::Patent-001",
+          "document_facet:patent::Patent-001:mechanism",
+          "document_facet:patent::Patent-001:quantitative_effect",
+          "cross_document_relation"
+        ],
+        "attempted": true,
+        "accepted": true
+      }
+    },
+    "model_used": "deepseek-v4-flash-0731",
+    "generation_attempt_count": 2,
+    "generation_retry_history": [
+      {
+        "failed_attempt": 1,
+        "reason": "model generation error: RuntimeError",
+        "model": "unknown"
+      }
+    ]
+  }
+]

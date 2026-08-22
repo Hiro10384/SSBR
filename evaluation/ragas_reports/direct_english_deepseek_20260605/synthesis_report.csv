@@ -1,0 +1,29 @@
+﻿question,mode,sample_count,response_time_ms,faithfulness,answer_relevancy,context_precision,context_recall,citation_accuracy,recommendation_completeness,answer_preview
+How can functionalization improve silica dispersion in SSBR compounds?,synthesis,5,10752,1.000,0.958,1.000,0.600,1.000,0.500,"**Answer:**
+
+Functionalization can enhance silica dispersion in SSBR (Silica Self-Blocking Ring) com"
+How does functionalization degree affect the Payne effect in silica-filled SSBR?,synthesis,5,10597,0.000,0.868,1.000,1.000,1.000,0.500,"The Payne effect, observed in filled polymers such as SSBR (Silicone Stereospecific Block Repeaters)"
+Which strategy is better for mechanical reinforcement: hydroxyl or carboxyl functionalization?,synthesis,5,9245,1.000,0.915,0.589,1.000,1.000,0.250,"**Answer:**
+
+Mechanical reinforcement is a strategy used to enhance the mechanical properties of pol"
+How can an SSBR formulation balance high wet grip and low rolling resistance?,synthesis,5,8009,0.000,0.000,1.000,1.000,1.000,0.250,"To balance high wet grip and low rolling resistance in an SSBR formulation, you should consider func"
+What common patterns and differences appear across carboxyl-functionalized SSBR literature?,synthesis,5,7505,1.000,0.882,0.867,1.000,1.000,0.000,"**Answer:**
+
+Carboxyl-functionalized SSBR materials in the literature exhibit limited data due to th"
+What are the advantages of epoxy-functionalized SSBR and where is it useful?,synthesis,5,6846,0.000,0.855,0.533,1.000,1.000,0.250,"### Answer
+
+**Key Advantages and Applications of Epoxylized SSBR (Silicone SBR with Epoxide Function"
+What advantages does star-shaped SSBR have compared with linear SSBR?,synthesis,5,12283,0.316,0.948,0.756,0.000,1.000,0.000,"### Advantages of Star-Shaped SSBR Compared to Linear SSBR:
+
+Star-shaped SSBR (Side-Chain Styrene Bl"
+How does functionalization affect the glass transition temperature of SSBR composites?,synthesis,5,9272,1.000,0.979,1.000,1.000,1.000,0.750,"### Answer
+
+Functionalization significantly impacts the glass transition temperature (Tg) of SSBR co"
+What are the benefits of living anionic polymerization for functionalized SSBR?,synthesis,5,10109,0.000,0.000,0.804,0.500,1.000,0.750,"### Answer
+
+Living anionic polymerization for functionalized SSBR offers several potential benefits."
+How should functionalization reagents be selected for a target SSBR property profile?,synthesis,5,7515,0.000,0.000,0.200,0.400,1.000,0.250,"Unfortunately, based on the provided samples, it is not possible to provide a specific recommendatio"
+What are the advantages of silica-filled SSBR systems compared with carbon-black-filled systems?,synthesis,5,7982,0.083,0.944,0.367,1.000,1.000,0.000,"**Answer:**
+
+Silica-filled SSBR systems have several advantages over carbon-black-filled systems, pa"
+How do styrene content and vinyl content affect SSBR performance?,synthesis,5,9469,0.524,0.000,0.333,1.000,1.000,0.250,"Unfortunately, the provided samples do not contain sufficient information to directly address how st"

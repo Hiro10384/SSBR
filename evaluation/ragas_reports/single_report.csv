@@ -1,0 +1,31 @@
+﻿question,mode,sample_count,response_time_ms,faithfulness,answer_relevancy,context_precision,context_recall,citation_accuracy,recommendation_completeness,answer_preview
+What tensile strength is reported for silane-functionalized SSBR?,single,3,16497,0.708,0.000,1.000,0.000,1.000,0.500,"Based on the retrieved sample information, the tensile strength value for silane-functionalized SSBR"
+Which SSBR sample has the highest tan delta at 0 C for wet grip?,single,3,24535,0.450,0.648,0.000,0.000,1.000,0.250,"**Direct Answer:**
+
+Based on the retrieved sample data, **Candidate 1** (functionalized with trietho"
+What is the elongation at break of hydroxyl-functionalized SSBR?,single,3,23166,1.000,0.000,0.000,0.000,1.000,0.500,"## Direct Answer
+
+The retrieved samples do not contain specific data for **hydroxyl-functionalized S"
+How can compatibility between SSBR and silica be improved?,single,3,15687,0.889,1.000,0.000,0.000,1.000,0.500,"## Direct Answer
+
+Compatibility between SSBR and silica can be improved through three primary strate"
+What is the main advantage of amino-functionalized SSBR?,single,3,15391,1.000,1.000,1.000,0.667,1.000,0.500,"## Main Advantage of Amino-Functionalized SSBR
+
+The primary advantage of amino-functionalized SSBR i"
+What performance data are reported for epoxy-functionalized SSBR-062?,single,3,26645,0.621,0.000,0.000,0.000,1.000,0.500,"**Direct Answer:** The specific sample ""the candidate"" is not present in the retrieved sample inform"
+What Payne-effect values are reported for carboxyl- and silane-functionalized SSBR?,single,3,18354,0.939,0.000,0.000,0.000,1.000,0.250,"Based on the retrieved sample information, specific numerical Payne-effect values (ΔG') are **not ex"
+What coupling or modifier is used in star-shaped SSBR-043?,single,3,19893,0.577,0.000,0.000,0.000,1.000,0.750,"**Direct Answer:**
+
+The retrieved samples do not contain specific information about the candidate. H"
+What tan delta at 60 C level is desirable for low rolling resistance?,single,3,20666,0.553,0.740,1.000,0.500,1.000,0.000,"## Direct Answer
+
+For low rolling resistance in SSBR tire applications, a **lower tan δ at 60°C is d"
+What tensile strength is reported for carboxyl-functionalized SSBR?,single,3,12724,0.857,0.993,1.000,1.000,1.000,0.250,"**Direct Answer:** The carboxyl-functionalized SSBR reports a tensile strength of **26 MPa**.
+
+**Sup"
+How does vinyl content affect SSBR properties?,single,3,21608,0.816,0.993,1.000,0.667,1.000,0.000,"## Effect of Vinyl Content on SSBR Properties
+
+Vinyl content significantly influences SSBR propertie"
+What performance profile is reported for beta-myrcene-copolymerized SSBR-026?,single,3,16259,0.789,0.000,0.000,0.000,1.000,0.250,"## Answer
+
+**No information is available for beta-myrcene-copolymerized the candidate in the retriev"

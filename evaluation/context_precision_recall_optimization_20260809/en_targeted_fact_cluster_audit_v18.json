@@ -1,0 +1,319 @@
+[
+  {
+    "question": "Which key process windows does Patent-001 claim for an end-functionalized SSBR/silica composite, and what dynamic performance is reported for Example 1?",
+    "answer": "### Patent-001: Key process windows for end-functionalized SSBR/silica composite\n\n- Polymerization: styrene/butadiene with dilithium initiator under nitrogen at 50°C for 3 h, then raised to 65–75°C\n- End-capping: halosilane coupling agent added at 65–75°C for 0.5–2 h\n- Silica incorporation: nano-silica at 3–10 wt% of rubber mass mixed with cyclohexane, added to the rubber solution, refluxed at 70–100°C for 2–5 h, solvent removed, then reacted again at 60–120°C for 0.5–6 h and dried\n\n### Example 1 dynamic performance\n\n| Property | Functionalized the cited SSBR material | Non-functionalized control | Indication |\n|---|---|---|---|\n| tanδ @ 0°C | 0.417 | 0.269 | Improved wet skid resistance |\n| tanδ @ 60°C | 0.069 | 0.076 | Reduced rolling resistance |\n\nIn Example 1, the silica/end-functionalized the cited SSBR material vulcanizate showed a 0°C tan delta of 0.417, higher than 0.269 for the non-functionalized control, indicating improved wet skid resistance. The same vulcanizate showed a 60°C tan delta of 0.069, lower than 0.076 for the non-functionalized control, indicating reduced rolling resistance.",
+    "contexts": [
+      "【patent::Patent-001 | Preparation method of silica-filled end-group functionalized solution polymerized styrene-butadiene rubber composite material | Question-relevant evidence dimensions: process_conditions, dynamic_performance】\n- The invention provides a preparation method for a silica-filled end-group functionalized solution polymerized styrene-butadiene rubber composite material, comprising: under nitrogen protection, polymerizing a mixture of styrene and butadiene with a dilithium initiator at 50°C for 3 hours, raising the temperature to 65-75°C, adding a halosilane coupling agent for an end-capping reaction for 0.5-2 hours to obtain an end-group functionalized SSBR rubber [ev-summary-7cbb158ad5f8]\n- In Example 1, the silica/end-functionalized SSBR-1 vulcanizate showed a 0°C tan delta of 0.417, higher than 0.269 for the non-functionalized control, indicating improved wet skid resistance [PDF p.8] [ev-summary-7cbb158ad5f8]\n- then mixing nano-silica powder accounting for 3-10 wt% of the rubber mass with cyclohexane and adding it to the rubber solution, heating and refluxing at 70-100°C for 2-5 hours, removing the solvent, reacting again at 60-120°C for 0.5-6 hours, and drying, so that the molecular ends are firmly bonded to the filler [PDF p.1][PDF p.2][PDF p.5] [ev-summary-7cbb158ad5f8]\n- In Example 1, the silica/end-functionalized SSBR-1 vulcanizate showed a 60°C tan delta of 0.069, lower than 0.076 for the non-functionalized control, indicating reduced rolling resistance [PDF p.8] [ev-summary-7cbb158ad5f8]"
+    ],
+    "ground_truth": "Patent-001 requires dilithium-initiated styrene/butadiene polymerization at 50°C for 3 h, followed by halosilane end-capping at 65–75°C for 0.5–2 h. Nanosilica is 3–10 wt% of the end-functionalized SSBR, refluxed at 70–100°C for 2–5 h, then reacted after solvent removal at 60–120°C for 0.5–6 h. Example 1 reports tan delta at 0°C of 0.417 versus 0.269 for the nonfunctional control, and tan delta at 60°C of 0.069 versus 0.076, indicating better wet skid and lower rolling resistance.",
+    "ground_truth_context": [
+      "Patent-001 claim: polymerize at 50°C for 3 h; end-cap with a halosilane at 65–75°C for 0.5–2 h; use nanosilica at 3–10 wt% of rubber.",
+      "After silica addition, reflux at 70–100°C for 2–5 h and react after solvent removal at 60–120°C for 0.5–6 h.",
+      "Example 1: tan delta at 0°C is 0.417 versus 0.269 for the control; tan delta at 60°C is 0.069 versus 0.076."
+    ],
+    "expected_samples": [
+      "patent::Patent-001"
+    ],
+    "expected_sources": [
+      "patent"
+    ],
+    "category": "patent_pure",
+    "difficulty": "hard",
+    "retrieved_samples": [
+      "patent::Patent-001",
+      "patent::Patent-001",
+      "patent::Patent-001"
+    ],
+    "retrieved_sources": [
+      "patent"
+    ],
+    "response_time_ms": 16146,
+    "sample_count": 3,
+    "mode": "current",
+    "case_id": "CUR-005",
+    "language": "en",
+    "task_type": "answer",
+    "context_provenance": "generation_evidence_packets",
+    "post_generation_validation": {
+      "valid": true,
+      "unsupported_numbers": [],
+      "packet_count": 1,
+      "claim_grounding": {
+        "valid": true,
+        "claim_count": 6,
+        "cited_claim_count": 6,
+        "citation_coverage": 1.0,
+        "valid_evidence_ids": [
+          "ev-summary-7cbb158ad5f8"
+        ],
+        "used_evidence_ids": [
+          "ev-summary-7cbb158ad5f8"
+        ],
+        "invalid_citations": [],
+        "uncited_claims": [],
+        "numeric_validation": {
+          "valid": true,
+          "unsupported_numbers": [],
+          "packet_count": 1
+        }
+      },
+      "answer_obligation_coverage": {
+        "required_obligation_ids": [
+          "document:patent::Patent-001",
+          "document_facet:patent::Patent-001:process_conditions",
+          "document_facet:patent::Patent-001:dynamic_performance",
+          "field:tanδ@0℃",
+          "field:tanδ@60℃"
+        ],
+        "missing_before": [],
+        "appended_count": 0,
+        "missing_after": [],
+        "missing_outcomes_before": [],
+        "missing_outcomes_after": [],
+        "document_packet_count": 1
+      },
+      "generation_error": null,
+      "used_evidence_bounded_fallback": false,
+      "initial_claim_grounding": {
+        "valid": false,
+        "claim_count": 6,
+        "cited_claim_count": 4,
+        "citation_coverage": 0.6666666666666666,
+        "valid_evidence_ids": [
+          "ev-summary-7cbb158ad5f8"
+        ],
+        "used_evidence_ids": [
+          "ev-summary-7cbb158ad5f8"
+        ],
+        "invalid_citations": [],
+        "uncited_claims": [
+          "| tanδ @ 0°C | 0.417 | 0.269 | Improved wet skid resistance |",
+          "| tanδ @ 60°C | 0.069 | 0.076 | Reduced rolling resistance |"
+        ],
+        "numeric_validation": {
+          "valid": true,
+          "unsupported_numbers": [],
+          "packet_count": 1
+        }
+      },
+      "repair_claim_grounding": {
+        "valid": true,
+        "claim_count": 6,
+        "cited_claim_count": 6,
+        "citation_coverage": 1.0,
+        "valid_evidence_ids": [
+          "ev-summary-7cbb158ad5f8"
+        ],
+        "used_evidence_ids": [
+          "ev-summary-7cbb158ad5f8"
+        ],
+        "invalid_citations": [],
+        "uncited_claims": [],
+        "numeric_validation": {
+          "valid": true,
+          "unsupported_numbers": [],
+          "packet_count": 1
+        }
+      },
+      "grounding_repair_attempted": true,
+      "rag_v2_sufficiency": {
+        "status": "sufficient",
+        "missing_requirements": [],
+        "allowed_answer_modes": [
+          "evidence-bound answer"
+        ],
+        "blocked_claim_types": [],
+        "rationale": "All hard evidence requirements for this query plan are satisfied.",
+        "coverage": {},
+        "formula_decision_coverage": {},
+        "output_mode": "strict",
+        "scoped_conflicts": [],
+        "warnings": []
+      }
+    }
+  },
+  {
+    "question": "Synthesize the Journal-029 BEP route and the Thesis-035 ESSBR route for VOC-free silica interface modification.",
+    "answer": "## Evidence-bound answer\n\n###\n- Mechanism / Benefit: [Structure-Property Relationships and Mechanisms] the ring-opening reaction between epoxy groups and silanol groups does not produce volatile organic compounds. (PDF p.70, L4, reported); As a macromolecular coupling agent, ESSBR is beneficial for SiO2/SSBR/BR nanocomposites for green tire treads to achieve better wet skid resistance and lower rolling resistance, with no VOC emissions, and is expected to replace the traditional silane coupling agent TESPD, which involves VOC emissions\n- Quantitative effect: Tensile strength | Different composite samples | Maximum reaches 22.8 MPa (sample g) | Compared with TESPD-modified silica/rubber nanocomposites, exhibits better performance | PDF p.98, High (directly reported), reported; wet skid resistance and low rolling resistance comparable to silane coupling agents\n- Quantitative effect: Mooney viscosity | Different epoxy degrees | SSBR2557 = 54.2, ESSBR 1% = 54.7, 3% = 56.5, 5% = 58.8, 7% = 61.1\n### Journal-029\n- Mechanism / Quantitative effect: [DMA tan δ-Temperature Curve] - Epoxy ring-opening reaction with silanol groups on SiO2 - Polysulfide bonds (-Sx-) participate in vulcanization crosslinking / 3. | Metric | Si-69 | BEP | Improvement | tan δ @ 60°C | 0.12 | 0.08 | -33% | | Metric | Si-69 | BEP | Improvement... Range: 0.065-0.72 - Tg (tan δ peak): -26 °C - tan δ (0 °C): 0.4 (wet grip indicator) - tan δ (60 °C): ~0.08 (rolling resistance indicator)\n- Benefit: Journal-029 originates from the study by Ye et al. (Composites Part B, 2020), which investigates the performance enhancement of commercial SSBR (Buna VSL 5025-2HM) compounded with SiO2 using a novel VOC-free interfacial coupling agent, BEP.\n\n## Required evidence completion\n\n- Cross-document evidence relationship: (Preparation and Properties of Epoxidized Solution-Polymerized Styrene-Butadiene Rubber/Nanofiller Composites) answers how it is applied and its performance limits; Journal-029 (Performance enhancement of rubber composites using VOC-Free interfacial silica coupling agent) covers application, formulation boundaries, quantitative effects.",
+    "contexts": [
+      "【thesis::Thesis-035 | Preparation and Properties of Epoxidized Solution-Polymerized Styrene-Butadiene Rubber/Nanofiller Composites | Question-relevant evidence dimensions: mechanism, quantitative_effect, benefits】\n- [Structure-Property Relationships and Mechanisms] the ring-opening reaction between epoxy groups and silanol groups does not produce volatile organic compounds. (PDF p.70, L4, reported); As a macromolecular coupling agent, ESSBR is beneficial for SiO2/SSBR/BR nanocomposites for green tire treads to achieve better wet skid resistance and lower rolling resistance, with no VOC emissions, and is expected to replace the traditional silane coupling agent TESPD, which involves VOC emissions [ev-summary-06feba814ce3]\n- Tensile strength | Different composite samples | Maximum reaches 22.8 MPa (sample g) | Compared with TESPD-modified silica/rubber nanocomposites, exhibits better performance | PDF p.98, L1, reported; wet skid resistance and low rolling resistance comparable to silane coupling agents [ev-summary-06feba814ce3]\n- Mooney viscosity | Different epoxy degrees | SSBR2557 = 54.2, ESSBR 1% = 54.7, 3% = 56.5, 5% = 58.8, 7% = 61.1 [ev-summary-06feba814ce3]",
+      "【journal::Journal-029 | Performance enhancement of rubber composites using VOC-Free interfacial silica coupling agent | Question-relevant evidence dimensions: mechanism, quantitative_effect, benefits】\n- [DMA tan δ-Temperature Curve] - Epoxy ring-opening reaction with silanol groups on SiO2 - Polysulfide bonds (-Sx-) participate in vulcanization crosslinking / 3. | Metric | Si-69 | BEP | Improvement | tan δ @ 60°C | 0.12 | 0.08 | -33% | | Metric | Si-69 | BEP | Improvement ... Range**: 0.065-0.72 - Tg (tan δ peak): -26 °C - tan δ (0 °C): 0.4 (wet grip indicator) - tan δ (60 °C): ~0.08 (rolling resistance indicator) [ev-summary-0b85959b6b14]\n- Journal-029 originates from the study by Ye et al. (Composites Part B, 2020), which investigates the performance enhancement of commercial SSBR (Buna VSL 5025-2HM) compounded with SiO2 using a novel VOC-free interfacial coupling agent, BEP. [ev-summary-0b85959b6b14]"
+    ],
+    "ground_truth": "BEP is a small-molecule epoxy polysulfide coupling agent: its epoxy groups react with silanols, its polysulfide bonds participate in vulcanization, and it emits no ethanol. Journal-029 reports tan delta at 60°C of 0.08 and at 0°C of 0.40. ESSBR is a macromolecular coupling agent whose epoxy groups react with silanols without VOC emissions; Thesis-035 reports a maximum composite tensile strength of 22.8 MPa. Both avoid conventional-silane VOCs, but high-epoxy ESSBR has rising Mooney viscosity and should be used only as a coupling agent.",
+    "ground_truth_context": [
+      "Journal-029: BEP is a VOC-free epoxy polysulfide coupling agent with tan delta at 60°C of 0.08 and at 0°C of 0.40.",
+      "Thesis-035: ESSBR acts as a macromolecular coupling agent with silica silanols without VOC emissions; composite tensile strength reaches 22.8 MPa.",
+      "Thesis-035 also states that high-epoxy ESSBR has higher Mooney viscosity and poorer processability and is suitable only as a coupling agent."
+    ],
+    "expected_samples": [
+      "journal::Journal-029",
+      "thesis::Thesis-035"
+    ],
+    "expected_sources": [
+      "journal",
+      "thesis"
+    ],
+    "category": "journal_thesis",
+    "difficulty": "hard",
+    "retrieved_samples": [
+      "thesis::Thesis-035",
+      "journal::Journal-029",
+      "journal::Journal-029",
+      "journal::Journal-029",
+      "journal::Journal-029"
+    ],
+    "retrieved_sources": [
+      "thesis",
+      "journal"
+    ],
+    "response_time_ms": 170626,
+    "sample_count": 5,
+    "mode": "current",
+    "case_id": "CUR-007",
+    "language": "en",
+    "task_type": "synthesize",
+    "context_provenance": "generation_evidence_packets",
+    "post_generation_validation": {
+      "valid": true,
+      "unsupported_numbers": [],
+      "packet_count": 2,
+      "claim_grounding": {
+        "valid": true,
+        "claim_count": 6,
+        "cited_claim_count": 6,
+        "citation_coverage": 1.0,
+        "valid_evidence_ids": [
+          "ev-summary-06feba814ce3",
+          "ev-summary-0b85959b6b14"
+        ],
+        "used_evidence_ids": [
+          "ev-summary-06feba814ce3",
+          "ev-summary-0b85959b6b14"
+        ],
+        "invalid_citations": [],
+        "uncited_claims": [],
+        "numeric_validation": {
+          "valid": true,
+          "unsupported_numbers": [],
+          "packet_count": 2
+        }
+      },
+      "answer_obligation_coverage": {
+        "required_obligation_ids": [
+          "document:journal::Journal-029",
+          "document:thesis::Thesis-035",
+          "cross_document_relation",
+          "document_outcome:thesis::Thesis-035",
+          "document_outcome:journal::Journal-029"
+        ],
+        "missing_before": [],
+        "appended_count": 0,
+        "missing_after": [],
+        "missing_outcomes_before": [],
+        "missing_outcomes_after": [],
+        "document_packet_count": 2
+      },
+      "grounding_repair_attempted": false,
+      "generation_error": "RuntimeError",
+      "used_evidence_bounded_fallback": false
+    }
+  },
+  {
+    "question": "How does the ESSBR preparation evidence in Patent-002 complement the composite-application evidence in Thesis-035?",
+    "answer": "## Evidence-bound answer\n\n###\n- Mechanism / Application: [Structure-Property Relationships and Mechanisms] the ring-opening reaction between epoxy groups and silanol groups does not produce volatile organic compounds. (PDF p.70, L4, reported); As a macromolecular coupling agent, ESSBR is beneficial for SiO2/SSBR/BR nanocomposites for green tire treads to achieve better wet skid resistance and lower rolling resistance, with no VOC emissions, and is expected to replace the traditional silane coupling agent TESPD, which involves VOC emissions\n- Application / Quantitative effect: Mooney viscosity | Different epoxy degrees | SSBR2557 = 54.2, ESSBR 1% = 54.7, 3% = 56.5, 5% = 58.8, 7% = 61.1; [Application Value and Limitations] High-epoxy-degree rubber has poor processability, so it is used as a macromolecular coupling agent and cannot be used as a matrix rubber\n### Patent-002\n- Process conditions / Preparation: The invention provides a preparation method for epoxidized solution-polymerized styrene-butadiene rubber, using a mild H2O2 and HCOOH peracid system to generate performic acid in situ, which undergoes an epoxidation reaction with double bonds on the molecular chains of solution-polymerized styrene-butadiene rubber (SSBR) in an organic phase to obtain epoxidized solution-polymerized styrene-butadiene rubber [PDF p.1]\n- Preparation / Quantitative effect: In Example 2, the epoxidized SSBR prepared using cyclopentane as solvent and reacting at 40°C for 2 hours had a measured epoxidation degree of 14.73% after drying [PDF p.4]\n- Preparation / Quantitative effect: In Example 3, using cyclopentane as solvent, reacting at 40°C for 2 hours with lower amounts of formic acid and hydrogen peroxide, the resulting epoxidized SSBR had a measured epoxidation degree of 6.87% after drying [PDF p.4]\n- Preparation / Quantitative effect: In Example 1, the epoxidized SSBR prepared using toluene as solvent and reacting at 50°C for 2 hours had a measured epoxidation degree of 32.68% after drying [PDF p.4]\n\n## Required evidence completion\n\n- The invention provides a preparation method for epoxidized solution-polymerized styrene-butadiene rubber, using a mild H2O2 and HCOOH peracid system to generate performic acid in situ, which undergoes an epoxidation reaction with double bonds on the molecular chains of solution-polymerized styrene-butadiene rubber (SSBR) in an organic phase to obtain epoxidized solution-polymerized styrene-butadiene rubber [PDF p.1]\n- [Structure-Property Relationships and Mechanisms] the ring-opening reaction between epoxy groups and silanol groups does not produce volatile organic compounds. (PDF p.70, L4, reported); As a macromolecular coupling agent, ESSBR is beneficial for SiO2/SSBR/BR nanocomposites for green tire treads to achieve better wet skid resistance and lower rolling resistance, with no VOC emissions, and is expected to replace the traditional silane coupling agent TESPD, which involves VOC emissions\n- Cross-document evidence relationship: (Preparation and Properties of Epoxidized Solution-Polymerized Styrene-Butadiene Rubber/Nanofiller Composites) answers how it is applied and its performance limits; Patent-002 (Preparation method of epoxidized solution-polymerized styrene-butadiene rubber) answers how the material is prepared.",
+    "contexts": [
+      "【thesis::Thesis-035 | Preparation and Properties of Epoxidized Solution-Polymerized Styrene-Butadiene Rubber/Nanofiller Composites | Question-relevant evidence dimensions: mechanism, application, quantitative_effect, benefits, limitations】\n- [Structure-Property Relationships and Mechanisms] the ring-opening reaction between epoxy groups and silanol groups does not produce volatile organic compounds. (PDF p.70, L4, reported); As a macromolecular coupling agent, ESSBR is beneficial for SiO2/SSBR/BR nanocomposites for green tire treads to achieve better wet skid resistance and lower rolling resistance, with no VOC emissions, and is expected to replace the traditional silane coupling agent TESPD, which involves VOC emissions [ev-summary-92053dd7dbf9]\n- Mooney viscosity | Different epoxy degrees | SSBR2557 = 54.2, ESSBR 1% = 54.7, 3% = 56.5, 5% = 58.8, 7% = 61.1; [Application Value and Limitations] High-epoxy-degree rubber has poor processability, so it is used as a macromolecular coupling agent and cannot be used as a matrix rubber [ev-summary-92053dd7dbf9]",
+      "【patent::Patent-002 | Preparation method of epoxidized solution-polymerized styrene-butadiene rubber | Question-relevant evidence dimensions: process_conditions, preparation, quantitative_effect】\n- The invention provides a preparation method for epoxidized solution-polymerized styrene-butadiene rubber, using a mild H2O2 and HCOOH peracid system to generate performic acid in situ, which undergoes an epoxidation reaction with double bonds on the molecular chains of solution-polymerized styrene-butadiene rubber (SSBR) in an organic phase to obtain epoxidized solution-polymerized styrene-butadiene rubber [PDF p.1] [ev-summary-c8ae2b685906]\n- In Example 2, the epoxidized SSBR prepared using cyclopentane as solvent and reacting at 40°C for 2 hours had a measured epoxidation degree of 14.73% after drying [PDF p.4] [ev-summary-c8ae2b685906]\n- In Example 3, using cyclopentane as solvent, reacting at 40°C for 2 hours with lower amounts of formic acid and hydrogen peroxide, the resulting epoxidized SSBR had a measured epoxidation degree of 6.87% after drying [PDF p.4] [ev-summary-c8ae2b685906]\n- In Example 1, the epoxidized SSBR prepared using toluene as solvent and reacting at 50°C for 2 hours had a measured epoxidation degree of 32.68% after drying [PDF p.4] [ev-summary-c8ae2b685906]"
+    ],
+    "ground_truth": "Patent-002 uses hydrogen peroxide and formic acid to generate performic acid in situ and epoxidize SSBR double bonds. Its examples react for 2 h at 40–50°C and obtain epoxy degrees including 6.87%, 14.73%, and 32.68%, demonstrating a tunable preparation route. Thesis-035 then uses ESSBR as a VOC-free macromolecular coupling agent, reports maximum silica-composite tensile strength of 22.8 MPa, and notes that high epoxy degree raises Mooney viscosity and limits ESSBR to coupling-agent use. The patent answers how to prepare ESSBR; the thesis answers how to use it and where its performance boundary lies.",
+    "ground_truth_context": [
+      "Patent-002: hydrogen peroxide and formic acid generate performic acid in situ and react with SSBR for 2 h at 40–50°C.",
+      "Patent-002 examples report epoxy degrees of 6.87%, 14.73%, and 32.68%, showing tunable epoxidation.",
+      "Thesis-035: ESSBR is a VOC-free macromolecular coupling agent with composite tensile strength up to 22.8 MPa; high epoxy degree raises Mooney viscosity and is unsuitable for matrix-rubber use."
+    ],
+    "expected_samples": [
+      "thesis::Thesis-035",
+      "patent::Patent-002"
+    ],
+    "expected_sources": [
+      "thesis",
+      "patent"
+    ],
+    "category": "thesis_patent",
+    "difficulty": "hard",
+    "retrieved_samples": [
+      "thesis::Thesis-035",
+      "thesis::Thesis-035",
+      "patent::Patent-002",
+      "thesis::Thesis-035",
+      "thesis::Thesis-035"
+    ],
+    "retrieved_sources": [
+      "thesis",
+      "patent"
+    ],
+    "response_time_ms": 50802,
+    "sample_count": 5,
+    "mode": "current",
+    "case_id": "CUR-009",
+    "language": "en",
+    "task_type": "synthesize",
+    "context_provenance": "generation_evidence_packets",
+    "post_generation_validation": {
+      "valid": true,
+      "unsupported_numbers": [],
+      "packet_count": 2,
+      "claim_grounding": {
+        "valid": true,
+        "claim_count": 9,
+        "cited_claim_count": 9,
+        "citation_coverage": 1.0,
+        "valid_evidence_ids": [
+          "ev-summary-92053dd7dbf9",
+          "ev-summary-c8ae2b685906"
+        ],
+        "used_evidence_ids": [
+          "ev-summary-92053dd7dbf9",
+          "ev-summary-c8ae2b685906"
+        ],
+        "invalid_citations": [],
+        "uncited_claims": [],
+        "numeric_validation": {
+          "valid": true,
+          "unsupported_numbers": [],
+          "packet_count": 2
+        }
+      },
+      "answer_obligation_coverage": {
+        "required_obligation_ids": [
+          "document:patent::Patent-002",
+          "document_facet:patent::Patent-002:mechanism",
+          "document_facet:patent::Patent-002:process_conditions",
+          "document_facet:patent::Patent-002:preparation",
+          "document:thesis::Thesis-035",
+          "document_facet:thesis::Thesis-035:mechanism",
+          "document_facet:thesis::Thesis-035:process_conditions",
+          "document_facet:thesis::Thesis-035:application",
+          "field:temperature",
+          "field:time",
+          "cross_document_relation",
+          "document_outcome:thesis::Thesis-035",
+          "document_outcome:patent::Patent-002"
+        ],
+        "missing_before": [
+          "document_facet:patent::Patent-002:mechanism"
+        ],
+        "appended_count": 0,
+        "missing_after": [
+          "document_facet:patent::Patent-002:mechanism"
+        ],
+        "missing_outcomes_before": [],
+        "missing_outcomes_after": [],
+        "document_packet_count": 2
+      },
+      "grounding_repair_attempted": false,
+      "generation_error": "RuntimeError",
+      "used_evidence_bounded_fallback": false
+    }
+  }
+]

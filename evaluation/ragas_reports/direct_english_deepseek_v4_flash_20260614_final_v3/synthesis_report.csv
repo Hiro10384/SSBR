@@ -1,0 +1,9 @@
+﻿question,mode,sample_count,response_time_ms,faithfulness,answer_relevancy,context_precision,context_recall,citation_accuracy,recommendation_completeness,answer_preview
+How can functionalization improve silica dispersion in SSBR compounds?,synthesis,5,38723,1.000,0.979,1.000,0.500,1.000,1.000,"Functionalization improves silica dispersion in SSBR by introducing polar groups (e.g., amino, hydro"
+What trade-off is observed as MPTES functionalization increases in the SSBR-003 to SSBR-005 series?,synthesis,5,18928,1.000,0.809,1.000,1.000,1.000,0.500,As MPTES (3-mercaptopropyltriethoxysilane) functionalization increases from ~13 to ~70 molecules per
+Compare carboxyl and high-level alkoxysilane functionalization for silica-filled SSBR.,synthesis,5,15599,1.000,0.945,0.500,1.000,1.000,1.000,"For silica-filled SSBR, high-level alkoxysilane functionalization achieves superior dynamic performa"
+How can SSBR formulations balance wet grip and low rolling resistance using the direct-English evidence?,synthesis,5,19192,0.853,0.882,1.000,0.500,1.000,1.000,SSBR formulations balance wet grip and low rolling resistance by employing functionalization strateg
+Compare chain-end and in-chain amino functionalization for silica-filled SSBR.,synthesis,5,14804,0.765,0.866,1.000,1.000,1.000,1.000,"Based on the available evidence, **chain-end dimethylamino functionalization (DPE-(NMe₂)₂) provides "
+Is SSBR-100 valid evidence for an SSBR formulation recommendation?,synthesis,5,8936,1.000,1.000,1.000,1.000,1.000,0.000,"SSBR-100 is **not valid evidence** for an SSBR formulation recommendation.  
+
+- The paper associated"

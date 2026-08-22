@@ -1,0 +1,33 @@
+﻿case_id,language,dataset_version,task_type,question,mode,category,difficulty,sample_count,response_time_ms,faithfulness,answer_relevancy,context_precision,context_recall,answer_correctness,citation_accuracy,recommendation_completeness,expected_sample_recall,source_coverage,retrieved_sources,retrieved_samples,answer_preview
+CUR-001,en,2026-08-06.current-three-library.v1,answer,How does amino functionalization in Journal-071 change silica dispersion and tire dynamic performance?,current,journal_pure,medium,3,28676,1.000,0.771,1.000,1.000,0.736,1.000,1.000,1.000,1.000,journal,journal::Journal-071|journal::Journal-071|journal::Journal-071,"Dispersion
+
+Amino functionalization significantly improved silica dispersion: the silica aggregate s"
+CUR-002,en,2026-08-06.current-three-library.v1,answer,What mechanism and dynamic-performance advantages does the VOC-free BEP coupling agent in Journal-029 have over Si-69?,current,journal_pure,easy,3,33346,1.000,0.650,1.000,1.000,0.573,1.000,1.000,1.000,1.000,journal,journal::Journal-029|journal::Journal-029|journal::Journal-029,"## Evidence-bound answer
+
+### Performance enhancement of rubber composites using VOC-Free interfacia"
+CUR-003,en,2026-08-06.current-three-library.v1,answer,What end-capping conditions and efficiencies are recommended for POSS dual-end functionalized SSBR in Thesis-014?,current,thesis_pure,medium,3,27435,0.500,0.867,1.000,1.000,0.761,1.000,1.000,1.000,1.000,thesis,thesis::Thesis-014|thesis::Thesis-014|thesis::Thesis-014,"## Evidence-bound answer
+
+### Synthesis Study of POSS Dual End-Group Functionalized SSBR
+- Process c"
+CUR-004,en,2026-08-06.current-three-library.v1,answer,How does Thesis-035 assess the benefits and limitations of ESSBR as a VOC-free macromolecular coupling agent?,current,thesis_pure,medium,3,37470,1.000,0.416,1.000,0.500,0.704,1.000,1.000,1.000,1.000,thesis,thesis::Thesis-035|thesis::Thesis-035|thesis::Thesis-035,"## Evidence-bound answer
+
+### Preparation and Properties of Epoxidized Solution-Polymerized Styrene-"
+CUR-005,en,2026-08-06.current-three-library.v1,answer,"Which key process windows does Patent-001 claim for an end-functionalized SSBR/silica composite, and what dynamic performance is reported for Example 1?",current,patent_pure,hard,3,11341,1.000,0.739,1.000,1.000,0.831,1.000,1.000,1.000,1.000,patent,patent::Patent-001|patent::Patent-001|patent::Patent-001,"For Patent-001, the claimed key process windows are:
+
+- Polymerization: styrene/butadiene with a dil"
+CUR-006,en,2026-08-06.current-three-library.v1,answer,"What are the formulation boundaries of the low-Tg functionalized SBR tread in Patent-026, and does Example W1 improve the braking/rolling-resistance balance?",current,patent_pure,hard,3,23480,1.000,0.805,1.000,1.000,0.631,1.000,1.000,1.000,1.000,patent,patent::Patent-026|patent::Patent-026|patent::Patent-026,"## Evidence-bound answer
+
+### Tire Tread with Low Tg Functionalized SBR
+- Dynamic performance: [Exam"
+CUR-007,en,2026-08-06.current-three-library.v1,synthesize,Synthesize the Journal-029 BEP route and the Thesis-035 ESSBR route for VOC-free silica interface modification.,current,journal_thesis,hard,5,58568,1.000,0.485,0.500,0.500,0.707,1.000,1.000,1.000,1.000,thesis|journal,thesis::Thesis-035|journal::Journal-029|journal::Journal-029|journal::Journal-029|journal::Journal-029,"## Evidence-bound answer
+
+### Preparation and Properties of Epoxidized Solution-Polymerized Styrene-"
+CUR-008,en,2026-08-06.current-three-library.v1,synthesize,"Synthesize the amino-functional routes in Journal-071 and Patent-026: how do they act in silica systems, and what evidence does each provide?",current,journal_patent,hard,5,90566,1.000,0.594,1.000,0.667,0.630,1.000,1.000,1.000,1.000,journal|patent,journal::Journal-071|journal::Journal-071|journal::Journal-071|journal::Journal-071|patent::Patent-026,"## Evidence-bound answer
+
+### Improvement of silica dispersion in solution polymerized styrene-butad"
+CUR-009,en,2026-08-06.current-three-library.v1,synthesize,How does the ESSBR preparation evidence in Patent-002 complement the composite-application evidence in Thesis-035?,current,thesis_patent,hard,5,85550,0.810,0.449,1.000,1.000,0.891,1.000,1.000,1.000,1.000,thesis|patent,thesis::Thesis-035|thesis::Thesis-035|patent::Patent-002|thesis::Thesis-035|thesis::Thesis-035,"## Evidence-bound answer
+
+### Preparation and Properties of Epoxidized Solution-Polymerized Styrene-"
+CUR-010,en,2026-08-06.current-three-library.v1,synthesize,"Synthesize evidence from Journal-071, Thesis-038, and Patent-001 on the mechanisms and quantitative effects of amino functionalization, siloxane additives, and halosilane end-capping for improving the SSBR/silica interface.",current,three_library,hard,5,66345,1.000,0.640,1.000,0.750,0.709,1.000,1.000,1.000,1.000,thesis|journal|patent,thesis::Thesis-038|thesis::Thesis-038|journal::Journal-071|thesis::Thesis-038|patent::Patent-001,"## Evidence-bound answer
+
+### Preparation of Siloxane-Functionalized Polymers and Study on Their Mod"

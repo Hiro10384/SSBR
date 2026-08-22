@@ -1,0 +1,11 @@
+﻿question,mode,sample_count,response_time_ms,faithfulness,answer_relevancy,context_precision,context_recall,citation_accuracy,recommendation_completeness,answer_preview
+What reagent and functional group are reported for SSBR-001?,single,3,3505,1.000,0.621,1.000,1.000,1.000,0.750,"For the candidate, the reported functionalization reagent is **3-mercaptopropanol (MPL)**, and the i"
+What performance balance is reported for carboxyl-functionalized SSBR-002?,single,3,7352,0.680,0.666,1.000,1.000,1.000,0.250,"For carboxyl-functionalized the candidate, the reported performance balance is an **optimal trade-of"
+"What dDeltaG' values are reported for SSBR-003, SSBR-004, and SSBR-005?",single,3,6306,0.765,0.554,0.000,1.000,1.000,0.000,"Based on the retrieved sample information, the reported dΔG' (silica flocculation) values are as fol"
+What does the direct-English knowledge base report about SSBR-021?,single,3,5658,0.786,0.758,1.000,1.000,1.000,0.750,"## Direct Answer
+
+The direct-English knowledge base reports that **the candidate** is an in-chain am"
+What tire-performance values are reported for epoxy-functionalized SSBR-062?,single,3,6808,1.000,0.805,1.000,1.000,1.000,0.000,"For **epoxy-functionalized the candidate** (20% epoxy degree, produced with hydrogen peroxide/formic"
+What bio-based modification and filler are studied in SSBR-026?,single,3,6052,1.000,0.695,1.000,1.000,1.000,0.250,"In the candidate, the bio-based modification involves the incorporation of **β-myrcene** (a bio-base"
+What modifier is used for nanosilica in SSBR-043?,single,3,6828,0.750,0.783,1.000,1.000,1.000,0.500,The modifier used for nanosilica in the candidate is **[3-(2-aminoethyl) aminopropyl] trimethoxy sil
+Why is SSBR-100 marked as rejected?,single,3,5287,0.900,0.547,1.000,1.000,1.000,0.250,**the candidate is marked as rejected because it does not map to an actual SSBR formulation in its s

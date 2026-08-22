@@ -1,0 +1,41 @@
+﻿case_id,language,dataset_version,task_type,question,mode,category,difficulty,sample_count,response_time_ms,faithfulness,answer_relevancy,context_precision,context_recall,answer_correctness,citation_accuracy,recommendation_completeness,expected_sample_recall,source_coverage,retrieved_sources,retrieved_samples,answer_preview
+CUR-001,en,2026-08-06.current-three-library.v1,answer,How does amino functionalization in Journal-071 change silica dispersion and tire dynamic performance?,current,journal_pure,medium,3,31055,1.000,0.681,1.000,1.000,0.712,1.000,1.000,1.000,1.000,journal,journal::Journal-071|journal::Journal-071|journal::Journal-071,"## Evidence-bound answer
+
+### Journal-071
+- Mechanism / Dispersion: Amino-containing 1,1-diphenyleth"
+CUR-002,en,2026-08-06.current-three-library.v1,answer,What mechanism and dynamic-performance advantages does the VOC-free BEP coupling agent in Journal-029 have over Si-69?,current,journal_pure,easy,3,33573,1.000,0.743,1.000,1.000,0.726,1.000,1.000,1.000,1.000,journal,journal::Journal-029|journal::Journal-029|journal::Journal-029,"## Evidence-bound answer
+
+### Journal-029
+- Mechanism: [2.] Interfacial Modification Mechanism - Epo"
+CUR-003,en,2026-08-06.current-three-library.v1,answer,What end-capping conditions and efficiencies are recommended for POSS dual-end functionalized SSBR in Thesis-014?,current,thesis_pure,medium,3,17628,1.000,0.807,1.000,1.000,0.760,1.000,1.000,1.000,1.000,thesis,thesis::Thesis-014|thesis::Thesis-014|thesis::Thesis-014,"## Evidence-bound answer
+
+###
+- Process conditions: [SYS-01: POSS Dual End-Group Functionalized Poly"
+CUR-004,en,2026-08-06.current-three-library.v1,answer,How does Thesis-035 assess the benefits and limitations of ESSBR as a VOC-free macromolecular coupling agent?,current,thesis_pure,medium,3,26118,1.000,0.601,1.000,0.500,0.581,1.000,1.000,1.000,1.000,thesis,thesis::Thesis-035|thesis::Thesis-035|thesis::Thesis-035,"## Evidence-bound answer
+
+###
+- Mechanism: [Structure-Property Relationships and Mechanisms] the rin"
+CUR-005,en,2026-08-06.current-three-library.v1,answer,"Which key process windows does Patent-001 claim for an end-functionalized SSBR/silica composite, and what dynamic performance is reported for Example 1?",current,patent_pure,hard,3,83298,1.000,0.792,1.000,0.333,0.905,1.000,1.000,1.000,1.000,patent,patent::Patent-001|patent::Patent-001|patent::Patent-001,"## Evidence-bound answer
+
+### Patent-001
+- Process conditions: molar ratio of the halosilane couplin"
+CUR-006,en,2026-08-06.current-three-library.v1,answer,"What are the formulation boundaries of the low-Tg functionalized SBR tread in Patent-026, and does Example W1 improve the braking/rolling-resistance balance?",current,patent_pure,hard,3,77927,0.882,0.548,1.000,0.667,0.621,1.000,1.000,1.000,1.000,patent,patent::Patent-026|patent::Patent-026|patent::Patent-026,"## Evidence-bound answer
+
+### Patent-026
+- Dynamic performance: [Example W1] In tire tests normalize"
+CUR-007,en,2026-08-06.current-three-library.v1,synthesize,Synthesize the Journal-029 BEP route and the Thesis-035 ESSBR route for VOC-free silica interface modification.,current,journal_thesis,hard,5,41920,1.000,0.523,1.000,1.000,0.489,1.000,1.000,1.000,1.000,thesis|journal,thesis::Thesis-035|journal::Journal-029|journal::Journal-029|journal::Journal-029|journal::Journal-029,"## Evidence-bound answer
+
+###
+- Mechanism: [Structure-Property Relationships and Mechanisms] the rin"
+CUR-008,en,2026-08-06.current-three-library.v1,synthesize,"Synthesize the amino-functional routes in Journal-071 and Patent-026: how do they act in silica systems, and what evidence does each provide?",current,journal_patent,hard,5,45253,1.000,0.480,0.000,0.333,0.625,1.000,1.000,1.000,1.000,journal|patent,journal::Journal-071|journal::Journal-071|journal::Journal-071|journal::Journal-071|patent::Patent-026,"## Evidence-bound answer
+
+### Journal-071
+- Mechanism / Quantitative effect: Hydrogen bonds formed b"
+CUR-009,en,2026-08-06.current-three-library.v1,synthesize,How does the ESSBR preparation evidence in Patent-002 complement the composite-application evidence in Thesis-035?,current,thesis_patent,hard,5,179968,1.000,0.575,1.000,0.500,0.503,1.000,1.000,1.000,1.000,thesis|patent,thesis::Thesis-035|thesis::Thesis-035|patent::Patent-002|thesis::Thesis-035|thesis::Thesis-035,"## Evidence-bound answer
+
+###
+- Mechanism: [Structure-Property Relationships and Mechanisms] the rin"
+CUR-010,en,2026-08-06.current-three-library.v1,synthesize,"Synthesize evidence from Journal-071, Thesis-038, and Patent-001 on the mechanisms and quantitative effects of amino functionalization, siloxane additives, and halosilane end-capping for improving the SSBR/silica interface.",current,three_library,hard,5,66434,0.974,0.762,0.333,0.750,0.719,1.000,1.000,1.000,1.000,thesis|journal|patent,thesis::Thesis-038|thesis::Thesis-038|journal::Journal-071|thesis::Thesis-038|patent::Patent-001,"## Evidence-bound answer
+
+###
+- Mechanism / Benefit: The mechanism by which siloxane groups react wi"
